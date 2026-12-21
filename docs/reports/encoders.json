@@ -1,0 +1,5556 @@
+{
+  "articles": 500,
+  "urls": [
+    "https://doka.guide/a11y/a11y-html/",
+    "https://doka.guide/a11y/accessible-forms/",
+    "https://doka.guide/a11y/aria-atomic/",
+    "https://doka.guide/a11y/aria-checked/",
+    "https://doka.guide/a11y/aria-current/",
+    "https://doka.guide/a11y/aria-expanded/",
+    "https://doka.guide/a11y/aria-hidden/",
+    "https://doka.guide/a11y/aria-keyshortcuts/",
+    "https://doka.guide/a11y/aria-multiline/",
+    "https://doka.guide/a11y/aria-valuetext/",
+    "https://doka.guide/a11y/how-to-describe-pictures/",
+    "https://doka.guide/a11y/prefers-contrast/",
+    "https://doka.guide/a11y/role-mark/",
+    "https://doka.guide/a11y/role-tree/",
+    "https://doka.guide/a11y/wcag/",
+    "https://doka.guide/css/align-items/",
+    "https://doka.guide/css/animation/",
+    "https://doka.guide/css/backdrop-filter/",
+    "https://doka.guide/css/background-attachment/",
+    "https://doka.guide/css/clip-path/",
+    "https://doka.guide/css/default/",
+    "https://doka.guide/css/flex-wrap/",
+    "https://doka.guide/css/focus-within/",
+    "https://doka.guide/css/grid-auto-columns-rows/",
+    "https://doka.guide/css/read-write/",
+    "https://doka.guide/css/transition/",
+    "https://doka.guide/html/dfn/",
+    "https://doka.guide/html/value/",
+    "https://doka.guide/html/var/",
+    "https://doka.guide/js/array-concat/",
+    "https://doka.guide/js/array-length/",
+    "https://doka.guide/js/array-to-spliced/",
+    "https://doka.guide/recipes/github-new-issue/",
+    "https://doka.guide/tools/docker/",
+    "https://doka.guide/tools/file/",
+    "https://doka.guide/tools/nodejs-tooling/",
+    "https://habr.com/ru/articles/103221/",
+    "https://habr.com/ru/articles/103383/",
+    "https://habr.com/ru/articles/106387/",
+    "https://habr.com/ru/articles/108272/",
+    "https://habr.com/ru/articles/111385/",
+    "https://habr.com/ru/articles/114698/",
+    "https://habr.com/ru/articles/114733/",
+    "https://habr.com/ru/articles/116409/",
+    "https://habr.com/ru/articles/120051/",
+    "https://habr.com/ru/articles/120725/",
+    "https://habr.com/ru/articles/122376/",
+    "https://habr.com/ru/articles/124573/",
+    "https://habr.com/ru/articles/125250/",
+    "https://habr.com/ru/articles/126693/",
+    "https://habr.com/ru/articles/126971/",
+    "https://habr.com/ru/articles/128289/",
+    "https://habr.com/ru/articles/128366/",
+    "https://habr.com/ru/articles/129247/",
+    "https://habr.com/ru/articles/129510/",
+    "https://habr.com/ru/articles/131579/",
+    "https://habr.com/ru/articles/13367/",
+    "https://habr.com/ru/articles/136351/",
+    "https://habr.com/ru/articles/137097/",
+    "https://habr.com/ru/articles/139792/",
+    "https://habr.com/ru/articles/140215/",
+    "https://habr.com/ru/articles/140436/",
+    "https://habr.com/ru/articles/140649/",
+    "https://habr.com/ru/articles/141026/",
+    "https://habr.com/ru/articles/142893/",
+    "https://habr.com/ru/articles/144178/",
+    "https://habr.com/ru/articles/144507/",
+    "https://habr.com/ru/articles/144896/",
+    "https://habr.com/ru/articles/145904/",
+    "https://habr.com/ru/articles/146803/",
+    "https://habr.com/ru/articles/147937/",
+    "https://habr.com/ru/articles/148188/",
+    "https://habr.com/ru/articles/149094/",
+    "https://habr.com/ru/articles/150603/",
+    "https://habr.com/ru/articles/150739/",
+    "https://habr.com/ru/articles/150793/",
+    "https://habr.com/ru/articles/151057/",
+    "https://habr.com/ru/articles/151163/",
+    "https://habr.com/ru/articles/152080/",
+    "https://habr.com/ru/articles/152321/",
+    "https://habr.com/ru/articles/155153/",
+    "https://habr.com/ru/articles/156443/",
+    "https://habr.com/ru/articles/157567/",
+    "https://habr.com/ru/articles/157569/",
+    "https://habr.com/ru/articles/158229/",
+    "https://habr.com/ru/articles/158749/",
+    "https://habr.com/ru/articles/160845/",
+    "https://habr.com/ru/articles/164885/",
+    "https://habr.com/ru/articles/165237/",
+    "https://habr.com/ru/articles/166515/",
+    "https://habr.com/ru/articles/166835/",
+    "https://habr.com/ru/articles/169137/",
+    "https://habr.com/ru/articles/171925/",
+    "https://habr.com/ru/articles/171999/",
+    "https://habr.com/ru/articles/172403/",
+    "https://habr.com/ru/articles/173137/",
+    "https://habr.com/ru/articles/173903/",
+    "https://habr.com/ru/articles/174499/",
+    "https://habr.com/ru/articles/176305/",
+    "https://habr.com/ru/articles/177097/",
+    "https://habr.com/ru/articles/177421/",
+    "https://habr.com/ru/articles/179425/",
+    "https://habr.com/ru/articles/179561/",
+    "https://habr.com/ru/articles/179817/",
+    "https://habr.com/ru/articles/180867/",
+    "https://habr.com/ru/articles/185318/",
+    "https://habr.com/ru/articles/185558/",
+    "https://habr.com/ru/articles/186334/",
+    "https://habr.com/ru/articles/187522/",
+    "https://habr.com/ru/articles/187668/",
+    "https://habr.com/ru/articles/189858/",
+    "https://habr.com/ru/articles/190820/",
+    "https://habr.com/ru/articles/191126/",
+    "https://habr.com/ru/articles/191604/",
+    "https://habr.com/ru/articles/194628/",
+    "https://habr.com/ru/articles/196020/",
+    "https://habr.com/ru/articles/196486/",
+    "https://habr.com/ru/articles/197164/",
+    "https://habr.com/ru/articles/197462/",
+    "https://habr.com/ru/articles/198690/",
+    "https://habr.com/ru/articles/202252/",
+    "https://habr.com/ru/articles/203508/",
+    "https://habr.com/ru/articles/203632/",
+    "https://habr.com/ru/articles/206154/",
+    "https://habr.com/ru/articles/208394/",
+    "https://habr.com/ru/articles/212367/",
+    "https://habr.com/ru/articles/213519/",
+    "https://habr.com/ru/articles/217911/",
+    "https://habr.com/ru/articles/218531/",
+    "https://habr.com/ru/articles/221689/",
+    "https://habr.com/ru/articles/222857/",
+    "https://habr.com/ru/articles/223157/",
+    "https://habr.com/ru/articles/224541/",
+    "https://habr.com/ru/articles/225381/",
+    "https://habr.com/ru/articles/227069/",
+    "https://habr.com/ru/articles/227399/",
+    "https://habr.com/ru/articles/231195/",
+    "https://habr.com/ru/articles/231443/",
+    "https://habr.com/ru/articles/232103/",
+    "https://habr.com/ru/articles/235131/",
+    "https://habr.com/ru/articles/235729/",
+    "https://habr.com/ru/articles/236047/",
+    "https://habr.com/ru/articles/237879/",
+    "https://habr.com/ru/articles/238153/",
+    "https://habr.com/ru/articles/241694/",
+    "https://habr.com/ru/articles/247235/",
+    "https://habr.com/ru/articles/248649/",
+    "https://habr.com/ru/articles/249167/",
+    "https://habr.com/ru/articles/250205/",
+    "https://habr.com/ru/articles/250589/",
+    "https://habr.com/ru/articles/251541/",
+    "https://habr.com/ru/articles/252673/",
+    "https://habr.com/ru/articles/253851/",
+    "https://habr.com/ru/articles/253929/",
+    "https://habr.com/ru/articles/254567/",
+    "https://habr.com/ru/articles/255357/",
+    "https://habr.com/ru/articles/259173/",
+    "https://habr.com/ru/articles/260229/",
+    "https://habr.com/ru/articles/261425/",
+    "https://habr.com/ru/articles/261723/",
+    "https://habr.com/ru/articles/262433/",
+    "https://habr.com/ru/articles/265409/",
+    "https://habr.com/ru/articles/266929/",
+    "https://habr.com/ru/articles/269035/",
+    "https://habr.com/ru/articles/270435/",
+    "https://habr.com/ru/articles/271225/",
+    "https://habr.com/ru/articles/273583/",
+    "https://habr.com/ru/articles/276495/",
+    "https://habr.com/ru/articles/277451/",
+    "https://habr.com/ru/articles/277583/",
+    "https://habr.com/ru/articles/279043/",
+    "https://habr.com/ru/articles/280528/",
+    "https://habr.com/ru/articles/280666/",
+    "https://habr.com/ru/articles/281871/",
+    "https://habr.com/ru/articles/29301/",
+    "https://habr.com/ru/articles/301406/",
+    "https://habr.com/ru/articles/302796/",
+    "https://habr.com/ru/articles/304262/",
+    "https://habr.com/ru/articles/305382/",
+    "https://habr.com/ru/articles/306408/",
+    "https://habr.com/ru/articles/307340/",
+    "https://habr.com/ru/articles/310142/",
+    "https://habr.com/ru/articles/310892/",
+    "https://habr.com/ru/articles/313148/",
+    "https://habr.com/ru/articles/313918/",
+    "https://habr.com/ru/articles/314262/",
+    "https://habr.com/ru/articles/316486/",
+    "https://habr.com/ru/articles/316908/",
+    "https://habr.com/ru/articles/317122/",
+    "https://habr.com/ru/articles/320102/",
+    "https://habr.com/ru/articles/320348/",
+    "https://habr.com/ru/articles/321156/",
+    "https://habr.com/ru/articles/323350/",
+    "https://habr.com/ru/articles/324306/",
+    "https://habr.com/ru/articles/326026/",
+    "https://habr.com/ru/articles/326240/",
+    "https://habr.com/ru/articles/327064/",
+    "https://habr.com/ru/articles/329402/",
+    "https://habr.com/ru/articles/329634/",
+    "https://habr.com/ru/articles/329924/",
+    "https://habr.com/ru/articles/331000/",
+    "https://habr.com/ru/articles/331834/",
+    "https://habr.com/ru/articles/333846/",
+    "https://habr.com/ru/articles/334920/",
+    "https://habr.com/ru/articles/335066/",
+    "https://habr.com/ru/articles/336946/",
+    "https://habr.com/ru/articles/337044/",
+    "https://habr.com/ru/articles/338384/",
+    "https://habr.com/ru/articles/338594/",
+    "https://habr.com/ru/articles/341638/",
+    "https://habr.com/ru/articles/344530/",
+    "https://habr.com/ru/articles/348288/",
+    "https://habr.com/ru/articles/349804/",
+    "https://habr.com/ru/articles/350142/",
+    "https://habr.com/ru/articles/350200/",
+    "https://habr.com/ru/articles/350476/",
+    "https://habr.com/ru/articles/351782/",
+    "https://habr.com/ru/articles/352352/",
+    "https://habr.com/ru/articles/352668/",
+    "https://habr.com/ru/articles/353584/",
+    "https://habr.com/ru/articles/354144/",
+    "https://habr.com/ru/articles/354350/",
+    "https://habr.com/ru/articles/359092/",
+    "https://habr.com/ru/articles/359268/",
+    "https://habr.com/ru/articles/359899/",
+    "https://habr.com/ru/articles/37234/",
+    "https://habr.com/ru/articles/373207/",
+    "https://habr.com/ru/articles/396947/",
+    "https://habr.com/ru/articles/397875/",
+    "https://habr.com/ru/articles/400967/",
+    "https://habr.com/ru/articles/413637/",
+    "https://habr.com/ru/articles/415911/",
+    "https://habr.com/ru/articles/416369/",
+    "https://habr.com/ru/articles/419983/",
+    "https://habr.com/ru/articles/420299/",
+    "https://habr.com/ru/articles/421425/",
+    "https://habr.com/ru/articles/421947/",
+    "https://habr.com/ru/articles/427021/",
+    "https://habr.com/ru/articles/428774/",
+    "https://habr.com/ru/articles/439080/",
+    "https://habr.com/ru/articles/439296/",
+    "https://habr.com/ru/articles/440382/",
+    "https://habr.com/ru/articles/442778/",
+    "https://habr.com/ru/articles/444596/",
+    "https://habr.com/ru/articles/444996/",
+    "https://habr.com/ru/articles/44686/",
+    "https://habr.com/ru/articles/447074/",
+    "https://habr.com/ru/articles/447252/",
+    "https://habr.com/ru/articles/448048/",
+    "https://habr.com/ru/articles/448366/",
+    "https://habr.com/ru/articles/449114/",
+    "https://habr.com/ru/articles/452952/",
+    "https://habr.com/ru/articles/454414/",
+    "https://habr.com/ru/articles/455425/",
+    "https://habr.com/ru/articles/456214/",
+    "https://habr.com/ru/articles/456342/",
+    "https://habr.com/ru/articles/456498/",
+    "https://habr.com/ru/articles/456616/",
+    "https://habr.com/ru/articles/458742/",
+    "https://habr.com/ru/articles/459442/",
+    "https://habr.com/ru/articles/459482/",
+    "https://habr.com/ru/articles/461333/",
+    "https://habr.com/ru/articles/461767/",
+    "https://habr.com/ru/articles/461793/",
+    "https://habr.com/ru/articles/462159/",
+    "https://habr.com/ru/articles/464509/",
+    "https://habr.com/ru/articles/466985/",
+    "https://habr.com/ru/articles/467205/",
+    "https://habr.com/ru/articles/467951/",
+    "https://habr.com/ru/articles/468417/",
+    "https://habr.com/ru/articles/470175/",
+    "https://habr.com/ru/articles/471518/",
+    "https://habr.com/ru/articles/471878/",
+    "https://habr.com/ru/articles/472440/",
+    "https://habr.com/ru/articles/473570/",
+    "https://habr.com/ru/articles/47443/",
+    "https://habr.com/ru/articles/475320/",
+    "https://habr.com/ru/articles/476174/",
+    "https://habr.com/ru/articles/476854/",
+    "https://habr.com/ru/articles/477016/",
+    "https://habr.com/ru/articles/480694/",
+    "https://habr.com/ru/articles/481010/",
+    "https://habr.com/ru/articles/481338/",
+    "https://habr.com/ru/articles/487702/",
+    "https://habr.com/ru/articles/488946/",
+    "https://habr.com/ru/articles/489228/",
+    "https://habr.com/ru/articles/492290/",
+    "https://habr.com/ru/articles/494000/",
+    "https://habr.com/ru/articles/495274/",
+    "https://habr.com/ru/articles/496542/",
+    "https://habr.com/ru/articles/496710/",
+    "https://habr.com/ru/articles/498038/",
+    "https://habr.com/ru/articles/499412/",
+    "https://habr.com/ru/articles/500424/",
+    "https://habr.com/ru/articles/501746/",
+    "https://habr.com/ru/articles/502442/",
+    "https://habr.com/ru/articles/504006/",
+    "https://habr.com/ru/articles/504680/",
+    "https://habr.com/ru/articles/505736/",
+    "https://habr.com/ru/articles/507196/",
+    "https://habr.com/ru/articles/507562/",
+    "https://habr.com/ru/articles/50944/",
+    "https://habr.com/ru/articles/50967/",
+    "https://habr.com/ru/articles/514540/",
+    "https://habr.com/ru/articles/515316/",
+    "https://habr.com/ru/articles/516192/",
+    "https://habr.com/ru/articles/516288/",
+    "https://habr.com/ru/articles/516294/",
+    "https://habr.com/ru/articles/516818/",
+    "https://habr.com/ru/articles/517298/",
+    "https://habr.com/ru/articles/526604/",
+    "https://habr.com/ru/articles/526802/",
+    "https://habr.com/ru/articles/533974/",
+    "https://habr.com/ru/articles/534758/",
+    "https://habr.com/ru/articles/535162/",
+    "https://habr.com/ru/articles/540486/",
+    "https://habr.com/ru/articles/542224/",
+    "https://habr.com/ru/articles/542436/",
+    "https://habr.com/ru/articles/542614/",
+    "https://habr.com/ru/articles/546170/",
+    "https://habr.com/ru/articles/546178/",
+    "https://habr.com/ru/articles/550674/",
+    "https://habr.com/ru/articles/551990/",
+    "https://habr.com/ru/articles/552378/",
+    "https://habr.com/ru/articles/556758/",
+    "https://habr.com/ru/articles/558992/",
+    "https://habr.com/ru/articles/559298/",
+    "https://habr.com/ru/articles/561272/",
+    "https://habr.com/ru/articles/564594/",
+    "https://habr.com/ru/articles/565488/",
+    "https://habr.com/ru/articles/567566/",
+    "https://habr.com/ru/articles/567816/",
+    "https://habr.com/ru/articles/568318/",
+    "https://habr.com/ru/articles/568666/",
+    "https://habr.com/ru/articles/569652/",
+    "https://habr.com/ru/articles/569870/",
+    "https://habr.com/ru/articles/570996/",
+    "https://habr.com/ru/articles/571292/",
+    "https://habr.com/ru/articles/571434/",
+    "https://habr.com/ru/articles/571944/",
+    "https://habr.com/ru/articles/575232/",
+    "https://habr.com/ru/articles/575550/",
+    "https://habr.com/ru/articles/575608/",
+    "https://habr.com/ru/articles/576978/",
+    "https://habr.com/ru/articles/580162/",
+    "https://habr.com/ru/articles/58309/",
+    "https://habr.com/ru/articles/583388/",
+    "https://habr.com/ru/articles/586960/",
+    "https://habr.com/ru/articles/588410/",
+    "https://habr.com/ru/articles/590181/",
+    "https://habr.com/ru/articles/592415/",
+    "https://habr.com/ru/articles/59418/",
+    "https://habr.com/ru/articles/594741/",
+    "https://habr.com/ru/articles/597153/",
+    "https://habr.com/ru/articles/646651/",
+    "https://habr.com/ru/articles/648127/",
+    "https://habr.com/ru/articles/650757/",
+    "https://habr.com/ru/articles/650859/",
+    "https://habr.com/ru/articles/651097/",
+    "https://habr.com/ru/articles/652037/",
+    "https://habr.com/ru/articles/652811/",
+    "https://habr.com/ru/articles/653317/",
+    "https://habr.com/ru/articles/662852/",
+    "https://habr.com/ru/articles/663264/",
+    "https://habr.com/ru/articles/665132/",
+    "https://habr.com/ru/articles/668356/",
+    "https://habr.com/ru/articles/669208/",
+    "https://habr.com/ru/articles/66926/",
+    "https://habr.com/ru/articles/669580/",
+    "https://habr.com/ru/articles/672362/",
+    "https://habr.com/ru/articles/672434/",
+    "https://habr.com/ru/articles/673388/",
+    "https://habr.com/ru/articles/674198/",
+    "https://habr.com/ru/articles/677948/",
+    "https://habr.com/ru/articles/678570/",
+    "https://habr.com/ru/articles/678770/",
+    "https://habr.com/ru/articles/679402/",
+    "https://habr.com/ru/articles/679834/",
+    "https://habr.com/ru/articles/681572/",
+    "https://habr.com/ru/articles/682582/",
+    "https://habr.com/ru/articles/682986/",
+    "https://habr.com/ru/articles/684788/",
+    "https://habr.com/ru/articles/68616/",
+    "https://habr.com/ru/articles/686924/",
+    "https://habr.com/ru/articles/687524/",
+    "https://habr.com/ru/articles/688714/",
+    "https://habr.com/ru/articles/689804/",
+    "https://habr.com/ru/articles/691214/",
+    "https://habr.com/ru/articles/692122/",
+    "https://habr.com/ru/articles/692294/",
+    "https://habr.com/ru/articles/692334/",
+    "https://habr.com/ru/articles/692558/",
+    "https://habr.com/ru/articles/692570/",
+    "https://habr.com/ru/articles/692800/",
+    "https://habr.com/ru/articles/693612/",
+    "https://habr.com/ru/articles/693664/",
+    "https://habr.com/ru/articles/693888/",
+    "https://habr.com/ru/articles/693908/",
+    "https://habr.com/ru/articles/694310/",
+    "https://habr.com/ru/articles/694482/",
+    "https://habr.com/ru/articles/694728/",
+    "https://habr.com/ru/articles/695402/",
+    "https://habr.com/ru/articles/696274/",
+    "https://habr.com/ru/articles/697048/",
+    "https://habr.com/ru/articles/697560/",
+    "https://habr.com/ru/articles/697698/",
+    "https://habr.com/ru/articles/698650/",
+    "https://habr.com/ru/articles/698780/",
+    "https://habr.com/ru/articles/699304/",
+    "https://habr.com/ru/articles/699910/",
+    "https://habr.com/ru/articles/700100/",
+    "https://habr.com/ru/articles/700140/",
+    "https://habr.com/ru/articles/700574/",
+    "https://habr.com/ru/articles/701144/",
+    "https://habr.com/ru/articles/701380/",
+    "https://habr.com/ru/articles/701788/",
+    "https://habr.com/ru/articles/702218/",
+    "https://habr.com/ru/articles/702424/",
+    "https://habr.com/ru/articles/702434/",
+    "https://habr.com/ru/articles/703280/",
+    "https://habr.com/ru/articles/703416/",
+    "https://habr.com/ru/articles/703608/",
+    "https://habr.com/ru/articles/703612/",
+    "https://habr.com/ru/articles/704128/",
+    "https://habr.com/ru/articles/704346/",
+    "https://habr.com/ru/articles/705468/",
+    "https://habr.com/ru/articles/706300/",
+    "https://habr.com/ru/articles/706480/",
+    "https://habr.com/ru/articles/706768/",
+    "https://habr.com/ru/articles/707116/",
+    "https://habr.com/ru/articles/707402/",
+    "https://habr.com/ru/articles/707892/",
+    "https://habr.com/ru/articles/708252/",
+    "https://habr.com/ru/articles/708476/",
+    "https://habr.com/ru/articles/708886/",
+    "https://habr.com/ru/articles/708918/",
+    "https://habr.com/ru/articles/709002/",
+    "https://habr.com/ru/articles/709344/",
+    "https://habr.com/ru/articles/709448/",
+    "https://habr.com/ru/articles/709692/",
+    "https://habr.com/ru/articles/709804/",
+    "https://habr.com/ru/articles/709996/",
+    "https://habr.com/ru/articles/710356/",
+    "https://habr.com/ru/articles/710740/",
+    "https://habr.com/ru/articles/710802/",
+    "https://habr.com/ru/articles/711056/",
+    "https://habr.com/ru/articles/711738/",
+    "https://habr.com/ru/articles/711982/",
+    "https://habr.com/ru/articles/712510/",
+    "https://habr.com/ru/articles/713354/",
+    "https://habr.com/ru/articles/713358/",
+    "https://habr.com/ru/articles/713428/",
+    "https://habr.com/ru/articles/713676/",
+    "https://habr.com/ru/articles/713884/",
+    "https://habr.com/ru/articles/713962/",
+    "https://habr.com/ru/articles/714244/",
+    "https://habr.com/ru/articles/714392/",
+    "https://habr.com/ru/articles/714514/",
+    "https://habr.com/ru/articles/714522/",
+    "https://habr.com/ru/articles/714758/",
+    "https://habr.com/ru/articles/714830/",
+    "https://habr.com/ru/articles/714920/",
+    "https://habr.com/ru/articles/714952/",
+    "https://habr.com/ru/articles/715386/",
+    "https://habr.com/ru/articles/7284/",
+    "https://habr.com/ru/articles/74353/",
+    "https://habr.com/ru/articles/74899/",
+    "https://habr.com/ru/articles/76695/",
+    "https://habr.com/ru/articles/88113/",
+    "https://habr.com/ru/articles/96792/",
+    "https://habr.com/ru/articles/98671/",
+    "https://habr.com/ru/articles/99445/",
+    "https://habr.com/ru/articles/99696/",
+    "https://habr.com/ru/companies/avito/articles/1114182/",
+    "https://habr.com/ru/companies/avito/articles/1118272/",
+    "https://habr.com/ru/companies/avito/articles/1118918/",
+    "https://habr.com/ru/companies/avito/articles/1119768/",
+    "https://learn.javascript.ru/array-methods",
+    "https://learn.javascript.ru/debugging-chrome",
+    "https://learn.javascript.ru/dom-nodes",
+    "https://learn.javascript.ru/fetch-abort",
+    "https://learn.javascript.ru/focus-blur",
+    "https://learn.javascript.ru/forms-submit",
+    "https://learn.javascript.ru/function-prototype",
+    "https://learn.javascript.ru/generators",
+    "https://learn.javascript.ru/import-export",
+    "https://learn.javascript.ru/object-methods",
+    "https://learn.javascript.ru/optional-chaining",
+    "https://learn.javascript.ru/overflow",
+    "https://learn.javascript.ru/promise-chaining",
+    "https://learn.javascript.ru/promisify",
+    "https://learn.javascript.ru/prototype-inheritance",
+    "https://learn.javascript.ru/regexp-lookahead-lookbehind",
+    "https://learn.javascript.ru/settimeout-setinterval",
+    "https://learn.javascript.ru/symbol",
+    "https://learn.javascript.ru/text-decoder",
+    "https://learn.javascript.ru/type-conversions",
+    "https://learn.javascript.ru/weakmap-weakset",
+    "https://learn.javascript.ru/websocket",
+    "https://learn.javascript.ru/while-for"
+  ],
+  "chunks": {
+    "bge_440_48": 2645,
+    "paraphrase_440_48": 2645,
+    "e5_440_48": 2645,
+    "e5_440_0": 2415,
+    "e5_256_48": 4934,
+    "e5_256_0": 4083
+  },
+  "directml": true,
+  "summary": {
+    "all": {
+      "bge_440_48": {
+        "n": 250,
+        "recall@1": 0.892,
+        "recall@5": 0.96,
+        "recall@10": 0.98,
+        "mrr@5": 0.923,
+        "mrr@10": 0.925583,
+        "ndcg@5": 0.9325
+      },
+      "paraphrase_440_48": {
+        "n": 250,
+        "recall@1": 0.452,
+        "recall@5": 0.64,
+        "recall@10": 0.7,
+        "mrr@5": 0.526,
+        "mrr@10": 0.533851,
+        "ndcg@5": 0.554673
+      },
+      "e5_440_48": {
+        "n": 250,
+        "recall@1": 0.808,
+        "recall@5": 0.912,
+        "recall@10": 0.948,
+        "mrr@5": 0.848067,
+        "mrr@10": 0.853221,
+        "ndcg@5": 0.864095
+      },
+      "e5_440_0": {
+        "n": 250,
+        "recall@1": 0.828,
+        "recall@5": 0.92,
+        "recall@10": 0.94,
+        "mrr@5": 0.8618,
+        "mrr@10": 0.8647,
+        "ndcg@5": 0.876244
+      },
+      "e5_256_48": {
+        "n": 250,
+        "recall@1": 0.856,
+        "recall@5": 0.924,
+        "recall@10": 0.932,
+        "mrr@5": 0.880067,
+        "mrr@10": 0.8814,
+        "ndcg@5": 0.890953
+      },
+      "e5_256_0": {
+        "n": 250,
+        "recall@1": 0.84,
+        "recall@5": 0.928,
+        "recall@10": 0.94,
+        "mrr@5": 0.874067,
+        "mrr@10": 0.875678,
+        "ndcg@5": 0.88754
+      }
+    },
+    "Перефразировки": {
+      "bge_440_48": {
+        "n": 125,
+        "recall@1": 0.784,
+        "recall@5": 0.92,
+        "recall@10": 0.96,
+        "mrr@5": 0.846,
+        "mrr@10": 0.851165,
+        "ndcg@5": 0.865
+      },
+      "paraphrase_440_48": {
+        "n": 125,
+        "recall@1": 0.36,
+        "recall@5": 0.568,
+        "recall@10": 0.616,
+        "mrr@5": 0.4456,
+        "mrr@10": 0.452051,
+        "ndcg@5": 0.47665
+      },
+      "e5_440_48": {
+        "n": 125,
+        "recall@1": 0.64,
+        "recall@5": 0.824,
+        "recall@10": 0.896,
+        "mrr@5": 0.709467,
+        "mrr@10": 0.719775,
+        "ndcg@5": 0.738095
+      },
+      "e5_440_0": {
+        "n": 125,
+        "recall@1": 0.672,
+        "recall@5": 0.84,
+        "recall@10": 0.88,
+        "mrr@5": 0.732933,
+        "mrr@10": 0.738733,
+        "ndcg@5": 0.759441
+      },
+      "e5_256_48": {
+        "n": 125,
+        "recall@1": 0.712,
+        "recall@5": 0.848,
+        "recall@10": 0.864,
+        "mrr@5": 0.760133,
+        "mrr@10": 0.7628,
+        "ndcg@5": 0.781905
+      },
+      "e5_256_0": {
+        "n": 125,
+        "recall@1": 0.688,
+        "recall@5": 0.856,
+        "recall@10": 0.88,
+        "mrr@5": 0.752133,
+        "mrr@10": 0.755356,
+        "ndcg@5": 0.778033
+      }
+    },
+    "Термины": {
+      "bge_440_48": {
+        "n": 125,
+        "recall@1": 1,
+        "recall@5": 1,
+        "recall@10": 1,
+        "mrr@5": 1.0,
+        "mrr@10": 1.0,
+        "ndcg@5": 1.0
+      },
+      "paraphrase_440_48": {
+        "n": 125,
+        "recall@1": 0.544,
+        "recall@5": 0.712,
+        "recall@10": 0.784,
+        "mrr@5": 0.6064,
+        "mrr@10": 0.615651,
+        "ndcg@5": 0.632697
+      },
+      "e5_440_48": {
+        "n": 125,
+        "recall@1": 0.976,
+        "recall@5": 1,
+        "recall@10": 1,
+        "mrr@5": 0.986667,
+        "mrr@10": 0.986667,
+        "ndcg@5": 0.990095
+      },
+      "e5_440_0": {
+        "n": 125,
+        "recall@1": 0.984,
+        "recall@5": 1,
+        "recall@10": 1,
+        "mrr@5": 0.990667,
+        "mrr@10": 0.990667,
+        "ndcg@5": 0.993047
+      },
+      "e5_256_48": {
+        "n": 125,
+        "recall@1": 1,
+        "recall@5": 1,
+        "recall@10": 1,
+        "mrr@5": 1.0,
+        "mrr@10": 1.0,
+        "ndcg@5": 1.0
+      },
+      "e5_256_0": {
+        "n": 125,
+        "recall@1": 0.992,
+        "recall@5": 1,
+        "recall@10": 1,
+        "mrr@5": 0.996,
+        "mrr@10": 0.996,
+        "ndcg@5": 0.997047
+      }
+    },
+    "dev": {
+      "bge_440_48": {
+        "n": 200,
+        "recall@1": 0.9,
+        "recall@5": 0.96,
+        "recall@10": 0.985,
+        "mrr@5": 0.92875,
+        "mrr@10": 0.931978,
+        "ndcg@5": 0.936855
+      },
+      "paraphrase_440_48": {
+        "n": 200,
+        "recall@1": 0.425,
+        "recall@5": 0.625,
+        "recall@10": 0.69,
+        "mrr@5": 0.504833,
+        "mrr@10": 0.513313,
+        "ndcg@5": 0.535098
+      },
+      "e5_440_48": {
+        "n": 200,
+        "recall@1": 0.8,
+        "recall@5": 0.925,
+        "recall@10": 0.96,
+        "mrr@5": 0.847583,
+        "mrr@10": 0.852756,
+        "ndcg@5": 0.866964
+      },
+      "e5_440_0": {
+        "n": 200,
+        "recall@1": 0.83,
+        "recall@5": 0.93,
+        "recall@10": 0.95,
+        "mrr@5": 0.867083,
+        "mrr@10": 0.869875,
+        "ndcg@5": 0.882717
+      },
+      "e5_256_48": {
+        "n": 200,
+        "recall@1": 0.855,
+        "recall@5": 0.935,
+        "recall@10": 0.945,
+        "mrr@5": 0.883417,
+        "mrr@10": 0.885083,
+        "ndcg@5": 0.896191
+      },
+      "e5_256_0": {
+        "n": 200,
+        "recall@1": 0.835,
+        "recall@5": 0.94,
+        "recall@10": 0.95,
+        "mrr@5": 0.876583,
+        "mrr@10": 0.877764,
+        "ndcg@5": 0.892491
+      }
+    },
+    "test": {
+      "bge_440_48": {
+        "n": 50,
+        "recall@1": 0.86,
+        "recall@5": 0.96,
+        "recall@10": 0.96,
+        "mrr@5": 0.9,
+        "mrr@10": 0.9,
+        "ndcg@5": 0.915083
+      },
+      "paraphrase_440_48": {
+        "n": 50,
+        "recall@1": 0.56,
+        "recall@5": 0.7,
+        "recall@10": 0.74,
+        "mrr@5": 0.610667,
+        "mrr@10": 0.616,
+        "ndcg@5": 0.632974
+      },
+      "e5_440_48": {
+        "n": 50,
+        "recall@1": 0.84,
+        "recall@5": 0.86,
+        "recall@10": 0.9,
+        "mrr@5": 0.85,
+        "mrr@10": 0.855079,
+        "ndcg@5": 0.852619
+      },
+      "e5_440_0": {
+        "n": 50,
+        "recall@1": 0.82,
+        "recall@5": 0.88,
+        "recall@10": 0.9,
+        "mrr@5": 0.840667,
+        "mrr@10": 0.844,
+        "ndcg@5": 0.850356
+      },
+      "e5_256_48": {
+        "n": 50,
+        "recall@1": 0.86,
+        "recall@5": 0.88,
+        "recall@10": 0.88,
+        "mrr@5": 0.866667,
+        "mrr@10": 0.866667,
+        "ndcg@5": 0.87
+      },
+      "e5_256_0": {
+        "n": 50,
+        "recall@1": 0.86,
+        "recall@5": 0.88,
+        "recall@10": 0.9,
+        "mrr@5": 0.864,
+        "mrr@10": 0.867333,
+        "ndcg@5": 0.867737
+      }
+    },
+    "DevOps": {
+      "bge_440_48": {
+        "n": 8,
+        "recall@1": 0.875,
+        "recall@5": 1,
+        "recall@10": 1,
+        "mrr@5": 0.9375,
+        "mrr@10": 0.9375,
+        "ndcg@5": 0.953866
+      },
+      "paraphrase_440_48": {
+        "n": 8,
+        "recall@1": 0.625,
+        "recall@5": 0.75,
+        "recall@10": 0.75,
+        "mrr@5": 0.6875,
+        "mrr@10": 0.6875,
+        "ndcg@5": 0.703866
+      },
+      "e5_440_48": {
+        "n": 8,
+        "recall@1": 0.875,
+        "recall@5": 1,
+        "recall@10": 1,
+        "mrr@5": 0.916667,
+        "mrr@10": 0.916667,
+        "ndcg@5": 0.9375
+      },
+      "e5_440_0": {
+        "n": 8,
+        "recall@1": 0.875,
+        "recall@5": 1,
+        "recall@10": 1,
+        "mrr@5": 0.9,
+        "mrr@10": 0.9,
+        "ndcg@5": 0.923357
+      },
+      "e5_256_48": {
+        "n": 8,
+        "recall@1": 0.875,
+        "recall@5": 1,
+        "recall@10": 1,
+        "mrr@5": 0.9,
+        "mrr@10": 0.9,
+        "ndcg@5": 0.923357
+      },
+      "e5_256_0": {
+        "n": 8,
+        "recall@1": 0.875,
+        "recall@5": 1,
+        "recall@10": 1,
+        "mrr@5": 0.90625,
+        "mrr@10": 0.90625,
+        "ndcg@5": 0.928835
+      }
+    },
+    "Python": {
+      "bge_440_48": {
+        "n": 10,
+        "recall@1": 0.8,
+        "recall@5": 0.9,
+        "recall@10": 1,
+        "mrr@5": 0.825,
+        "mrr@10": 0.836111,
+        "ndcg@5": 0.843068
+      },
+      "paraphrase_440_48": {
+        "n": 10,
+        "recall@1": 0.3,
+        "recall@5": 0.6,
+        "recall@10": 0.6,
+        "mrr@5": 0.408333,
+        "mrr@10": 0.408333,
+        "ndcg@5": 0.456161
+      },
+      "e5_440_48": {
+        "n": 10,
+        "recall@1": 0.8,
+        "recall@5": 0.9,
+        "recall@10": 0.9,
+        "mrr@5": 0.833333,
+        "mrr@10": 0.833333,
+        "ndcg@5": 0.85
+      },
+      "e5_440_0": {
+        "n": 10,
+        "recall@1": 0.8,
+        "recall@5": 0.9,
+        "recall@10": 0.9,
+        "mrr@5": 0.85,
+        "mrr@10": 0.85,
+        "ndcg@5": 0.863093
+      },
+      "e5_256_48": {
+        "n": 10,
+        "recall@1": 0.8,
+        "recall@5": 0.9,
+        "recall@10": 0.9,
+        "mrr@5": 0.825,
+        "mrr@10": 0.825,
+        "ndcg@5": 0.843068
+      },
+      "e5_256_0": {
+        "n": 10,
+        "recall@1": 0.8,
+        "recall@5": 0.9,
+        "recall@10": 0.9,
+        "mrr@5": 0.85,
+        "mrr@10": 0.85,
+        "ndcg@5": 0.863093
+      }
+    },
+    "Алгоритмы": {
+      "bge_440_48": {
+        "n": 8,
+        "recall@1": 1,
+        "recall@5": 1,
+        "recall@10": 1,
+        "mrr@5": 1.0,
+        "mrr@10": 1.0,
+        "ndcg@5": 1.0
+      },
+      "paraphrase_440_48": {
+        "n": 8,
+        "recall@1": 0.125,
+        "recall@5": 0.25,
+        "recall@10": 0.5,
+        "mrr@5": 0.166667,
+        "mrr@10": 0.200149,
+        "ndcg@5": 0.1875
+      },
+      "e5_440_48": {
+        "n": 8,
+        "recall@1": 0.75,
+        "recall@5": 1,
+        "recall@10": 1,
+        "mrr@5": 0.8125,
+        "mrr@10": 0.8125,
+        "ndcg@5": 0.857669
+      },
+      "e5_440_0": {
+        "n": 8,
+        "recall@1": 0.75,
+        "recall@5": 1,
+        "recall@10": 1,
+        "mrr@5": 0.822917,
+        "mrr@10": 0.822917,
+        "ndcg@5": 0.866335
+      },
+      "e5_256_48": {
+        "n": 8,
+        "recall@1": 0.75,
+        "recall@5": 0.875,
+        "recall@10": 1,
+        "mrr@5": 0.8125,
+        "mrr@10": 0.833333,
+        "ndcg@5": 0.828866
+      },
+      "e5_256_0": {
+        "n": 8,
+        "recall@1": 0.75,
+        "recall@5": 1,
+        "recall@10": 1,
+        "mrr@5": 0.816667,
+        "mrr@10": 0.816667,
+        "ndcg@5": 0.860857
+      }
+    },
+    "Анализ данных": {
+      "bge_440_48": {
+        "n": 10,
+        "recall@1": 0.9,
+        "recall@5": 0.9,
+        "recall@10": 0.9,
+        "mrr@5": 0.9,
+        "mrr@10": 0.9,
+        "ndcg@5": 0.9
+      },
+      "paraphrase_440_48": {
+        "n": 10,
+        "recall@1": 0.2,
+        "recall@5": 0.5,
+        "recall@10": 0.6,
+        "mrr@5": 0.316667,
+        "mrr@10": 0.330952,
+        "ndcg@5": 0.363093
+      },
+      "e5_440_48": {
+        "n": 10,
+        "recall@1": 0.8,
+        "recall@5": 0.8,
+        "recall@10": 0.8,
+        "mrr@5": 0.8,
+        "mrr@10": 0.8,
+        "ndcg@5": 0.8
+      },
+      "e5_440_0": {
+        "n": 10,
+        "recall@1": 0.8,
+        "recall@5": 0.8,
+        "recall@10": 0.8,
+        "mrr@5": 0.8,
+        "mrr@10": 0.8,
+        "ndcg@5": 0.8
+      },
+      "e5_256_48": {
+        "n": 10,
+        "recall@1": 0.8,
+        "recall@5": 0.8,
+        "recall@10": 0.8,
+        "mrr@5": 0.8,
+        "mrr@10": 0.8,
+        "ndcg@5": 0.8
+      },
+      "e5_256_0": {
+        "n": 10,
+        "recall@1": 0.8,
+        "recall@5": 0.8,
+        "recall@10": 0.9,
+        "mrr@5": 0.8,
+        "mrr@10": 0.811111,
+        "ndcg@5": 0.8
+      }
+    },
+    "Архитектура": {
+      "bge_440_48": {
+        "n": 10,
+        "recall@1": 0.9,
+        "recall@5": 1,
+        "recall@10": 1,
+        "mrr@5": 0.95,
+        "mrr@10": 0.95,
+        "ndcg@5": 0.963093
+      },
+      "paraphrase_440_48": {
+        "n": 10,
+        "recall@1": 0.8,
+        "recall@5": 0.8,
+        "recall@10": 0.9,
+        "mrr@5": 0.8,
+        "mrr@10": 0.816667,
+        "ndcg@5": 0.8
+      },
+      "e5_440_48": {
+        "n": 10,
+        "recall@1": 0.8,
+        "recall@5": 0.9,
+        "recall@10": 1,
+        "mrr@5": 0.833333,
+        "mrr@10": 0.845833,
+        "ndcg@5": 0.85
+      },
+      "e5_440_0": {
+        "n": 10,
+        "recall@1": 0.9,
+        "recall@5": 1,
+        "recall@10": 1,
+        "mrr@5": 0.933333,
+        "mrr@10": 0.933333,
+        "ndcg@5": 0.95
+      },
+      "e5_256_48": {
+        "n": 10,
+        "recall@1": 0.9,
+        "recall@5": 1,
+        "recall@10": 1,
+        "mrr@5": 0.95,
+        "mrr@10": 0.95,
+        "ndcg@5": 0.963093
+      },
+      "e5_256_0": {
+        "n": 10,
+        "recall@1": 1,
+        "recall@5": 1,
+        "recall@10": 1,
+        "mrr@5": 1.0,
+        "mrr@10": 1.0,
+        "ndcg@5": 1.0
+      }
+    },
+    "Базы данных": {
+      "bge_440_48": {
+        "n": 12,
+        "recall@1": 0.833333,
+        "recall@5": 1,
+        "recall@10": 1,
+        "mrr@5": 0.895833,
+        "mrr@10": 0.895833,
+        "ndcg@5": 0.921801
+      },
+      "paraphrase_440_48": {
+        "n": 12,
+        "recall@1": 0.75,
+        "recall@5": 0.833333,
+        "recall@10": 0.833333,
+        "mrr@5": 0.777778,
+        "mrr@10": 0.777778,
+        "ndcg@5": 0.791667
+      },
+      "e5_440_48": {
+        "n": 12,
+        "recall@1": 0.833333,
+        "recall@5": 0.916667,
+        "recall@10": 1,
+        "mrr@5": 0.875,
+        "mrr@10": 0.886905,
+        "ndcg@5": 0.885911
+      },
+      "e5_440_0": {
+        "n": 12,
+        "recall@1": 0.833333,
+        "recall@5": 1,
+        "recall@10": 1,
+        "mrr@5": 0.891667,
+        "mrr@10": 0.891667,
+        "ndcg@5": 0.918149
+      },
+      "e5_256_48": {
+        "n": 12,
+        "recall@1": 0.833333,
+        "recall@5": 0.916667,
+        "recall@10": 0.916667,
+        "mrr@5": 0.875,
+        "mrr@10": 0.875,
+        "ndcg@5": 0.885911
+      },
+      "e5_256_0": {
+        "n": 12,
+        "recall@1": 0.833333,
+        "recall@5": 0.916667,
+        "recall@10": 1,
+        "mrr@5": 0.875,
+        "mrr@10": 0.888889,
+        "ndcg@5": 0.885911
+      }
+    },
+    "Большие данные": {
+      "bge_440_48": {
+        "n": 10,
+        "recall@1": 0.7,
+        "recall@5": 0.9,
+        "recall@10": 0.9,
+        "mrr@5": 0.8,
+        "mrr@10": 0.8,
+        "ndcg@5": 0.826186
+      },
+      "paraphrase_440_48": {
+        "n": 10,
+        "recall@1": 0.4,
+        "recall@5": 0.4,
+        "recall@10": 0.4,
+        "mrr@5": 0.4,
+        "mrr@10": 0.4,
+        "ndcg@5": 0.4
+      },
+      "e5_440_48": {
+        "n": 10,
+        "recall@1": 0.8,
+        "recall@5": 0.9,
+        "recall@10": 0.9,
+        "mrr@5": 0.833333,
+        "mrr@10": 0.833333,
+        "ndcg@5": 0.85
+      },
+      "e5_440_0": {
+        "n": 10,
+        "recall@1": 0.9,
+        "recall@5": 0.9,
+        "recall@10": 0.9,
+        "mrr@5": 0.9,
+        "mrr@10": 0.9,
+        "ndcg@5": 0.9
+      },
+      "e5_256_48": {
+        "n": 10,
+        "recall@1": 0.8,
+        "recall@5": 0.9,
+        "recall@10": 0.9,
+        "mrr@5": 0.85,
+        "mrr@10": 0.85,
+        "ndcg@5": 0.863093
+      },
+      "e5_256_0": {
+        "n": 10,
+        "recall@1": 0.8,
+        "recall@5": 0.9,
+        "recall@10": 0.9,
+        "mrr@5": 0.85,
+        "mrr@10": 0.85,
+        "ndcg@5": 0.863093
+      }
+    },
+    "Веб-разработка": {
+      "bge_440_48": {
+        "n": 48,
+        "recall@1": 0.854167,
+        "recall@5": 0.958333,
+        "recall@10": 0.979167,
+        "mrr@5": 0.901042,
+        "mrr@10": 0.903646,
+        "ndcg@5": 0.915717
+      },
+      "paraphrase_440_48": {
+        "n": 48,
+        "recall@1": 0.5625,
+        "recall@5": 0.770833,
+        "recall@10": 0.833333,
+        "mrr@5": 0.642014,
+        "mrr@10": 0.650116,
+        "ndcg@5": 0.674146
+      },
+      "e5_440_48": {
+        "n": 48,
+        "recall@1": 0.8125,
+        "recall@5": 0.9375,
+        "recall@10": 0.9375,
+        "mrr@5": 0.8625,
+        "mrr@10": 0.8625,
+        "ndcg@5": 0.881196
+      },
+      "e5_440_0": {
+        "n": 48,
+        "recall@1": 0.875,
+        "recall@5": 0.895833,
+        "recall@10": 0.916667,
+        "mrr@5": 0.881944,
+        "mrr@10": 0.885417,
+        "ndcg@5": 0.885417
+      },
+      "e5_256_48": {
+        "n": 48,
+        "recall@1": 0.875,
+        "recall@5": 0.9375,
+        "recall@10": 0.9375,
+        "mrr@5": 0.897569,
+        "mrr@10": 0.897569,
+        "ndcg@5": 0.907533
+      },
+      "e5_256_0": {
+        "n": 48,
+        "recall@1": 0.854167,
+        "recall@5": 0.9375,
+        "recall@10": 0.9375,
+        "mrr@5": 0.892361,
+        "mrr@10": 0.892361,
+        "ndcg@5": 0.904016
+      }
+    },
+    "Интерфейсы": {
+      "bge_440_48": {
+        "n": 32,
+        "recall@1": 0.84375,
+        "recall@5": 0.9375,
+        "recall@10": 0.96875,
+        "mrr@5": 0.890625,
+        "mrr@10": 0.895089,
+        "ndcg@5": 0.9029
+      },
+      "paraphrase_440_48": {
+        "n": 32,
+        "recall@1": 0.4375,
+        "recall@5": 0.625,
+        "recall@10": 0.65625,
+        "mrr@5": 0.501042,
+        "mrr@10": 0.504167,
+        "ndcg@5": 0.531806
+      },
+      "e5_440_48": {
+        "n": 32,
+        "recall@1": 0.8125,
+        "recall@5": 0.875,
+        "recall@10": 0.90625,
+        "mrr@5": 0.834375,
+        "mrr@10": 0.8375,
+        "ndcg@5": 0.844306
+      },
+      "e5_440_0": {
+        "n": 32,
+        "recall@1": 0.78125,
+        "recall@5": 0.875,
+        "recall@10": 0.875,
+        "mrr@5": 0.81875,
+        "mrr@10": 0.81875,
+        "ndcg@5": 0.832772
+      },
+      "e5_256_48": {
+        "n": 32,
+        "recall@1": 0.84375,
+        "recall@5": 0.84375,
+        "recall@10": 0.84375,
+        "mrr@5": 0.84375,
+        "mrr@10": 0.84375,
+        "ndcg@5": 0.84375
+      },
+      "e5_256_0": {
+        "n": 32,
+        "recall@1": 0.8125,
+        "recall@5": 0.84375,
+        "recall@10": 0.84375,
+        "mrr@5": 0.828125,
+        "mrr@10": 0.828125,
+        "ndcg@5": 0.832217
+      }
+    },
+    "Инфраструктура": {
+      "bge_440_48": {
+        "n": 6,
+        "recall@1": 1,
+        "recall@5": 1,
+        "recall@10": 1,
+        "mrr@5": 1.0,
+        "mrr@10": 1.0,
+        "ndcg@5": 1.0
+      },
+      "paraphrase_440_48": {
+        "n": 6,
+        "recall@1": 0.166667,
+        "recall@5": 0.5,
+        "recall@10": 0.5,
+        "mrr@5": 0.305556,
+        "mrr@10": 0.305556,
+        "ndcg@5": 0.355155
+      },
+      "e5_440_48": {
+        "n": 6,
+        "recall@1": 1,
+        "recall@5": 1,
+        "recall@10": 1,
+        "mrr@5": 1.0,
+        "mrr@10": 1.0,
+        "ndcg@5": 1.0
+      },
+      "e5_440_0": {
+        "n": 6,
+        "recall@1": 1,
+        "recall@5": 1,
+        "recall@10": 1,
+        "mrr@5": 1.0,
+        "mrr@10": 1.0,
+        "ndcg@5": 1.0
+      },
+      "e5_256_48": {
+        "n": 6,
+        "recall@1": 1,
+        "recall@5": 1,
+        "recall@10": 1,
+        "mrr@5": 1.0,
+        "mrr@10": 1.0,
+        "ndcg@5": 1.0
+      },
+      "e5_256_0": {
+        "n": 6,
+        "recall@1": 1,
+        "recall@5": 1,
+        "recall@10": 1,
+        "mrr@5": 1.0,
+        "mrr@10": 1.0,
+        "ndcg@5": 1.0
+      }
+    },
+    "Искусственный интеллект": {
+      "bge_440_48": {
+        "n": 6,
+        "recall@1": 0.833333,
+        "recall@5": 1,
+        "recall@10": 1,
+        "mrr@5": 0.916667,
+        "mrr@10": 0.916667,
+        "ndcg@5": 0.938488
+      },
+      "paraphrase_440_48": {
+        "n": 6,
+        "recall@1": 0.833333,
+        "recall@5": 1,
+        "recall@10": 1,
+        "mrr@5": 0.916667,
+        "mrr@10": 0.916667,
+        "ndcg@5": 0.938488
+      },
+      "e5_440_48": {
+        "n": 6,
+        "recall@1": 0.666667,
+        "recall@5": 1,
+        "recall@10": 1,
+        "mrr@5": 0.833333,
+        "mrr@10": 0.833333,
+        "ndcg@5": 0.876977
+      },
+      "e5_440_0": {
+        "n": 6,
+        "recall@1": 0.833333,
+        "recall@5": 1,
+        "recall@10": 1,
+        "mrr@5": 0.888889,
+        "mrr@10": 0.888889,
+        "ndcg@5": 0.916667
+      },
+      "e5_256_48": {
+        "n": 6,
+        "recall@1": 0.833333,
+        "recall@5": 1,
+        "recall@10": 1,
+        "mrr@5": 0.866667,
+        "mrr@10": 0.866667,
+        "ndcg@5": 0.897809
+      },
+      "e5_256_0": {
+        "n": 6,
+        "recall@1": 0.833333,
+        "recall@5": 1,
+        "recall@10": 1,
+        "mrr@5": 0.875,
+        "mrr@10": 0.875,
+        "ndcg@5": 0.905113
+      }
+    },
+    "Компьютерное зрение": {
+      "bge_440_48": {
+        "n": 10,
+        "recall@1": 1,
+        "recall@5": 1,
+        "recall@10": 1,
+        "mrr@5": 1.0,
+        "mrr@10": 1.0,
+        "ndcg@5": 1.0
+      },
+      "paraphrase_440_48": {
+        "n": 10,
+        "recall@1": 0.4,
+        "recall@5": 0.5,
+        "recall@10": 0.6,
+        "mrr@5": 0.433333,
+        "mrr@10": 0.447619,
+        "ndcg@5": 0.45
+      },
+      "e5_440_48": {
+        "n": 10,
+        "recall@1": 0.8,
+        "recall@5": 1,
+        "recall@10": 1,
+        "mrr@5": 0.875,
+        "mrr@10": 0.875,
+        "ndcg@5": 0.906161
+      },
+      "e5_440_0": {
+        "n": 10,
+        "recall@1": 0.8,
+        "recall@5": 0.9,
+        "recall@10": 1,
+        "mrr@5": 0.85,
+        "mrr@10": 0.8625,
+        "ndcg@5": 0.863093
+      },
+      "e5_256_48": {
+        "n": 10,
+        "recall@1": 0.9,
+        "recall@5": 1,
+        "recall@10": 1,
+        "mrr@5": 0.925,
+        "mrr@10": 0.925,
+        "ndcg@5": 0.943068
+      },
+      "e5_256_0": {
+        "n": 10,
+        "recall@1": 0.8,
+        "recall@5": 1,
+        "recall@10": 1,
+        "mrr@5": 0.87,
+        "mrr@10": 0.87,
+        "ndcg@5": 0.901778
+      }
+    },
+    "Машинное обучение": {
+      "bge_440_48": {
+        "n": 30,
+        "recall@1": 0.9,
+        "recall@5": 0.933333,
+        "recall@10": 0.966667,
+        "mrr@5": 0.916667,
+        "mrr@10": 0.922222,
+        "ndcg@5": 0.921031
+      },
+      "paraphrase_440_48": {
+        "n": 30,
+        "recall@1": 0.3,
+        "recall@5": 0.566667,
+        "recall@10": 0.633333,
+        "mrr@5": 0.391111,
+        "mrr@10": 0.398611,
+        "ndcg@5": 0.434262
+      },
+      "e5_440_48": {
+        "n": 30,
+        "recall@1": 0.633333,
+        "recall@5": 0.766667,
+        "recall@10": 0.933333,
+        "mrr@5": 0.688889,
+        "mrr@10": 0.714021,
+        "ndcg@5": 0.708729
+      },
+      "e5_440_0": {
+        "n": 30,
+        "recall@1": 0.666667,
+        "recall@5": 0.833333,
+        "recall@10": 0.933333,
+        "mrr@5": 0.718889,
+        "mrr@10": 0.733333,
+        "ndcg@5": 0.746821
+      },
+      "e5_256_48": {
+        "n": 30,
+        "recall@1": 0.7,
+        "recall@5": 0.866667,
+        "recall@10": 0.9,
+        "mrr@5": 0.751111,
+        "mrr@10": 0.756667,
+        "ndcg@5": 0.779562
+      },
+      "e5_256_0": {
+        "n": 30,
+        "recall@1": 0.7,
+        "recall@5": 0.866667,
+        "recall@10": 0.9,
+        "mrr@5": 0.756667,
+        "mrr@10": 0.760833,
+        "ndcg@5": 0.783669
+      }
+    },
+    "Мобильная разработка": {
+      "bge_440_48": {
+        "n": 10,
+        "recall@1": 1,
+        "recall@5": 1,
+        "recall@10": 1,
+        "mrr@5": 1.0,
+        "mrr@10": 1.0,
+        "ndcg@5": 1.0
+      },
+      "paraphrase_440_48": {
+        "n": 10,
+        "recall@1": 0.3,
+        "recall@5": 0.7,
+        "recall@10": 0.7,
+        "mrr@5": 0.5,
+        "mrr@10": 0.5,
+        "ndcg@5": 0.552372
+      },
+      "e5_440_48": {
+        "n": 10,
+        "recall@1": 0.9,
+        "recall@5": 0.9,
+        "recall@10": 1,
+        "mrr@5": 0.9,
+        "mrr@10": 0.916667,
+        "ndcg@5": 0.9
+      },
+      "e5_440_0": {
+        "n": 10,
+        "recall@1": 0.9,
+        "recall@5": 1,
+        "recall@10": 1,
+        "mrr@5": 0.92,
+        "mrr@10": 0.92,
+        "ndcg@5": 0.938685
+      },
+      "e5_256_48": {
+        "n": 10,
+        "recall@1": 0.9,
+        "recall@5": 1,
+        "recall@10": 1,
+        "mrr@5": 0.95,
+        "mrr@10": 0.95,
+        "ndcg@5": 0.963093
+      },
+      "e5_256_0": {
+        "n": 10,
+        "recall@1": 0.9,
+        "recall@5": 1,
+        "recall@10": 1,
+        "mrr@5": 0.925,
+        "mrr@10": 0.925,
+        "ndcg@5": 0.943068
+      }
+    },
+    "Поиск": {
+      "bge_440_48": {
+        "n": 8,
+        "recall@1": 1,
+        "recall@5": 1,
+        "recall@10": 1,
+        "mrr@5": 1.0,
+        "mrr@10": 1.0,
+        "ndcg@5": 1.0
+      },
+      "paraphrase_440_48": {
+        "n": 8,
+        "recall@1": 0.875,
+        "recall@5": 1,
+        "recall@10": 1,
+        "mrr@5": 0.9375,
+        "mrr@10": 0.9375,
+        "ndcg@5": 0.953866
+      },
+      "e5_440_48": {
+        "n": 8,
+        "recall@1": 1,
+        "recall@5": 1,
+        "recall@10": 1,
+        "mrr@5": 1.0,
+        "mrr@10": 1.0,
+        "ndcg@5": 1.0
+      },
+      "e5_440_0": {
+        "n": 8,
+        "recall@1": 0.875,
+        "recall@5": 1,
+        "recall@10": 1,
+        "mrr@5": 0.9375,
+        "mrr@10": 0.9375,
+        "ndcg@5": 0.953866
+      },
+      "e5_256_48": {
+        "n": 8,
+        "recall@1": 1,
+        "recall@5": 1,
+        "recall@10": 1,
+        "mrr@5": 1.0,
+        "mrr@10": 1.0,
+        "ndcg@5": 1.0
+      },
+      "e5_256_0": {
+        "n": 8,
+        "recall@1": 1,
+        "recall@5": 1,
+        "recall@10": 1,
+        "mrr@5": 1.0,
+        "mrr@10": 1.0,
+        "ndcg@5": 1.0
+      }
+    },
+    "Разработка ПО": {
+      "bge_440_48": {
+        "n": 16,
+        "recall@1": 0.9375,
+        "recall@5": 0.9375,
+        "recall@10": 1,
+        "mrr@5": 0.9375,
+        "mrr@10": 0.94375,
+        "ndcg@5": 0.9375
+      },
+      "paraphrase_440_48": {
+        "n": 16,
+        "recall@1": 0.375,
+        "recall@5": 0.5,
+        "recall@10": 0.625,
+        "mrr@5": 0.4375,
+        "mrr@10": 0.452679,
+        "ndcg@5": 0.453866
+      },
+      "e5_440_48": {
+        "n": 16,
+        "recall@1": 0.875,
+        "recall@5": 0.9375,
+        "recall@10": 0.9375,
+        "mrr@5": 0.895833,
+        "mrr@10": 0.895833,
+        "ndcg@5": 0.90625
+      },
+      "e5_440_0": {
+        "n": 16,
+        "recall@1": 0.875,
+        "recall@5": 0.9375,
+        "recall@10": 0.9375,
+        "mrr@5": 0.90625,
+        "mrr@10": 0.90625,
+        "ndcg@5": 0.914433
+      },
+      "e5_256_48": {
+        "n": 16,
+        "recall@1": 0.9375,
+        "recall@5": 0.9375,
+        "recall@10": 0.9375,
+        "mrr@5": 0.9375,
+        "mrr@10": 0.9375,
+        "ndcg@5": 0.9375
+      },
+      "e5_256_0": {
+        "n": 16,
+        "recall@1": 0.875,
+        "recall@5": 0.9375,
+        "recall@10": 0.9375,
+        "mrr@5": 0.90625,
+        "mrr@10": 0.90625,
+        "ndcg@5": 0.914433
+      }
+    },
+    "Распределённые системы": {
+      "bge_440_48": {
+        "n": 8,
+        "recall@1": 1,
+        "recall@5": 1,
+        "recall@10": 1,
+        "mrr@5": 1.0,
+        "mrr@10": 1.0,
+        "ndcg@5": 1.0
+      },
+      "paraphrase_440_48": {
+        "n": 8,
+        "recall@1": 0.25,
+        "recall@5": 0.5,
+        "recall@10": 0.5,
+        "mrr@5": 0.354167,
+        "mrr@10": 0.354167,
+        "ndcg@5": 0.391366
+      },
+      "e5_440_48": {
+        "n": 8,
+        "recall@1": 1,
+        "recall@5": 1,
+        "recall@10": 1,
+        "mrr@5": 1.0,
+        "mrr@10": 1.0,
+        "ndcg@5": 1.0
+      },
+      "e5_440_0": {
+        "n": 8,
+        "recall@1": 1,
+        "recall@5": 1,
+        "recall@10": 1,
+        "mrr@5": 1.0,
+        "mrr@10": 1.0,
+        "ndcg@5": 1.0
+      },
+      "e5_256_48": {
+        "n": 8,
+        "recall@1": 1,
+        "recall@5": 1,
+        "recall@10": 1,
+        "mrr@5": 1.0,
+        "mrr@10": 1.0,
+        "ndcg@5": 1.0
+      },
+      "e5_256_0": {
+        "n": 8,
+        "recall@1": 1,
+        "recall@5": 1,
+        "recall@10": 1,
+        "mrr@5": 1.0,
+        "mrr@10": 1.0,
+        "ndcg@5": 1.0
+      }
+    },
+    "Тестирование": {
+      "bge_440_48": {
+        "n": 8,
+        "recall@1": 1,
+        "recall@5": 1,
+        "recall@10": 1,
+        "mrr@5": 1.0,
+        "mrr@10": 1.0,
+        "ndcg@5": 1.0
+      },
+      "paraphrase_440_48": {
+        "n": 8,
+        "recall@1": 0.375,
+        "recall@5": 0.5,
+        "recall@10": 0.75,
+        "mrr@5": 0.4375,
+        "mrr@10": 0.473214,
+        "ndcg@5": 0.453866
+      },
+      "e5_440_48": {
+        "n": 8,
+        "recall@1": 0.75,
+        "recall@5": 1,
+        "recall@10": 1,
+        "mrr@5": 0.854167,
+        "mrr@10": 0.854167,
+        "ndcg@5": 0.891366
+      },
+      "e5_440_0": {
+        "n": 8,
+        "recall@1": 0.75,
+        "recall@5": 1,
+        "recall@10": 1,
+        "mrr@5": 0.875,
+        "mrr@10": 0.875,
+        "ndcg@5": 0.907732
+      },
+      "e5_256_48": {
+        "n": 8,
+        "recall@1": 1,
+        "recall@5": 1,
+        "recall@10": 1,
+        "mrr@5": 1.0,
+        "mrr@10": 1.0,
+        "ndcg@5": 1.0
+      },
+      "e5_256_0": {
+        "n": 8,
+        "recall@1": 0.875,
+        "recall@5": 1,
+        "recall@10": 1,
+        "mrr@5": 0.9375,
+        "mrr@10": 0.9375,
+        "ndcg@5": 0.953866
+      }
+    }
+  },
+  "cases": [
+    {
+      "group": "Термины",
+      "query": "Как распознать рукописный текст в архивах?",
+      "target": "https://habr.com/ru/articles/712510/",
+      "category": "Машинное обучение",
+      "split": "dev",
+      "ranks": {
+        "bge_440_48": 1,
+        "paraphrase_440_48": 1,
+        "e5_440_48": 1,
+        "e5_440_0": 1,
+        "e5_256_48": 1,
+        "e5_256_0": 1
+      }
+    },
+    {
+      "group": "Термины",
+      "query": "Дистилляция BERT для классификации",
+      "target": "https://habr.com/ru/articles/692570/",
+      "category": "Машинное обучение",
+      "split": "dev",
+      "ranks": {
+        "bge_440_48": 1,
+        "paraphrase_440_48": 8,
+        "e5_440_48": 1,
+        "e5_440_0": 1,
+        "e5_256_48": 1,
+        "e5_256_0": 1
+      }
+    },
+    {
+      "group": "Термины",
+      "query": "Как найти похожие товары в рекомендательных системах?",
+      "target": "https://habr.com/ru/articles/580162/",
+      "category": "Машинное обучение",
+      "split": "test",
+      "ranks": {
+        "bge_440_48": 1,
+        "paraphrase_440_48": 5,
+        "e5_440_48": 1,
+        "e5_440_0": 1,
+        "e5_256_48": 1,
+        "e5_256_0": 1
+      }
+    },
+    {
+      "group": "Термины",
+      "query": "Прогноз времени прибытия Uber",
+      "target": "https://habr.com/ru/articles/653317/",
+      "category": "Машинное обучение",
+      "split": "test",
+      "ranks": {
+        "bge_440_48": 1,
+        "paraphrase_440_48": 3,
+        "e5_440_48": 1,
+        "e5_440_0": 1,
+        "e5_256_48": 1,
+        "e5_256_0": 1
+      }
+    },
+    {
+      "group": "Термины",
+      "query": "Визуализация потока Kafka в Grafana",
+      "target": "https://habr.com/ru/articles/682582/",
+      "category": "Большие данные",
+      "split": "dev",
+      "ranks": {
+        "bge_440_48": 1,
+        "paraphrase_440_48": 1,
+        "e5_440_48": 1,
+        "e5_440_0": 1,
+        "e5_256_48": 1,
+        "e5_256_0": 1
+      }
+    },
+    {
+      "group": "Термины",
+      "query": "Как определить, что текст написала нейросеть?",
+      "target": "https://habr.com/ru/articles/702424/",
+      "category": "Машинное обучение",
+      "split": "dev",
+      "ranks": {
+        "bge_440_48": 1,
+        "paraphrase_440_48": 35,
+        "e5_440_48": 1,
+        "e5_440_0": 1,
+        "e5_256_48": 1,
+        "e5_256_0": 1
+      }
+    },
+    {
+      "group": "Термины",
+      "query": "Анализ отзывов в геопоиске Яндекса",
+      "target": "https://habr.com/ru/articles/665132/",
+      "category": "Машинное обучение",
+      "split": "dev",
+      "ranks": {
+        "bge_440_48": 1,
+        "paraphrase_440_48": 67,
+        "e5_440_48": 1,
+        "e5_440_0": 1,
+        "e5_256_48": 1,
+        "e5_256_0": 1
+      }
+    },
+    {
+      "group": "Термины",
+      "query": "Алгоритмы суммаризации текста",
+      "target": "https://habr.com/ru/articles/514540/",
+      "category": "Машинное обучение",
+      "split": "dev",
+      "ranks": {
+        "bge_440_48": 1,
+        "paraphrase_440_48": 1,
+        "e5_440_48": 1,
+        "e5_440_0": 1,
+        "e5_256_48": 1,
+        "e5_256_0": 1
+      }
+    },
+    {
+      "group": "Термины",
+      "query": "Как обучить модель с Apache Cassandra и Spark?",
+      "target": "https://habr.com/ru/articles/692800/",
+      "category": "Машинное обучение",
+      "split": "test",
+      "ranks": {
+        "bge_440_48": 1,
+        "paraphrase_440_48": 1,
+        "e5_440_48": 1,
+        "e5_440_0": 1,
+        "e5_256_48": 1,
+        "e5_256_0": 1
+      }
+    },
+    {
+      "group": "Термины",
+      "query": "Сравнение сервисов распознавания интентов",
+      "target": "https://habr.com/ru/articles/695402/",
+      "category": "Машинное обучение",
+      "split": "dev",
+      "ranks": {
+        "bge_440_48": 1,
+        "paraphrase_440_48": 2,
+        "e5_440_48": 1,
+        "e5_440_0": 1,
+        "e5_256_48": 1,
+        "e5_256_0": 1
+      }
+    },
+    {
+      "group": "Термины",
+      "query": "Как оценить скилл через evals на примере CI?",
+      "target": "https://habr.com/ru/companies/avito/articles/1118918/",
+      "category": "Разработка ПО",
+      "split": "dev",
+      "ranks": {
+        "bge_440_48": 1,
+        "paraphrase_440_48": 1,
+        "e5_440_48": 1,
+        "e5_440_0": 1,
+        "e5_256_48": 1,
+        "e5_256_0": 1
+      }
+    },
+    {
+      "group": "Термины",
+      "query": "Как создавали ХвостРадар в Авито?",
+      "target": "https://habr.com/ru/companies/avito/articles/1114182/",
+      "category": "Разработка ПО",
+      "split": "dev",
+      "ranks": {
+        "bge_440_48": 1,
+        "paraphrase_440_48": 10,
+        "e5_440_48": 1,
+        "e5_440_0": 1,
+        "e5_256_48": 1,
+        "e5_256_0": 1
+      }
+    },
+    {
+      "group": "Термины",
+      "query": "Как Авито проводит офлайн-сплит для киосков Бургер Кинг?",
+      "target": "https://habr.com/ru/companies/avito/articles/1119768/",
+      "category": "Разработка ПО",
+      "split": "dev",
+      "ranks": {
+        "bge_440_48": 1,
+        "paraphrase_440_48": 14,
+        "e5_440_48": 1,
+        "e5_440_0": 1,
+        "e5_256_48": 1,
+        "e5_256_0": 1
+      }
+    },
+    {
+      "group": "Термины",
+      "query": "Почему Авито заменили токенизатор языковой модели?",
+      "target": "https://habr.com/ru/companies/avito/articles/1118272/",
+      "category": "Разработка ПО",
+      "split": "dev",
+      "ranks": {
+        "bge_440_48": 1,
+        "paraphrase_440_48": 1,
+        "e5_440_48": 1,
+        "e5_440_0": 1,
+        "e5_256_48": 1,
+        "e5_256_0": 1
+      }
+    },
+    {
+      "group": "Термины",
+      "query": "Как использовать ChatGPT в DevOps?",
+      "target": "https://habr.com/ru/articles/714952/",
+      "category": "DevOps",
+      "split": "dev",
+      "ranks": {
+        "bge_440_48": 1,
+        "paraphrase_440_48": 320,
+        "e5_440_48": 1,
+        "e5_440_0": 1,
+        "e5_256_48": 1,
+        "e5_256_0": 1
+      }
+    },
+    {
+      "group": "Термины",
+      "query": "Как подготовиться к собеседованию по Kubernetes?",
+      "target": "https://habr.com/ru/articles/713884/",
+      "category": "DevOps",
+      "split": "dev",
+      "ranks": {
+        "bge_440_48": 1,
+        "paraphrase_440_48": 1,
+        "e5_440_48": 1,
+        "e5_440_0": 1,
+        "e5_256_48": 1,
+        "e5_256_0": 1
+      }
+    },
+    {
+      "group": "Термины",
+      "query": "Как перенести виртуальные серверы с oVirt на VMware?",
+      "target": "https://habr.com/ru/articles/711056/",
+      "category": "DevOps",
+      "split": "test",
+      "ranks": {
+        "bge_440_48": 1,
+        "paraphrase_440_48": 1,
+        "e5_440_48": 1,
+        "e5_440_0": 1,
+        "e5_256_48": 1,
+        "e5_256_0": 1
+      }
+    },
+    {
+      "group": "Термины",
+      "query": "Как устроен Jenkins Scripted Pipeline?",
+      "target": "https://habr.com/ru/articles/709804/",
+      "category": "DevOps",
+      "split": "test",
+      "ranks": {
+        "bge_440_48": 1,
+        "paraphrase_440_48": 1,
+        "e5_440_48": 1,
+        "e5_440_0": 1,
+        "e5_256_48": 1,
+        "e5_256_0": 1
+      }
+    },
+    {
+      "group": "Термины",
+      "query": "Как настроить GitHub Actions для AWS Lambda?",
+      "target": "https://habr.com/ru/articles/703416/",
+      "category": "Python",
+      "split": "test",
+      "ranks": {
+        "bge_440_48": 1,
+        "paraphrase_440_48": 2,
+        "e5_440_48": 1,
+        "e5_440_0": 1,
+        "e5_256_48": 1,
+        "e5_256_0": 1
+      }
+    },
+    {
+      "group": "Термины",
+      "query": "Зачем в Python проверять __name__ == \"__main__\"?",
+      "target": "https://habr.com/ru/articles/702218/",
+      "category": "Python",
+      "split": "dev",
+      "ranks": {
+        "bge_440_48": 1,
+        "paraphrase_440_48": 1,
+        "e5_440_48": 1,
+        "e5_440_0": 1,
+        "e5_256_48": 1,
+        "e5_256_0": 1
+      }
+    },
+    {
+      "group": "Термины",
+      "query": "Как Python работает с WebAssembly?",
+      "target": "https://habr.com/ru/articles/701144/",
+      "category": "Python",
+      "split": "test",
+      "ranks": {
+        "bge_440_48": 1,
+        "paraphrase_440_48": 1,
+        "e5_440_48": 1,
+        "e5_440_0": 1,
+        "e5_256_48": 1,
+        "e5_256_0": 1
+      }
+    },
+    {
+      "group": "Термины",
+      "query": "Как настроить Python в Linux для проекта?",
+      "target": "https://habr.com/ru/articles/700140/",
+      "category": "Python",
+      "split": "dev",
+      "ranks": {
+        "bge_440_48": 1,
+        "paraphrase_440_48": 3,
+        "e5_440_48": 1,
+        "e5_440_0": 1,
+        "e5_256_48": 1,
+        "e5_256_0": 1
+      }
+    },
+    {
+      "group": "Термины",
+      "query": "Как использовать WebSockets с Django?",
+      "target": "https://habr.com/ru/articles/700100/",
+      "category": "Python",
+      "split": "dev",
+      "ranks": {
+        "bge_440_48": 1,
+        "paraphrase_440_48": 4,
+        "e5_440_48": 1,
+        "e5_440_0": 1,
+        "e5_256_48": 1,
+        "e5_256_0": 1
+      }
+    },
+    {
+      "group": "Термины",
+      "query": "Как работает логистическая регрессия?",
+      "target": "https://habr.com/ru/articles/714244/",
+      "category": "Алгоритмы",
+      "split": "dev",
+      "ranks": {
+        "bge_440_48": 1,
+        "paraphrase_440_48": 3,
+        "e5_440_48": 1,
+        "e5_440_0": 1,
+        "e5_256_48": 1,
+        "e5_256_0": 1
+      }
+    },
+    {
+      "group": "Термины",
+      "query": "Как найти цепочку друзей в соцсети?",
+      "target": "https://habr.com/ru/articles/701380/",
+      "category": "Алгоритмы",
+      "split": "dev",
+      "ranks": {
+        "bge_440_48": 1,
+        "paraphrase_440_48": 1,
+        "e5_440_48": 1,
+        "e5_440_0": 1,
+        "e5_256_48": 1,
+        "e5_256_0": 1
+      }
+    },
+    {
+      "group": "Термины",
+      "query": "Что изучает математический анализ?",
+      "target": "https://habr.com/ru/articles/713676/",
+      "category": "Алгоритмы",
+      "split": "dev",
+      "ranks": {
+        "bge_440_48": 1,
+        "paraphrase_440_48": 12,
+        "e5_440_48": 1,
+        "e5_440_0": 1,
+        "e5_256_48": 1,
+        "e5_256_0": 1
+      }
+    },
+    {
+      "group": "Термины",
+      "query": "Как создать словарь с помощью шести картинок?",
+      "target": "https://habr.com/ru/articles/693888/",
+      "category": "Алгоритмы",
+      "split": "dev",
+      "ranks": {
+        "bge_440_48": 1,
+        "paraphrase_440_48": 8,
+        "e5_440_48": 1,
+        "e5_440_0": 1,
+        "e5_256_48": 1,
+        "e5_256_0": 1
+      }
+    },
+    {
+      "group": "Термины",
+      "query": "Какие ETL-коннекторы доступны в России?",
+      "target": "https://habr.com/ru/articles/709996/",
+      "category": "Анализ данных",
+      "split": "dev",
+      "ranks": {
+        "bge_440_48": 1,
+        "paraphrase_440_48": 25,
+        "e5_440_48": 1,
+        "e5_440_0": 1,
+        "e5_256_48": 1,
+        "e5_256_0": 1
+      }
+    },
+    {
+      "group": "Термины",
+      "query": "Как отправить Google Форму автоматически?",
+      "target": "https://habr.com/ru/articles/708886/",
+      "category": "Анализ данных",
+      "split": "dev",
+      "ranks": {
+        "bge_440_48": 1,
+        "paraphrase_440_48": 1,
+        "e5_440_48": 1,
+        "e5_440_0": 1,
+        "e5_256_48": 1,
+        "e5_256_0": 1
+      }
+    },
+    {
+      "group": "Термины",
+      "query": "Как сделать динамический TOP N в Tableau?",
+      "target": "https://habr.com/ru/articles/692294/",
+      "category": "Анализ данных",
+      "split": "dev",
+      "ranks": {
+        "bge_440_48": 1,
+        "paraphrase_440_48": 7,
+        "e5_440_48": 1,
+        "e5_440_0": 1,
+        "e5_256_48": 1,
+        "e5_256_0": 1
+      }
+    },
+    {
+      "group": "Термины",
+      "query": "Как развернуть self-hosted EXPLAIN?",
+      "target": "https://habr.com/ru/articles/677948/",
+      "category": "Анализ данных",
+      "split": "dev",
+      "ranks": {
+        "bge_440_48": 1,
+        "paraphrase_440_48": 34,
+        "e5_440_48": 1,
+        "e5_440_0": 1,
+        "e5_256_48": 1,
+        "e5_256_0": 1
+      }
+    },
+    {
+      "group": "Термины",
+      "query": "Как строить дерево комиксов на D3.js через Marvel API?",
+      "target": "https://habr.com/ru/articles/672362/",
+      "category": "Анализ данных",
+      "split": "dev",
+      "ranks": {
+        "bge_440_48": 1,
+        "paraphrase_440_48": 3,
+        "e5_440_48": 1,
+        "e5_440_0": 1,
+        "e5_256_48": 1,
+        "e5_256_0": 1
+      }
+    },
+    {
+      "group": "Термины",
+      "query": "Зачем нужен IEntityTypeConfiguration в EF Core?",
+      "target": "https://habr.com/ru/articles/710740/",
+      "category": "Архитектура",
+      "split": "test",
+      "ranks": {
+        "bge_440_48": 1,
+        "paraphrase_440_48": 1,
+        "e5_440_48": 1,
+        "e5_440_0": 1,
+        "e5_256_48": 1,
+        "e5_256_0": 1
+      }
+    },
+    {
+      "group": "Термины",
+      "query": "Зачем Твиттеру тысяча микросервисов?",
+      "target": "https://habr.com/ru/articles/701788/",
+      "category": "Архитектура",
+      "split": "dev",
+      "ranks": {
+        "bge_440_48": 1,
+        "paraphrase_440_48": 1,
+        "e5_440_48": 1,
+        "e5_440_0": 1,
+        "e5_256_48": 1,
+        "e5_256_0": 1
+      }
+    },
+    {
+      "group": "Термины",
+      "query": "Чем вредна обратная совместимость для софта?",
+      "target": "https://habr.com/ru/articles/697048/",
+      "category": "Архитектура",
+      "split": "dev",
+      "ranks": {
+        "bge_440_48": 1,
+        "paraphrase_440_48": 1,
+        "e5_440_48": 1,
+        "e5_440_0": 1,
+        "e5_256_48": 1,
+        "e5_256_0": 1
+      }
+    },
+    {
+      "group": "Термины",
+      "query": "Как управлять облаком через CLI и API?",
+      "target": "https://habr.com/ru/articles/692122/",
+      "category": "Архитектура",
+      "split": "dev",
+      "ranks": {
+        "bge_440_48": 1,
+        "paraphrase_440_48": 6,
+        "e5_440_48": 1,
+        "e5_440_0": 1,
+        "e5_256_48": 1,
+        "e5_256_0": 1
+      }
+    },
+    {
+      "group": "Термины",
+      "query": "Как архитектору работать со множеством стейкхолдеров?",
+      "target": "https://habr.com/ru/articles/684788/",
+      "category": "Архитектура",
+      "split": "test",
+      "ranks": {
+        "bge_440_48": 1,
+        "paraphrase_440_48": 1,
+        "e5_440_48": 1,
+        "e5_440_0": 1,
+        "e5_256_48": 1,
+        "e5_256_0": 1
+      }
+    },
+    {
+      "group": "Термины",
+      "query": "Как настроить репликацию и секционирование MySQL?",
+      "target": "https://habr.com/ru/articles/714522/",
+      "category": "Базы данных",
+      "split": "dev",
+      "ranks": {
+        "bge_440_48": 1,
+        "paraphrase_440_48": 1,
+        "e5_440_48": 1,
+        "e5_440_0": 1,
+        "e5_256_48": 1,
+        "e5_256_0": 1
+      }
+    },
+    {
+      "group": "Термины",
+      "query": "Как ускорить DELETE в большой таблице MySQL через PHP?",
+      "target": "https://habr.com/ru/articles/699910/",
+      "category": "Базы данных",
+      "split": "dev",
+      "ranks": {
+        "bge_440_48": 1,
+        "paraphrase_440_48": 1,
+        "e5_440_48": 1,
+        "e5_440_0": 1,
+        "e5_256_48": 1,
+        "e5_256_0": 1
+      }
+    },
+    {
+      "group": "Термины",
+      "query": "Как хранить JSONB в PostgreSQL через Hibernate?",
+      "target": "https://habr.com/ru/articles/688714/",
+      "category": "Базы данных",
+      "split": "dev",
+      "ranks": {
+        "bge_440_48": 1,
+        "paraphrase_440_48": 1,
+        "e5_440_48": 1,
+        "e5_440_0": 1,
+        "e5_256_48": 1,
+        "e5_256_0": 1
+      }
+    },
+    {
+      "group": "Термины",
+      "query": "Что происходит в плане запроса с PIVOT?",
+      "target": "https://habr.com/ru/articles/681572/",
+      "category": "Базы данных",
+      "split": "test",
+      "ranks": {
+        "bge_440_48": 1,
+        "paraphrase_440_48": 1325,
+        "e5_440_48": 1,
+        "e5_440_0": 1,
+        "e5_256_48": 1,
+        "e5_256_0": 1
+      }
+    },
+    {
+      "group": "Термины",
+      "query": "Как мигрировать с Oracle на CockroachDB?",
+      "target": "https://habr.com/ru/articles/669208/",
+      "category": "Базы данных",
+      "split": "dev",
+      "ranks": {
+        "bge_440_48": 1,
+        "paraphrase_440_48": 1,
+        "e5_440_48": 1,
+        "e5_440_0": 1,
+        "e5_256_48": 1,
+        "e5_256_0": 1
+      }
+    },
+    {
+      "group": "Термины",
+      "query": "Какие антипаттерны есть у GiST в PostgreSQL?",
+      "target": "https://habr.com/ru/articles/679834/",
+      "category": "Базы данных",
+      "split": "dev",
+      "ranks": {
+        "bge_440_48": 1,
+        "paraphrase_440_48": 1,
+        "e5_440_48": 1,
+        "e5_440_0": 1,
+        "e5_256_48": 1,
+        "e5_256_0": 1
+      }
+    },
+    {
+      "group": "Термины",
+      "query": "Как строить таблицы через Dataview в Obsidian?",
+      "target": "https://habr.com/ru/articles/710356/",
+      "category": "Большие данные",
+      "split": "test",
+      "ranks": {
+        "bge_440_48": 1,
+        "paraphrase_440_48": 1,
+        "e5_440_48": 1,
+        "e5_440_0": 1,
+        "e5_256_48": 1,
+        "e5_256_0": 1
+      }
+    },
+    {
+      "group": "Термины",
+      "query": "Какие SQL-запросы полезны в PostgreSQL?",
+      "target": "https://habr.com/ru/articles/696274/",
+      "category": "Большие данные",
+      "split": "dev",
+      "ranks": {
+        "bge_440_48": 1,
+        "paraphrase_440_48": 1,
+        "e5_440_48": 1,
+        "e5_440_0": 1,
+        "e5_256_48": 1,
+        "e5_256_0": 1
+      }
+    },
+    {
+      "group": "Термины",
+      "query": "Как оценить размер данных?",
+      "target": "https://habr.com/ru/articles/694728/",
+      "category": "Большие данные",
+      "split": "dev",
+      "ranks": {
+        "bge_440_48": 1,
+        "paraphrase_440_48": 1,
+        "e5_440_48": 1,
+        "e5_440_0": 1,
+        "e5_256_48": 1,
+        "e5_256_0": 1
+      }
+    },
+    {
+      "group": "Термины",
+      "query": "Как спроектировать ETL-пайплайн в Apache Airflow?",
+      "target": "https://habr.com/ru/articles/679402/",
+      "category": "Большие данные",
+      "split": "dev",
+      "ranks": {
+        "bge_440_48": 1,
+        "paraphrase_440_48": 88,
+        "e5_440_48": 1,
+        "e5_440_0": 1,
+        "e5_256_48": 1,
+        "e5_256_0": 1
+      }
+    },
+    {
+      "group": "Термины",
+      "query": "Какие паттерны есть в React Query?",
+      "target": "https://habr.com/ru/articles/714920/",
+      "category": "Веб-разработка",
+      "split": "dev",
+      "ranks": {
+        "bge_440_48": 1,
+        "paraphrase_440_48": 1,
+        "e5_440_48": 1,
+        "e5_440_0": 1,
+        "e5_256_48": 1,
+        "e5_256_0": 1
+      }
+    },
+    {
+      "group": "Термины",
+      "query": "Как устроен двухуровневый CI для PHP?",
+      "target": "https://habr.com/ru/articles/714514/",
+      "category": "Веб-разработка",
+      "split": "dev",
+      "ranks": {
+        "bge_440_48": 1,
+        "paraphrase_440_48": 12,
+        "e5_440_48": 1,
+        "e5_440_0": 1,
+        "e5_256_48": 1,
+        "e5_256_0": 1
+      }
+    },
+    {
+      "group": "Термины",
+      "query": "Как оптимизировать приложение NodeJS?",
+      "target": "https://habr.com/ru/articles/713428/",
+      "category": "Веб-разработка",
+      "split": "dev",
+      "ranks": {
+        "bge_440_48": 1,
+        "paraphrase_440_48": 1,
+        "e5_440_48": 1,
+        "e5_440_0": 1,
+        "e5_256_48": 1,
+        "e5_256_0": 1
+      }
+    },
+    {
+      "group": "Термины",
+      "query": "Как управлять состоянием приложения React?",
+      "target": "https://habr.com/ru/articles/709692/",
+      "category": "Веб-разработка",
+      "split": "dev",
+      "ranks": {
+        "bge_440_48": 1,
+        "paraphrase_440_48": 9,
+        "e5_440_48": 2,
+        "e5_440_0": 1,
+        "e5_256_48": 1,
+        "e5_256_0": 1
+      }
+    },
+    {
+      "group": "Термины",
+      "query": "Как использовать веб-сокеты в PHP?",
+      "target": "https://habr.com/ru/articles/709448/",
+      "category": "Веб-разработка",
+      "split": "test",
+      "ranks": {
+        "bge_440_48": 1,
+        "paraphrase_440_48": 1,
+        "e5_440_48": 1,
+        "e5_440_0": 1,
+        "e5_256_48": 1,
+        "e5_256_0": 1
+      }
+    },
+    {
+      "group": "Термины",
+      "query": "Какие метрики используют при редизайне банкомата?",
+      "target": "https://habr.com/ru/articles/588410/",
+      "category": "Интерфейсы",
+      "split": "dev",
+      "ranks": {
+        "bge_440_48": 1,
+        "paraphrase_440_48": 17,
+        "e5_440_48": 1,
+        "e5_440_0": 1,
+        "e5_256_48": 1,
+        "e5_256_0": 1
+      }
+    },
+    {
+      "group": "Термины",
+      "query": "Нужно ли UI-дизайнеру знать вёрстку?",
+      "target": "https://habr.com/ru/articles/542224/",
+      "category": "Интерфейсы",
+      "split": "test",
+      "ranks": {
+        "bge_440_48": 1,
+        "paraphrase_440_48": 3,
+        "e5_440_48": 1,
+        "e5_440_0": 1,
+        "e5_256_48": 1,
+        "e5_256_0": 1
+      }
+    },
+    {
+      "group": "Термины",
+      "query": "Почему иконки iOS имеют форму сквиркла?",
+      "target": "https://habr.com/ru/articles/517298/",
+      "category": "Интерфейсы",
+      "split": "dev",
+      "ranks": {
+        "bge_440_48": 1,
+        "paraphrase_440_48": 1,
+        "e5_440_48": 1,
+        "e5_440_0": 1,
+        "e5_256_48": 1,
+        "e5_256_0": 1
+      }
+    },
+    {
+      "group": "Термины",
+      "query": "Как развивалась сеть Selectel?",
+      "target": "https://habr.com/ru/articles/708476/",
+      "category": "Инфраструктура",
+      "split": "dev",
+      "ranks": {
+        "bge_440_48": 1,
+        "paraphrase_440_48": 2,
+        "e5_440_48": 1,
+        "e5_440_0": 1,
+        "e5_256_48": 1,
+        "e5_256_0": 1
+      }
+    },
+    {
+      "group": "Термины",
+      "query": "Как устроен обратный туннель на .NET и SignalR?",
+      "target": "https://habr.com/ru/articles/709002/",
+      "category": "Инфраструктура",
+      "split": "dev",
+      "ranks": {
+        "bge_440_48": 1,
+        "paraphrase_440_48": 16,
+        "e5_440_48": 1,
+        "e5_440_0": 1,
+        "e5_256_48": 1,
+        "e5_256_0": 1
+      }
+    },
+    {
+      "group": "Термины",
+      "query": "Как мониторить WinCC в Zabbix?",
+      "target": "https://habr.com/ru/articles/707116/",
+      "category": "Инфраструктура",
+      "split": "test",
+      "ranks": {
+        "bge_440_48": 1,
+        "paraphrase_440_48": 32,
+        "e5_440_48": 1,
+        "e5_440_0": 1,
+        "e5_256_48": 1,
+        "e5_256_0": 1
+      }
+    },
+    {
+      "group": "Термины",
+      "query": "Как проходят интервью на Machine Learning Engineer?",
+      "target": "https://habr.com/ru/articles/704128/",
+      "category": "Искусственный интеллект",
+      "split": "dev",
+      "ranks": {
+        "bge_440_48": 1,
+        "paraphrase_440_48": 1,
+        "e5_440_48": 1,
+        "e5_440_0": 1,
+        "e5_256_48": 1,
+        "e5_256_0": 1
+      }
+    },
+    {
+      "group": "Термины",
+      "query": "Как создать собственного голосового помощника?",
+      "target": "https://habr.com/ru/articles/592415/",
+      "category": "Искусственный интеллект",
+      "split": "dev",
+      "ranks": {
+        "bge_440_48": 1,
+        "paraphrase_440_48": 1,
+        "e5_440_48": 1,
+        "e5_440_0": 1,
+        "e5_256_48": 1,
+        "e5_256_0": 1
+      }
+    },
+    {
+      "group": "Термины",
+      "query": "Какие типы графов существуют?",
+      "target": "https://habr.com/ru/articles/564594/",
+      "category": "Искусственный интеллект",
+      "split": "test",
+      "ranks": {
+        "bge_440_48": 1,
+        "paraphrase_440_48": 1,
+        "e5_440_48": 1,
+        "e5_440_0": 1,
+        "e5_256_48": 1,
+        "e5_256_0": 1
+      }
+    },
+    {
+      "group": "Термины",
+      "query": "Как аннотировать изображения в OpenCV?",
+      "target": "https://habr.com/ru/articles/697560/",
+      "category": "Компьютерное зрение",
+      "split": "dev",
+      "ranks": {
+        "bge_440_48": 1,
+        "paraphrase_440_48": 35,
+        "e5_440_48": 1,
+        "e5_440_0": 1,
+        "e5_256_48": 1,
+        "e5_256_0": 1
+      }
+    },
+    {
+      "group": "Термины",
+      "query": "Как распознают вены ладони для биометрии?",
+      "target": "https://habr.com/ru/articles/692558/",
+      "category": "Компьютерное зрение",
+      "split": "dev",
+      "ranks": {
+        "bge_440_48": 1,
+        "paraphrase_440_48": 1,
+        "e5_440_48": 1,
+        "e5_440_0": 1,
+        "e5_256_48": 1,
+        "e5_256_0": 1
+      }
+    },
+    {
+      "group": "Термины",
+      "query": "Какие операции с изображениями доступны в OpenCV?",
+      "target": "https://habr.com/ru/articles/678570/",
+      "category": "Компьютерное зрение",
+      "split": "dev",
+      "ranks": {
+        "bge_440_48": 1,
+        "paraphrase_440_48": 12,
+        "e5_440_48": 1,
+        "e5_440_0": 1,
+        "e5_256_48": 1,
+        "e5_256_0": 1
+      }
+    },
+    {
+      "group": "Термины",
+      "query": "Как снять панораму 360 градусов на DJI Mini 2?",
+      "target": "https://habr.com/ru/articles/575232/",
+      "category": "Компьютерное зрение",
+      "split": "dev",
+      "ranks": {
+        "bge_440_48": 1,
+        "paraphrase_440_48": 1,
+        "e5_440_48": 1,
+        "e5_440_0": 1,
+        "e5_256_48": 1,
+        "e5_256_0": 1
+      }
+    },
+    {
+      "group": "Термины",
+      "query": "Как использовать AffNet для поиска изображений?",
+      "target": "https://habr.com/ru/articles/535162/",
+      "category": "Компьютерное зрение",
+      "split": "dev",
+      "ranks": {
+        "bge_440_48": 1,
+        "paraphrase_440_48": 7,
+        "e5_440_48": 1,
+        "e5_440_0": 1,
+        "e5_256_48": 1,
+        "e5_256_0": 1
+      }
+    },
+    {
+      "group": "Термины",
+      "query": "Какие меры центральности используют в Network Science?",
+      "target": "https://habr.com/ru/articles/715386/",
+      "category": "Машинное обучение",
+      "split": "dev",
+      "ranks": {
+        "bge_440_48": 1,
+        "paraphrase_440_48": 1,
+        "e5_440_48": 1,
+        "e5_440_0": 1,
+        "e5_256_48": 1,
+        "e5_256_0": 1
+      }
+    },
+    {
+      "group": "Термины",
+      "query": "Как сравнить системы распознавания русской речи?",
+      "target": "https://habr.com/ru/articles/711738/",
+      "category": "Машинное обучение",
+      "split": "dev",
+      "ranks": {
+        "bge_440_48": 1,
+        "paraphrase_440_48": 10,
+        "e5_440_48": 3,
+        "e5_440_0": 3,
+        "e5_256_48": 1,
+        "e5_256_0": 1
+      }
+    },
+    {
+      "group": "Термины",
+      "query": "Как объяснять рекомендации?",
+      "target": "https://habr.com/ru/articles/706300/",
+      "category": "Машинное обучение",
+      "split": "dev",
+      "ranks": {
+        "bge_440_48": 1,
+        "paraphrase_440_48": 4,
+        "e5_440_48": 1,
+        "e5_440_0": 1,
+        "e5_256_48": 1,
+        "e5_256_0": 1
+      }
+    },
+    {
+      "group": "Термины",
+      "query": "Как убрать фон с фотографии через CoreML?",
+      "target": "https://habr.com/ru/articles/703280/",
+      "category": "Машинное обучение",
+      "split": "dev",
+      "ranks": {
+        "bge_440_48": 1,
+        "paraphrase_440_48": 1,
+        "e5_440_48": 1,
+        "e5_440_0": 1,
+        "e5_256_48": 1,
+        "e5_256_0": 1
+      }
+    },
+    {
+      "group": "Термины",
+      "query": "Как настроить Stable Diffusion через Fast DreamBooth?",
+      "target": "https://habr.com/ru/articles/702434/",
+      "category": "Машинное обучение",
+      "split": "dev",
+      "ranks": {
+        "bge_440_48": 1,
+        "paraphrase_440_48": 5,
+        "e5_440_48": 1,
+        "e5_440_0": 1,
+        "e5_256_48": 1,
+        "e5_256_0": 1
+      }
+    },
+    {
+      "group": "Термины",
+      "query": "Как Ternaus объединяет поиск по картинкам и тексту?",
+      "target": "https://habr.com/ru/articles/699304/",
+      "category": "Машинное обучение",
+      "split": "dev",
+      "ranks": {
+        "bge_440_48": 1,
+        "paraphrase_440_48": 31,
+        "e5_440_48": 1,
+        "e5_440_0": 1,
+        "e5_256_48": 1,
+        "e5_256_0": 1
+      }
+    },
+    {
+      "group": "Термины",
+      "query": "Как ускорить Swift через Conformances?",
+      "target": "https://habr.com/ru/articles/714758/",
+      "category": "Мобильная разработка",
+      "split": "dev",
+      "ranks": {
+        "bge_440_48": 1,
+        "paraphrase_440_48": 2,
+        "e5_440_48": 1,
+        "e5_440_0": 1,
+        "e5_256_48": 1,
+        "e5_256_0": 1
+      }
+    },
+    {
+      "group": "Термины",
+      "query": "Как работает диспетчеризация методов в Swift?",
+      "target": "https://habr.com/ru/articles/714830/",
+      "category": "Мобильная разработка",
+      "split": "dev",
+      "ranks": {
+        "bge_440_48": 1,
+        "paraphrase_440_48": 1,
+        "e5_440_48": 1,
+        "e5_440_0": 1,
+        "e5_256_48": 1,
+        "e5_256_0": 1
+      }
+    },
+    {
+      "group": "Термины",
+      "query": "Какие способы обмена данными есть в WatchConnectivity?",
+      "target": "https://habr.com/ru/articles/713354/",
+      "category": "Мобильная разработка",
+      "split": "test",
+      "ranks": {
+        "bge_440_48": 1,
+        "paraphrase_440_48": 2,
+        "e5_440_48": 1,
+        "e5_440_0": 1,
+        "e5_256_48": 1,
+        "e5_256_0": 1
+      }
+    },
+    {
+      "group": "Термины",
+      "query": "Как создать 3D-доску в SwiftUI и RealityKit?",
+      "target": "https://habr.com/ru/articles/713358/",
+      "category": "Мобильная разработка",
+      "split": "dev",
+      "ranks": {
+        "bge_440_48": 1,
+        "paraphrase_440_48": 124,
+        "e5_440_48": 1,
+        "e5_440_0": 1,
+        "e5_256_48": 1,
+        "e5_256_0": 1
+      }
+    },
+    {
+      "group": "Термины",
+      "query": "Как устроен жизненный цикл SwiftUI View?",
+      "target": "https://habr.com/ru/articles/708252/",
+      "category": "Мобильная разработка",
+      "split": "dev",
+      "ranks": {
+        "bge_440_48": 1,
+        "paraphrase_440_48": 2,
+        "e5_440_48": 1,
+        "e5_440_0": 1,
+        "e5_256_48": 1,
+        "e5_256_0": 1
+      }
+    },
+    {
+      "group": "Термины",
+      "query": "Чем Elasticsearch отличается от Sphinx?",
+      "target": "https://habr.com/ru/articles/590181/",
+      "category": "Поиск",
+      "split": "dev",
+      "ranks": {
+        "bge_440_48": 1,
+        "paraphrase_440_48": 1,
+        "e5_440_48": 1,
+        "e5_440_0": 1,
+        "e5_256_48": 1,
+        "e5_256_0": 1
+      }
+    },
+    {
+      "group": "Термины",
+      "query": "Как устроен алгоритм SVLAB Search?",
+      "target": "https://habr.com/ru/articles/461767/",
+      "category": "Поиск",
+      "split": "dev",
+      "ranks": {
+        "bge_440_48": 1,
+        "paraphrase_440_48": 1,
+        "e5_440_48": 1,
+        "e5_440_0": 1,
+        "e5_256_48": 1,
+        "e5_256_0": 1
+      }
+    },
+    {
+      "group": "Термины",
+      "query": "Что такое mobile-first indexing в Google?",
+      "target": "https://habr.com/ru/articles/359092/",
+      "category": "Поиск",
+      "split": "test",
+      "ranks": {
+        "bge_440_48": 1,
+        "paraphrase_440_48": 1,
+        "e5_440_48": 1,
+        "e5_440_0": 1,
+        "e5_256_48": 1,
+        "e5_256_0": 1
+      }
+    },
+    {
+      "group": "Термины",
+      "query": "Когда Elastic открыл код X-Pack?",
+      "target": "https://habr.com/ru/articles/354350/",
+      "category": "Поиск",
+      "split": "dev",
+      "ranks": {
+        "bge_440_48": 1,
+        "paraphrase_440_48": 1,
+        "e5_440_48": 1,
+        "e5_440_0": 1,
+        "e5_256_48": 1,
+        "e5_256_0": 1
+      }
+    },
+    {
+      "group": "Термины",
+      "query": "Как использовать PVS-Studio в VS Code?",
+      "target": "https://habr.com/ru/articles/714392/",
+      "category": "Разработка ПО",
+      "split": "dev",
+      "ranks": {
+        "bge_440_48": 1,
+        "paraphrase_440_48": 1,
+        "e5_440_48": 1,
+        "e5_440_0": 1,
+        "e5_256_48": 1,
+        "e5_256_0": 1
+      }
+    },
+    {
+      "group": "Термины",
+      "query": "Как управлять зависимостями в IntelliJ IDEA?",
+      "target": "https://habr.com/ru/articles/710802/",
+      "category": "Разработка ПО",
+      "split": "dev",
+      "ranks": {
+        "bge_440_48": 1,
+        "paraphrase_440_48": 312,
+        "e5_440_48": 1,
+        "e5_440_0": 1,
+        "e5_256_48": 1,
+        "e5_256_0": 1
+      }
+    },
+    {
+      "group": "Термины",
+      "query": "Как связаны std::conditional_variable и atomic_flag в C++20?",
+      "target": "https://habr.com/ru/articles/708918/",
+      "category": "Разработка ПО",
+      "split": "dev",
+      "ranks": {
+        "bge_440_48": 1,
+        "paraphrase_440_48": 7,
+        "e5_440_48": 1,
+        "e5_440_0": 1,
+        "e5_256_48": 1,
+        "e5_256_0": 1
+      }
+    },
+    {
+      "group": "Термины",
+      "query": "Какие приёмы ускоряют написание ABAP-кода?",
+      "target": "https://habr.com/ru/articles/707402/",
+      "category": "Разработка ПО",
+      "split": "dev",
+      "ranks": {
+        "bge_440_48": 1,
+        "paraphrase_440_48": 45,
+        "e5_440_48": 1,
+        "e5_440_0": 1,
+        "e5_256_48": 1,
+        "e5_256_0": 1
+      }
+    },
+    {
+      "group": "Термины",
+      "query": "Как блокировать состояние Terraform в Яндекс Облаке?",
+      "target": "https://habr.com/ru/articles/711982/",
+      "category": "Распределённые системы",
+      "split": "dev",
+      "ranks": {
+        "bge_440_48": 1,
+        "paraphrase_440_48": 12,
+        "e5_440_48": 1,
+        "e5_440_0": 1,
+        "e5_256_48": 1,
+        "e5_256_0": 1
+      }
+    },
+    {
+      "group": "Термины",
+      "query": "Как сделать облако по образцу Heroku?",
+      "target": "https://habr.com/ru/articles/697698/",
+      "category": "Распределённые системы",
+      "split": "dev",
+      "ranks": {
+        "bge_440_48": 1,
+        "paraphrase_440_48": 21,
+        "e5_440_48": 1,
+        "e5_440_0": 1,
+        "e5_256_48": 1,
+        "e5_256_0": 1
+      }
+    },
+    {
+      "group": "Термины",
+      "query": "Какие открытые решения для MLOps можно сравнить?",
+      "target": "https://habr.com/ru/articles/694482/",
+      "category": "Распределённые системы",
+      "split": "dev",
+      "ranks": {
+        "bge_440_48": 1,
+        "paraphrase_440_48": 2,
+        "e5_440_48": 1,
+        "e5_440_0": 1,
+        "e5_256_48": 1,
+        "e5_256_0": 1
+      }
+    },
+    {
+      "group": "Термины",
+      "query": "Как тестировать microservice mesh под нагрузкой?",
+      "target": "https://habr.com/ru/articles/686924/",
+      "category": "Распределённые системы",
+      "split": "dev",
+      "ranks": {
+        "bge_440_48": 1,
+        "paraphrase_440_48": 1,
+        "e5_440_48": 1,
+        "e5_440_0": 1,
+        "e5_256_48": 1,
+        "e5_256_0": 1
+      }
+    },
+    {
+      "group": "Термины",
+      "query": "Что делать QA с плохой документацией?",
+      "target": "https://habr.com/ru/articles/713962/",
+      "category": "Тестирование",
+      "split": "dev",
+      "ranks": {
+        "bge_440_48": 1,
+        "paraphrase_440_48": 1,
+        "e5_440_48": 1,
+        "e5_440_0": 1,
+        "e5_256_48": 1,
+        "e5_256_0": 1
+      }
+    },
+    {
+      "group": "Термины",
+      "query": "Как связать Test IT с автотестами в Postman?",
+      "target": "https://habr.com/ru/articles/707892/",
+      "category": "Тестирование",
+      "split": "dev",
+      "ranks": {
+        "bge_440_48": 1,
+        "paraphrase_440_48": 2,
+        "e5_440_48": 1,
+        "e5_440_0": 1,
+        "e5_256_48": 1,
+        "e5_256_0": 1
+      }
+    },
+    {
+      "group": "Термины",
+      "query": "Как устроена лаборатория NB-IoT?",
+      "target": "https://habr.com/ru/articles/704346/",
+      "category": "Тестирование",
+      "split": "dev",
+      "ranks": {
+        "bge_440_48": 1,
+        "paraphrase_440_48": 1,
+        "e5_440_48": 1,
+        "e5_440_0": 1,
+        "e5_256_48": 1,
+        "e5_256_0": 1
+      }
+    },
+    {
+      "group": "Термины",
+      "query": "Как попасть на стажировку QA?",
+      "target": "https://habr.com/ru/articles/694310/",
+      "category": "Тестирование",
+      "split": "dev",
+      "ranks": {
+        "bge_440_48": 1,
+        "paraphrase_440_48": 1,
+        "e5_440_48": 2,
+        "e5_440_0": 1,
+        "e5_256_48": 1,
+        "e5_256_0": 2
+      }
+    },
+    {
+      "group": "Термины",
+      "query": "Какие основы доступности есть в HTML?",
+      "target": "https://doka.guide/a11y/a11y-html/",
+      "category": "Интерфейсы",
+      "split": "dev",
+      "ranks": {
+        "bge_440_48": 1,
+        "paraphrase_440_48": 3,
+        "e5_440_48": 1,
+        "e5_440_0": 1,
+        "e5_256_48": 1,
+        "e5_256_0": 1
+      }
+    },
+    {
+      "group": "Термины",
+      "query": "Как сделать форму доступной?",
+      "target": "https://doka.guide/a11y/accessible-forms/",
+      "category": "Интерфейсы",
+      "split": "test",
+      "ranks": {
+        "bge_440_48": 1,
+        "paraphrase_440_48": 16,
+        "e5_440_48": 1,
+        "e5_440_0": 1,
+        "e5_256_48": 1,
+        "e5_256_0": 1
+      }
+    },
+    {
+      "group": "Термины",
+      "query": "Зачем нужен aria-atomic?",
+      "target": "https://doka.guide/a11y/aria-atomic/",
+      "category": "Интерфейсы",
+      "split": "dev",
+      "ranks": {
+        "bge_440_48": 1,
+        "paraphrase_440_48": 1,
+        "e5_440_48": 1,
+        "e5_440_0": 1,
+        "e5_256_48": 1,
+        "e5_256_0": 1
+      }
+    },
+    {
+      "group": "Термины",
+      "query": "Как задать aria-checked?",
+      "target": "https://doka.guide/a11y/aria-checked/",
+      "category": "Интерфейсы",
+      "split": "dev",
+      "ranks": {
+        "bge_440_48": 1,
+        "paraphrase_440_48": 1,
+        "e5_440_48": 1,
+        "e5_440_0": 1,
+        "e5_256_48": 1,
+        "e5_256_0": 1
+      }
+    },
+    {
+      "group": "Термины",
+      "query": "Для чего нужен aria-current?",
+      "target": "https://doka.guide/a11y/aria-current/",
+      "category": "Интерфейсы",
+      "split": "dev",
+      "ranks": {
+        "bge_440_48": 1,
+        "paraphrase_440_48": 495,
+        "e5_440_48": 1,
+        "e5_440_0": 1,
+        "e5_256_48": 1,
+        "e5_256_0": 1
+      }
+    },
+    {
+      "group": "Термины",
+      "query": "Что означает aria-expanded?",
+      "target": "https://doka.guide/a11y/aria-expanded/",
+      "category": "Интерфейсы",
+      "split": "test",
+      "ranks": {
+        "bge_440_48": 1,
+        "paraphrase_440_48": 1,
+        "e5_440_48": 1,
+        "e5_440_0": 2,
+        "e5_256_48": 1,
+        "e5_256_0": 1
+      }
+    },
+    {
+      "group": "Термины",
+      "query": "Когда применять aria-hidden?",
+      "target": "https://doka.guide/a11y/aria-hidden/",
+      "category": "Интерфейсы",
+      "split": "dev",
+      "ranks": {
+        "bge_440_48": 1,
+        "paraphrase_440_48": 1,
+        "e5_440_48": 1,
+        "e5_440_0": 1,
+        "e5_256_48": 1,
+        "e5_256_0": 1
+      }
+    },
+    {
+      "group": "Термины",
+      "query": "Как использовать aria-keyshortcuts?",
+      "target": "https://doka.guide/a11y/aria-keyshortcuts/",
+      "category": "Интерфейсы",
+      "split": "dev",
+      "ranks": {
+        "bge_440_48": 1,
+        "paraphrase_440_48": 1,
+        "e5_440_48": 1,
+        "e5_440_0": 1,
+        "e5_256_48": 1,
+        "e5_256_0": 1
+      }
+    },
+    {
+      "group": "Термины",
+      "query": "Что делает aria-multiline?",
+      "target": "https://doka.guide/a11y/aria-multiline/",
+      "category": "Интерфейсы",
+      "split": "test",
+      "ranks": {
+        "bge_440_48": 1,
+        "paraphrase_440_48": 1,
+        "e5_440_48": 1,
+        "e5_440_0": 1,
+        "e5_256_48": 1,
+        "e5_256_0": 1
+      }
+    },
+    {
+      "group": "Термины",
+      "query": "Зачем нужен aria-valuetext?",
+      "target": "https://doka.guide/a11y/aria-valuetext/",
+      "category": "Интерфейсы",
+      "split": "dev",
+      "ranks": {
+        "bge_440_48": 1,
+        "paraphrase_440_48": 1,
+        "e5_440_48": 1,
+        "e5_440_0": 1,
+        "e5_256_48": 1,
+        "e5_256_0": 1
+      }
+    },
+    {
+      "group": "Термины",
+      "query": "Как составить описание картинки?",
+      "target": "https://doka.guide/a11y/how-to-describe-pictures/",
+      "category": "Интерфейсы",
+      "split": "test",
+      "ranks": {
+        "bge_440_48": 1,
+        "paraphrase_440_48": 1,
+        "e5_440_48": 1,
+        "e5_440_0": 1,
+        "e5_256_48": 1,
+        "e5_256_0": 1
+      }
+    },
+    {
+      "group": "Термины",
+      "query": "Как работает prefers-contrast?",
+      "target": "https://doka.guide/a11y/prefers-contrast/",
+      "category": "Интерфейсы",
+      "split": "test",
+      "ranks": {
+        "bge_440_48": 1,
+        "paraphrase_440_48": 16,
+        "e5_440_48": 1,
+        "e5_440_0": 1,
+        "e5_256_48": 1,
+        "e5_256_0": 1
+      }
+    },
+    {
+      "group": "Термины",
+      "query": "Что такое WCAG?",
+      "target": "https://doka.guide/a11y/wcag/",
+      "category": "Интерфейсы",
+      "split": "dev",
+      "ranks": {
+        "bge_440_48": 1,
+        "paraphrase_440_48": 1,
+        "e5_440_48": 1,
+        "e5_440_0": 1,
+        "e5_256_48": 1,
+        "e5_256_0": 1
+      }
+    },
+    {
+      "group": "Термины",
+      "query": "Как применять align-items?",
+      "target": "https://doka.guide/css/align-items/",
+      "category": "Веб-разработка",
+      "split": "dev",
+      "ranks": {
+        "bge_440_48": 1,
+        "paraphrase_440_48": 1,
+        "e5_440_48": 1,
+        "e5_440_0": 1,
+        "e5_256_48": 1,
+        "e5_256_0": 1
+      }
+    },
+    {
+      "group": "Термины",
+      "query": "Что делает backdrop-filter?",
+      "target": "https://doka.guide/css/backdrop-filter/",
+      "category": "Веб-разработка",
+      "split": "test",
+      "ranks": {
+        "bge_440_48": 1,
+        "paraphrase_440_48": 1,
+        "e5_440_48": 1,
+        "e5_440_0": 1,
+        "e5_256_48": 1,
+        "e5_256_0": 1
+      }
+    },
+    {
+      "group": "Термины",
+      "query": "Как работает background-attachment?",
+      "target": "https://doka.guide/css/background-attachment/",
+      "category": "Веб-разработка",
+      "split": "dev",
+      "ranks": {
+        "bge_440_48": 1,
+        "paraphrase_440_48": 1,
+        "e5_440_48": 1,
+        "e5_440_0": 1,
+        "e5_256_48": 1,
+        "e5_256_0": 1
+      }
+    },
+    {
+      "group": "Термины",
+      "query": "Как устроено преобразование типов в JavaScript?",
+      "target": "https://learn.javascript.ru/type-conversions",
+      "category": "Веб-разработка",
+      "split": "dev",
+      "ranks": {
+        "bge_440_48": 1,
+        "paraphrase_440_48": 1,
+        "e5_440_48": 1,
+        "e5_440_0": 1,
+        "e5_256_48": 1,
+        "e5_256_0": 1
+      }
+    },
+    {
+      "group": "Термины",
+      "query": "Чем различаются циклы while и for в JavaScript?",
+      "target": "https://learn.javascript.ru/while-for",
+      "category": "Веб-разработка",
+      "split": "dev",
+      "ranks": {
+        "bge_440_48": 1,
+        "paraphrase_440_48": 1,
+        "e5_440_48": 1,
+        "e5_440_0": 1,
+        "e5_256_48": 1,
+        "e5_256_0": 1
+      }
+    },
+    {
+      "group": "Термины",
+      "query": "Как работает отладка в браузере?",
+      "target": "https://learn.javascript.ru/debugging-chrome",
+      "category": "Веб-разработка",
+      "split": "dev",
+      "ranks": {
+        "bge_440_48": 1,
+        "paraphrase_440_48": 5,
+        "e5_440_48": 1,
+        "e5_440_0": 1,
+        "e5_256_48": 1,
+        "e5_256_0": 1
+      }
+    },
+    {
+      "group": "Термины",
+      "query": "Как используется this в методах объекта?",
+      "target": "https://learn.javascript.ru/object-methods",
+      "category": "Веб-разработка",
+      "split": "dev",
+      "ranks": {
+        "bge_440_48": 1,
+        "paraphrase_440_48": 1,
+        "e5_440_48": 1,
+        "e5_440_0": 1,
+        "e5_256_48": 1,
+        "e5_256_0": 1
+      }
+    },
+    {
+      "group": "Термины",
+      "query": "Что такое Symbol в JavaScript?",
+      "target": "https://learn.javascript.ru/symbol",
+      "category": "Веб-разработка",
+      "split": "dev",
+      "ranks": {
+        "bge_440_48": 1,
+        "paraphrase_440_48": 1,
+        "e5_440_48": 1,
+        "e5_440_0": 1,
+        "e5_256_48": 1,
+        "e5_256_0": 1
+      }
+    },
+    {
+      "group": "Термины",
+      "query": "Какие методы массивов есть в JavaScript?",
+      "target": "https://learn.javascript.ru/array-methods",
+      "category": "Веб-разработка",
+      "split": "dev",
+      "ranks": {
+        "bge_440_48": 1,
+        "paraphrase_440_48": 35,
+        "e5_440_48": 1,
+        "e5_440_0": 1,
+        "e5_256_48": 1,
+        "e5_256_0": 1
+      }
+    },
+    {
+      "group": "Термины",
+      "query": "Зачем нужны WeakMap и WeakSet?",
+      "target": "https://learn.javascript.ru/weakmap-weakset",
+      "category": "Веб-разработка",
+      "split": "dev",
+      "ranks": {
+        "bge_440_48": 1,
+        "paraphrase_440_48": 1,
+        "e5_440_48": 1,
+        "e5_440_0": 1,
+        "e5_256_48": 1,
+        "e5_256_0": 1
+      }
+    },
+    {
+      "group": "Термины",
+      "query": "Чем отличаются setTimeout и setInterval?",
+      "target": "https://learn.javascript.ru/settimeout-setinterval",
+      "category": "Веб-разработка",
+      "split": "test",
+      "ranks": {
+        "bge_440_48": 1,
+        "paraphrase_440_48": 1,
+        "e5_440_48": 1,
+        "e5_440_0": 1,
+        "e5_256_48": 1,
+        "e5_256_0": 1
+      }
+    },
+    {
+      "group": "Термины",
+      "query": "Как работает прототипное наследование JavaScript?",
+      "target": "https://learn.javascript.ru/prototype-inheritance",
+      "category": "Веб-разработка",
+      "split": "dev",
+      "ranks": {
+        "bge_440_48": 1,
+        "paraphrase_440_48": 1,
+        "e5_440_48": 1,
+        "e5_440_0": 1,
+        "e5_256_48": 1,
+        "e5_256_0": 1
+      }
+    },
+    {
+      "group": "Термины",
+      "query": "Как построить цепочку промисов?",
+      "target": "https://learn.javascript.ru/promise-chaining",
+      "category": "Веб-разработка",
+      "split": "dev",
+      "ranks": {
+        "bge_440_48": 1,
+        "paraphrase_440_48": 679,
+        "e5_440_48": 1,
+        "e5_440_0": 1,
+        "e5_256_48": 1,
+        "e5_256_0": 1
+      }
+    },
+    {
+      "group": "Термины",
+      "query": "Что такое промисификация?",
+      "target": "https://learn.javascript.ru/promisify",
+      "category": "Веб-разработка",
+      "split": "dev",
+      "ranks": {
+        "bge_440_48": 1,
+        "paraphrase_440_48": 397,
+        "e5_440_48": 1,
+        "e5_440_0": 1,
+        "e5_256_48": 1,
+        "e5_256_0": 1
+      }
+    },
+    {
+      "group": "Термины",
+      "query": "Как устроены генераторы JavaScript?",
+      "target": "https://learn.javascript.ru/generators",
+      "category": "Веб-разработка",
+      "split": "dev",
+      "ranks": {
+        "bge_440_48": 1,
+        "paraphrase_440_48": 2,
+        "e5_440_48": 1,
+        "e5_440_0": 1,
+        "e5_256_48": 1,
+        "e5_256_0": 1
+      }
+    },
+    {
+      "group": "Термины",
+      "query": "Как работают export и import в JavaScript?",
+      "target": "https://learn.javascript.ru/import-export",
+      "category": "Веб-разработка",
+      "split": "test",
+      "ranks": {
+        "bge_440_48": 1,
+        "paraphrase_440_48": 1,
+        "e5_440_48": 1,
+        "e5_440_0": 1,
+        "e5_256_48": 1,
+        "e5_256_0": 1
+      }
+    },
+    {
+      "group": "Термины",
+      "query": "Чем различаются focus и blur?",
+      "target": "https://learn.javascript.ru/focus-blur",
+      "category": "Веб-разработка",
+      "split": "dev",
+      "ranks": {
+        "bge_440_48": 1,
+        "paraphrase_440_48": 5,
+        "e5_440_48": 1,
+        "e5_440_0": 1,
+        "e5_256_48": 1,
+        "e5_256_0": 1
+      }
+    },
+    {
+      "group": "Термины",
+      "query": "Зачем нужны TextDecoder и TextEncoder?",
+      "target": "https://learn.javascript.ru/text-decoder",
+      "category": "Веб-разработка",
+      "split": "dev",
+      "ranks": {
+        "bge_440_48": 1,
+        "paraphrase_440_48": 1,
+        "e5_440_48": 1,
+        "e5_440_0": 1,
+        "e5_256_48": 1,
+        "e5_256_0": 1
+      }
+    },
+    {
+      "group": "Термины",
+      "query": "Как прервать запрос fetch?",
+      "target": "https://learn.javascript.ru/fetch-abort",
+      "category": "Веб-разработка",
+      "split": "dev",
+      "ranks": {
+        "bge_440_48": 1,
+        "paraphrase_440_48": 1,
+        "e5_440_48": 1,
+        "e5_440_0": 1,
+        "e5_256_48": 1,
+        "e5_256_0": 1
+      }
+    },
+    {
+      "group": "Перефразировки",
+      "query": "Как компьютеру прочитать старые записи о моих предках?",
+      "target": "https://habr.com/ru/articles/712510/",
+      "category": "Машинное обучение",
+      "split": "dev",
+      "ranks": {
+        "bge_440_48": 1,
+        "paraphrase_440_48": 1,
+        "e5_440_48": 1,
+        "e5_440_0": 1,
+        "e5_256_48": 1,
+        "e5_256_0": 1
+      }
+    },
+    {
+      "group": "Перефразировки",
+      "query": "Как сделать маленькую модель из большой для определения класса?",
+      "target": "https://habr.com/ru/articles/692570/",
+      "category": "Машинное обучение",
+      "split": "dev",
+      "ranks": {
+        "bge_440_48": 1,
+        "paraphrase_440_48": 4,
+        "e5_440_48": 2,
+        "e5_440_0": 1,
+        "e5_256_48": 3,
+        "e5_256_0": 2
+      }
+    },
+    {
+      "group": "Перефразировки",
+      "query": "Как подобрать пользователю следующее видео на основе предыдущего?",
+      "target": "https://habr.com/ru/articles/580162/",
+      "category": "Машинное обучение",
+      "split": "test",
+      "ranks": {
+        "bge_440_48": 1,
+        "paraphrase_440_48": 119,
+        "e5_440_48": 9,
+        "e5_440_0": 6,
+        "e5_256_48": 3,
+        "e5_256_0": 5
+      }
+    },
+    {
+      "group": "Перефразировки",
+      "query": "Сколько минут ждать машину после заказа такси?",
+      "target": "https://habr.com/ru/articles/653317/",
+      "category": "Машинное обучение",
+      "split": "test",
+      "ranks": {
+        "bge_440_48": 1,
+        "paraphrase_440_48": 45,
+        "e5_440_48": 2,
+        "e5_440_0": 3,
+        "e5_256_48": 1,
+        "e5_256_0": 1
+      }
+    },
+    {
+      "group": "Перефразировки",
+      "query": "Как вывести сообщения из топика на дашборд?",
+      "target": "https://habr.com/ru/articles/682582/",
+      "category": "Большие данные",
+      "split": "dev",
+      "ranks": {
+        "bge_440_48": 48,
+        "paraphrase_440_48": 314,
+        "e5_440_48": 47,
+        "e5_440_0": 42,
+        "e5_256_48": 137,
+        "e5_256_0": 127
+      }
+    },
+    {
+      "group": "Перефразировки",
+      "query": "Как отличить написанное человеком от машинной генерации?",
+      "target": "https://habr.com/ru/articles/702424/",
+      "category": "Машинное обучение",
+      "split": "dev",
+      "ranks": {
+        "bge_440_48": 1,
+        "paraphrase_440_48": 32,
+        "e5_440_48": 1,
+        "e5_440_0": 1,
+        "e5_256_48": 1,
+        "e5_256_0": 1
+      }
+    },
+    {
+      "group": "Перефразировки",
+      "query": "Как быстро узнать, что посетителям понравилось в кафе?",
+      "target": "https://habr.com/ru/articles/665132/",
+      "category": "Машинное обучение",
+      "split": "dev",
+      "ranks": {
+        "bge_440_48": 1,
+        "paraphrase_440_48": 1,
+        "e5_440_48": 1,
+        "e5_440_0": 1,
+        "e5_256_48": 1,
+        "e5_256_0": 1
+      }
+    },
+    {
+      "group": "Перефразировки",
+      "query": "Как автоматически получить краткий пересказ длинного документа?",
+      "target": "https://habr.com/ru/articles/514540/",
+      "category": "Машинное обучение",
+      "split": "dev",
+      "ranks": {
+        "bge_440_48": 1,
+        "paraphrase_440_48": 2,
+        "e5_440_48": 13,
+        "e5_440_0": 13,
+        "e5_256_48": 17,
+        "e5_256_0": 15
+      }
+    },
+    {
+      "group": "Перефразировки",
+      "query": "Как связать распределённое хранилище с обработкой больших данных?",
+      "target": "https://habr.com/ru/articles/692800/",
+      "category": "Машинное обучение",
+      "split": "test",
+      "ranks": {
+        "bge_440_48": 11,
+        "paraphrase_440_48": 19,
+        "e5_440_48": 66,
+        "e5_440_0": 26,
+        "e5_256_48": 74,
+        "e5_256_0": 65
+      }
+    },
+    {
+      "group": "Перефразировки",
+      "query": "Как понять намерение клиента в диалоге с ботом?",
+      "target": "https://habr.com/ru/articles/695402/",
+      "category": "Машинное обучение",
+      "split": "dev",
+      "ranks": {
+        "bge_440_48": 6,
+        "paraphrase_440_48": 256,
+        "e5_440_48": 6,
+        "e5_440_0": 5,
+        "e5_256_48": 5,
+        "e5_256_0": 4
+      }
+    },
+    {
+      "group": "Перефразировки",
+      "query": "Как проверить, что помощник действительно помогает разбирать упавшую сборку?",
+      "target": "https://habr.com/ru/companies/avito/articles/1118918/",
+      "category": "Разработка ПО",
+      "split": "dev",
+      "ranks": {
+        "bge_440_48": 1,
+        "paraphrase_440_48": 1,
+        "e5_440_48": 3,
+        "e5_440_0": 1,
+        "e5_256_48": 1,
+        "e5_256_0": 2
+      }
+    },
+    {
+      "group": "Перефразировки",
+      "query": "Как по фотографии найти похожее потерявшееся животное?",
+      "target": "https://habr.com/ru/companies/avito/articles/1114182/",
+      "category": "Разработка ПО",
+      "split": "dev",
+      "ranks": {
+        "bge_440_48": 1,
+        "paraphrase_440_48": 1,
+        "e5_440_48": 1,
+        "e5_440_0": 1,
+        "e5_256_48": 1,
+        "e5_256_0": 1
+      }
+    },
+    {
+      "group": "Перефразировки",
+      "query": "Как увидеть небольшой эффект эксперимента на терминалах заказа еды?",
+      "target": "https://habr.com/ru/companies/avito/articles/1119768/",
+      "category": "Разработка ПО",
+      "split": "dev",
+      "ranks": {
+        "bge_440_48": 1,
+        "paraphrase_440_48": 1,
+        "e5_440_48": 1,
+        "e5_440_0": 1,
+        "e5_256_48": 1,
+        "e5_256_0": 1
+      }
+    },
+    {
+      "group": "Перефразировки",
+      "query": "Как ускорить обработку русских запросов товарным ассистентом?",
+      "target": "https://habr.com/ru/companies/avito/articles/1118272/",
+      "category": "Разработка ПО",
+      "split": "dev",
+      "ranks": {
+        "bge_440_48": 1,
+        "paraphrase_440_48": 38,
+        "e5_440_48": 1,
+        "e5_440_0": 2,
+        "e5_256_48": 1,
+        "e5_256_0": 1
+      }
+    },
+    {
+      "group": "Перефразировки",
+      "query": "Какие рутинные задачи инженера инфраструктуры можно поручить чат-боту?",
+      "target": "https://habr.com/ru/articles/714952/",
+      "category": "DevOps",
+      "split": "dev",
+      "ranks": {
+        "bge_440_48": 1,
+        "paraphrase_440_48": 2,
+        "e5_440_48": 1,
+        "e5_440_0": 1,
+        "e5_256_48": 1,
+        "e5_256_0": 1
+      }
+    },
+    {
+      "group": "Перефразировки",
+      "query": "Что повторить про оркестрацию контейнеров перед интервью?",
+      "target": "https://habr.com/ru/articles/713884/",
+      "category": "DevOps",
+      "split": "dev",
+      "ranks": {
+        "bge_440_48": 2,
+        "paraphrase_440_48": 20,
+        "e5_440_48": 3,
+        "e5_440_0": 5,
+        "e5_256_48": 5,
+        "e5_256_0": 4
+      }
+    },
+    {
+      "group": "Перефразировки",
+      "query": "Как поменять платформу виртуализации и перенести виртуальные машины?",
+      "target": "https://habr.com/ru/articles/711056/",
+      "category": "DevOps",
+      "split": "test",
+      "ranks": {
+        "bge_440_48": 1,
+        "paraphrase_440_48": 1,
+        "e5_440_48": 1,
+        "e5_440_0": 1,
+        "e5_256_48": 1,
+        "e5_256_0": 1
+      }
+    },
+    {
+      "group": "Перефразировки",
+      "query": "Как описать последовательность этапов сборки скриптом в Jenkins?",
+      "target": "https://habr.com/ru/articles/709804/",
+      "category": "DevOps",
+      "split": "test",
+      "ranks": {
+        "bge_440_48": 1,
+        "paraphrase_440_48": 1,
+        "e5_440_48": 1,
+        "e5_440_0": 1,
+        "e5_256_48": 1,
+        "e5_256_0": 1
+      }
+    },
+    {
+      "group": "Перефразировки",
+      "query": "Как автоматически выкатывать облачные функции при изменениях в репозитории?",
+      "target": "https://habr.com/ru/articles/703416/",
+      "category": "Python",
+      "split": "test",
+      "ranks": {
+        "bge_440_48": 4,
+        "paraphrase_440_48": 339,
+        "e5_440_48": 131,
+        "e5_440_0": 32,
+        "e5_256_48": 104,
+        "e5_256_0": 12
+      }
+    },
+    {
+      "group": "Перефразировки",
+      "query": "Как в Python отличить импорт модуля от запуска файла как программы?",
+      "target": "https://habr.com/ru/articles/702218/",
+      "category": "Python",
+      "split": "dev",
+      "ranks": {
+        "bge_440_48": 9,
+        "paraphrase_440_48": 1,
+        "e5_440_48": 3,
+        "e5_440_0": 2,
+        "e5_256_48": 4,
+        "e5_256_0": 2
+      }
+    },
+    {
+      "group": "Перефразировки",
+      "query": "Как запускать питоновский код на стороне браузера?",
+      "target": "https://habr.com/ru/articles/701144/",
+      "category": "Python",
+      "split": "test",
+      "ranks": {
+        "bge_440_48": 1,
+        "paraphrase_440_48": 115,
+        "e5_440_48": 1,
+        "e5_440_0": 1,
+        "e5_256_48": 1,
+        "e5_256_0": 1
+      }
+    },
+    {
+      "group": "Перефразировки",
+      "query": "Как подготовить окружение для разработки на питоне под Линуксом?",
+      "target": "https://habr.com/ru/articles/700140/",
+      "category": "Python",
+      "split": "dev",
+      "ranks": {
+        "bge_440_48": 1,
+        "paraphrase_440_48": 44,
+        "e5_440_48": 1,
+        "e5_440_0": 1,
+        "e5_256_48": 1,
+        "e5_256_0": 1
+      }
+    },
+    {
+      "group": "Перефразировки",
+      "query": "Как добавить двустороннюю связь в реальном времени в приложение на Django?",
+      "target": "https://habr.com/ru/articles/700100/",
+      "category": "Python",
+      "split": "dev",
+      "ranks": {
+        "bge_440_48": 1,
+        "paraphrase_440_48": 24,
+        "e5_440_48": 1,
+        "e5_440_0": 1,
+        "e5_256_48": 1,
+        "e5_256_0": 1
+      }
+    },
+    {
+      "group": "Перефразировки",
+      "query": "Как с помощью линейной модели оценить вероятность принадлежности к классу?",
+      "target": "https://habr.com/ru/articles/714244/",
+      "category": "Алгоритмы",
+      "split": "dev",
+      "ranks": {
+        "bge_440_48": 1,
+        "paraphrase_440_48": 7,
+        "e5_440_48": 1,
+        "e5_440_0": 1,
+        "e5_256_48": 1,
+        "e5_256_0": 1
+      }
+    },
+    {
+      "group": "Перефразировки",
+      "query": "Как построить путь между двумя людьми через общих знакомых?",
+      "target": "https://habr.com/ru/articles/701380/",
+      "category": "Алгоритмы",
+      "split": "dev",
+      "ranks": {
+        "bge_440_48": 1,
+        "paraphrase_440_48": 19,
+        "e5_440_48": 4,
+        "e5_440_0": 3,
+        "e5_256_48": 6,
+        "e5_256_0": 5
+      }
+    },
+    {
+      "group": "Перефразировки",
+      "query": "С чего начать знакомство с матанализом?",
+      "target": "https://habr.com/ru/articles/713676/",
+      "category": "Алгоритмы",
+      "split": "dev",
+      "ranks": {
+        "bge_440_48": 1,
+        "paraphrase_440_48": 99,
+        "e5_440_48": 1,
+        "e5_440_0": 1,
+        "e5_256_48": 1,
+        "e5_256_0": 1
+      }
+    },
+    {
+      "group": "Перефразировки",
+      "query": "Где найти наглядное объяснение устройства словаря?",
+      "target": "https://habr.com/ru/articles/693888/",
+      "category": "Алгоритмы",
+      "split": "dev",
+      "ranks": {
+        "bge_440_48": 1,
+        "paraphrase_440_48": 112,
+        "e5_440_48": 4,
+        "e5_440_0": 4,
+        "e5_256_48": 2,
+        "e5_256_0": 3
+      }
+    },
+    {
+      "group": "Перефразировки",
+      "query": "Чем соединить разнородные источники с системой загрузки данных?",
+      "target": "https://habr.com/ru/articles/709996/",
+      "category": "Анализ данных",
+      "split": "dev",
+      "ranks": {
+        "bge_440_48": 44,
+        "paraphrase_440_48": 1,
+        "e5_440_48": 83,
+        "e5_440_0": 72,
+        "e5_256_48": 54,
+        "e5_256_0": 9
+      }
+    },
+    {
+      "group": "Перефразировки",
+      "query": "Как программно заполнить и отправить анкету Google?",
+      "target": "https://habr.com/ru/articles/708886/",
+      "category": "Анализ данных",
+      "split": "dev",
+      "ranks": {
+        "bge_440_48": 1,
+        "paraphrase_440_48": 3,
+        "e5_440_48": 1,
+        "e5_440_0": 1,
+        "e5_256_48": 1,
+        "e5_256_0": 1
+      }
+    },
+    {
+      "group": "Перефразировки",
+      "query": "Как дать пользователю дашборда выбрать число лидеров в рейтинге?",
+      "target": "https://habr.com/ru/articles/692294/",
+      "category": "Анализ данных",
+      "split": "dev",
+      "ranks": {
+        "bge_440_48": 1,
+        "paraphrase_440_48": 52,
+        "e5_440_48": 51,
+        "e5_440_0": 46,
+        "e5_256_48": 108,
+        "e5_256_0": 84
+      }
+    },
+    {
+      "group": "Перефразировки",
+      "query": "Как визуализировать план запроса без отправки данных во внешний сервис?",
+      "target": "https://habr.com/ru/articles/677948/",
+      "category": "Анализ данных",
+      "split": "dev",
+      "ranks": {
+        "bge_440_48": 1,
+        "paraphrase_440_48": 41,
+        "e5_440_48": 1,
+        "e5_440_0": 1,
+        "e5_256_48": 1,
+        "e5_256_0": 1
+      }
+    },
+    {
+      "group": "Перефразировки",
+      "query": "Как визуализировать связи между выпусками комиксов Marvel?",
+      "target": "https://habr.com/ru/articles/672362/",
+      "category": "Анализ данных",
+      "split": "dev",
+      "ranks": {
+        "bge_440_48": 1,
+        "paraphrase_440_48": 2,
+        "e5_440_48": 1,
+        "e5_440_0": 1,
+        "e5_256_48": 1,
+        "e5_256_0": 1
+      }
+    },
+    {
+      "group": "Перефразировки",
+      "query": "Как вынести настройки сущностей из контекста Entity Framework?",
+      "target": "https://habr.com/ru/articles/710740/",
+      "category": "Архитектура",
+      "split": "test",
+      "ranks": {
+        "bge_440_48": 1,
+        "paraphrase_440_48": 1,
+        "e5_440_48": 1,
+        "e5_440_0": 1,
+        "e5_256_48": 1,
+        "e5_256_0": 1
+      }
+    },
+    {
+      "group": "Перефразировки",
+      "query": "Почему в социальной сети Twitter так много отдельных сервисов?",
+      "target": "https://habr.com/ru/articles/701788/",
+      "category": "Архитектура",
+      "split": "dev",
+      "ranks": {
+        "bge_440_48": 1,
+        "paraphrase_440_48": 1,
+        "e5_440_48": 1,
+        "e5_440_0": 1,
+        "e5_256_48": 1,
+        "e5_256_0": 1
+      }
+    },
+    {
+      "group": "Перефразировки",
+      "query": "Какие проблемы возникают при поддержке пользователей старых версий?",
+      "target": "https://habr.com/ru/articles/697048/",
+      "category": "Архитектура",
+      "split": "dev",
+      "ranks": {
+        "bge_440_48": 2,
+        "paraphrase_440_48": 1,
+        "e5_440_48": 3,
+        "e5_440_0": 1,
+        "e5_256_48": 1,
+        "e5_256_0": 1
+      }
+    },
+    {
+      "group": "Перефразировки",
+      "query": "Как работать с облачными ресурсами из терминала вместо веб-консоли?",
+      "target": "https://habr.com/ru/articles/692122/",
+      "category": "Архитектура",
+      "split": "dev",
+      "ranks": {
+        "bge_440_48": 1,
+        "paraphrase_440_48": 92,
+        "e5_440_48": 8,
+        "e5_440_0": 3,
+        "e5_256_48": 2,
+        "e5_256_0": 1
+      }
+    },
+    {
+      "group": "Перефразировки",
+      "query": "Как согласовать требования к архитектуре, когда у проекта много заинтересованных сторон?",
+      "target": "https://habr.com/ru/articles/684788/",
+      "category": "Архитектура",
+      "split": "test",
+      "ranks": {
+        "bge_440_48": 1,
+        "paraphrase_440_48": 1,
+        "e5_440_48": 1,
+        "e5_440_0": 1,
+        "e5_256_48": 1,
+        "e5_256_0": 1
+      }
+    },
+    {
+      "group": "Перефразировки",
+      "query": "Как разделить большую таблицу на части и завести копию базы в MySQL?",
+      "target": "https://habr.com/ru/articles/714522/",
+      "category": "Базы данных",
+      "split": "dev",
+      "ranks": {
+        "bge_440_48": 1,
+        "paraphrase_440_48": 3,
+        "e5_440_48": 1,
+        "e5_440_0": 1,
+        "e5_256_48": 1,
+        "e5_256_0": 1
+      }
+    },
+    {
+      "group": "Перефразировки",
+      "query": "Как быстро удалить множество строк из базы в PHP-приложении?",
+      "target": "https://habr.com/ru/articles/699910/",
+      "category": "Базы данных",
+      "split": "dev",
+      "ranks": {
+        "bge_440_48": 1,
+        "paraphrase_440_48": 1,
+        "e5_440_48": 1,
+        "e5_440_0": 1,
+        "e5_256_48": 1,
+        "e5_256_0": 1
+      }
+    },
+    {
+      "group": "Перефразировки",
+      "query": "Как сопоставить объект приложения с бинарным JSON в Postgres?",
+      "target": "https://habr.com/ru/articles/688714/",
+      "category": "Базы данных",
+      "split": "dev",
+      "ranks": {
+        "bge_440_48": 1,
+        "paraphrase_440_48": 1,
+        "e5_440_48": 1,
+        "e5_440_0": 1,
+        "e5_256_48": 1,
+        "e5_256_0": 1
+      }
+    },
+    {
+      "group": "Перефразировки",
+      "query": "Как СУБД выполняет разворот строк в столбцы?",
+      "target": "https://habr.com/ru/articles/681572/",
+      "category": "Базы данных",
+      "split": "test",
+      "ranks": {
+        "bge_440_48": 4,
+        "paraphrase_440_48": 429,
+        "e5_440_48": 7,
+        "e5_440_0": 5,
+        "e5_256_48": 16,
+        "e5_256_0": 6
+      }
+    },
+    {
+      "group": "Перефразировки",
+      "query": "Как перейти с корпоративной базы Oracle на распределённую СУБД?",
+      "target": "https://habr.com/ru/articles/669208/",
+      "category": "Базы данных",
+      "split": "dev",
+      "ranks": {
+        "bge_440_48": 2,
+        "paraphrase_440_48": 1,
+        "e5_440_48": 2,
+        "e5_440_0": 2,
+        "e5_256_48": 2,
+        "e5_256_0": 2
+      }
+    },
+    {
+      "group": "Перефразировки",
+      "query": "Когда не стоит индексировать скалярные значения через GiST?",
+      "target": "https://habr.com/ru/articles/679834/",
+      "category": "Базы данных",
+      "split": "dev",
+      "ranks": {
+        "bge_440_48": 1,
+        "paraphrase_440_48": 1,
+        "e5_440_48": 1,
+        "e5_440_0": 1,
+        "e5_256_48": 1,
+        "e5_256_0": 1
+      }
+    },
+    {
+      "group": "Перефразировки",
+      "query": "Как собрать список заметок в таблицу на основе их свойств?",
+      "target": "https://habr.com/ru/articles/710356/",
+      "category": "Большие данные",
+      "split": "test",
+      "ranks": {
+        "bge_440_48": 1,
+        "paraphrase_440_48": 41,
+        "e5_440_48": 1,
+        "e5_440_0": 1,
+        "e5_256_48": 1,
+        "e5_256_0": 1
+      }
+    },
+    {
+      "group": "Перефразировки",
+      "query": "Где найти подборку команд для повседневной работы с Postgres?",
+      "target": "https://habr.com/ru/articles/696274/",
+      "category": "Большие данные",
+      "split": "dev",
+      "ranks": {
+        "bge_440_48": 2,
+        "paraphrase_440_48": 13,
+        "e5_440_48": 1,
+        "e5_440_0": 1,
+        "e5_256_48": 2,
+        "e5_256_0": 1
+      }
+    },
+    {
+      "group": "Перефразировки",
+      "query": "Как прикинуть объём занимаемого хранилища?",
+      "target": "https://habr.com/ru/articles/694728/",
+      "category": "Большие данные",
+      "split": "dev",
+      "ranks": {
+        "bge_440_48": 2,
+        "paraphrase_440_48": 18,
+        "e5_440_48": 3,
+        "e5_440_0": 1,
+        "e5_256_48": 1,
+        "e5_256_0": 2
+      }
+    },
+    {
+      "group": "Перефразировки",
+      "query": "Как организовать извлечение и загрузку данных в оркестраторе Airflow?",
+      "target": "https://habr.com/ru/articles/679402/",
+      "category": "Большие данные",
+      "split": "dev",
+      "ranks": {
+        "bge_440_48": 1,
+        "paraphrase_440_48": 12,
+        "e5_440_48": 1,
+        "e5_440_0": 1,
+        "e5_256_48": 1,
+        "e5_256_0": 1
+      }
+    },
+    {
+      "group": "Перефразировки",
+      "query": "На что обратить внимание при загрузке серверных данных через React Query?",
+      "target": "https://habr.com/ru/articles/714920/",
+      "category": "Веб-разработка",
+      "split": "dev",
+      "ranks": {
+        "bge_440_48": 1,
+        "paraphrase_440_48": 1,
+        "e5_440_48": 1,
+        "e5_440_0": 1,
+        "e5_256_48": 1,
+        "e5_256_0": 1
+      }
+    },
+    {
+      "group": "Перефразировки",
+      "query": "Как разделить проверки PHP-приложения на два этапа в непрерывной интеграции?",
+      "target": "https://habr.com/ru/articles/714514/",
+      "category": "Веб-разработка",
+      "split": "dev",
+      "ranks": {
+        "bge_440_48": 1,
+        "paraphrase_440_48": 9,
+        "e5_440_48": 1,
+        "e5_440_0": 1,
+        "e5_256_48": 1,
+        "e5_256_0": 1
+      }
+    },
+    {
+      "group": "Перефразировки",
+      "query": "Как ускорить серверное приложение на JavaScript?",
+      "target": "https://habr.com/ru/articles/713428/",
+      "category": "Веб-разработка",
+      "split": "dev",
+      "ranks": {
+        "bge_440_48": 1,
+        "paraphrase_440_48": 1,
+        "e5_440_48": 1,
+        "e5_440_0": 1,
+        "e5_256_48": 1,
+        "e5_256_0": 1
+      }
+    },
+    {
+      "group": "Перефразировки",
+      "query": "Где хранить изменяемые данные компонентов в Реакте?",
+      "target": "https://habr.com/ru/articles/709692/",
+      "category": "Веб-разработка",
+      "split": "dev",
+      "ranks": {
+        "bge_440_48": 4,
+        "paraphrase_440_48": 446,
+        "e5_440_48": 5,
+        "e5_440_0": 6,
+        "e5_256_48": 3,
+        "e5_256_0": 2
+      }
+    },
+    {
+      "group": "Перефразировки",
+      "query": "Как реализовать постоянный канал связи с PHP-сервером?",
+      "target": "https://habr.com/ru/articles/709448/",
+      "category": "Веб-разработка",
+      "split": "test",
+      "ranks": {
+        "bge_440_48": 2,
+        "paraphrase_440_48": 1,
+        "e5_440_48": 23,
+        "e5_440_0": 11,
+        "e5_256_48": 11,
+        "e5_256_0": 25
+      }
+    },
+    {
+      "group": "Перефразировки",
+      "query": "Как проверить, что людям удобнее снимать деньги в обновлённом интерфейсе?",
+      "target": "https://habr.com/ru/articles/588410/",
+      "category": "Интерфейсы",
+      "split": "dev",
+      "ranks": {
+        "bge_440_48": 1,
+        "paraphrase_440_48": 1,
+        "e5_440_48": 1,
+        "e5_440_0": 1,
+        "e5_256_48": 1,
+        "e5_256_0": 1
+      }
+    },
+    {
+      "group": "Перефразировки",
+      "query": "Зачем проектировщику интерфейсов понимать HTML и CSS?",
+      "target": "https://habr.com/ru/articles/542224/",
+      "category": "Интерфейсы",
+      "split": "test",
+      "ranks": {
+        "bge_440_48": 1,
+        "paraphrase_440_48": 10,
+        "e5_440_48": 1,
+        "e5_440_0": 1,
+        "e5_256_48": 1,
+        "e5_256_0": 1
+      }
+    },
+    {
+      "group": "Перефразировки",
+      "query": "Как называется фигура со сглаженными углами у значков приложений Apple?",
+      "target": "https://habr.com/ru/articles/517298/",
+      "category": "Интерфейсы",
+      "split": "dev",
+      "ranks": {
+        "bge_440_48": 1,
+        "paraphrase_440_48": 1,
+        "e5_440_48": 1,
+        "e5_440_0": 1,
+        "e5_256_48": 1,
+        "e5_256_0": 1
+      }
+    },
+    {
+      "group": "Перефразировки",
+      "query": "Какие изменения прошла сетевая инфраструктура провайдера Selectel?",
+      "target": "https://habr.com/ru/articles/708476/",
+      "category": "Инфраструктура",
+      "split": "dev",
+      "ranks": {
+        "bge_440_48": 1,
+        "paraphrase_440_48": 1,
+        "e5_440_48": 1,
+        "e5_440_0": 1,
+        "e5_256_48": 1,
+        "e5_256_0": 1
+      }
+    },
+    {
+      "group": "Перефразировки",
+      "query": "Как передавать HTTP через обратное соединение с сервером SignalR?",
+      "target": "https://habr.com/ru/articles/709002/",
+      "category": "Инфраструктура",
+      "split": "dev",
+      "ranks": {
+        "bge_440_48": 1,
+        "paraphrase_440_48": 3,
+        "e5_440_48": 1,
+        "e5_440_0": 1,
+        "e5_256_48": 1,
+        "e5_256_0": 1
+      }
+    },
+    {
+      "group": "Перефразировки",
+      "query": "Как следить за промышленной SCADA-системой через Zabbix?",
+      "target": "https://habr.com/ru/articles/707116/",
+      "category": "Инфраструктура",
+      "split": "test",
+      "ranks": {
+        "bge_440_48": 1,
+        "paraphrase_440_48": 19,
+        "e5_440_48": 1,
+        "e5_440_0": 1,
+        "e5_256_48": 1,
+        "e5_256_0": 1
+      }
+    },
+    {
+      "group": "Перефразировки",
+      "query": "Как кандидат готовился к отбору на должность инженера машинного обучения?",
+      "target": "https://habr.com/ru/articles/704128/",
+      "category": "Искусственный интеллект",
+      "split": "dev",
+      "ranks": {
+        "bge_440_48": 1,
+        "paraphrase_440_48": 1,
+        "e5_440_48": 2,
+        "e5_440_0": 1,
+        "e5_256_48": 1,
+        "e5_256_0": 1
+      }
+    },
+    {
+      "group": "Перефразировки",
+      "query": "Как сделать ассистента, который реагирует на речь?",
+      "target": "https://habr.com/ru/articles/592415/",
+      "category": "Искусственный интеллект",
+      "split": "dev",
+      "ranks": {
+        "bge_440_48": 2,
+        "paraphrase_440_48": 2,
+        "e5_440_48": 2,
+        "e5_440_0": 3,
+        "e5_256_48": 5,
+        "e5_256_0": 4
+      }
+    },
+    {
+      "group": "Перефразировки",
+      "query": "Как разобраться в базовых понятиях теории графов?",
+      "target": "https://habr.com/ru/articles/564594/",
+      "category": "Искусственный интеллект",
+      "split": "test",
+      "ranks": {
+        "bge_440_48": 1,
+        "paraphrase_440_48": 1,
+        "e5_440_48": 1,
+        "e5_440_0": 1,
+        "e5_256_48": 1,
+        "e5_256_0": 1
+      }
+    },
+    {
+      "group": "Перефразировки",
+      "query": "Как добавить подписи и метки поверх фотографии через OpenCV?",
+      "target": "https://habr.com/ru/articles/697560/",
+      "category": "Компьютерное зрение",
+      "split": "dev",
+      "ranks": {
+        "bge_440_48": 1,
+        "paraphrase_440_48": 27,
+        "e5_440_48": 4,
+        "e5_440_0": 8,
+        "e5_256_48": 4,
+        "e5_256_0": 5
+      }
+    },
+    {
+      "group": "Перефразировки",
+      "query": "Как подтвердить личность по рисунку сосудов на руке?",
+      "target": "https://habr.com/ru/articles/692558/",
+      "category": "Компьютерное зрение",
+      "split": "dev",
+      "ranks": {
+        "bge_440_48": 1,
+        "paraphrase_440_48": 1,
+        "e5_440_48": 1,
+        "e5_440_0": 1,
+        "e5_256_48": 1,
+        "e5_256_0": 1
+      }
+    },
+    {
+      "group": "Перефразировки",
+      "query": "С чего начать обработку картинок в библиотеке компьютерного зрения OpenCV?",
+      "target": "https://habr.com/ru/articles/678570/",
+      "category": "Компьютерное зрение",
+      "split": "dev",
+      "ranks": {
+        "bge_440_48": 1,
+        "paraphrase_440_48": 30,
+        "e5_440_48": 2,
+        "e5_440_0": 2,
+        "e5_256_48": 1,
+        "e5_256_0": 2
+      }
+    },
+    {
+      "group": "Перефразировки",
+      "query": "Как получить сферический снимок с квадрокоптера DJI?",
+      "target": "https://habr.com/ru/articles/575232/",
+      "category": "Компьютерное зрение",
+      "split": "dev",
+      "ranks": {
+        "bge_440_48": 1,
+        "paraphrase_440_48": 1,
+        "e5_440_48": 1,
+        "e5_440_0": 1,
+        "e5_256_48": 1,
+        "e5_256_0": 1
+      }
+    },
+    {
+      "group": "Перефразировки",
+      "query": "Как найти похожие фотографии с помощью AffNet?",
+      "target": "https://habr.com/ru/articles/535162/",
+      "category": "Компьютерное зрение",
+      "split": "dev",
+      "ranks": {
+        "bge_440_48": 1,
+        "paraphrase_440_48": 3,
+        "e5_440_48": 1,
+        "e5_440_0": 1,
+        "e5_256_48": 1,
+        "e5_256_0": 1
+      }
+    },
+    {
+      "group": "Перефразировки",
+      "query": "Как оценивать важность отдельного узла в сети?",
+      "target": "https://habr.com/ru/articles/715386/",
+      "category": "Машинное обучение",
+      "split": "dev",
+      "ranks": {
+        "bge_440_48": 1,
+        "paraphrase_440_48": 1,
+        "e5_440_48": 7,
+        "e5_440_0": 10,
+        "e5_256_48": 3,
+        "e5_256_0": 8
+      }
+    },
+    {
+      "group": "Перефразировки",
+      "query": "Насколько хорошо разные сервисы переводят русское аудио в текст?",
+      "target": "https://habr.com/ru/articles/711738/",
+      "category": "Машинное обучение",
+      "split": "dev",
+      "ranks": {
+        "bge_440_48": 1,
+        "paraphrase_440_48": 16,
+        "e5_440_48": 1,
+        "e5_440_0": 1,
+        "e5_256_48": 1,
+        "e5_256_0": 1
+      }
+    },
+    {
+      "group": "Перефразировки",
+      "query": "Как показать пользователю, почему алгоритм выбрал именно этот товар?",
+      "target": "https://habr.com/ru/articles/706300/",
+      "category": "Машинное обучение",
+      "split": "dev",
+      "ranks": {
+        "bge_440_48": 2,
+        "paraphrase_440_48": 205,
+        "e5_440_48": 1,
+        "e5_440_0": 1,
+        "e5_256_48": 3,
+        "e5_256_0": 2
+      }
+    },
+    {
+      "group": "Перефразировки",
+      "query": "Как отделить объект от заднего плана на устройстве Apple?",
+      "target": "https://habr.com/ru/articles/703280/",
+      "category": "Машинное обучение",
+      "split": "dev",
+      "ranks": {
+        "bge_440_48": 1,
+        "paraphrase_440_48": 2,
+        "e5_440_48": 6,
+        "e5_440_0": 6,
+        "e5_256_48": 15,
+        "e5_256_0": 14
+      }
+    },
+    {
+      "group": "Перефразировки",
+      "query": "Как дообучить генератор изображений на своих фотографиях?",
+      "target": "https://habr.com/ru/articles/702434/",
+      "category": "Машинное обучение",
+      "split": "dev",
+      "ranks": {
+        "bge_440_48": 1,
+        "paraphrase_440_48": 1,
+        "e5_440_48": 3,
+        "e5_440_0": 2,
+        "e5_256_48": 1,
+        "e5_256_0": 1
+      }
+    },
+    {
+      "group": "Перефразировки",
+      "query": "Как сделать общий поиск для фотографии и словесного описания?",
+      "target": "https://habr.com/ru/articles/699304/",
+      "category": "Машинное обучение",
+      "split": "dev",
+      "ranks": {
+        "bge_440_48": 1,
+        "paraphrase_440_48": 18,
+        "e5_440_48": 6,
+        "e5_440_0": 5,
+        "e5_256_48": 6,
+        "e5_256_0": 4
+      }
+    },
+    {
+      "group": "Перефразировки",
+      "query": "Как реализации протоколов влияют на скорость Swift?",
+      "target": "https://habr.com/ru/articles/714758/",
+      "category": "Мобильная разработка",
+      "split": "dev",
+      "ranks": {
+        "bge_440_48": 1,
+        "paraphrase_440_48": 2,
+        "e5_440_48": 1,
+        "e5_440_0": 1,
+        "e5_256_48": 1,
+        "e5_256_0": 1
+      }
+    },
+    {
+      "group": "Перефразировки",
+      "query": "Как в Swift выбирается реализация вызываемой функции?",
+      "target": "https://habr.com/ru/articles/714830/",
+      "category": "Мобильная разработка",
+      "split": "dev",
+      "ranks": {
+        "bge_440_48": 1,
+        "paraphrase_440_48": 1,
+        "e5_440_48": 6,
+        "e5_440_0": 5,
+        "e5_256_48": 2,
+        "e5_256_0": 4
+      }
+    },
+    {
+      "group": "Перефразировки",
+      "query": "Как передать данные между iPhone и Apple Watch?",
+      "target": "https://habr.com/ru/articles/713354/",
+      "category": "Мобильная разработка",
+      "split": "test",
+      "ranks": {
+        "bge_440_48": 1,
+        "paraphrase_440_48": 1,
+        "e5_440_48": 1,
+        "e5_440_0": 1,
+        "e5_256_48": 1,
+        "e5_256_0": 1
+      }
+    },
+    {
+      "group": "Перефразировки",
+      "query": "Как отобразить объёмные шахматы в приложении Apple?",
+      "target": "https://habr.com/ru/articles/713358/",
+      "category": "Мобильная разработка",
+      "split": "dev",
+      "ranks": {
+        "bge_440_48": 1,
+        "paraphrase_440_48": 659,
+        "e5_440_48": 1,
+        "e5_440_0": 1,
+        "e5_256_48": 1,
+        "e5_256_0": 1
+      }
+    },
+    {
+      "group": "Перефразировки",
+      "query": "Когда в SwiftUI создаются и обновляются представления?",
+      "target": "https://habr.com/ru/articles/708252/",
+      "category": "Мобильная разработка",
+      "split": "dev",
+      "ranks": {
+        "bge_440_48": 1,
+        "paraphrase_440_48": 15,
+        "e5_440_48": 1,
+        "e5_440_0": 1,
+        "e5_256_48": 1,
+        "e5_256_0": 1
+      }
+    },
+    {
+      "group": "Перефразировки",
+      "query": "Какой из двух движков полнотекстового поиска выбрать вместо Sphinx?",
+      "target": "https://habr.com/ru/articles/590181/",
+      "category": "Поиск",
+      "split": "dev",
+      "ranks": {
+        "bge_440_48": 1,
+        "paraphrase_440_48": 2,
+        "e5_440_48": 1,
+        "e5_440_0": 1,
+        "e5_256_48": 1,
+        "e5_256_0": 1
+      }
+    },
+    {
+      "group": "Перефразировки",
+      "query": "Каким образом поисковик SVLAB обрабатывает запросы?",
+      "target": "https://habr.com/ru/articles/461767/",
+      "category": "Поиск",
+      "split": "dev",
+      "ranks": {
+        "bge_440_48": 1,
+        "paraphrase_440_48": 1,
+        "e5_440_48": 1,
+        "e5_440_0": 1,
+        "e5_256_48": 1,
+        "e5_256_0": 1
+      }
+    },
+    {
+      "group": "Перефразировки",
+      "query": "Почему мобильная версия сайта стала важна для индексации Google?",
+      "target": "https://habr.com/ru/articles/359092/",
+      "category": "Поиск",
+      "split": "test",
+      "ranks": {
+        "bge_440_48": 1,
+        "paraphrase_440_48": 1,
+        "e5_440_48": 1,
+        "e5_440_0": 1,
+        "e5_256_48": 1,
+        "e5_256_0": 1
+      }
+    },
+    {
+      "group": "Перефразировки",
+      "query": "Что изменилось в доступности исходников расширений Elasticsearch?",
+      "target": "https://habr.com/ru/articles/354350/",
+      "category": "Поиск",
+      "split": "dev",
+      "ranks": {
+        "bge_440_48": 1,
+        "paraphrase_440_48": 1,
+        "e5_440_48": 1,
+        "e5_440_0": 2,
+        "e5_256_48": 1,
+        "e5_256_0": 1
+      }
+    },
+    {
+      "group": "Перефразировки",
+      "query": "Как подключить статический анализ к редактору Visual Studio Code?",
+      "target": "https://habr.com/ru/articles/714392/",
+      "category": "Разработка ПО",
+      "split": "dev",
+      "ranks": {
+        "bge_440_48": 1,
+        "paraphrase_440_48": 2,
+        "e5_440_48": 1,
+        "e5_440_0": 1,
+        "e5_256_48": 1,
+        "e5_256_0": 1
+      }
+    },
+    {
+      "group": "Перефразировки",
+      "query": "Где в среде разработки JetBrains работать с библиотеками проекта?",
+      "target": "https://habr.com/ru/articles/710802/",
+      "category": "Разработка ПО",
+      "split": "dev",
+      "ranks": {
+        "bge_440_48": 10,
+        "paraphrase_440_48": 593,
+        "e5_440_48": 109,
+        "e5_440_0": 126,
+        "e5_256_48": 200,
+        "e5_256_0": 138
+      }
+    },
+    {
+      "group": "Перефразировки",
+      "query": "Как потоки в C++20 могут ждать изменения атомарного флага?",
+      "target": "https://habr.com/ru/articles/708918/",
+      "category": "Разработка ПО",
+      "split": "dev",
+      "ranks": {
+        "bge_440_48": 1,
+        "paraphrase_440_48": 2,
+        "e5_440_48": 1,
+        "e5_440_0": 1,
+        "e5_256_48": 1,
+        "e5_256_0": 1
+      }
+    },
+    {
+      "group": "Перефразировки",
+      "query": "Как тратить меньше времени при разработке на ABAP?",
+      "target": "https://habr.com/ru/articles/707402/",
+      "category": "Разработка ПО",
+      "split": "dev",
+      "ranks": {
+        "bge_440_48": 1,
+        "paraphrase_440_48": 175,
+        "e5_440_48": 1,
+        "e5_440_0": 1,
+        "e5_256_48": 1,
+        "e5_256_0": 1
+      }
+    },
+    {
+      "group": "Перефразировки",
+      "query": "Как исключить одновременную запись в файл инфраструктуры Terraform у Яндекса?",
+      "target": "https://habr.com/ru/articles/711982/",
+      "category": "Распределённые системы",
+      "split": "dev",
+      "ranks": {
+        "bge_440_48": 1,
+        "paraphrase_440_48": 165,
+        "e5_440_48": 1,
+        "e5_440_0": 1,
+        "e5_256_48": 1,
+        "e5_256_0": 1
+      }
+    },
+    {
+      "group": "Перефразировки",
+      "query": "Как разработать собственную платформу развёртывания приложений наподобие Heroku?",
+      "target": "https://habr.com/ru/articles/697698/",
+      "category": "Распределённые системы",
+      "split": "dev",
+      "ranks": {
+        "bge_440_48": 1,
+        "paraphrase_440_48": 20,
+        "e5_440_48": 1,
+        "e5_440_0": 1,
+        "e5_256_48": 1,
+        "e5_256_0": 1
+      }
+    },
+    {
+      "group": "Перефразировки",
+      "query": "Как выбрать свободные инструменты для эксплуатации ML-моделей?",
+      "target": "https://habr.com/ru/articles/694482/",
+      "category": "Распределённые системы",
+      "split": "dev",
+      "ranks": {
+        "bge_440_48": 1,
+        "paraphrase_440_48": 3,
+        "e5_440_48": 1,
+        "e5_440_0": 1,
+        "e5_256_48": 1,
+        "e5_256_0": 1
+      }
+    },
+    {
+      "group": "Перефразировки",
+      "query": "Как проверить поведение сетевого слоя микросервисов при большом трафике?",
+      "target": "https://habr.com/ru/articles/686924/",
+      "category": "Распределённые системы",
+      "split": "dev",
+      "ranks": {
+        "bge_440_48": 1,
+        "paraphrase_440_48": 1,
+        "e5_440_48": 1,
+        "e5_440_0": 1,
+        "e5_256_48": 1,
+        "e5_256_0": 1
+      }
+    },
+    {
+      "group": "Перефразировки",
+      "query": "Как тестировать продукт с неполным описанием требований?",
+      "target": "https://habr.com/ru/articles/713962/",
+      "category": "Тестирование",
+      "split": "dev",
+      "ranks": {
+        "bge_440_48": 1,
+        "paraphrase_440_48": 7,
+        "e5_440_48": 1,
+        "e5_440_0": 2,
+        "e5_256_48": 1,
+        "e5_256_0": 1
+      }
+    },
+    {
+      "group": "Перефразировки",
+      "query": "Как передать результаты проверок API из Postman в систему управления тестами?",
+      "target": "https://habr.com/ru/articles/707892/",
+      "category": "Тестирование",
+      "split": "dev",
+      "ranks": {
+        "bge_440_48": 1,
+        "paraphrase_440_48": 7,
+        "e5_440_48": 1,
+        "e5_440_0": 1,
+        "e5_256_48": 1,
+        "e5_256_0": 1
+      }
+    },
+    {
+      "group": "Перефразировки",
+      "query": "Где и как испытывают устройства узкополосного интернета вещей?",
+      "target": "https://habr.com/ru/articles/704346/",
+      "category": "Тестирование",
+      "split": "dev",
+      "ranks": {
+        "bge_440_48": 1,
+        "paraphrase_440_48": 32,
+        "e5_440_48": 1,
+        "e5_440_0": 1,
+        "e5_256_48": 1,
+        "e5_256_0": 1
+      }
+    },
+    {
+      "group": "Перефразировки",
+      "query": "Как начинающий тестировщик получил первый опыт в ИТ?",
+      "target": "https://habr.com/ru/articles/694310/",
+      "category": "Тестирование",
+      "split": "dev",
+      "ranks": {
+        "bge_440_48": 1,
+        "paraphrase_440_48": 15,
+        "e5_440_48": 3,
+        "e5_440_0": 2,
+        "e5_256_48": 1,
+        "e5_256_0": 1
+      }
+    },
+    {
+      "group": "Перефразировки",
+      "query": "Как сделать разметку страницы удобной для людей с ограничениями зрения?",
+      "target": "https://doka.guide/a11y/a11y-html/",
+      "category": "Интерфейсы",
+      "split": "dev",
+      "ranks": {
+        "bge_440_48": 2,
+        "paraphrase_440_48": 5,
+        "e5_440_48": 5,
+        "e5_440_0": 5,
+        "e5_256_48": 12,
+        "e5_256_0": 16
+      }
+    },
+    {
+      "group": "Перефразировки",
+      "query": "Как помочь пользователю скринридера правильно заполнить поля и исправить ошибки?",
+      "target": "https://doka.guide/a11y/accessible-forms/",
+      "category": "Интерфейсы",
+      "split": "test",
+      "ranks": {
+        "bge_440_48": 1,
+        "paraphrase_440_48": 3,
+        "e5_440_48": 1,
+        "e5_440_0": 1,
+        "e5_256_48": 1,
+        "e5_256_0": 1
+      }
+    },
+    {
+      "group": "Перефразировки",
+      "query": "Как заставить скринридер прочитать весь изменившийся блок целиком?",
+      "target": "https://doka.guide/a11y/aria-atomic/",
+      "category": "Интерфейсы",
+      "split": "dev",
+      "ranks": {
+        "bge_440_48": 1,
+        "paraphrase_440_48": 818,
+        "e5_440_48": 1,
+        "e5_440_0": 1,
+        "e5_256_48": 1,
+        "e5_256_0": 1
+      }
+    },
+    {
+      "group": "Перефразировки",
+      "query": "Как сообщить вспомогательным технологиям, что флажок отмечен?",
+      "target": "https://doka.guide/a11y/aria-checked/",
+      "category": "Интерфейсы",
+      "split": "dev",
+      "ranks": {
+        "bge_440_48": 7,
+        "paraphrase_440_48": 604,
+        "e5_440_48": 10,
+        "e5_440_0": 12,
+        "e5_256_48": 124,
+        "e5_256_0": 96
+      }
+    },
+    {
+      "group": "Перефразировки",
+      "query": "Как обозначить для скринридера текущую страницу в навигации?",
+      "target": "https://doka.guide/a11y/aria-current/",
+      "category": "Интерфейсы",
+      "split": "dev",
+      "ranks": {
+        "bge_440_48": 1,
+        "paraphrase_440_48": 55,
+        "e5_440_48": 1,
+        "e5_440_0": 1,
+        "e5_256_48": 1,
+        "e5_256_0": 1
+      }
+    },
+    {
+      "group": "Перефразировки",
+      "query": "Как передать состояние развёрнутого или свёрнутого списка?",
+      "target": "https://doka.guide/a11y/aria-expanded/",
+      "category": "Интерфейсы",
+      "split": "test",
+      "ranks": {
+        "bge_440_48": 1,
+        "paraphrase_440_48": 594,
+        "e5_440_48": 1,
+        "e5_440_0": 1,
+        "e5_256_48": 1,
+        "e5_256_0": 1
+      }
+    },
+    {
+      "group": "Перефразировки",
+      "query": "Каким атрибутом убрать декоративный элемент из дерева доступности?",
+      "target": "https://doka.guide/a11y/aria-hidden/",
+      "category": "Интерфейсы",
+      "split": "dev",
+      "ranks": {
+        "bge_440_48": 26,
+        "paraphrase_440_48": 87,
+        "e5_440_48": 64,
+        "e5_440_0": 54,
+        "e5_256_48": 151,
+        "e5_256_0": 154
+      }
+    },
+    {
+      "group": "Перефразировки",
+      "query": "Как объявить горячие клавиши элемента для вспомогательных технологий?",
+      "target": "https://doka.guide/a11y/aria-keyshortcuts/",
+      "category": "Интерфейсы",
+      "split": "dev",
+      "ranks": {
+        "bge_440_48": 1,
+        "paraphrase_440_48": 2,
+        "e5_440_48": 2,
+        "e5_440_0": 2,
+        "e5_256_48": 1,
+        "e5_256_0": 2
+      }
+    },
+    {
+      "group": "Перефразировки",
+      "query": "Как описать скринридеру поле для ввода нескольких строк?",
+      "target": "https://doka.guide/a11y/aria-multiline/",
+      "category": "Интерфейсы",
+      "split": "test",
+      "ranks": {
+        "bge_440_48": 2,
+        "paraphrase_440_48": 1,
+        "e5_440_48": 18,
+        "e5_440_0": 15,
+        "e5_256_48": 32,
+        "e5_256_0": 27
+      }
+    },
+    {
+      "group": "Перефразировки",
+      "query": "Как передать словами значение ползунка для программы экранного доступа?",
+      "target": "https://doka.guide/a11y/aria-valuetext/",
+      "category": "Интерфейсы",
+      "split": "dev",
+      "ranks": {
+        "bge_440_48": 2,
+        "paraphrase_440_48": 217,
+        "e5_440_48": 20,
+        "e5_440_0": 15,
+        "e5_256_48": 34,
+        "e5_256_0": 27
+      }
+    },
+    {
+      "group": "Перефразировки",
+      "query": "Что написать в альтернативном тексте для иллюстрации?",
+      "target": "https://doka.guide/a11y/how-to-describe-pictures/",
+      "category": "Интерфейсы",
+      "split": "test",
+      "ranks": {
+        "bge_440_48": 1,
+        "paraphrase_440_48": 1,
+        "e5_440_48": 1,
+        "e5_440_0": 1,
+        "e5_256_48": 1,
+        "e5_256_0": 1
+      }
+    },
+    {
+      "group": "Перефразировки",
+      "query": "Как через CSS узнать, что пользователь предпочитает повышенный контраст?",
+      "target": "https://doka.guide/a11y/prefers-contrast/",
+      "category": "Интерфейсы",
+      "split": "test",
+      "ranks": {
+        "bge_440_48": 1,
+        "paraphrase_440_48": 3,
+        "e5_440_48": 1,
+        "e5_440_0": 1,
+        "e5_256_48": 1,
+        "e5_256_0": 1
+      }
+    },
+    {
+      "group": "Перефразировки",
+      "query": "Какие международные рекомендации помогают оценить доступность веб-интерфейса?",
+      "target": "https://doka.guide/a11y/wcag/",
+      "category": "Интерфейсы",
+      "split": "dev",
+      "ranks": {
+        "bge_440_48": 1,
+        "paraphrase_440_48": 56,
+        "e5_440_48": 1,
+        "e5_440_0": 1,
+        "e5_256_48": 1,
+        "e5_256_0": 1
+      }
+    },
+    {
+      "group": "Перефразировки",
+      "query": "Как выровнять элементы по поперечной оси flex-контейнера?",
+      "target": "https://doka.guide/css/align-items/",
+      "category": "Веб-разработка",
+      "split": "dev",
+      "ranks": {
+        "bge_440_48": 1,
+        "paraphrase_440_48": 2,
+        "e5_440_48": 1,
+        "e5_440_0": 1,
+        "e5_256_48": 1,
+        "e5_256_0": 1
+      }
+    },
+    {
+      "group": "Перефразировки",
+      "query": "Как размыть задний план за полупрозрачным элементом?",
+      "target": "https://doka.guide/css/backdrop-filter/",
+      "category": "Веб-разработка",
+      "split": "test",
+      "ranks": {
+        "bge_440_48": 2,
+        "paraphrase_440_48": 1,
+        "e5_440_48": 21,
+        "e5_440_0": 14,
+        "e5_256_48": 30,
+        "e5_256_0": 27
+      }
+    },
+    {
+      "group": "Перефразировки",
+      "query": "Как сделать фон неподвижным во время прокрутки?",
+      "target": "https://doka.guide/css/background-attachment/",
+      "category": "Веб-разработка",
+      "split": "dev",
+      "ranks": {
+        "bge_440_48": 1,
+        "paraphrase_440_48": 31,
+        "e5_440_48": 1,
+        "e5_440_0": 1,
+        "e5_256_48": 1,
+        "e5_256_0": 1
+      }
+    },
+    {
+      "group": "Перефразировки",
+      "query": "Как в JS привести строку к числу и логическому значению?",
+      "target": "https://learn.javascript.ru/type-conversions",
+      "category": "Веб-разработка",
+      "split": "dev",
+      "ranks": {
+        "bge_440_48": 2,
+        "paraphrase_440_48": 3,
+        "e5_440_48": 1,
+        "e5_440_0": 1,
+        "e5_256_48": 1,
+        "e5_256_0": 1
+      }
+    },
+    {
+      "group": "Перефразировки",
+      "query": "Как в JS повторять действие, пока выполняется условие?",
+      "target": "https://learn.javascript.ru/while-for",
+      "category": "Веб-разработка",
+      "split": "dev",
+      "ranks": {
+        "bge_440_48": 2,
+        "paraphrase_440_48": 4,
+        "e5_440_48": 1,
+        "e5_440_0": 1,
+        "e5_256_48": 1,
+        "e5_256_0": 1
+      }
+    },
+    {
+      "group": "Перефразировки",
+      "query": "Как поставить точку останова и посмотреть переменные в JavaScript?",
+      "target": "https://learn.javascript.ru/debugging-chrome",
+      "category": "Веб-разработка",
+      "split": "dev",
+      "ranks": {
+        "bge_440_48": 1,
+        "paraphrase_440_48": 1,
+        "e5_440_48": 1,
+        "e5_440_0": 1,
+        "e5_256_48": 1,
+        "e5_256_0": 1
+      }
+    },
+    {
+      "group": "Перефразировки",
+      "query": "Как функция в JS получает доступ к тому объекту, через который её вызвали?",
+      "target": "https://learn.javascript.ru/object-methods",
+      "category": "Веб-разработка",
+      "split": "dev",
+      "ranks": {
+        "bge_440_48": 1,
+        "paraphrase_440_48": 3,
+        "e5_440_48": 1,
+        "e5_440_0": 1,
+        "e5_256_48": 1,
+        "e5_256_0": 1
+      }
+    },
+    {
+      "group": "Перефразировки",
+      "query": "Как создать уникальный ключ свойства объекта в JS?",
+      "target": "https://learn.javascript.ru/symbol",
+      "category": "Веб-разработка",
+      "split": "dev",
+      "ranks": {
+        "bge_440_48": 1,
+        "paraphrase_440_48": 1,
+        "e5_440_48": 2,
+        "e5_440_0": 1,
+        "e5_256_48": 4,
+        "e5_256_0": 2
+      }
+    },
+    {
+      "group": "Перефразировки",
+      "query": "Как перебрать, отфильтровать и преобразовать список значений в JS?",
+      "target": "https://learn.javascript.ru/array-methods",
+      "category": "Веб-разработка",
+      "split": "dev",
+      "ranks": {
+        "bge_440_48": 1,
+        "paraphrase_440_48": 1,
+        "e5_440_48": 2,
+        "e5_440_0": 12,
+        "e5_256_48": 1,
+        "e5_256_0": 1
+      }
+    },
+    {
+      "group": "Перефразировки",
+      "query": "Как хранить ключи-объекты, не мешая сборщику мусора их удалять?",
+      "target": "https://learn.javascript.ru/weakmap-weakset",
+      "category": "Веб-разработка",
+      "split": "dev",
+      "ranks": {
+        "bge_440_48": 1,
+        "paraphrase_440_48": 1,
+        "e5_440_48": 1,
+        "e5_440_0": 1,
+        "e5_256_48": 1,
+        "e5_256_0": 1
+      }
+    },
+    {
+      "group": "Перефразировки",
+      "query": "Как запланировать однократное и периодическое выполнение функции в браузере?",
+      "target": "https://learn.javascript.ru/settimeout-setinterval",
+      "category": "Веб-разработка",
+      "split": "test",
+      "ranks": {
+        "bge_440_48": 1,
+        "paraphrase_440_48": 1,
+        "e5_440_48": 1,
+        "e5_440_0": 1,
+        "e5_256_48": 1,
+        "e5_256_0": 1
+      }
+    },
+    {
+      "group": "Перефразировки",
+      "query": "Почему в JS объект может получить свойство, которого у него самого нет?",
+      "target": "https://learn.javascript.ru/prototype-inheritance",
+      "category": "Веб-разработка",
+      "split": "dev",
+      "ranks": {
+        "bge_440_48": 1,
+        "paraphrase_440_48": 1,
+        "e5_440_48": 1,
+        "e5_440_0": 1,
+        "e5_256_48": 1,
+        "e5_256_0": 1
+      }
+    },
+    {
+      "group": "Перефразировки",
+      "query": "Как передать результат одной асинхронной операции следующей через then?",
+      "target": "https://learn.javascript.ru/promise-chaining",
+      "category": "Веб-разработка",
+      "split": "dev",
+      "ranks": {
+        "bge_440_48": 1,
+        "paraphrase_440_48": 2,
+        "e5_440_48": 1,
+        "e5_440_0": 1,
+        "e5_256_48": 1,
+        "e5_256_0": 2
+      }
+    },
+    {
+      "group": "Перефразировки",
+      "query": "Как обернуть функцию с колбэком в Promise?",
+      "target": "https://learn.javascript.ru/promisify",
+      "category": "Веб-разработка",
+      "split": "dev",
+      "ranks": {
+        "bge_440_48": 1,
+        "paraphrase_440_48": 17,
+        "e5_440_48": 1,
+        "e5_440_0": 1,
+        "e5_256_48": 1,
+        "e5_256_0": 1
+      }
+    },
+    {
+      "group": "Перефразировки",
+      "query": "Как приостанавливать и продолжать выполнение функции с помощью yield?",
+      "target": "https://learn.javascript.ru/generators",
+      "category": "Веб-разработка",
+      "split": "dev",
+      "ranks": {
+        "bge_440_48": 1,
+        "paraphrase_440_48": 1,
+        "e5_440_48": 2,
+        "e5_440_0": 1,
+        "e5_256_48": 2,
+        "e5_256_0": 1
+      }
+    },
+    {
+      "group": "Перефразировки",
+      "query": "Как передать функцию из одного модуля JS в другой?",
+      "target": "https://learn.javascript.ru/import-export",
+      "category": "Веб-разработка",
+      "split": "test",
+      "ranks": {
+        "bge_440_48": 19,
+        "paraphrase_440_48": 6,
+        "e5_440_48": 1,
+        "e5_440_0": 1,
+        "e5_256_48": 1,
+        "e5_256_0": 1
+      }
+    },
+    {
+      "group": "Перефразировки",
+      "query": "Как отследить переход курсора в поле ввода и выход из него?",
+      "target": "https://learn.javascript.ru/focus-blur",
+      "category": "Веб-разработка",
+      "split": "dev",
+      "ranks": {
+        "bge_440_48": 8,
+        "paraphrase_440_48": 554,
+        "e5_440_48": 47,
+        "e5_440_0": 107,
+        "e5_256_48": 73,
+        "e5_256_0": 82
+      }
+    },
+    {
+      "group": "Перефразировки",
+      "query": "Как в JavaScript преобразовать текст в байты и восстановить строку?",
+      "target": "https://learn.javascript.ru/text-decoder",
+      "category": "Веб-разработка",
+      "split": "dev",
+      "ranks": {
+        "bge_440_48": 1,
+        "paraphrase_440_48": 2,
+        "e5_440_48": 5,
+        "e5_440_0": 3,
+        "e5_256_48": 1,
+        "e5_256_0": 3
+      }
+    },
+    {
+      "group": "Перефразировки",
+      "query": "Как отменить уже запущенную загрузку данных через AbortController?",
+      "target": "https://learn.javascript.ru/fetch-abort",
+      "category": "Веб-разработка",
+      "split": "dev",
+      "ranks": {
+        "bge_440_48": 1,
+        "paraphrase_440_48": 2,
+        "e5_440_48": 1,
+        "e5_440_0": 1,
+        "e5_256_48": 1,
+        "e5_256_0": 1
+      }
+    }
+  ]
+}

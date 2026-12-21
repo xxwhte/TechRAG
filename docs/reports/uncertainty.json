@@ -1,0 +1,92 @@
+[
+  {
+    "baseline": "bm25",
+    "candidate": "bm25_ru",
+    "documents": 125,
+    "queries": 250,
+    "wins": 25,
+    "losses": 11,
+    "delta_pp": 5.6,
+    "interval95_pp": [
+      1.2,
+      10.0
+    ],
+    "samples": 10000,
+    "seed": 42
+  },
+  {
+    "baseline": "hybrid",
+    "candidate": "hybrid_ru",
+    "documents": 125,
+    "queries": 250,
+    "wins": 13,
+    "losses": 4,
+    "delta_pp": 3.6,
+    "interval95_pp": [
+      0.8,
+      6.8
+    ],
+    "samples": 10000,
+    "seed": 42
+  },
+  {
+    "baseline": "hybrid",
+    "candidate": "unique_ru",
+    "documents": 125,
+    "queries": 250,
+    "wins": 16,
+    "losses": 3,
+    "delta_pp": 5.2,
+    "interval95_pp": [
+      2.0,
+      8.8
+    ],
+    "samples": 10000,
+    "seed": 42
+  },
+  {
+    "baseline": "dense",
+    "candidate": "unique_ru",
+    "documents": 125,
+    "queries": 250,
+    "wins": 6,
+    "losses": 0,
+    "delta_pp": 2.4,
+    "interval95_pp": [
+      0.8,
+      4.4
+    ],
+    "samples": 10000,
+    "seed": 42
+  },
+  {
+    "baseline": "unique_ru",
+    "candidate": "minilm_20",
+    "documents": 125,
+    "queries": 250,
+    "wins": 11,
+    "losses": 4,
+    "delta_pp": 2.8,
+    "interval95_pp": [
+      0.0,
+      6.0
+    ],
+    "samples": 10000,
+    "seed": 42
+  },
+  {
+    "baseline": "minilm_12",
+    "candidate": "minilm_20",
+    "documents": 125,
+    "queries": 250,
+    "wins": 5,
+    "losses": 2,
+    "delta_pp": 1.2,
+    "interval95_pp": [
+      -0.8,
+      3.2
+    ],
+    "samples": 10000,
+    "seed": 42
+  }
+]

@@ -1,0 +1,698 @@
+{
+  "index": "5e543738d63e09359a6149b76b2d5c28f4dc6acacdc7d51996a86eb7d1b1370e",
+  "chunks": 49461,
+  "dev_grid": [
+    {
+      "weight": 0.5,
+      "offset": 5,
+      "n": 200,
+      "recall@5": 0.725,
+      "mrr@5": 0.6338333333333334
+    },
+    {
+      "weight": 0.5,
+      "offset": 20,
+      "n": 200,
+      "recall@5": 0.735,
+      "mrr@5": 0.6636666666666666
+    },
+    {
+      "weight": 0.5,
+      "offset": 60,
+      "n": 200,
+      "recall@5": 0.75,
+      "mrr@5": 0.6731666666666667
+    },
+    {
+      "weight": 1.0,
+      "offset": 5,
+      "n": 200,
+      "recall@5": 0.775,
+      "mrr@5": 0.6695
+    },
+    {
+      "weight": 1.0,
+      "offset": 20,
+      "n": 200,
+      "recall@5": 0.77,
+      "mrr@5": 0.6745833333333333
+    },
+    {
+      "weight": 1.0,
+      "offset": 60,
+      "n": 200,
+      "recall@5": 0.765,
+      "mrr@5": 0.6733333333333333
+    },
+    {
+      "weight": 1.2,
+      "offset": 5,
+      "n": 200,
+      "recall@5": 0.78,
+      "mrr@5": 0.6710833333333334
+    },
+    {
+      "weight": 1.2,
+      "offset": 20,
+      "n": 200,
+      "recall@5": 0.76,
+      "mrr@5": 0.67325
+    },
+    {
+      "weight": 1.2,
+      "offset": 60,
+      "n": 200,
+      "recall@5": 0.76,
+      "mrr@5": 0.6713333333333333
+    },
+    {
+      "weight": 2.0,
+      "offset": 5,
+      "n": 200,
+      "recall@5": 0.78,
+      "mrr@5": 0.6850833333333334
+    },
+    {
+      "weight": 2.0,
+      "offset": 20,
+      "n": 200,
+      "recall@5": 0.77,
+      "mrr@5": 0.6786666666666666
+    },
+    {
+      "weight": 2.0,
+      "offset": 60,
+      "n": 200,
+      "recall@5": 0.76,
+      "mrr@5": 0.6778333333333333
+    },
+    {
+      "weight": 4.0,
+      "offset": 5,
+      "n": 200,
+      "recall@5": 0.785,
+      "mrr@5": 0.6776666666666666
+    },
+    {
+      "weight": 4.0,
+      "offset": 20,
+      "n": 200,
+      "recall@5": 0.775,
+      "mrr@5": 0.678
+    },
+    {
+      "weight": 4.0,
+      "offset": 60,
+      "n": 200,
+      "recall@5": 0.76,
+      "mrr@5": 0.6780833333333334
+    }
+  ],
+  "selected_on_dev": {
+    "weight": 4.0,
+    "offset": 5,
+    "n": 200,
+    "recall@5": 0.785,
+    "mrr@5": 0.6776666666666666
+  },
+  "baseline": {
+    "weight": 1.2,
+    "offset": 20
+  },
+  "test": {
+    "all": {
+      "bm25": {
+        "n": 50,
+        "recall@5": 0.56,
+        "mrr@5": 0.519
+      },
+      "dense": {
+        "n": 50,
+        "recall@5": 0.78,
+        "mrr@5": 0.7066666666666667
+      },
+      "baseline": {
+        "n": 50,
+        "recall@5": 0.72,
+        "mrr@5": 0.6273333333333333
+      },
+      "selected": {
+        "n": 50,
+        "recall@5": 0.78,
+        "mrr@5": 0.7056666666666667
+      }
+    },
+    "Перефразировки": {
+      "bm25": {
+        "n": 25,
+        "recall@5": 0.16,
+        "mrr@5": 0.128
+      },
+      "dense": {
+        "n": 25,
+        "recall@5": 0.56,
+        "mrr@5": 0.4533333333333333
+      },
+      "baseline": {
+        "n": 25,
+        "recall@5": 0.44,
+        "mrr@5": 0.25466666666666665
+      },
+      "selected": {
+        "n": 25,
+        "recall@5": 0.56,
+        "mrr@5": 0.43133333333333335
+      }
+    },
+    "Термины": {
+      "bm25": {
+        "n": 25,
+        "recall@5": 0.96,
+        "mrr@5": 0.91
+      },
+      "dense": {
+        "n": 25,
+        "recall@5": 1,
+        "mrr@5": 0.96
+      },
+      "baseline": {
+        "n": 25,
+        "recall@5": 1,
+        "mrr@5": 1.0
+      },
+      "selected": {
+        "n": 25,
+        "recall@5": 1,
+        "mrr@5": 0.98
+      }
+    }
+  },
+  "outcomes": {
+    "hit": 39,
+    "absent_from_candidates": 4,
+    "below_20": 4,
+    "rank_6_20": 3
+  },
+  "cases": [
+    {
+      "query": "Как найти похожие товары в рекомендательных системах?",
+      "group": "Термины",
+      "target": "https://habr.com/ru/articles/580162/",
+      "bm25": 1,
+      "dense": 1,
+      "baseline": 1,
+      "selected": 1,
+      "outcome": "hit"
+    },
+    {
+      "query": "Прогноз времени прибытия Uber",
+      "group": "Термины",
+      "target": "https://habr.com/ru/articles/653317/",
+      "bm25": 1,
+      "dense": 1,
+      "baseline": 1,
+      "selected": 1,
+      "outcome": "hit"
+    },
+    {
+      "query": "Как обучить модель с Apache Cassandra и Spark?",
+      "group": "Термины",
+      "target": "https://habr.com/ru/articles/692800/",
+      "bm25": 1,
+      "dense": 1,
+      "baseline": 1,
+      "selected": 1,
+      "outcome": "hit"
+    },
+    {
+      "query": "Как перенести виртуальные серверы с oVirt на VMware?",
+      "group": "Термины",
+      "target": "https://habr.com/ru/articles/711056/",
+      "bm25": 1,
+      "dense": 1,
+      "baseline": 1,
+      "selected": 1,
+      "outcome": "hit"
+    },
+    {
+      "query": "Как устроен Jenkins Scripted Pipeline?",
+      "group": "Термины",
+      "target": "https://habr.com/ru/articles/709804/",
+      "bm25": 1,
+      "dense": 1,
+      "baseline": 1,
+      "selected": 1,
+      "outcome": "hit"
+    },
+    {
+      "query": "Как настроить GitHub Actions для AWS Lambda?",
+      "group": "Термины",
+      "target": "https://habr.com/ru/articles/703416/",
+      "bm25": 1,
+      "dense": 1,
+      "baseline": 1,
+      "selected": 1,
+      "outcome": "hit"
+    },
+    {
+      "query": "Как Python работает с WebAssembly?",
+      "group": "Термины",
+      "target": "https://habr.com/ru/articles/701144/",
+      "bm25": 1,
+      "dense": 1,
+      "baseline": 1,
+      "selected": 1,
+      "outcome": "hit"
+    },
+    {
+      "query": "Зачем нужен IEntityTypeConfiguration в EF Core?",
+      "group": "Термины",
+      "target": "https://habr.com/ru/articles/710740/",
+      "bm25": 1,
+      "dense": 1,
+      "baseline": 1,
+      "selected": 1,
+      "outcome": "hit"
+    },
+    {
+      "query": "Как архитектору работать со множеством стейкхолдеров?",
+      "group": "Термины",
+      "target": "https://habr.com/ru/articles/684788/",
+      "bm25": 1,
+      "dense": 1,
+      "baseline": 1,
+      "selected": 1,
+      "outcome": "hit"
+    },
+    {
+      "query": "Что происходит в плане запроса с PIVOT?",
+      "group": "Термины",
+      "target": "https://habr.com/ru/articles/681572/",
+      "bm25": 2,
+      "dense": 1,
+      "baseline": 1,
+      "selected": 1,
+      "outcome": "hit"
+    },
+    {
+      "query": "Как строить таблицы через Dataview в Obsidian?",
+      "group": "Термины",
+      "target": "https://habr.com/ru/articles/710356/",
+      "bm25": 1,
+      "dense": 1,
+      "baseline": 1,
+      "selected": 1,
+      "outcome": "hit"
+    },
+    {
+      "query": "Как использовать веб-сокеты в PHP?",
+      "group": "Термины",
+      "target": "https://habr.com/ru/articles/709448/",
+      "bm25": 14,
+      "dense": 1,
+      "baseline": 1,
+      "selected": 1,
+      "outcome": "hit"
+    },
+    {
+      "query": "Нужно ли UI-дизайнеру знать вёрстку?",
+      "group": "Термины",
+      "target": "https://habr.com/ru/articles/542224/",
+      "bm25": 1,
+      "dense": 1,
+      "baseline": 1,
+      "selected": 1,
+      "outcome": "hit"
+    },
+    {
+      "query": "Как мониторить WinCC в Zabbix?",
+      "group": "Термины",
+      "target": "https://habr.com/ru/articles/707116/",
+      "bm25": 1,
+      "dense": 1,
+      "baseline": 1,
+      "selected": 1,
+      "outcome": "hit"
+    },
+    {
+      "query": "Какие типы графов существуют?",
+      "group": "Термины",
+      "target": "https://habr.com/ru/articles/564594/",
+      "bm25": 4,
+      "dense": 1,
+      "baseline": 1,
+      "selected": 1,
+      "outcome": "hit"
+    },
+    {
+      "query": "Какие способы обмена данными есть в WatchConnectivity?",
+      "group": "Термины",
+      "target": "https://habr.com/ru/articles/713354/",
+      "bm25": 1,
+      "dense": 1,
+      "baseline": 1,
+      "selected": 1,
+      "outcome": "hit"
+    },
+    {
+      "query": "Что такое mobile-first indexing в Google?",
+      "group": "Термины",
+      "target": "https://habr.com/ru/articles/359092/",
+      "bm25": 1,
+      "dense": 1,
+      "baseline": 1,
+      "selected": 1,
+      "outcome": "hit"
+    },
+    {
+      "query": "Как сделать форму доступной?",
+      "group": "Термины",
+      "target": "https://doka.guide/a11y/accessible-forms/",
+      "bm25": 1,
+      "dense": 1,
+      "baseline": 1,
+      "selected": 1,
+      "outcome": "hit"
+    },
+    {
+      "query": "Что означает aria-expanded?",
+      "group": "Термины",
+      "target": "https://doka.guide/a11y/aria-expanded/",
+      "bm25": 1,
+      "dense": 1,
+      "baseline": 1,
+      "selected": 1,
+      "outcome": "hit"
+    },
+    {
+      "query": "Что делает aria-multiline?",
+      "group": "Термины",
+      "target": "https://doka.guide/a11y/aria-multiline/",
+      "bm25": 1,
+      "dense": 1,
+      "baseline": 1,
+      "selected": 1,
+      "outcome": "hit"
+    },
+    {
+      "query": "Как составить описание картинки?",
+      "group": "Термины",
+      "target": "https://doka.guide/a11y/how-to-describe-pictures/",
+      "bm25": 1,
+      "dense": 1,
+      "baseline": 1,
+      "selected": 1,
+      "outcome": "hit"
+    },
+    {
+      "query": "Как работает prefers-contrast?",
+      "group": "Термины",
+      "target": "https://doka.guide/a11y/prefers-contrast/",
+      "bm25": 1,
+      "dense": 1,
+      "baseline": 1,
+      "selected": 1,
+      "outcome": "hit"
+    },
+    {
+      "query": "Что делает backdrop-filter?",
+      "group": "Термины",
+      "target": "https://doka.guide/css/backdrop-filter/",
+      "bm25": 1,
+      "dense": 1,
+      "baseline": 1,
+      "selected": 1,
+      "outcome": "hit"
+    },
+    {
+      "query": "Чем отличаются setTimeout и setInterval?",
+      "group": "Термины",
+      "target": "https://learn.javascript.ru/settimeout-setinterval",
+      "bm25": 1,
+      "dense": 2,
+      "baseline": 1,
+      "selected": 2,
+      "outcome": "hit"
+    },
+    {
+      "query": "Как работают export и import в JavaScript?",
+      "group": "Термины",
+      "target": "https://learn.javascript.ru/import-export",
+      "bm25": 1,
+      "dense": 2,
+      "baseline": 1,
+      "selected": 1,
+      "outcome": "hit"
+    },
+    {
+      "query": "Как подобрать пользователю следующее видео на основе предыдущего?",
+      "group": "Перефразировки",
+      "target": "https://habr.com/ru/articles/580162/",
+      "bm25": null,
+      "dense": null,
+      "baseline": null,
+      "selected": null,
+      "outcome": "absent_from_candidates"
+    },
+    {
+      "query": "Сколько минут ждать машину после заказа такси?",
+      "group": "Перефразировки",
+      "target": "https://habr.com/ru/articles/653317/",
+      "bm25": null,
+      "dense": 51,
+      "baseline": 81,
+      "selected": 56,
+      "outcome": "below_20"
+    },
+    {
+      "query": "Как связать распределённое хранилище с обработкой больших данных?",
+      "group": "Перефразировки",
+      "target": "https://habr.com/ru/articles/692800/",
+      "bm25": 8,
+      "dense": null,
+      "baseline": 22,
+      "selected": 56,
+      "outcome": "below_20"
+    },
+    {
+      "query": "Как поменять платформу виртуализации и перенести виртуальные машины?",
+      "group": "Перефразировки",
+      "target": "https://habr.com/ru/articles/711056/",
+      "bm25": null,
+      "dense": 7,
+      "baseline": 15,
+      "selected": 7,
+      "outcome": "rank_6_20"
+    },
+    {
+      "query": "Как описать последовательность этапов сборки скриптом в Jenkins?",
+      "group": "Перефразировки",
+      "target": "https://habr.com/ru/articles/709804/",
+      "bm25": 1,
+      "dense": 1,
+      "baseline": 1,
+      "selected": 1,
+      "outcome": "hit"
+    },
+    {
+      "query": "Как автоматически выкатывать облачные функции при изменениях в репозитории?",
+      "group": "Перефразировки",
+      "target": "https://habr.com/ru/articles/703416/",
+      "bm25": null,
+      "dense": null,
+      "baseline": null,
+      "selected": null,
+      "outcome": "absent_from_candidates"
+    },
+    {
+      "query": "Как запускать питоновский код на стороне браузера?",
+      "group": "Перефразировки",
+      "target": "https://habr.com/ru/articles/701144/",
+      "bm25": null,
+      "dense": 7,
+      "baseline": 9,
+      "selected": 7,
+      "outcome": "rank_6_20"
+    },
+    {
+      "query": "Как вынести настройки сущностей из контекста Entity Framework?",
+      "group": "Перефразировки",
+      "target": "https://habr.com/ru/articles/710740/",
+      "bm25": 6,
+      "dense": 4,
+      "baseline": 3,
+      "selected": 5,
+      "outcome": "hit"
+    },
+    {
+      "query": "Как согласовать требования к архитектуре, когда у проекта много заинтересованных сторон?",
+      "group": "Перефразировки",
+      "target": "https://habr.com/ru/articles/684788/",
+      "bm25": 1,
+      "dense": 1,
+      "baseline": 1,
+      "selected": 1,
+      "outcome": "hit"
+    },
+    {
+      "query": "Как СУБД выполняет разворот строк в столбцы?",
+      "group": "Перефразировки",
+      "target": "https://habr.com/ru/articles/681572/",
+      "bm25": null,
+      "dense": null,
+      "baseline": null,
+      "selected": null,
+      "outcome": "absent_from_candidates"
+    },
+    {
+      "query": "Как собрать список заметок в таблицу на основе их свойств?",
+      "group": "Перефразировки",
+      "target": "https://habr.com/ru/articles/710356/",
+      "bm25": 23,
+      "dense": 1,
+      "baseline": 4,
+      "selected": 1,
+      "outcome": "hit"
+    },
+    {
+      "query": "Как реализовать постоянный канал связи с PHP-сервером?",
+      "group": "Перефразировки",
+      "target": "https://habr.com/ru/articles/709448/",
+      "bm25": null,
+      "dense": null,
+      "baseline": null,
+      "selected": null,
+      "outcome": "absent_from_candidates"
+    },
+    {
+      "query": "Зачем проектировщику интерфейсов понимать HTML и CSS?",
+      "group": "Перефразировки",
+      "target": "https://habr.com/ru/articles/542224/",
+      "bm25": 27,
+      "dense": 4,
+      "baseline": 6,
+      "selected": 4,
+      "outcome": "hit"
+    },
+    {
+      "query": "Как следить за промышленной SCADA-системой через Zabbix?",
+      "group": "Перефразировки",
+      "target": "https://habr.com/ru/articles/707116/",
+      "bm25": 1,
+      "dense": 1,
+      "baseline": 1,
+      "selected": 1,
+      "outcome": "hit"
+    },
+    {
+      "query": "Как разобраться в базовых понятиях теории графов?",
+      "group": "Перефразировки",
+      "target": "https://habr.com/ru/articles/564594/",
+      "bm25": 18,
+      "dense": 2,
+      "baseline": 2,
+      "selected": 2,
+      "outcome": "hit"
+    },
+    {
+      "query": "Как передать данные между iPhone и Apple Watch?",
+      "group": "Перефразировки",
+      "target": "https://habr.com/ru/articles/713354/",
+      "bm25": 14,
+      "dense": 1,
+      "baseline": 5,
+      "selected": 1,
+      "outcome": "hit"
+    },
+    {
+      "query": "Почему мобильная версия сайта стала важна для индексации Google?",
+      "group": "Перефразировки",
+      "target": "https://habr.com/ru/articles/359092/",
+      "bm25": null,
+      "dense": 1,
+      "baseline": 4,
+      "selected": 1,
+      "outcome": "hit"
+    },
+    {
+      "query": "Как помочь пользователю скринридера правильно заполнить поля и исправить ошибки?",
+      "group": "Перефразировки",
+      "target": "https://doka.guide/a11y/accessible-forms/",
+      "bm25": 23,
+      "dense": 1,
+      "baseline": 2,
+      "selected": 1,
+      "outcome": "hit"
+    },
+    {
+      "query": "Как передать состояние развёрнутого или свёрнутого списка?",
+      "group": "Перефразировки",
+      "target": "https://doka.guide/a11y/aria-expanded/",
+      "bm25": null,
+      "dense": 1,
+      "baseline": 3,
+      "selected": 2,
+      "outcome": "hit"
+    },
+    {
+      "query": "Как описать скринридеру поле для ввода нескольких строк?",
+      "group": "Перефразировки",
+      "target": "https://doka.guide/a11y/aria-multiline/",
+      "bm25": 25,
+      "dense": null,
+      "baseline": 59,
+      "selected": 80,
+      "outcome": "below_20"
+    },
+    {
+      "query": "Что написать в альтернативном тексте для иллюстрации?",
+      "group": "Перефразировки",
+      "target": "https://doka.guide/a11y/how-to-describe-pictures/",
+      "bm25": 15,
+      "dense": 1,
+      "baseline": 1,
+      "selected": 1,
+      "outcome": "hit"
+    },
+    {
+      "query": "Как через CSS узнать, что пользователь предпочитает повышенный контраст?",
+      "group": "Перефразировки",
+      "target": "https://doka.guide/a11y/prefers-contrast/",
+      "bm25": null,
+      "dense": 1,
+      "baseline": 6,
+      "selected": 1,
+      "outcome": "hit"
+    },
+    {
+      "query": "Как размыть задний план за полупрозрачным элементом?",
+      "group": "Перефразировки",
+      "target": "https://doka.guide/css/backdrop-filter/",
+      "bm25": 5,
+      "dense": null,
+      "baseline": 18,
+      "selected": 40,
+      "outcome": "below_20"
+    },
+    {
+      "query": "Как запланировать однократное и периодическое выполнение функции в браузере?",
+      "group": "Перефразировки",
+      "target": "https://learn.javascript.ru/settimeout-setinterval",
+      "bm25": 20,
+      "dense": 3,
+      "baseline": 9,
+      "selected": 3,
+      "outcome": "hit"
+    },
+    {
+      "query": "Как передать функцию из одного модуля JS в другой?",
+      "group": "Перефразировки",
+      "target": "https://learn.javascript.ru/import-export",
+      "bm25": null,
+      "dense": 15,
+      "baseline": 26,
+      "selected": 17,
+      "outcome": "rank_6_20"
+    }
+  ]
+}

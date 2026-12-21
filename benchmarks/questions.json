@@ -1,0 +1,627 @@
+[
+  {
+    "url": "https://habr.com/ru/articles/712510/",
+    "terms": "Как распознать рукописный текст в архивах?",
+    "paraphrase": "Как компьютеру прочитать старые записи о моих предках?"
+  },
+  {
+    "url": "https://habr.com/ru/articles/692570/",
+    "terms": "Дистилляция BERT для классификации",
+    "paraphrase": "Как сделать маленькую модель из большой для определения класса?"
+  },
+  {
+    "url": "https://habr.com/ru/articles/580162/",
+    "terms": "Как найти похожие товары в рекомендательных системах?",
+    "paraphrase": "Как подобрать пользователю следующее видео на основе предыдущего?"
+  },
+  {
+    "url": "https://habr.com/ru/articles/653317/",
+    "terms": "Прогноз времени прибытия Uber",
+    "paraphrase": "Сколько минут ждать машину после заказа такси?"
+  },
+  {
+    "url": "https://habr.com/ru/articles/682582/",
+    "terms": "Визуализация потока Kafka в Grafana",
+    "paraphrase": "Как вывести сообщения из топика на дашборд?"
+  },
+  {
+    "url": "https://habr.com/ru/articles/702424/",
+    "terms": "Как определить, что текст написала нейросеть?",
+    "paraphrase": "Как отличить написанное человеком от машинной генерации?"
+  },
+  {
+    "url": "https://habr.com/ru/articles/665132/",
+    "terms": "Анализ отзывов в геопоиске Яндекса",
+    "paraphrase": "Как быстро узнать, что посетителям понравилось в кафе?"
+  },
+  {
+    "url": "https://habr.com/ru/articles/514540/",
+    "terms": "Алгоритмы суммаризации текста",
+    "paraphrase": "Как автоматически получить краткий пересказ длинного документа?"
+  },
+  {
+    "url": "https://habr.com/ru/articles/692800/",
+    "terms": "Как обучить модель с Apache Cassandra и Spark?",
+    "paraphrase": "Как связать распределённое хранилище с обработкой больших данных?"
+  },
+  {
+    "url": "https://habr.com/ru/articles/695402/",
+    "terms": "Сравнение сервисов распознавания интентов",
+    "paraphrase": "Как понять намерение клиента в диалоге с ботом?"
+  },
+  {
+    "url": "https://habr.com/ru/companies/avito/articles/1118918/",
+    "terms": "Как оценить скилл через evals на примере CI?",
+    "paraphrase": "Как проверить, что помощник действительно помогает разбирать упавшую сборку?"
+  },
+  {
+    "url": "https://habr.com/ru/companies/avito/articles/1114182/",
+    "terms": "Как создавали ХвостРадар в Авито?",
+    "paraphrase": "Как по фотографии найти похожее потерявшееся животное?"
+  },
+  {
+    "url": "https://habr.com/ru/companies/avito/articles/1119768/",
+    "terms": "Как Авито проводит офлайн-сплит для киосков Бургер Кинг?",
+    "paraphrase": "Как увидеть небольшой эффект эксперимента на терминалах заказа еды?"
+  },
+  {
+    "url": "https://habr.com/ru/companies/avito/articles/1118272/",
+    "terms": "Почему Авито заменили токенизатор языковой модели?",
+    "paraphrase": "Как ускорить обработку русских запросов товарным ассистентом?"
+  },
+  {
+    "url": "https://habr.com/ru/articles/714952/",
+    "terms": "Как использовать ChatGPT в DevOps?",
+    "paraphrase": "Какие рутинные задачи инженера инфраструктуры можно поручить чат-боту?"
+  },
+  {
+    "url": "https://habr.com/ru/articles/713884/",
+    "terms": "Как подготовиться к собеседованию по Kubernetes?",
+    "paraphrase": "Что повторить про оркестрацию контейнеров перед интервью?"
+  },
+  {
+    "url": "https://habr.com/ru/articles/711056/",
+    "terms": "Как перенести виртуальные серверы с oVirt на VMware?",
+    "paraphrase": "Как поменять платформу виртуализации и перенести виртуальные машины?"
+  },
+  {
+    "url": "https://habr.com/ru/articles/709804/",
+    "terms": "Как устроен Jenkins Scripted Pipeline?",
+    "paraphrase": "Как описать последовательность этапов сборки скриптом в Jenkins?"
+  },
+  {
+    "url": "https://habr.com/ru/articles/703416/",
+    "terms": "Как настроить GitHub Actions для AWS Lambda?",
+    "paraphrase": "Как автоматически выкатывать облачные функции при изменениях в репозитории?"
+  },
+  {
+    "url": "https://habr.com/ru/articles/702218/",
+    "terms": "Зачем в Python проверять __name__ == \"__main__\"?",
+    "paraphrase": "Как в Python отличить импорт модуля от запуска файла как программы?"
+  },
+  {
+    "url": "https://habr.com/ru/articles/701144/",
+    "terms": "Как Python работает с WebAssembly?",
+    "paraphrase": "Как запускать питоновский код на стороне браузера?"
+  },
+  {
+    "url": "https://habr.com/ru/articles/700140/",
+    "terms": "Как настроить Python в Linux для проекта?",
+    "paraphrase": "Как подготовить окружение для разработки на питоне под Линуксом?"
+  },
+  {
+    "url": "https://habr.com/ru/articles/700100/",
+    "terms": "Как использовать WebSockets с Django?",
+    "paraphrase": "Как добавить двустороннюю связь в реальном времени в приложение на Django?"
+  },
+  {
+    "url": "https://habr.com/ru/articles/714244/",
+    "terms": "Как работает логистическая регрессия?",
+    "paraphrase": "Как с помощью линейной модели оценить вероятность принадлежности к классу?"
+  },
+  {
+    "url": "https://habr.com/ru/articles/701380/",
+    "terms": "Как найти цепочку друзей в соцсети?",
+    "paraphrase": "Как построить путь между двумя людьми через общих знакомых?"
+  },
+  {
+    "url": "https://habr.com/ru/articles/713676/",
+    "terms": "Что изучает математический анализ?",
+    "paraphrase": "С чего начать знакомство с матанализом?"
+  },
+  {
+    "url": "https://habr.com/ru/articles/693888/",
+    "terms": "Как создать словарь с помощью шести картинок?",
+    "paraphrase": "Где найти наглядное объяснение устройства словаря?"
+  },
+  {
+    "url": "https://habr.com/ru/articles/709996/",
+    "terms": "Какие ETL-коннекторы доступны в России?",
+    "paraphrase": "Чем соединить разнородные источники с системой загрузки данных?"
+  },
+  {
+    "url": "https://habr.com/ru/articles/708886/",
+    "terms": "Как отправить Google Форму автоматически?",
+    "paraphrase": "Как программно заполнить и отправить анкету Google?"
+  },
+  {
+    "url": "https://habr.com/ru/articles/692294/",
+    "terms": "Как сделать динамический TOP N в Tableau?",
+    "paraphrase": "Как дать пользователю дашборда выбрать число лидеров в рейтинге?"
+  },
+  {
+    "url": "https://habr.com/ru/articles/677948/",
+    "terms": "Как развернуть self-hosted EXPLAIN?",
+    "paraphrase": "Как визуализировать план запроса без отправки данных во внешний сервис?"
+  },
+  {
+    "url": "https://habr.com/ru/articles/672362/",
+    "terms": "Как строить дерево комиксов на D3.js через Marvel API?",
+    "paraphrase": "Как визуализировать связи между выпусками комиксов Marvel?"
+  },
+  {
+    "url": "https://habr.com/ru/articles/710740/",
+    "terms": "Зачем нужен IEntityTypeConfiguration в EF Core?",
+    "paraphrase": "Как вынести настройки сущностей из контекста Entity Framework?"
+  },
+  {
+    "url": "https://habr.com/ru/articles/701788/",
+    "terms": "Зачем Твиттеру тысяча микросервисов?",
+    "paraphrase": "Почему в социальной сети Twitter так много отдельных сервисов?"
+  },
+  {
+    "url": "https://habr.com/ru/articles/697048/",
+    "terms": "Чем вредна обратная совместимость для софта?",
+    "paraphrase": "Какие проблемы возникают при поддержке пользователей старых версий?"
+  },
+  {
+    "url": "https://habr.com/ru/articles/692122/",
+    "terms": "Как управлять облаком через CLI и API?",
+    "paraphrase": "Как работать с облачными ресурсами из терминала вместо веб-консоли?"
+  },
+  {
+    "url": "https://habr.com/ru/articles/684788/",
+    "terms": "Как архитектору работать со множеством стейкхолдеров?",
+    "paraphrase": "Как согласовать требования к архитектуре, когда у проекта много заинтересованных сторон?"
+  },
+  {
+    "url": "https://habr.com/ru/articles/714522/",
+    "terms": "Как настроить репликацию и секционирование MySQL?",
+    "paraphrase": "Как разделить большую таблицу на части и завести копию базы в MySQL?"
+  },
+  {
+    "url": "https://habr.com/ru/articles/699910/",
+    "terms": "Как ускорить DELETE в большой таблице MySQL через PHP?",
+    "paraphrase": "Как быстро удалить множество строк из базы в PHP-приложении?"
+  },
+  {
+    "url": "https://habr.com/ru/articles/688714/",
+    "terms": "Как хранить JSONB в PostgreSQL через Hibernate?",
+    "paraphrase": "Как сопоставить объект приложения с бинарным JSON в Postgres?"
+  },
+  {
+    "url": "https://habr.com/ru/articles/681572/",
+    "terms": "Что происходит в плане запроса с PIVOT?",
+    "paraphrase": "Как СУБД выполняет разворот строк в столбцы?"
+  },
+  {
+    "url": "https://habr.com/ru/articles/669208/",
+    "terms": "Как мигрировать с Oracle на CockroachDB?",
+    "paraphrase": "Как перейти с корпоративной базы Oracle на распределённую СУБД?"
+  },
+  {
+    "url": "https://habr.com/ru/articles/679834/",
+    "terms": "Какие антипаттерны есть у GiST в PostgreSQL?",
+    "paraphrase": "Когда не стоит индексировать скалярные значения через GiST?"
+  },
+  {
+    "url": "https://habr.com/ru/articles/710356/",
+    "terms": "Как строить таблицы через Dataview в Obsidian?",
+    "paraphrase": "Как собрать список заметок в таблицу на основе их свойств?"
+  },
+  {
+    "url": "https://habr.com/ru/articles/696274/",
+    "terms": "Какие SQL-запросы полезны в PostgreSQL?",
+    "paraphrase": "Где найти подборку команд для повседневной работы с Postgres?"
+  },
+  {
+    "url": "https://habr.com/ru/articles/694728/",
+    "terms": "Как оценить размер данных?",
+    "paraphrase": "Как прикинуть объём занимаемого хранилища?"
+  },
+  {
+    "url": "https://habr.com/ru/articles/679402/",
+    "terms": "Как спроектировать ETL-пайплайн в Apache Airflow?",
+    "paraphrase": "Как организовать извлечение и загрузку данных в оркестраторе Airflow?"
+  },
+  {
+    "url": "https://habr.com/ru/articles/714920/",
+    "terms": "Какие паттерны есть в React Query?",
+    "paraphrase": "На что обратить внимание при загрузке серверных данных через React Query?"
+  },
+  {
+    "url": "https://habr.com/ru/articles/714514/",
+    "terms": "Как устроен двухуровневый CI для PHP?",
+    "paraphrase": "Как разделить проверки PHP-приложения на два этапа в непрерывной интеграции?"
+  },
+  {
+    "url": "https://habr.com/ru/articles/713428/",
+    "terms": "Как оптимизировать приложение NodeJS?",
+    "paraphrase": "Как ускорить серверное приложение на JavaScript?"
+  },
+  {
+    "url": "https://habr.com/ru/articles/709692/",
+    "terms": "Как управлять состоянием приложения React?",
+    "paraphrase": "Где хранить изменяемые данные компонентов в Реакте?"
+  },
+  {
+    "url": "https://habr.com/ru/articles/709448/",
+    "terms": "Как использовать веб-сокеты в PHP?",
+    "paraphrase": "Как реализовать постоянный канал связи с PHP-сервером?"
+  },
+  {
+    "url": "https://habr.com/ru/articles/588410/",
+    "terms": "Какие метрики используют при редизайне банкомата?",
+    "paraphrase": "Как проверить, что людям удобнее снимать деньги в обновлённом интерфейсе?"
+  },
+  {
+    "url": "https://habr.com/ru/articles/542224/",
+    "terms": "Нужно ли UI-дизайнеру знать вёрстку?",
+    "paraphrase": "Зачем проектировщику интерфейсов понимать HTML и CSS?"
+  },
+  {
+    "url": "https://habr.com/ru/articles/517298/",
+    "terms": "Почему иконки iOS имеют форму сквиркла?",
+    "paraphrase": "Как называется фигура со сглаженными углами у значков приложений Apple?"
+  },
+  {
+    "url": "https://habr.com/ru/articles/708476/",
+    "terms": "Как развивалась сеть Selectel?",
+    "paraphrase": "Какие изменения прошла сетевая инфраструктура провайдера Selectel?"
+  },
+  {
+    "url": "https://habr.com/ru/articles/709002/",
+    "terms": "Как устроен обратный туннель на .NET и SignalR?",
+    "paraphrase": "Как передавать HTTP через обратное соединение с сервером SignalR?"
+  },
+  {
+    "url": "https://habr.com/ru/articles/707116/",
+    "terms": "Как мониторить WinCC в Zabbix?",
+    "paraphrase": "Как следить за промышленной SCADA-системой через Zabbix?"
+  },
+  {
+    "url": "https://habr.com/ru/articles/704128/",
+    "terms": "Как проходят интервью на Machine Learning Engineer?",
+    "paraphrase": "Как кандидат готовился к отбору на должность инженера машинного обучения?"
+  },
+  {
+    "url": "https://habr.com/ru/articles/592415/",
+    "terms": "Как создать собственного голосового помощника?",
+    "paraphrase": "Как сделать ассистента, который реагирует на речь?"
+  },
+  {
+    "url": "https://habr.com/ru/articles/564594/",
+    "terms": "Какие типы графов существуют?",
+    "paraphrase": "Как разобраться в базовых понятиях теории графов?"
+  },
+  {
+    "url": "https://habr.com/ru/articles/697560/",
+    "terms": "Как аннотировать изображения в OpenCV?",
+    "paraphrase": "Как добавить подписи и метки поверх фотографии через OpenCV?"
+  },
+  {
+    "url": "https://habr.com/ru/articles/692558/",
+    "terms": "Как распознают вены ладони для биометрии?",
+    "paraphrase": "Как подтвердить личность по рисунку сосудов на руке?"
+  },
+  {
+    "url": "https://habr.com/ru/articles/678570/",
+    "terms": "Какие операции с изображениями доступны в OpenCV?",
+    "paraphrase": "С чего начать обработку картинок в библиотеке компьютерного зрения OpenCV?"
+  },
+  {
+    "url": "https://habr.com/ru/articles/575232/",
+    "terms": "Как снять панораму 360 градусов на DJI Mini 2?",
+    "paraphrase": "Как получить сферический снимок с квадрокоптера DJI?"
+  },
+  {
+    "url": "https://habr.com/ru/articles/535162/",
+    "terms": "Как использовать AffNet для поиска изображений?",
+    "paraphrase": "Как найти похожие фотографии с помощью AffNet?"
+  },
+  {
+    "url": "https://habr.com/ru/articles/715386/",
+    "terms": "Какие меры центральности используют в Network Science?",
+    "paraphrase": "Как оценивать важность отдельного узла в сети?"
+  },
+  {
+    "url": "https://habr.com/ru/articles/711738/",
+    "terms": "Как сравнить системы распознавания русской речи?",
+    "paraphrase": "Насколько хорошо разные сервисы переводят русское аудио в текст?"
+  },
+  {
+    "url": "https://habr.com/ru/articles/706300/",
+    "terms": "Как объяснять рекомендации?",
+    "paraphrase": "Как показать пользователю, почему алгоритм выбрал именно этот товар?"
+  },
+  {
+    "url": "https://habr.com/ru/articles/703280/",
+    "terms": "Как убрать фон с фотографии через CoreML?",
+    "paraphrase": "Как отделить объект от заднего плана на устройстве Apple?"
+  },
+  {
+    "url": "https://habr.com/ru/articles/702434/",
+    "terms": "Как настроить Stable Diffusion через Fast DreamBooth?",
+    "paraphrase": "Как дообучить генератор изображений на своих фотографиях?"
+  },
+  {
+    "url": "https://habr.com/ru/articles/699304/",
+    "terms": "Как Ternaus объединяет поиск по картинкам и тексту?",
+    "paraphrase": "Как сделать общий поиск для фотографии и словесного описания?"
+  },
+  {
+    "url": "https://habr.com/ru/articles/714758/",
+    "terms": "Как ускорить Swift через Conformances?",
+    "paraphrase": "Как реализации протоколов влияют на скорость Swift?"
+  },
+  {
+    "url": "https://habr.com/ru/articles/714830/",
+    "terms": "Как работает диспетчеризация методов в Swift?",
+    "paraphrase": "Как в Swift выбирается реализация вызываемой функции?"
+  },
+  {
+    "url": "https://habr.com/ru/articles/713354/",
+    "terms": "Какие способы обмена данными есть в WatchConnectivity?",
+    "paraphrase": "Как передать данные между iPhone и Apple Watch?"
+  },
+  {
+    "url": "https://habr.com/ru/articles/713358/",
+    "terms": "Как создать 3D-доску в SwiftUI и RealityKit?",
+    "paraphrase": "Как отобразить объёмные шахматы в приложении Apple?"
+  },
+  {
+    "url": "https://habr.com/ru/articles/708252/",
+    "terms": "Как устроен жизненный цикл SwiftUI View?",
+    "paraphrase": "Когда в SwiftUI создаются и обновляются представления?"
+  },
+  {
+    "url": "https://habr.com/ru/articles/590181/",
+    "terms": "Чем Elasticsearch отличается от Sphinx?",
+    "paraphrase": "Какой из двух движков полнотекстового поиска выбрать вместо Sphinx?"
+  },
+  {
+    "url": "https://habr.com/ru/articles/461767/",
+    "terms": "Как устроен алгоритм SVLAB Search?",
+    "paraphrase": "Каким образом поисковик SVLAB обрабатывает запросы?"
+  },
+  {
+    "url": "https://habr.com/ru/articles/359092/",
+    "terms": "Что такое mobile-first indexing в Google?",
+    "paraphrase": "Почему мобильная версия сайта стала важна для индексации Google?"
+  },
+  {
+    "url": "https://habr.com/ru/articles/354350/",
+    "terms": "Когда Elastic открыл код X-Pack?",
+    "paraphrase": "Что изменилось в доступности исходников расширений Elasticsearch?"
+  },
+  {
+    "url": "https://habr.com/ru/articles/714392/",
+    "terms": "Как использовать PVS-Studio в VS Code?",
+    "paraphrase": "Как подключить статический анализ к редактору Visual Studio Code?"
+  },
+  {
+    "url": "https://habr.com/ru/articles/710802/",
+    "terms": "Как управлять зависимостями в IntelliJ IDEA?",
+    "paraphrase": "Где в среде разработки JetBrains работать с библиотеками проекта?"
+  },
+  {
+    "url": "https://habr.com/ru/articles/708918/",
+    "terms": "Как связаны std::conditional_variable и atomic_flag в C++20?",
+    "paraphrase": "Как потоки в C++20 могут ждать изменения атомарного флага?"
+  },
+  {
+    "url": "https://habr.com/ru/articles/707402/",
+    "terms": "Какие приёмы ускоряют написание ABAP-кода?",
+    "paraphrase": "Как тратить меньше времени при разработке на ABAP?"
+  },
+  {
+    "url": "https://habr.com/ru/articles/711982/",
+    "terms": "Как блокировать состояние Terraform в Яндекс Облаке?",
+    "paraphrase": "Как исключить одновременную запись в файл инфраструктуры Terraform у Яндекса?"
+  },
+  {
+    "url": "https://habr.com/ru/articles/697698/",
+    "terms": "Как сделать облако по образцу Heroku?",
+    "paraphrase": "Как разработать собственную платформу развёртывания приложений наподобие Heroku?"
+  },
+  {
+    "url": "https://habr.com/ru/articles/694482/",
+    "terms": "Какие открытые решения для MLOps можно сравнить?",
+    "paraphrase": "Как выбрать свободные инструменты для эксплуатации ML-моделей?"
+  },
+  {
+    "url": "https://habr.com/ru/articles/686924/",
+    "terms": "Как тестировать microservice mesh под нагрузкой?",
+    "paraphrase": "Как проверить поведение сетевого слоя микросервисов при большом трафике?"
+  },
+  {
+    "url": "https://habr.com/ru/articles/713962/",
+    "terms": "Что делать QA с плохой документацией?",
+    "paraphrase": "Как тестировать продукт с неполным описанием требований?"
+  },
+  {
+    "url": "https://habr.com/ru/articles/707892/",
+    "terms": "Как связать Test IT с автотестами в Postman?",
+    "paraphrase": "Как передать результаты проверок API из Postman в систему управления тестами?"
+  },
+  {
+    "url": "https://habr.com/ru/articles/704346/",
+    "terms": "Как устроена лаборатория NB-IoT?",
+    "paraphrase": "Где и как испытывают устройства узкополосного интернета вещей?"
+  },
+  {
+    "url": "https://habr.com/ru/articles/694310/",
+    "terms": "Как попасть на стажировку QA?",
+    "paraphrase": "Как начинающий тестировщик получил первый опыт в ИТ?"
+  },
+  {
+    "url": "https://doka.guide/a11y/a11y-html/",
+    "terms": "Какие основы доступности есть в HTML?",
+    "paraphrase": "Как сделать разметку страницы удобной для людей с ограничениями зрения?"
+  },
+  {
+    "url": "https://doka.guide/a11y/accessible-forms/",
+    "terms": "Как сделать форму доступной?",
+    "paraphrase": "Как помочь пользователю скринридера правильно заполнить поля и исправить ошибки?"
+  },
+  {
+    "url": "https://doka.guide/a11y/aria-atomic/",
+    "terms": "Зачем нужен aria-atomic?",
+    "paraphrase": "Как заставить скринридер прочитать весь изменившийся блок целиком?"
+  },
+  {
+    "url": "https://doka.guide/a11y/aria-checked/",
+    "terms": "Как задать aria-checked?",
+    "paraphrase": "Как сообщить вспомогательным технологиям, что флажок отмечен?"
+  },
+  {
+    "url": "https://doka.guide/a11y/aria-current/",
+    "terms": "Для чего нужен aria-current?",
+    "paraphrase": "Как обозначить для скринридера текущую страницу в навигации?"
+  },
+  {
+    "url": "https://doka.guide/a11y/aria-expanded/",
+    "terms": "Что означает aria-expanded?",
+    "paraphrase": "Как передать состояние развёрнутого или свёрнутого списка?"
+  },
+  {
+    "url": "https://doka.guide/a11y/aria-hidden/",
+    "terms": "Когда применять aria-hidden?",
+    "paraphrase": "Каким атрибутом убрать декоративный элемент из дерева доступности?"
+  },
+  {
+    "url": "https://doka.guide/a11y/aria-keyshortcuts/",
+    "terms": "Как использовать aria-keyshortcuts?",
+    "paraphrase": "Как объявить горячие клавиши элемента для вспомогательных технологий?"
+  },
+  {
+    "url": "https://doka.guide/a11y/aria-multiline/",
+    "terms": "Что делает aria-multiline?",
+    "paraphrase": "Как описать скринридеру поле для ввода нескольких строк?"
+  },
+  {
+    "url": "https://doka.guide/a11y/aria-valuetext/",
+    "terms": "Зачем нужен aria-valuetext?",
+    "paraphrase": "Как передать словами значение ползунка для программы экранного доступа?"
+  },
+  {
+    "url": "https://doka.guide/a11y/how-to-describe-pictures/",
+    "terms": "Как составить описание картинки?",
+    "paraphrase": "Что написать в альтернативном тексте для иллюстрации?"
+  },
+  {
+    "url": "https://doka.guide/a11y/prefers-contrast/",
+    "terms": "Как работает prefers-contrast?",
+    "paraphrase": "Как через CSS узнать, что пользователь предпочитает повышенный контраст?"
+  },
+  {
+    "url": "https://doka.guide/a11y/wcag/",
+    "terms": "Что такое WCAG?",
+    "paraphrase": "Какие международные рекомендации помогают оценить доступность веб-интерфейса?"
+  },
+  {
+    "url": "https://doka.guide/css/align-items/",
+    "terms": "Как применять align-items?",
+    "paraphrase": "Как выровнять элементы по поперечной оси flex-контейнера?"
+  },
+  {
+    "url": "https://doka.guide/css/backdrop-filter/",
+    "terms": "Что делает backdrop-filter?",
+    "paraphrase": "Как размыть задний план за полупрозрачным элементом?"
+  },
+  {
+    "url": "https://doka.guide/css/background-attachment/",
+    "terms": "Как работает background-attachment?",
+    "paraphrase": "Как сделать фон неподвижным во время прокрутки?"
+  },
+  {
+    "url": "https://learn.javascript.ru/type-conversions",
+    "terms": "Как устроено преобразование типов в JavaScript?",
+    "paraphrase": "Как в JS привести строку к числу и логическому значению?"
+  },
+  {
+    "url": "https://learn.javascript.ru/while-for",
+    "terms": "Чем различаются циклы while и for в JavaScript?",
+    "paraphrase": "Как в JS повторять действие, пока выполняется условие?"
+  },
+  {
+    "url": "https://learn.javascript.ru/debugging-chrome",
+    "terms": "Как работает отладка в браузере?",
+    "paraphrase": "Как поставить точку останова и посмотреть переменные в JavaScript?"
+  },
+  {
+    "url": "https://learn.javascript.ru/object-methods",
+    "terms": "Как используется this в методах объекта?",
+    "paraphrase": "Как функция в JS получает доступ к тому объекту, через который её вызвали?"
+  },
+  {
+    "url": "https://learn.javascript.ru/symbol",
+    "terms": "Что такое Symbol в JavaScript?",
+    "paraphrase": "Как создать уникальный ключ свойства объекта в JS?"
+  },
+  {
+    "url": "https://learn.javascript.ru/array-methods",
+    "terms": "Какие методы массивов есть в JavaScript?",
+    "paraphrase": "Как перебрать, отфильтровать и преобразовать список значений в JS?"
+  },
+  {
+    "url": "https://learn.javascript.ru/weakmap-weakset",
+    "terms": "Зачем нужны WeakMap и WeakSet?",
+    "paraphrase": "Как хранить ключи-объекты, не мешая сборщику мусора их удалять?"
+  },
+  {
+    "url": "https://learn.javascript.ru/settimeout-setinterval",
+    "terms": "Чем отличаются setTimeout и setInterval?",
+    "paraphrase": "Как запланировать однократное и периодическое выполнение функции в браузере?"
+  },
+  {
+    "url": "https://learn.javascript.ru/prototype-inheritance",
+    "terms": "Как работает прототипное наследование JavaScript?",
+    "paraphrase": "Почему в JS объект может получить свойство, которого у него самого нет?"
+  },
+  {
+    "url": "https://learn.javascript.ru/promise-chaining",
+    "terms": "Как построить цепочку промисов?",
+    "paraphrase": "Как передать результат одной асинхронной операции следующей через then?"
+  },
+  {
+    "url": "https://learn.javascript.ru/promisify",
+    "terms": "Что такое промисификация?",
+    "paraphrase": "Как обернуть функцию с колбэком в Promise?"
+  },
+  {
+    "url": "https://learn.javascript.ru/generators",
+    "terms": "Как устроены генераторы JavaScript?",
+    "paraphrase": "Как приостанавливать и продолжать выполнение функции с помощью yield?"
+  },
+  {
+    "url": "https://learn.javascript.ru/import-export",
+    "terms": "Как работают export и import в JavaScript?",
+    "paraphrase": "Как передать функцию из одного модуля JS в другой?"
+  },
+  {
+    "url": "https://learn.javascript.ru/focus-blur",
+    "terms": "Чем различаются focus и blur?",
+    "paraphrase": "Как отследить переход курсора в поле ввода и выход из него?"
+  },
+  {
+    "url": "https://learn.javascript.ru/text-decoder",
+    "terms": "Зачем нужны TextDecoder и TextEncoder?",
+    "paraphrase": "Как в JavaScript преобразовать текст в байты и восстановить строку?"
+  },
+  {
+    "url": "https://learn.javascript.ru/fetch-abort",
+    "terms": "Как прервать запрос fetch?",
+    "paraphrase": "Как отменить уже запущенную загрузку данных через AbortController?"
+  }
+]

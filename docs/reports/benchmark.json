@@ -1,0 +1,2309 @@
+{
+  "chunks": 1662,
+  "results": {
+    "bm25": {
+      "Термины": {
+        "recall@5": 1.0,
+        "mrr@5": 0.925,
+        "median_ms": 9.475000000000001,
+        "queries": [
+          {
+            "query": "Как распознать рукописный текст в архивах?",
+            "target": "https://habr.com/ru/articles/712510/",
+            "rank": 1,
+            "latency_ms": 9.38,
+            "top5": [
+              {
+                "url": "https://habr.com/ru/articles/712510/",
+                "part": 1
+              },
+              {
+                "url": "https://habr.com/ru/articles/712510/",
+                "part": 5
+              },
+              {
+                "url": "https://habr.com/ru/articles/712510/",
+                "part": 6
+              },
+              {
+                "url": "https://habr.com/ru/articles/712510/",
+                "part": 7
+              },
+              {
+                "url": "https://habr.com/ru/articles/478208/",
+                "part": 2
+              }
+            ]
+          },
+          {
+            "query": "Дистилляция BERT для классификации",
+            "target": "https://habr.com/ru/articles/692570/",
+            "rank": 1,
+            "latency_ms": 9.86,
+            "top5": [
+              {
+                "url": "https://habr.com/ru/articles/692570/",
+                "part": 1
+              },
+              {
+                "url": "https://habr.com/ru/articles/692570/",
+                "part": 8
+              },
+              {
+                "url": "https://habr.com/ru/articles/692570/",
+                "part": 5
+              },
+              {
+                "url": "https://habr.com/ru/articles/692570/",
+                "part": 9
+              },
+              {
+                "url": "https://habr.com/ru/articles/692570/",
+                "part": 4
+              }
+            ]
+          },
+          {
+            "query": "Как найти похожие товары в рекомендательных системах?",
+            "target": "https://habr.com/ru/articles/580162/",
+            "rank": 1,
+            "latency_ms": 10.02,
+            "top5": [
+              {
+                "url": "https://habr.com/ru/articles/580162/",
+                "part": 1
+              },
+              {
+                "url": "https://habr.com/ru/articles/580162/",
+                "part": 6
+              },
+              {
+                "url": "https://habr.com/ru/articles/580162/",
+                "part": 3
+              },
+              {
+                "url": "https://habr.com/ru/articles/580162/",
+                "part": 2
+              },
+              {
+                "url": "https://habr.com/ru/articles/580162/",
+                "part": 5
+              }
+            ]
+          },
+          {
+            "query": "Прогноз времени прибытия Uber",
+            "target": "https://habr.com/ru/articles/653317/",
+            "rank": 1,
+            "latency_ms": 5.61,
+            "top5": [
+              {
+                "url": "https://habr.com/ru/articles/653317/",
+                "part": 1
+              },
+              {
+                "url": "https://habr.com/ru/articles/653317/",
+                "part": 4
+              },
+              {
+                "url": "https://habr.com/ru/articles/653317/",
+                "part": 5
+              },
+              {
+                "url": "https://habr.com/ru/articles/653317/",
+                "part": 2
+              },
+              {
+                "url": "https://habr.com/ru/articles/653317/",
+                "part": 8
+              }
+            ]
+          },
+          {
+            "query": "Визуализация потока Kafka в Grafana",
+            "target": "https://habr.com/ru/articles/682582/",
+            "rank": 1,
+            "latency_ms": 10.17,
+            "top5": [
+              {
+                "url": "https://habr.com/ru/articles/682582/",
+                "part": 1
+              },
+              {
+                "url": "https://habr.com/ru/articles/682582/",
+                "part": 11
+              },
+              {
+                "url": "https://habr.com/ru/articles/682582/",
+                "part": 8
+              },
+              {
+                "url": "https://habr.com/ru/articles/682582/",
+                "part": 10
+              },
+              {
+                "url": "https://habr.com/ru/articles/682582/",
+                "part": 2
+              }
+            ]
+          },
+          {
+            "query": "Как определить, что текст написала нейросеть?",
+            "target": "https://habr.com/ru/articles/702424/",
+            "rank": 4,
+            "latency_ms": 9.05,
+            "top5": [
+              {
+                "url": "https://habr.com/ru/articles/709944/",
+                "part": 10
+              },
+              {
+                "url": "https://habr.com/ru/articles/712510/",
+                "part": 2
+              },
+              {
+                "url": "https://habr.com/ru/articles/712510/",
+                "part": 3
+              },
+              {
+                "url": "https://habr.com/ru/articles/702424/",
+                "part": 3
+              },
+              {
+                "url": "https://habr.com/ru/articles/707346/",
+                "part": 5
+              }
+            ]
+          },
+          {
+            "query": "Анализ отзывов в геопоиске Яндекса",
+            "target": "https://habr.com/ru/articles/665132/",
+            "rank": 1,
+            "latency_ms": 9.57,
+            "top5": [
+              {
+                "url": "https://habr.com/ru/articles/665132/",
+                "part": 3
+              },
+              {
+                "url": "https://habr.com/ru/articles/665132/",
+                "part": 2
+              },
+              {
+                "url": "https://habr.com/ru/articles/665132/",
+                "part": 1
+              },
+              {
+                "url": "https://habr.com/ru/articles/548908/",
+                "part": 7
+              },
+              {
+                "url": "https://habr.com/ru/articles/665132/",
+                "part": 7
+              }
+            ]
+          },
+          {
+            "query": "Алгоритмы суммаризации текста",
+            "target": "https://habr.com/ru/articles/514540/",
+            "rank": 1,
+            "latency_ms": 4.47,
+            "top5": [
+              {
+                "url": "https://habr.com/ru/articles/514540/",
+                "part": 4
+              },
+              {
+                "url": "https://habr.com/ru/articles/514540/",
+                "part": 6
+              },
+              {
+                "url": "https://habr.com/ru/articles/514540/",
+                "part": 1
+              },
+              {
+                "url": "https://habr.com/ru/articles/514540/",
+                "part": 3
+              },
+              {
+                "url": "https://habr.com/ru/articles/580162/",
+                "part": 1
+              }
+            ]
+          },
+          {
+            "query": "Как обучить модель с Apache Cassandra и Spark?",
+            "target": "https://habr.com/ru/articles/692800/",
+            "rank": 1,
+            "latency_ms": 11.19,
+            "top5": [
+              {
+                "url": "https://habr.com/ru/articles/692800/",
+                "part": 1
+              },
+              {
+                "url": "https://habr.com/ru/articles/692800/",
+                "part": 6
+              },
+              {
+                "url": "https://habr.com/ru/articles/692800/",
+                "part": 5
+              },
+              {
+                "url": "https://habr.com/ru/articles/692800/",
+                "part": 2
+              },
+              {
+                "url": "https://habr.com/ru/articles/692800/",
+                "part": 3
+              }
+            ]
+          },
+          {
+            "query": "Сравнение сервисов распознавания интентов",
+            "target": "https://habr.com/ru/articles/695402/",
+            "rank": 1,
+            "latency_ms": 3.16,
+            "top5": [
+              {
+                "url": "https://habr.com/ru/articles/695402/",
+                "part": 5
+              },
+              {
+                "url": "https://habr.com/ru/articles/695402/",
+                "part": 3
+              },
+              {
+                "url": "https://habr.com/ru/articles/695402/",
+                "part": 6
+              },
+              {
+                "url": "https://habr.com/ru/articles/695402/",
+                "part": 2
+              },
+              {
+                "url": "https://habr.com/ru/articles/675124/",
+                "part": 3
+              }
+            ]
+          }
+        ]
+      },
+      "Перефразировки": {
+        "recall@5": 0.5,
+        "mrr@5": 0.35333333333333333,
+        "median_ms": 10.195,
+        "queries": [
+          {
+            "query": "Как компьютеру прочитать старые записи о моих предках?",
+            "target": "https://habr.com/ru/articles/712510/",
+            "rank": 3,
+            "latency_ms": 8.47,
+            "top5": [
+              {
+                "url": "https://habr.com/ru/articles/413071/",
+                "part": 2
+              },
+              {
+                "url": "https://habr.com/ru/articles/712140/",
+                "part": 1
+              },
+              {
+                "url": "https://habr.com/ru/articles/712510/",
+                "part": 9
+              },
+              {
+                "url": "https://habr.com/ru/articles/414317/",
+                "part": 23
+              },
+              {
+                "url": "https://habr.com/ru/articles/580162/",
+                "part": 5
+              }
+            ]
+          },
+          {
+            "query": "Как сделать маленькую модель из большой для определения класса?",
+            "target": "https://habr.com/ru/articles/692570/",
+            "rank": null,
+            "latency_ms": 11.41,
+            "top5": [
+              {
+                "url": "https://habr.com/ru/articles/678808/",
+                "part": 6
+              },
+              {
+                "url": "https://habr.com/ru/articles/436088/",
+                "part": 2
+              },
+              {
+                "url": "https://habr.com/ru/articles/584622/",
+                "part": 9
+              },
+              {
+                "url": "https://habr.com/ru/articles/516098/",
+                "part": 12
+              },
+              {
+                "url": "https://habr.com/ru/articles/678808/",
+                "part": 5
+              }
+            ]
+          },
+          {
+            "query": "Как подобрать пользователю следующее видео на основе предыдущего?",
+            "target": "https://habr.com/ru/articles/580162/",
+            "rank": null,
+            "latency_ms": 11.85,
+            "top5": [
+              {
+                "url": "https://habr.com/ru/articles/590135/",
+                "part": 4
+              },
+              {
+                "url": "https://habr.com/ru/articles/460073/",
+                "part": 3
+              },
+              {
+                "url": "https://habr.com/ru/articles/507562/",
+                "part": 3
+              },
+              {
+                "url": "https://habr.com/ru/articles/452894/",
+                "part": 4
+              },
+              {
+                "url": "https://habr.com/ru/articles/507562/",
+                "part": 1
+              }
+            ]
+          },
+          {
+            "query": "Сколько минут ждать машину после заказа такси?",
+            "target": "https://habr.com/ru/articles/653317/",
+            "rank": null,
+            "latency_ms": 7.8,
+            "top5": [
+              {
+                "url": "https://habr.com/ru/articles/481538/",
+                "part": 8
+              },
+              {
+                "url": "https://habr.com/ru/articles/593675/",
+                "part": 1
+              },
+              {
+                "url": "https://habr.com/ru/articles/506098/",
+                "part": 2
+              },
+              {
+                "url": "https://habr.com/ru/articles/473570/",
+                "part": 12
+              },
+              {
+                "url": "https://habr.com/ru/articles/593675/",
+                "part": 3
+              }
+            ]
+          },
+          {
+            "query": "Как вывести сообщения из топика на дашборд?",
+            "target": "https://habr.com/ru/articles/682582/",
+            "rank": null,
+            "latency_ms": 9.91,
+            "top5": [
+              {
+                "url": "https://habr.com/ru/articles/474984/",
+                "part": 5
+              },
+              {
+                "url": "https://habr.com/ru/articles/681070/",
+                "part": 5
+              },
+              {
+                "url": "https://habr.com/ru/articles/474984/",
+                "part": 1
+              },
+              {
+                "url": "https://habr.com/ru/articles/474984/",
+                "part": 2
+              },
+              {
+                "url": "https://habr.com/ru/articles/549768/",
+                "part": 3
+              }
+            ]
+          },
+          {
+            "query": "Как отличить написанное человеком от машинной генерации?",
+            "target": "https://habr.com/ru/articles/702424/",
+            "rank": 5,
+            "latency_ms": 10.55,
+            "top5": [
+              {
+                "url": "https://habr.com/ru/articles/511764/",
+                "part": 1
+              },
+              {
+                "url": "https://habr.com/ru/articles/514540/",
+                "part": 5
+              },
+              {
+                "url": "https://habr.com/ru/articles/425387/",
+                "part": 5
+              },
+              {
+                "url": "https://habr.com/ru/articles/432580/",
+                "part": 1
+              },
+              {
+                "url": "https://habr.com/ru/articles/702424/",
+                "part": 1
+              }
+            ]
+          },
+          {
+            "query": "Как быстро узнать, что посетителям понравилось в кафе?",
+            "target": "https://habr.com/ru/articles/665132/",
+            "rank": 1,
+            "latency_ms": 10.48,
+            "top5": [
+              {
+                "url": "https://habr.com/ru/articles/665132/",
+                "part": 1
+              },
+              {
+                "url": "https://habr.com/ru/articles/698242/",
+                "part": 7
+              },
+              {
+                "url": "https://habr.com/ru/articles/707346/",
+                "part": 2
+              },
+              {
+                "url": "https://habr.com/ru/articles/665132/",
+                "part": 8
+              },
+              {
+                "url": "https://habr.com/ru/articles/698242/",
+                "part": 6
+              }
+            ]
+          },
+          {
+            "query": "Как автоматически получить краткий пересказ длинного документа?",
+            "target": "https://habr.com/ru/articles/514540/",
+            "rank": 1,
+            "latency_ms": 9.91,
+            "top5": [
+              {
+                "url": "https://habr.com/ru/articles/514540/",
+                "part": 4
+              },
+              {
+                "url": "https://habr.com/ru/articles/712510/",
+                "part": 3
+              },
+              {
+                "url": "https://habr.com/ru/articles/543448/",
+                "part": 2
+              },
+              {
+                "url": "https://habr.com/ru/articles/444596/",
+                "part": 5
+              },
+              {
+                "url": "https://habr.com/ru/articles/496566/",
+                "part": 4
+              }
+            ]
+          },
+          {
+            "query": "Как связать распределённое хранилище с обработкой больших данных?",
+            "target": "https://habr.com/ru/articles/692800/",
+            "rank": 1,
+            "latency_ms": 8.87,
+            "top5": [
+              {
+                "url": "https://habr.com/ru/articles/692800/",
+                "part": 2
+              },
+              {
+                "url": "https://habr.com/ru/articles/707346/",
+                "part": 2
+              },
+              {
+                "url": "https://habr.com/ru/articles/461803/",
+                "part": 6
+              },
+              {
+                "url": "https://habr.com/ru/articles/707346/",
+                "part": 3
+              },
+              {
+                "url": "https://habr.com/ru/articles/681070/",
+                "part": 1
+              }
+            ]
+          },
+          {
+            "query": "Как понять намерение клиента в диалоге с ботом?",
+            "target": "https://habr.com/ru/articles/695402/",
+            "rank": null,
+            "latency_ms": 10.87,
+            "top5": [
+              {
+                "url": "https://habr.com/ru/articles/460073/",
+                "part": 2
+              },
+              {
+                "url": "https://habr.com/ru/articles/648063/",
+                "part": 2
+              },
+              {
+                "url": "https://habr.com/ru/articles/516098/",
+                "part": 20
+              },
+              {
+                "url": "https://habr.com/ru/articles/458094/",
+                "part": 8
+              },
+              {
+                "url": "https://habr.com/ru/articles/681070/",
+                "part": 1
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "dense": {
+      "Термины": {
+        "recall@5": 1.0,
+        "mrr@5": 1.0,
+        "median_ms": 2.5149999999999997,
+        "queries": [
+          {
+            "query": "Как распознать рукописный текст в архивах?",
+            "target": "https://habr.com/ru/articles/712510/",
+            "rank": 1,
+            "latency_ms": 2.89,
+            "top5": [
+              {
+                "url": "https://habr.com/ru/articles/712510/",
+                "part": 1
+              },
+              {
+                "url": "https://habr.com/ru/articles/712510/",
+                "part": 5
+              },
+              {
+                "url": "https://habr.com/ru/articles/712510/",
+                "part": 6
+              },
+              {
+                "url": "https://habr.com/ru/articles/712510/",
+                "part": 9
+              },
+              {
+                "url": "https://habr.com/ru/articles/712510/",
+                "part": 3
+              }
+            ]
+          },
+          {
+            "query": "Дистилляция BERT для классификации",
+            "target": "https://habr.com/ru/articles/692570/",
+            "rank": 1,
+            "latency_ms": 2.57,
+            "top5": [
+              {
+                "url": "https://habr.com/ru/articles/692570/",
+                "part": 1
+              },
+              {
+                "url": "https://habr.com/ru/articles/692570/",
+                "part": 5
+              },
+              {
+                "url": "https://habr.com/ru/articles/692570/",
+                "part": 8
+              },
+              {
+                "url": "https://habr.com/ru/articles/692570/",
+                "part": 7
+              },
+              {
+                "url": "https://habr.com/ru/articles/692570/",
+                "part": 9
+              }
+            ]
+          },
+          {
+            "query": "Как найти похожие товары в рекомендательных системах?",
+            "target": "https://habr.com/ru/articles/580162/",
+            "rank": 1,
+            "latency_ms": 2.74,
+            "top5": [
+              {
+                "url": "https://habr.com/ru/articles/580162/",
+                "part": 1
+              },
+              {
+                "url": "https://habr.com/ru/articles/580162/",
+                "part": 6
+              },
+              {
+                "url": "https://habr.com/ru/articles/580162/",
+                "part": 4
+              },
+              {
+                "url": "https://habr.com/ru/articles/430216/",
+                "part": 6
+              },
+              {
+                "url": "https://habr.com/ru/articles/430216/",
+                "part": 5
+              }
+            ]
+          },
+          {
+            "query": "Прогноз времени прибытия Uber",
+            "target": "https://habr.com/ru/articles/653317/",
+            "rank": 1,
+            "latency_ms": 2.22,
+            "top5": [
+              {
+                "url": "https://habr.com/ru/articles/653317/",
+                "part": 1
+              },
+              {
+                "url": "https://habr.com/ru/articles/653317/",
+                "part": 2
+              },
+              {
+                "url": "https://habr.com/ru/articles/653317/",
+                "part": 3
+              },
+              {
+                "url": "https://habr.com/ru/articles/653317/",
+                "part": 8
+              },
+              {
+                "url": "https://habr.com/ru/articles/653317/",
+                "part": 9
+              }
+            ]
+          },
+          {
+            "query": "Визуализация потока Kafka в Grafana",
+            "target": "https://habr.com/ru/articles/682582/",
+            "rank": 1,
+            "latency_ms": 2.55,
+            "top5": [
+              {
+                "url": "https://habr.com/ru/articles/682582/",
+                "part": 1
+              },
+              {
+                "url": "https://habr.com/ru/articles/682582/",
+                "part": 11
+              },
+              {
+                "url": "https://habr.com/ru/articles/682582/",
+                "part": 2
+              },
+              {
+                "url": "https://habr.com/ru/articles/682582/",
+                "part": 10
+              },
+              {
+                "url": "https://habr.com/ru/articles/682582/",
+                "part": 4
+              }
+            ]
+          },
+          {
+            "query": "Как определить, что текст написала нейросеть?",
+            "target": "https://habr.com/ru/articles/702424/",
+            "rank": 1,
+            "latency_ms": 2.25,
+            "top5": [
+              {
+                "url": "https://habr.com/ru/articles/702424/",
+                "part": 9
+              },
+              {
+                "url": "https://habr.com/ru/articles/702424/",
+                "part": 3
+              },
+              {
+                "url": "https://habr.com/ru/articles/709944/",
+                "part": 10
+              },
+              {
+                "url": "https://habr.com/ru/articles/712510/",
+                "part": 7
+              },
+              {
+                "url": "https://habr.com/ru/articles/678808/",
+                "part": 4
+              }
+            ]
+          },
+          {
+            "query": "Анализ отзывов в геопоиске Яндекса",
+            "target": "https://habr.com/ru/articles/665132/",
+            "rank": 1,
+            "latency_ms": 2.27,
+            "top5": [
+              {
+                "url": "https://habr.com/ru/articles/665132/",
+                "part": 8
+              },
+              {
+                "url": "https://habr.com/ru/articles/665132/",
+                "part": 1
+              },
+              {
+                "url": "https://habr.com/ru/articles/665132/",
+                "part": 3
+              },
+              {
+                "url": "https://habr.com/ru/articles/665132/",
+                "part": 4
+              },
+              {
+                "url": "https://habr.com/ru/articles/665132/",
+                "part": 7
+              }
+            ]
+          },
+          {
+            "query": "Алгоритмы суммаризации текста",
+            "target": "https://habr.com/ru/articles/514540/",
+            "rank": 1,
+            "latency_ms": 2.21,
+            "top5": [
+              {
+                "url": "https://habr.com/ru/articles/514540/",
+                "part": 6
+              },
+              {
+                "url": "https://habr.com/ru/articles/514540/",
+                "part": 1
+              },
+              {
+                "url": "https://habr.com/ru/articles/514540/",
+                "part": 4
+              },
+              {
+                "url": "https://habr.com/ru/articles/514540/",
+                "part": 2
+              },
+              {
+                "url": "https://habr.com/ru/articles/516098/",
+                "part": 5
+              }
+            ]
+          },
+          {
+            "query": "Как обучить модель с Apache Cassandra и Spark?",
+            "target": "https://habr.com/ru/articles/692800/",
+            "rank": 1,
+            "latency_ms": 2.53,
+            "top5": [
+              {
+                "url": "https://habr.com/ru/articles/692800/",
+                "part": 1
+              },
+              {
+                "url": "https://habr.com/ru/articles/692800/",
+                "part": 3
+              },
+              {
+                "url": "https://habr.com/ru/articles/692800/",
+                "part": 6
+              },
+              {
+                "url": "https://habr.com/ru/articles/692800/",
+                "part": 2
+              },
+              {
+                "url": "https://habr.com/ru/articles/692800/",
+                "part": 5
+              }
+            ]
+          },
+          {
+            "query": "Сравнение сервисов распознавания интентов",
+            "target": "https://habr.com/ru/articles/695402/",
+            "rank": 1,
+            "latency_ms": 2.5,
+            "top5": [
+              {
+                "url": "https://habr.com/ru/articles/695402/",
+                "part": 6
+              },
+              {
+                "url": "https://habr.com/ru/articles/695402/",
+                "part": 5
+              },
+              {
+                "url": "https://habr.com/ru/articles/695402/",
+                "part": 3
+              },
+              {
+                "url": "https://habr.com/ru/articles/695402/",
+                "part": 2
+              },
+              {
+                "url": "https://habr.com/ru/articles/695402/",
+                "part": 1
+              }
+            ]
+          }
+        ]
+      },
+      "Перефразировки": {
+        "recall@5": 0.4,
+        "mrr@5": 0.2533333333333333,
+        "median_ms": 2.5549999999999997,
+        "queries": [
+          {
+            "query": "Как компьютеру прочитать старые записи о моих предках?",
+            "target": "https://habr.com/ru/articles/712510/",
+            "rank": 1,
+            "latency_ms": 2.6,
+            "top5": [
+              {
+                "url": "https://habr.com/ru/articles/712510/",
+                "part": 1
+              },
+              {
+                "url": "https://habr.com/ru/articles/712510/",
+                "part": 9
+              },
+              {
+                "url": "https://habr.com/ru/articles/712510/",
+                "part": 2
+              },
+              {
+                "url": "https://habr.com/ru/articles/652275/",
+                "part": 5
+              },
+              {
+                "url": "https://habr.com/ru/articles/712510/",
+                "part": 6
+              }
+            ]
+          },
+          {
+            "query": "Как сделать маленькую модель из большой для определения класса?",
+            "target": "https://habr.com/ru/articles/692570/",
+            "rank": null,
+            "latency_ms": 2.57,
+            "top5": [
+              {
+                "url": "https://habr.com/ru/articles/485232/",
+                "part": 5
+              },
+              {
+                "url": "https://habr.com/ru/articles/570736/",
+                "part": 9
+              },
+              {
+                "url": "https://habr.com/ru/articles/513444/",
+                "part": 2
+              },
+              {
+                "url": "https://habr.com/ru/articles/478208/",
+                "part": 14
+              },
+              {
+                "url": "https://habr.com/ru/articles/648063/",
+                "part": 1
+              }
+            ]
+          },
+          {
+            "query": "Как подобрать пользователю следующее видео на основе предыдущего?",
+            "target": "https://habr.com/ru/articles/580162/",
+            "rank": null,
+            "latency_ms": 3.02,
+            "top5": [
+              {
+                "url": "https://habr.com/ru/articles/524388/",
+                "part": 1
+              },
+              {
+                "url": "https://habr.com/ru/articles/662325/",
+                "part": 2
+              },
+              {
+                "url": "https://habr.com/ru/articles/460073/",
+                "part": 3
+              },
+              {
+                "url": "https://habr.com/ru/articles/478208/",
+                "part": 16
+              },
+              {
+                "url": "https://habr.com/ru/articles/451214/",
+                "part": 12
+              }
+            ]
+          },
+          {
+            "query": "Сколько минут ждать машину после заказа такси?",
+            "target": "https://habr.com/ru/articles/653317/",
+            "rank": null,
+            "latency_ms": 2.09,
+            "top5": [
+              {
+                "url": "https://habr.com/ru/articles/593675/",
+                "part": 2
+              },
+              {
+                "url": "https://habr.com/ru/articles/593675/",
+                "part": 1
+              },
+              {
+                "url": "https://habr.com/ru/articles/593675/",
+                "part": 3
+              },
+              {
+                "url": "https://habr.com/ru/articles/593675/",
+                "part": 6
+              },
+              {
+                "url": "https://habr.com/ru/articles/517136/",
+                "part": 3
+              }
+            ]
+          },
+          {
+            "query": "Как вывести сообщения из топика на дашборд?",
+            "target": "https://habr.com/ru/articles/682582/",
+            "rank": null,
+            "latency_ms": 2.54,
+            "top5": [
+              {
+                "url": "https://habr.com/ru/articles/549768/",
+                "part": 3
+              },
+              {
+                "url": "https://habr.com/ru/articles/469625/",
+                "part": 6
+              },
+              {
+                "url": "https://habr.com/ru/articles/676300/",
+                "part": 2
+              },
+              {
+                "url": "https://habr.com/ru/articles/676300/",
+                "part": 3
+              },
+              {
+                "url": "https://habr.com/ru/articles/549768/",
+                "part": 2
+              }
+            ]
+          },
+          {
+            "query": "Как отличить написанное человеком от машинной генерации?",
+            "target": "https://habr.com/ru/articles/702424/",
+            "rank": 3,
+            "latency_ms": 2.32,
+            "top5": [
+              {
+                "url": "https://habr.com/ru/articles/493556/",
+                "part": 6
+              },
+              {
+                "url": "https://habr.com/ru/articles/452894/",
+                "part": 1
+              },
+              {
+                "url": "https://habr.com/ru/articles/702424/",
+                "part": 1
+              },
+              {
+                "url": "https://habr.com/ru/articles/511764/",
+                "part": 1
+              },
+              {
+                "url": "https://habr.com/ru/articles/580876/",
+                "part": 5
+              }
+            ]
+          },
+          {
+            "query": "Как быстро узнать, что посетителям понравилось в кафе?",
+            "target": "https://habr.com/ru/articles/665132/",
+            "rank": 1,
+            "latency_ms": 2.57,
+            "top5": [
+              {
+                "url": "https://habr.com/ru/articles/665132/",
+                "part": 1
+              },
+              {
+                "url": "https://habr.com/ru/articles/493566/",
+                "part": 2
+              },
+              {
+                "url": "https://habr.com/ru/articles/506098/",
+                "part": 1
+              },
+              {
+                "url": "https://habr.com/ru/articles/665132/",
+                "part": 2
+              },
+              {
+                "url": "https://habr.com/ru/articles/593675/",
+                "part": 6
+              }
+            ]
+          },
+          {
+            "query": "Как автоматически получить краткий пересказ длинного документа?",
+            "target": "https://habr.com/ru/articles/514540/",
+            "rank": null,
+            "latency_ms": 2.33,
+            "top5": [
+              {
+                "url": "https://habr.com/ru/articles/712510/",
+                "part": 2
+              },
+              {
+                "url": "https://habr.com/ru/articles/712510/",
+                "part": 1
+              },
+              {
+                "url": "https://habr.com/ru/articles/712510/",
+                "part": 9
+              },
+              {
+                "url": "https://habr.com/ru/articles/593675/",
+                "part": 6
+              },
+              {
+                "url": "https://habr.com/ru/articles/712510/",
+                "part": 3
+              }
+            ]
+          },
+          {
+            "query": "Как связать распределённое хранилище с обработкой больших данных?",
+            "target": "https://habr.com/ru/articles/692800/",
+            "rank": null,
+            "latency_ms": 3.04,
+            "top5": [
+              {
+                "url": "https://habr.com/ru/articles/657351/",
+                "part": 5
+              },
+              {
+                "url": "https://habr.com/ru/articles/657351/",
+                "part": 1
+              },
+              {
+                "url": "https://habr.com/ru/articles/657351/",
+                "part": 4
+              },
+              {
+                "url": "https://habr.com/ru/articles/704938/",
+                "part": 8
+              },
+              {
+                "url": "https://habr.com/ru/articles/480846/",
+                "part": 6
+              }
+            ]
+          },
+          {
+            "query": "Как понять намерение клиента в диалоге с ботом?",
+            "target": "https://habr.com/ru/articles/695402/",
+            "rank": 5,
+            "latency_ms": 2.28,
+            "top5": [
+              {
+                "url": "https://habr.com/ru/articles/460073/",
+                "part": 2
+              },
+              {
+                "url": "https://habr.com/ru/articles/527670/",
+                "part": 1
+              },
+              {
+                "url": "https://habr.com/ru/articles/527670/",
+                "part": 2
+              },
+              {
+                "url": "https://habr.com/ru/articles/648063/",
+                "part": 2
+              },
+              {
+                "url": "https://habr.com/ru/articles/695402/",
+                "part": 1
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "hybrid": {
+      "Термины": {
+        "recall@5": 1.0,
+        "mrr@5": 0.95,
+        "median_ms": 40.585,
+        "queries": [
+          {
+            "query": "Как распознать рукописный текст в архивах?",
+            "target": "https://habr.com/ru/articles/712510/",
+            "rank": 1,
+            "latency_ms": 37.34,
+            "top5": [
+              {
+                "url": "https://habr.com/ru/articles/712510/",
+                "part": 1
+              },
+              {
+                "url": "https://habr.com/ru/articles/712510/",
+                "part": 5
+              },
+              {
+                "url": "https://habr.com/ru/articles/712510/",
+                "part": 6
+              },
+              {
+                "url": "https://habr.com/ru/articles/712510/",
+                "part": 7
+              },
+              {
+                "url": "https://habr.com/ru/articles/712510/",
+                "part": 3
+              }
+            ]
+          },
+          {
+            "query": "Дистилляция BERT для классификации",
+            "target": "https://habr.com/ru/articles/692570/",
+            "rank": 1,
+            "latency_ms": 39.79,
+            "top5": [
+              {
+                "url": "https://habr.com/ru/articles/692570/",
+                "part": 1
+              },
+              {
+                "url": "https://habr.com/ru/articles/692570/",
+                "part": 5
+              },
+              {
+                "url": "https://habr.com/ru/articles/692570/",
+                "part": 8
+              },
+              {
+                "url": "https://habr.com/ru/articles/692570/",
+                "part": 9
+              },
+              {
+                "url": "https://habr.com/ru/articles/692570/",
+                "part": 7
+              }
+            ]
+          },
+          {
+            "query": "Как найти похожие товары в рекомендательных системах?",
+            "target": "https://habr.com/ru/articles/580162/",
+            "rank": 1,
+            "latency_ms": 42.88,
+            "top5": [
+              {
+                "url": "https://habr.com/ru/articles/580162/",
+                "part": 1
+              },
+              {
+                "url": "https://habr.com/ru/articles/580162/",
+                "part": 6
+              },
+              {
+                "url": "https://habr.com/ru/articles/580162/",
+                "part": 4
+              },
+              {
+                "url": "https://habr.com/ru/articles/580162/",
+                "part": 3
+              },
+              {
+                "url": "https://habr.com/ru/articles/430216/",
+                "part": 6
+              }
+            ]
+          },
+          {
+            "query": "Прогноз времени прибытия Uber",
+            "target": "https://habr.com/ru/articles/653317/",
+            "rank": 1,
+            "latency_ms": 31.72,
+            "top5": [
+              {
+                "url": "https://habr.com/ru/articles/653317/",
+                "part": 1
+              },
+              {
+                "url": "https://habr.com/ru/articles/653317/",
+                "part": 2
+              },
+              {
+                "url": "https://habr.com/ru/articles/653317/",
+                "part": 8
+              },
+              {
+                "url": "https://habr.com/ru/articles/653317/",
+                "part": 9
+              },
+              {
+                "url": "https://habr.com/ru/articles/653317/",
+                "part": 3
+              }
+            ]
+          },
+          {
+            "query": "Визуализация потока Kafka в Grafana",
+            "target": "https://habr.com/ru/articles/682582/",
+            "rank": 1,
+            "latency_ms": 49.26,
+            "top5": [
+              {
+                "url": "https://habr.com/ru/articles/682582/",
+                "part": 1
+              },
+              {
+                "url": "https://habr.com/ru/articles/682582/",
+                "part": 11
+              },
+              {
+                "url": "https://habr.com/ru/articles/682582/",
+                "part": 2
+              },
+              {
+                "url": "https://habr.com/ru/articles/682582/",
+                "part": 10
+              },
+              {
+                "url": "https://habr.com/ru/articles/682582/",
+                "part": 4
+              }
+            ]
+          },
+          {
+            "query": "Как определить, что текст написала нейросеть?",
+            "target": "https://habr.com/ru/articles/702424/",
+            "rank": 2,
+            "latency_ms": 41.38,
+            "top5": [
+              {
+                "url": "https://habr.com/ru/articles/709944/",
+                "part": 10
+              },
+              {
+                "url": "https://habr.com/ru/articles/702424/",
+                "part": 3
+              },
+              {
+                "url": "https://habr.com/ru/articles/702424/",
+                "part": 9
+              },
+              {
+                "url": "https://habr.com/ru/articles/702424/",
+                "part": 1
+              },
+              {
+                "url": "https://habr.com/ru/articles/707346/",
+                "part": 5
+              }
+            ]
+          },
+          {
+            "query": "Анализ отзывов в геопоиске Яндекса",
+            "target": "https://habr.com/ru/articles/665132/",
+            "rank": 1,
+            "latency_ms": 55.36,
+            "top5": [
+              {
+                "url": "https://habr.com/ru/articles/665132/",
+                "part": 3
+              },
+              {
+                "url": "https://habr.com/ru/articles/665132/",
+                "part": 1
+              },
+              {
+                "url": "https://habr.com/ru/articles/665132/",
+                "part": 2
+              },
+              {
+                "url": "https://habr.com/ru/articles/665132/",
+                "part": 7
+              },
+              {
+                "url": "https://habr.com/ru/articles/548908/",
+                "part": 7
+              }
+            ]
+          },
+          {
+            "query": "Алгоритмы суммаризации текста",
+            "target": "https://habr.com/ru/articles/514540/",
+            "rank": 1,
+            "latency_ms": 20.79,
+            "top5": [
+              {
+                "url": "https://habr.com/ru/articles/514540/",
+                "part": 6
+              },
+              {
+                "url": "https://habr.com/ru/articles/514540/",
+                "part": 4
+              },
+              {
+                "url": "https://habr.com/ru/articles/514540/",
+                "part": 1
+              },
+              {
+                "url": "https://habr.com/ru/articles/514540/",
+                "part": 3
+              },
+              {
+                "url": "https://habr.com/ru/articles/514540/",
+                "part": 2
+              }
+            ]
+          },
+          {
+            "query": "Как обучить модель с Apache Cassandra и Spark?",
+            "target": "https://habr.com/ru/articles/692800/",
+            "rank": 1,
+            "latency_ms": 42.32,
+            "top5": [
+              {
+                "url": "https://habr.com/ru/articles/692800/",
+                "part": 1
+              },
+              {
+                "url": "https://habr.com/ru/articles/692800/",
+                "part": 6
+              },
+              {
+                "url": "https://habr.com/ru/articles/692800/",
+                "part": 3
+              },
+              {
+                "url": "https://habr.com/ru/articles/692800/",
+                "part": 2
+              },
+              {
+                "url": "https://habr.com/ru/articles/692800/",
+                "part": 5
+              }
+            ]
+          },
+          {
+            "query": "Сравнение сервисов распознавания интентов",
+            "target": "https://habr.com/ru/articles/695402/",
+            "rank": 1,
+            "latency_ms": 21.7,
+            "top5": [
+              {
+                "url": "https://habr.com/ru/articles/695402/",
+                "part": 5
+              },
+              {
+                "url": "https://habr.com/ru/articles/695402/",
+                "part": 6
+              },
+              {
+                "url": "https://habr.com/ru/articles/695402/",
+                "part": 3
+              },
+              {
+                "url": "https://habr.com/ru/articles/695402/",
+                "part": 2
+              },
+              {
+                "url": "https://habr.com/ru/articles/695402/",
+                "part": 1
+              }
+            ]
+          }
+        ]
+      },
+      "Перефразировки": {
+        "recall@5": 0.6,
+        "mrr@5": 0.3533333333333334,
+        "median_ms": 46.465,
+        "queries": [
+          {
+            "query": "Как компьютеру прочитать старые записи о моих предках?",
+            "target": "https://habr.com/ru/articles/712510/",
+            "rank": 1,
+            "latency_ms": 45.33,
+            "top5": [
+              {
+                "url": "https://habr.com/ru/articles/712510/",
+                "part": 9
+              },
+              {
+                "url": "https://habr.com/ru/articles/712510/",
+                "part": 1
+              },
+              {
+                "url": "https://habr.com/ru/articles/712510/",
+                "part": 7
+              },
+              {
+                "url": "https://habr.com/ru/articles/413331/",
+                "part": 1
+              },
+              {
+                "url": "https://habr.com/ru/articles/480846/",
+                "part": 6
+              }
+            ]
+          },
+          {
+            "query": "Как сделать маленькую модель из большой для определения класса?",
+            "target": "https://habr.com/ru/articles/692570/",
+            "rank": null,
+            "latency_ms": 45.26,
+            "top5": [
+              {
+                "url": "https://habr.com/ru/articles/678808/",
+                "part": 6
+              },
+              {
+                "url": "https://habr.com/ru/articles/485232/",
+                "part": 5
+              },
+              {
+                "url": "https://habr.com/ru/articles/485890/",
+                "part": 8
+              },
+              {
+                "url": "https://habr.com/ru/articles/658597/",
+                "part": 5
+              },
+              {
+                "url": "https://habr.com/ru/articles/570736/",
+                "part": 9
+              }
+            ]
+          },
+          {
+            "query": "Как подобрать пользователю следующее видео на основе предыдущего?",
+            "target": "https://habr.com/ru/articles/580162/",
+            "rank": 5,
+            "latency_ms": 48.03,
+            "top5": [
+              {
+                "url": "https://habr.com/ru/articles/460073/",
+                "part": 3
+              },
+              {
+                "url": "https://habr.com/ru/articles/524388/",
+                "part": 1
+              },
+              {
+                "url": "https://habr.com/ru/articles/507562/",
+                "part": 3
+              },
+              {
+                "url": "https://habr.com/ru/articles/451214/",
+                "part": 12
+              },
+              {
+                "url": "https://habr.com/ru/articles/580162/",
+                "part": 1
+              }
+            ]
+          },
+          {
+            "query": "Сколько минут ждать машину после заказа такси?",
+            "target": "https://habr.com/ru/articles/653317/",
+            "rank": null,
+            "latency_ms": 31.69,
+            "top5": [
+              {
+                "url": "https://habr.com/ru/articles/593675/",
+                "part": 1
+              },
+              {
+                "url": "https://habr.com/ru/articles/593675/",
+                "part": 3
+              },
+              {
+                "url": "https://habr.com/ru/articles/593675/",
+                "part": 2
+              },
+              {
+                "url": "https://habr.com/ru/articles/593675/",
+                "part": 6
+              },
+              {
+                "url": "https://habr.com/ru/articles/481538/",
+                "part": 9
+              }
+            ]
+          },
+          {
+            "query": "Как вывести сообщения из топика на дашборд?",
+            "target": "https://habr.com/ru/articles/682582/",
+            "rank": null,
+            "latency_ms": 47.39,
+            "top5": [
+              {
+                "url": "https://habr.com/ru/articles/549768/",
+                "part": 3
+              },
+              {
+                "url": "https://habr.com/ru/articles/474984/",
+                "part": 5
+              },
+              {
+                "url": "https://habr.com/ru/articles/549768/",
+                "part": 2
+              },
+              {
+                "url": "https://habr.com/ru/articles/676300/",
+                "part": 3
+              },
+              {
+                "url": "https://habr.com/ru/articles/469625/",
+                "part": 6
+              }
+            ]
+          },
+          {
+            "query": "Как отличить написанное человеком от машинной генерации?",
+            "target": "https://habr.com/ru/articles/702424/",
+            "rank": 2,
+            "latency_ms": 42.1,
+            "top5": [
+              {
+                "url": "https://habr.com/ru/articles/511764/",
+                "part": 1
+              },
+              {
+                "url": "https://habr.com/ru/articles/702424/",
+                "part": 1
+              },
+              {
+                "url": "https://habr.com/ru/articles/432580/",
+                "part": 1
+              },
+              {
+                "url": "https://habr.com/ru/articles/452894/",
+                "part": 3
+              },
+              {
+                "url": "https://habr.com/ru/articles/493556/",
+                "part": 6
+              }
+            ]
+          },
+          {
+            "query": "Как быстро узнать, что посетителям понравилось в кафе?",
+            "target": "https://habr.com/ru/articles/665132/",
+            "rank": 1,
+            "latency_ms": 46.67,
+            "top5": [
+              {
+                "url": "https://habr.com/ru/articles/665132/",
+                "part": 1
+              },
+              {
+                "url": "https://habr.com/ru/articles/665132/",
+                "part": 2
+              },
+              {
+                "url": "https://habr.com/ru/articles/665132/",
+                "part": 8
+              },
+              {
+                "url": "https://habr.com/ru/articles/665132/",
+                "part": 4
+              },
+              {
+                "url": "https://habr.com/ru/articles/665132/",
+                "part": 6
+              }
+            ]
+          },
+          {
+            "query": "Как автоматически получить краткий пересказ длинного документа?",
+            "target": "https://habr.com/ru/articles/514540/",
+            "rank": 2,
+            "latency_ms": 50.74,
+            "top5": [
+              {
+                "url": "https://habr.com/ru/articles/712510/",
+                "part": 3
+              },
+              {
+                "url": "https://habr.com/ru/articles/514540/",
+                "part": 4
+              },
+              {
+                "url": "https://habr.com/ru/articles/712510/",
+                "part": 8
+              },
+              {
+                "url": "https://habr.com/ru/articles/712510/",
+                "part": 2
+              },
+              {
+                "url": "https://habr.com/ru/articles/712510/",
+                "part": 1
+              }
+            ]
+          },
+          {
+            "query": "Как связать распределённое хранилище с обработкой больших данных?",
+            "target": "https://habr.com/ru/articles/692800/",
+            "rank": 3,
+            "latency_ms": 46.26,
+            "top5": [
+              {
+                "url": "https://habr.com/ru/articles/657351/",
+                "part": 5
+              },
+              {
+                "url": "https://habr.com/ru/articles/707346/",
+                "part": 2
+              },
+              {
+                "url": "https://habr.com/ru/articles/692800/",
+                "part": 2
+              },
+              {
+                "url": "https://habr.com/ru/articles/461803/",
+                "part": 6
+              },
+              {
+                "url": "https://habr.com/ru/articles/681070/",
+                "part": 1
+              }
+            ]
+          },
+          {
+            "query": "Как понять намерение клиента в диалоге с ботом?",
+            "target": "https://habr.com/ru/articles/695402/",
+            "rank": null,
+            "latency_ms": 51.46,
+            "top5": [
+              {
+                "url": "https://habr.com/ru/articles/460073/",
+                "part": 2
+              },
+              {
+                "url": "https://habr.com/ru/articles/648063/",
+                "part": 2
+              },
+              {
+                "url": "https://habr.com/ru/articles/648063/",
+                "part": 3
+              },
+              {
+                "url": "https://habr.com/ru/articles/680750/",
+                "part": 4
+              },
+              {
+                "url": "https://habr.com/ru/articles/670572/",
+                "part": 4
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "rerank": {
+      "Термины": {
+        "recall@5": 1.0,
+        "mrr@5": 1.0,
+        "median_ms": 1597.0749999999998,
+        "queries": [
+          {
+            "query": "Как распознать рукописный текст в архивах?",
+            "target": "https://habr.com/ru/articles/712510/",
+            "rank": 1,
+            "latency_ms": 1556.19,
+            "top5": [
+              {
+                "url": "https://habr.com/ru/articles/712510/",
+                "part": 3
+              },
+              {
+                "url": "https://habr.com/ru/articles/712510/",
+                "part": 4
+              },
+              {
+                "url": "https://habr.com/ru/articles/712510/",
+                "part": 6
+              },
+              {
+                "url": "https://habr.com/ru/articles/712510/",
+                "part": 5
+              },
+              {
+                "url": "https://habr.com/ru/articles/712510/",
+                "part": 8
+              }
+            ]
+          },
+          {
+            "query": "Дистилляция BERT для классификации",
+            "target": "https://habr.com/ru/articles/692570/",
+            "rank": 1,
+            "latency_ms": 1536.5,
+            "top5": [
+              {
+                "url": "https://habr.com/ru/articles/692570/",
+                "part": 4
+              },
+              {
+                "url": "https://habr.com/ru/articles/692570/",
+                "part": 5
+              },
+              {
+                "url": "https://habr.com/ru/articles/692570/",
+                "part": 7
+              },
+              {
+                "url": "https://habr.com/ru/articles/692570/",
+                "part": 9
+              },
+              {
+                "url": "https://habr.com/ru/articles/692570/",
+                "part": 1
+              }
+            ]
+          },
+          {
+            "query": "Как найти похожие товары в рекомендательных системах?",
+            "target": "https://habr.com/ru/articles/580162/",
+            "rank": 1,
+            "latency_ms": 1591.8,
+            "top5": [
+              {
+                "url": "https://habr.com/ru/articles/580162/",
+                "part": 6
+              },
+              {
+                "url": "https://habr.com/ru/articles/580162/",
+                "part": 1
+              },
+              {
+                "url": "https://habr.com/ru/articles/580162/",
+                "part": 5
+              },
+              {
+                "url": "https://habr.com/ru/articles/580162/",
+                "part": 3
+              },
+              {
+                "url": "https://habr.com/ru/articles/580162/",
+                "part": 2
+              }
+            ]
+          },
+          {
+            "query": "Прогноз времени прибытия Uber",
+            "target": "https://habr.com/ru/articles/653317/",
+            "rank": 1,
+            "latency_ms": 1608.59,
+            "top5": [
+              {
+                "url": "https://habr.com/ru/articles/653317/",
+                "part": 1
+              },
+              {
+                "url": "https://habr.com/ru/articles/653317/",
+                "part": 4
+              },
+              {
+                "url": "https://habr.com/ru/articles/653317/",
+                "part": 9
+              },
+              {
+                "url": "https://habr.com/ru/articles/653317/",
+                "part": 2
+              },
+              {
+                "url": "https://habr.com/ru/articles/653317/",
+                "part": 7
+              }
+            ]
+          },
+          {
+            "query": "Визуализация потока Kafka в Grafana",
+            "target": "https://habr.com/ru/articles/682582/",
+            "rank": 1,
+            "latency_ms": 1626.46,
+            "top5": [
+              {
+                "url": "https://habr.com/ru/articles/682582/",
+                "part": 5
+              },
+              {
+                "url": "https://habr.com/ru/articles/682582/",
+                "part": 11
+              },
+              {
+                "url": "https://habr.com/ru/articles/682582/",
+                "part": 9
+              },
+              {
+                "url": "https://habr.com/ru/articles/682582/",
+                "part": 8
+              },
+              {
+                "url": "https://habr.com/ru/articles/682582/",
+                "part": 4
+              }
+            ]
+          },
+          {
+            "query": "Как определить, что текст написала нейросеть?",
+            "target": "https://habr.com/ru/articles/702424/",
+            "rank": 1,
+            "latency_ms": 1601.29,
+            "top5": [
+              {
+                "url": "https://habr.com/ru/articles/702424/",
+                "part": 1
+              },
+              {
+                "url": "https://habr.com/ru/articles/712510/",
+                "part": 3
+              },
+              {
+                "url": "https://habr.com/ru/articles/702424/",
+                "part": 9
+              },
+              {
+                "url": "https://habr.com/ru/articles/707346/",
+                "part": 5
+              },
+              {
+                "url": "https://habr.com/ru/articles/712510/",
+                "part": 7
+              }
+            ]
+          },
+          {
+            "query": "Анализ отзывов в геопоиске Яндекса",
+            "target": "https://habr.com/ru/articles/665132/",
+            "rank": 1,
+            "latency_ms": 1622.3,
+            "top5": [
+              {
+                "url": "https://habr.com/ru/articles/665132/",
+                "part": 5
+              },
+              {
+                "url": "https://habr.com/ru/articles/665132/",
+                "part": 7
+              },
+              {
+                "url": "https://habr.com/ru/articles/665132/",
+                "part": 8
+              },
+              {
+                "url": "https://habr.com/ru/articles/665132/",
+                "part": 6
+              },
+              {
+                "url": "https://habr.com/ru/articles/665132/",
+                "part": 3
+              }
+            ]
+          },
+          {
+            "query": "Алгоритмы суммаризации текста",
+            "target": "https://habr.com/ru/articles/514540/",
+            "rank": 1,
+            "latency_ms": 1592.86,
+            "top5": [
+              {
+                "url": "https://habr.com/ru/articles/514540/",
+                "part": 6
+              },
+              {
+                "url": "https://habr.com/ru/articles/514540/",
+                "part": 4
+              },
+              {
+                "url": "https://habr.com/ru/articles/514540/",
+                "part": 2
+              },
+              {
+                "url": "https://habr.com/ru/articles/514540/",
+                "part": 1
+              },
+              {
+                "url": "https://habr.com/ru/articles/514540/",
+                "part": 3
+              }
+            ]
+          },
+          {
+            "query": "Как обучить модель с Apache Cassandra и Spark?",
+            "target": "https://habr.com/ru/articles/692800/",
+            "rank": 1,
+            "latency_ms": 1614.54,
+            "top5": [
+              {
+                "url": "https://habr.com/ru/articles/692800/",
+                "part": 3
+              },
+              {
+                "url": "https://habr.com/ru/articles/692800/",
+                "part": 1
+              },
+              {
+                "url": "https://habr.com/ru/articles/692800/",
+                "part": 2
+              },
+              {
+                "url": "https://habr.com/ru/articles/692800/",
+                "part": 6
+              },
+              {
+                "url": "https://habr.com/ru/articles/692800/",
+                "part": 4
+              }
+            ]
+          },
+          {
+            "query": "Сравнение сервисов распознавания интентов",
+            "target": "https://habr.com/ru/articles/695402/",
+            "rank": 1,
+            "latency_ms": 1589.08,
+            "top5": [
+              {
+                "url": "https://habr.com/ru/articles/695402/",
+                "part": 4
+              },
+              {
+                "url": "https://habr.com/ru/articles/695402/",
+                "part": 3
+              },
+              {
+                "url": "https://habr.com/ru/articles/695402/",
+                "part": 6
+              },
+              {
+                "url": "https://habr.com/ru/articles/695402/",
+                "part": 2
+              },
+              {
+                "url": "https://habr.com/ru/articles/517136/",
+                "part": 2
+              }
+            ]
+          }
+        ]
+      },
+      "Перефразировки": {
+        "recall@5": 0.8,
+        "mrr@5": 0.6583333333333333,
+        "median_ms": 1629.1399999999999,
+        "queries": [
+          {
+            "query": "Как компьютеру прочитать старые записи о моих предках?",
+            "target": "https://habr.com/ru/articles/712510/",
+            "rank": 1,
+            "latency_ms": 1647.86,
+            "top5": [
+              {
+                "url": "https://habr.com/ru/articles/712510/",
+                "part": 1
+              },
+              {
+                "url": "https://habr.com/ru/articles/413331/",
+                "part": 1
+              },
+              {
+                "url": "https://habr.com/ru/articles/712510/",
+                "part": 3
+              },
+              {
+                "url": "https://habr.com/ru/articles/712510/",
+                "part": 2
+              },
+              {
+                "url": "https://habr.com/ru/articles/712510/",
+                "part": 9
+              }
+            ]
+          },
+          {
+            "query": "Как сделать маленькую модель из большой для определения класса?",
+            "target": "https://habr.com/ru/articles/692570/",
+            "rank": null,
+            "latency_ms": 1677.59,
+            "top5": [
+              {
+                "url": "https://habr.com/ru/articles/678808/",
+                "part": 6
+              },
+              {
+                "url": "https://habr.com/ru/articles/478208/",
+                "part": 11
+              },
+              {
+                "url": "https://habr.com/ru/articles/658597/",
+                "part": 5
+              },
+              {
+                "url": "https://habr.com/ru/articles/485890/",
+                "part": 8
+              },
+              {
+                "url": "https://habr.com/ru/articles/713920/",
+                "part": 4
+              }
+            ]
+          },
+          {
+            "query": "Как подобрать пользователю следующее видео на основе предыдущего?",
+            "target": "https://habr.com/ru/articles/580162/",
+            "rank": 4,
+            "latency_ms": 1615.63,
+            "top5": [
+              {
+                "url": "https://habr.com/ru/articles/462279/",
+                "part": 14
+              },
+              {
+                "url": "https://habr.com/ru/articles/460869/",
+                "part": 10
+              },
+              {
+                "url": "https://habr.com/ru/articles/460073/",
+                "part": 3
+              },
+              {
+                "url": "https://habr.com/ru/articles/580162/",
+                "part": 1
+              },
+              {
+                "url": "https://habr.com/ru/articles/662325/",
+                "part": 1
+              }
+            ]
+          },
+          {
+            "query": "Сколько минут ждать машину после заказа такси?",
+            "target": "https://habr.com/ru/articles/653317/",
+            "rank": 1,
+            "latency_ms": 1608.46,
+            "top5": [
+              {
+                "url": "https://habr.com/ru/articles/653317/",
+                "part": 1
+              },
+              {
+                "url": "https://habr.com/ru/articles/481538/",
+                "part": 9
+              },
+              {
+                "url": "https://habr.com/ru/articles/506098/",
+                "part": 2
+              },
+              {
+                "url": "https://habr.com/ru/articles/593675/",
+                "part": 5
+              },
+              {
+                "url": "https://habr.com/ru/articles/593675/",
+                "part": 1
+              }
+            ]
+          },
+          {
+            "query": "Как вывести сообщения из топика на дашборд?",
+            "target": "https://habr.com/ru/articles/682582/",
+            "rank": null,
+            "latency_ms": 1642.0,
+            "top5": [
+              {
+                "url": "https://habr.com/ru/articles/474984/",
+                "part": 5
+              },
+              {
+                "url": "https://habr.com/ru/articles/504662/",
+                "part": 4
+              },
+              {
+                "url": "https://habr.com/ru/articles/504662/",
+                "part": 6
+              },
+              {
+                "url": "https://habr.com/ru/articles/474984/",
+                "part": 1
+              },
+              {
+                "url": "https://habr.com/ru/articles/568798/",
+                "part": 5
+              }
+            ]
+          },
+          {
+            "query": "Как отличить написанное человеком от машинной генерации?",
+            "target": "https://habr.com/ru/articles/702424/",
+            "rank": 1,
+            "latency_ms": 1626.34,
+            "top5": [
+              {
+                "url": "https://habr.com/ru/articles/702424/",
+                "part": 1
+              },
+              {
+                "url": "https://habr.com/ru/articles/432580/",
+                "part": 1
+              },
+              {
+                "url": "https://habr.com/ru/articles/511764/",
+                "part": 1
+              },
+              {
+                "url": "https://habr.com/ru/articles/451214/",
+                "part": 13
+              },
+              {
+                "url": "https://habr.com/ru/articles/497308/",
+                "part": 4
+              }
+            ]
+          },
+          {
+            "query": "Как быстро узнать, что посетителям понравилось в кафе?",
+            "target": "https://habr.com/ru/articles/665132/",
+            "rank": 1,
+            "latency_ms": 1631.94,
+            "top5": [
+              {
+                "url": "https://habr.com/ru/articles/665132/",
+                "part": 1
+              },
+              {
+                "url": "https://habr.com/ru/articles/478208/",
+                "part": 3
+              },
+              {
+                "url": "https://habr.com/ru/articles/493566/",
+                "part": 2
+              },
+              {
+                "url": "https://habr.com/ru/articles/665132/",
+                "part": 2
+              },
+              {
+                "url": "https://habr.com/ru/articles/506098/",
+                "part": 2
+              }
+            ]
+          },
+          {
+            "query": "Как автоматически получить краткий пересказ длинного документа?",
+            "target": "https://habr.com/ru/articles/514540/",
+            "rank": 1,
+            "latency_ms": 1679.86,
+            "top5": [
+              {
+                "url": "https://habr.com/ru/articles/514540/",
+                "part": 4
+              },
+              {
+                "url": "https://habr.com/ru/articles/712510/",
+                "part": 3
+              },
+              {
+                "url": "https://habr.com/ru/articles/712316/",
+                "part": 10
+              },
+              {
+                "url": "https://habr.com/ru/articles/590135/",
+                "part": 3
+              },
+              {
+                "url": "https://habr.com/ru/articles/533422/",
+                "part": 5
+              }
+            ]
+          },
+          {
+            "query": "Как связать распределённое хранилище с обработкой больших данных?",
+            "target": "https://habr.com/ru/articles/692800/",
+            "rank": 3,
+            "latency_ms": 1618.47,
+            "top5": [
+              {
+                "url": "https://habr.com/ru/articles/461803/",
+                "part": 6
+              },
+              {
+                "url": "https://habr.com/ru/articles/657351/",
+                "part": 1
+              },
+              {
+                "url": "https://habr.com/ru/articles/692800/",
+                "part": 2
+              },
+              {
+                "url": "https://habr.com/ru/articles/541266/",
+                "part": 4
+              },
+              {
+                "url": "https://habr.com/ru/articles/657351/",
+                "part": 4
+              }
+            ]
+          },
+          {
+            "query": "Как понять намерение клиента в диалоге с ботом?",
+            "target": "https://habr.com/ru/articles/695402/",
+            "rank": 1,
+            "latency_ms": 1612.09,
+            "top5": [
+              {
+                "url": "https://habr.com/ru/articles/695402/",
+                "part": 1
+              },
+              {
+                "url": "https://habr.com/ru/articles/527670/",
+                "part": 1
+              },
+              {
+                "url": "https://habr.com/ru/articles/460073/",
+                "part": 2
+              },
+              {
+                "url": "https://habr.com/ru/articles/527670/",
+                "part": 2
+              },
+              {
+                "url": "https://habr.com/ru/articles/458094/",
+                "part": 8
+              }
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

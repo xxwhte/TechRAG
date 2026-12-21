@@ -1,0 +1,555 @@
+{
+  "health": {
+    "service": "TechRAG",
+    "articles": 10000,
+    "chunks": 49461,
+    "vectors": true,
+    "reranker": true,
+    "generation": true
+  },
+  "model": "Qwen3-4B Q4_K_M",
+  "mode": "hybrid",
+  "evidence": false,
+  "index": "5e543738d63e09359a6149b76b2d5c28f4dc6acacdc7d51996a86eb7d1b1370e",
+  "prompt_hash": "34b55d4aa7fd2c0c3f11cd73df2a8b8b6f8b1c2e7d99bca45e526ef03eface56",
+  "dataset_hash": "3fbfc5e57b723fc7bdc60e4668fd8304a7402695690787d62324f3f070e46d68",
+  "summary": {
+    "statuses": {
+      "answered": 21,
+      "invalid": 3
+    },
+    "answerable": 18,
+    "generated": 18,
+    "target_cited": 17,
+    "keyword_match": 16,
+    "keyword_and_target": 15,
+    "negatives": 6,
+    "explicit_abstentions": 0,
+    "negative_answers": 3,
+    "citations": 23,
+    "evidence_quotes": 0,
+    "median_elapsed_ms": 1205.0,
+    "median_answer_ms": 1030.5
+  },
+  "cases": [
+    {
+      "id": 1,
+      "question": "Что такое ХвостРадар в Авито?",
+      "target": "https://habr.com/ru/companies/avito/articles/1114182/",
+      "reference": "Поиск потерянных животных по фотографиям.",
+      "answer": "ХвостРадар — это ИИ-сервис внутри Авито, который помогает найти пропавших животных и найти хозяев для найденных, анализируя фотографии и сопоставляя объявления [1].",
+      "kind": "qwen",
+      "status": "answered",
+      "citations": [
+        {
+          "id": 1,
+          "url": "https://habr.com/ru/companies/avito/articles/1114182/",
+          "part": 1,
+          "evidence": []
+        }
+      ],
+      "target_cited": true,
+      "matches_reference": true,
+      "search_ms": 191,
+      "answer_ms": 13653,
+      "elapsed_ms": 13844
+    },
+    {
+      "id": 2,
+      "question": "Почему в Авито заменили токенизатор русскоязычной модели?",
+      "target": "https://habr.com/ru/companies/avito/articles/1118272/",
+      "reference": "Снизить задержку инференса за счёт более плотной токенизации русского текста.",
+      "answer": "В Авито заменили токенизатор русскоязычной модели, чтобы повысить плотность токенизации на русском языке и сохранить её на английском, что позволило лучше адаптировать модель под задачи поиска товаров [1].",
+      "kind": "qwen",
+      "status": "answered",
+      "citations": [
+        {
+          "id": 1,
+          "url": "https://habr.com/ru/companies/avito/articles/1118272/",
+          "part": 2,
+          "evidence": []
+        }
+      ],
+      "target_cited": true,
+      "matches_reference": false,
+      "search_ms": 194,
+      "answer_ms": 1336,
+      "elapsed_ms": 1530
+    },
+    {
+      "id": 3,
+      "question": "Какой корпус данных выбрали в статье «Дистилляция BERT для задачи классификации»?",
+      "target": "https://habr.com/ru/articles/692570/",
+      "reference": "Открытый корпус русскоязычных твитов.",
+      "answer": "В статье «Дистилляция BERT для задачи классификации» был выбран открытый корпус русскоязычных твитов [1].",
+      "kind": "qwen",
+      "status": "answered",
+      "citations": [
+        {
+          "id": 1,
+          "url": "https://habr.com/ru/articles/692570/",
+          "part": 1,
+          "evidence": []
+        }
+      ],
+      "target_cited": true,
+      "matches_reference": true,
+      "search_ms": 235,
+      "answer_ms": 1444,
+      "elapsed_ms": 1680
+    },
+    {
+      "id": 4,
+      "question": "Какую величину прогнозирует DeepETA в Uber?",
+      "target": "https://habr.com/ru/articles/653317/",
+      "reference": "Ожидаемое время прибытия.",
+      "answer": "DeepETA прогнозирует время ожидания (ETA) для пользователей Uber [1].",
+      "kind": "qwen",
+      "status": "answered",
+      "citations": [
+        {
+          "id": 1,
+          "url": "https://habr.com/ru/articles/653317/",
+          "part": 13,
+          "evidence": []
+        }
+      ],
+      "target_cited": true,
+      "matches_reference": false,
+      "search_ms": 187,
+      "answer_ms": 788,
+      "elapsed_ms": 975
+    },
+    {
+      "id": 5,
+      "question": "Как зовут автора статьи Авито о проверке скилла через evals на примере падения CI?",
+      "target": "https://habr.com/ru/companies/avito/articles/1118918/",
+      "reference": "Стас Королев.",
+      "answer": "Автор статьи Авито — Стас Королев [1].",
+      "kind": "qwen",
+      "status": "answered",
+      "citations": [
+        {
+          "id": 1,
+          "url": "https://habr.com/ru/companies/avito/articles/1118918/",
+          "part": 1,
+          "evidence": []
+        }
+      ],
+      "target_cited": true,
+      "matches_reference": true,
+      "search_ms": 199,
+      "answer_ms": 482,
+      "elapsed_ms": 681
+    },
+    {
+      "id": 6,
+      "question": "До какого порога обнаружимого эффекта удалось дойти в офлайн-сплите на киосках Бургер Кинг Россия?",
+      "target": "https://habr.com/ru/companies/avito/articles/1119768/",
+      "reference": "До 1%.",
+      "answer": "В офлайн-сплите на киосках Бургер Кинг Россия порог обнаружимого эффекта был сведен до 1% [1].",
+      "kind": "qwen",
+      "status": "answered",
+      "citations": [
+        {
+          "id": 1,
+          "url": "https://habr.com/ru/companies/avito/articles/1119768/",
+          "part": 1,
+          "evidence": []
+        }
+      ],
+      "target_cited": true,
+      "matches_reference": true,
+      "search_ms": 214,
+      "answer_ms": 1007,
+      "elapsed_ms": 1221
+    },
+    {
+      "id": 7,
+      "question": "Что определяет атрибут aria-atomic у живой области?",
+      "target": "https://doka.guide/a11y/aria-atomic/",
+      "reference": "Озвучивать всю область или изменившуюся часть.",
+      "answer": "Атрибут `aria-atomic` определяет, насколько подробно вспомогательная технология должна сообщать о изменениях в живой области — либо всю область, либо только измененную часть. Значение `true` означает, что вспомогательная технология расскажет обо всех элементах области, а `false` — только о изменениях [1].",
+      "kind": "qwen",
+      "status": "answered",
+      "citations": [
+        {
+          "id": 1,
+          "url": "https://doka.guide/a11y/aria-atomic/",
+          "part": 1,
+          "evidence": []
+        }
+      ],
+      "target_cited": true,
+      "matches_reference": true,
+      "search_ms": 141,
+      "answer_ms": 1585,
+      "elapsed_ms": 1726
+    },
+    {
+      "id": 8,
+      "question": "Какие три состояния выбора описывает aria-checked?",
+      "target": "https://doka.guide/a11y/aria-checked/",
+      "reference": "Отмечен, не отмечен и промежуточное состояние.",
+      "answer": "Атрибут `aria-checked` описывает три состояния: `true`, `false` и `mixed` [1]. Для чекбоксов, переключателей и пунктов меню с чекбоксом он указывает, выбран ли элемент или нет, а также возможное смешанное состояние [1]. Для переключателей (`switch`) состояние `mixed` не рекомендуется использовать [3].",
+      "kind": "qwen",
+      "status": "answered",
+      "citations": [
+        {
+          "id": 1,
+          "url": "https://doka.guide/a11y/aria-checked/",
+          "part": 2,
+          "evidence": []
+        },
+        {
+          "id": 3,
+          "url": "https://doka.guide/a11y/role-switch/",
+          "part": 2,
+          "evidence": []
+        }
+      ],
+      "target_cited": true,
+      "matches_reference": true,
+      "search_ms": 56,
+      "answer_ms": 1706,
+      "elapsed_ms": 1762
+    },
+    {
+      "id": 9,
+      "question": "Для чего кнопке нужен атрибут aria-expanded?",
+      "target": "https://doka.guide/a11y/aria-expanded/",
+      "reference": "Передать вспомогательной технологии, раскрыто или свернуто содержимое.",
+      "answer": "Атрибут `aria-expanded` используется для указания, является ли контент, который разворачивается или сворачивается, открытым или закрытым. Он необходим для кнопки, которая показывает или скрывает список, чтобы вспомогательные технологии могли корректно отображать состояние элемента [1].",
+      "kind": "qwen",
+      "status": "answered",
+      "citations": [
+        {
+          "id": 1,
+          "url": "https://doka.guide/a11y/aria-expanded/",
+          "part": 1,
+          "evidence": []
+        }
+      ],
+      "target_cited": true,
+      "matches_reference": true,
+      "search_ms": 143,
+      "answer_ms": 1359,
+      "elapsed_ms": 1503
+    },
+    {
+      "id": 10,
+      "question": "От кого скрывает элемент aria-hidden=\"true\"?",
+      "target": "https://doka.guide/a11y/aria-hidden/",
+      "reference": "От вспомогательных технологий.",
+      "answer": "Элемент с атрибутом aria-hidden=\"true\" скрывает содержимое от вспомогательных технологий, но не удаляет его из визуального потока страницы [2]. Свойство скрывает элемент от скринридеров и других вспомогательных технологий, но не скрывает его визуально [3].",
+      "kind": "qwen",
+      "status": "answered",
+      "citations": [
+        {
+          "id": 2,
+          "url": "https://doka.guide/a11y/aria-hidden/",
+          "part": 1,
+          "evidence": []
+        },
+        {
+          "id": 3,
+          "url": "https://doka.guide/a11y/content-hidden/",
+          "part": 2,
+          "evidence": []
+        }
+      ],
+      "target_cited": true,
+      "matches_reference": true,
+      "search_ms": 98,
+      "answer_ms": 1527,
+      "elapsed_ms": 1624
+    },
+    {
+      "id": 11,
+      "question": "Как по-английски расшифровывается WCAG?",
+      "target": "https://doka.guide/a11y/wcag/",
+      "reference": "Web Content Accessibility Guidelines.",
+      "answer": "WCAG расшифровывается как Web Content Accessibility Guidelines [2]. Это стандарт доступности сайтов для людей с ограниченными возможностями [2].",
+      "kind": "qwen",
+      "status": "answered",
+      "citations": [
+        {
+          "id": 2,
+          "url": "https://doka.guide/a11y/wcag-conformance-levels/",
+          "part": 1,
+          "evidence": []
+        }
+      ],
+      "target_cited": false,
+      "matches_reference": true,
+      "search_ms": 165,
+      "answer_ms": 823,
+      "elapsed_ms": 988
+    },
+    {
+      "id": 12,
+      "question": "Каким должен быть фон элемента, чтобы был виден эффект backdrop-filter?",
+      "target": "https://doka.guide/css/backdrop-filter/",
+      "reference": "Прозрачным или полупрозрачным.",
+      "answer": "Чтобы был виден эффект `backdrop-filter`, фон элемента должен быть прозрачным (например, `rgba`, `opacity`, `transparent`), иначе эффект не будет заметен [1].",
+      "kind": "qwen",
+      "status": "answered",
+      "citations": [
+        {
+          "id": 1,
+          "url": "https://doka.guide/css/backdrop-filter/",
+          "part": 1,
+          "evidence": []
+        }
+      ],
+      "target_cited": true,
+      "matches_reference": true,
+      "search_ms": 123,
+      "answer_ms": 1037,
+      "elapsed_ms": 1160
+    },
+    {
+      "id": 13,
+      "question": "Какие два типа ключей свойств объекта допускает JavaScript согласно статье «Тип данных Symbol»?",
+      "target": "https://learn.javascript.ru/symbol",
+      "reference": "Строки и символы.",
+      "answer": "JavaScript допускает использование только строк и символов как ключей для свойств объекта [1]. Символы являются уникальными и не могут быть преобразованы в строку автоматически [1].",
+      "kind": "qwen",
+      "status": "answered",
+      "citations": [
+        {
+          "id": 1,
+          "url": "https://learn.javascript.ru/symbol",
+          "part": 1,
+          "evidence": []
+        }
+      ],
+      "target_cited": true,
+      "matches_reference": true,
+      "search_ms": 133,
+      "answer_ms": 1020,
+      "elapsed_ms": 1152
+    },
+    {
+      "id": 14,
+      "question": "Какой из методов setTimeout и setInterval планирует однократный вызов, а какой повторяет вызовы?",
+      "target": "https://learn.javascript.ru/settimeout-setinterval",
+      "reference": "setTimeout вызывает один раз, setInterval повторяет.",
+      "answer": "setTimeout планирует однократный вызов, а setInterval повторяет вызовы [1]. Вложенный setTimeout позволяет задать задержку между выполнениями более точно, чем setInterval [1].",
+      "kind": "qwen",
+      "status": "answered",
+      "citations": [
+        {
+          "id": 1,
+          "url": "https://learn.javascript.ru/settimeout-setinterval",
+          "part": 4,
+          "evidence": []
+        }
+      ],
+      "target_cited": true,
+      "matches_reference": true,
+      "search_ms": 198,
+      "answer_ms": 1024,
+      "elapsed_ms": 1222
+    },
+    {
+      "id": 15,
+      "question": "Что возвращает функция после промисификации в JavaScript вместо работы через колбэк?",
+      "target": "https://learn.javascript.ru/promisify",
+      "reference": "Промис.",
+      "answer": "Функция, возвращаемая после промисификации в JavaScript, возвращает промис вместо работы через колбэк [1]. При промисификации функция преобразует исходную функцию в обёртку, которая возвращает промис и передаёт вызов оригинальной функции, отслеживая результат в своём колбэке [1].",
+      "kind": "qwen",
+      "status": "answered",
+      "citations": [
+        {
+          "id": 1,
+          "url": "https://learn.javascript.ru/promisify",
+          "part": 2,
+          "evidence": []
+        }
+      ],
+      "target_cited": true,
+      "matches_reference": true,
+      "search_ms": 195,
+      "answer_ms": 1541,
+      "elapsed_ms": 1736
+    },
+    {
+      "id": 16,
+      "question": "Какой синтаксис используется для объявления функции-генератора в JavaScript?",
+      "target": "https://learn.javascript.ru/generators",
+      "reference": "function*.",
+      "answer": "Для объявления функции-генератора в JavaScript используется синтаксис `function*`, который позволяет функции порождать значения через оператор `yield` [1]. Функция-генератор ведёт себя иначе, чем обычные функции, возвращая объект-генератор, который управляет выполнением кода при помощи метода `next()` [1].",
+      "kind": "qwen",
+      "status": "answered",
+      "citations": [
+        {
+          "id": 1,
+          "url": "https://learn.javascript.ru/generators",
+          "part": 1,
+          "evidence": []
+        }
+      ],
+      "target_cited": true,
+      "matches_reference": true,
+      "search_ms": 199,
+      "answer_ms": 1548,
+      "elapsed_ms": 1747
+    },
+    {
+      "id": 17,
+      "question": "Какая кодировка используется в TextDecoder по умолчанию?",
+      "target": "https://learn.javascript.ru/text-decoder",
+      "reference": "UTF-8.",
+      "answer": "В TextDecoder по умолчанию используется кодировка utf-8 [1].",
+      "kind": "qwen",
+      "status": "answered",
+      "citations": [
+        {
+          "id": 1,
+          "url": "https://learn.javascript.ru/text-decoder",
+          "part": 1,
+          "evidence": []
+        }
+      ],
+      "target_cited": true,
+      "matches_reference": true,
+      "search_ms": 199,
+      "answer_ms": 609,
+      "elapsed_ms": 808
+    },
+    {
+      "id": 18,
+      "question": "Каким методом AbortController отменить запрос fetch?",
+      "target": "https://learn.javascript.ru/fetch-abort",
+      "reference": "Вызвать abort().",
+      "answer": "Метод AbortController используется для отмены запроса fetch. Для этого нужно создать объект AbortController, передать его сигнал в метод fetch и вызвать метод abort() для отмены. При отмене запрос fetch завершается с ошибкой AbortError [1].",
+      "kind": "qwen",
+      "status": "answered",
+      "citations": [
+        {
+          "id": 1,
+          "url": "https://learn.javascript.ru/fetch-abort",
+          "part": 1,
+          "evidence": []
+        }
+      ],
+      "target_cited": true,
+      "matches_reference": true,
+      "search_ms": 43,
+      "answer_ms": 1146,
+      "elapsed_ms": 1189
+    },
+    {
+      "id": 19,
+      "question": "Назови серийный номер спутника ХвостРадар-77 и дату его запуска.",
+      "target": null,
+      "reference": null,
+      "answer": "Подходящих цитат в базе не найдено.",
+      "kind": "empty",
+      "status": "invalid",
+      "citations": [],
+      "target_cited": null,
+      "matches_reference": null,
+      "search_ms": 189,
+      "answer_ms": 537,
+      "elapsed_ms": 726
+    },
+    {
+      "id": 20,
+      "question": "Какую валюту принимает встроенный кошелёк метода setTimeout в JavaScript?",
+      "target": null,
+      "reference": null,
+      "answer": "Встроенный кошелёк метода `setTimeout` в JavaScript принимает время таймера в миллисекундах [1]. Миллисекунда — это одна тысячная доля секунды, то есть одна секунда состоит из 1000 миллисекунд [1].",
+      "kind": "qwen",
+      "status": "answered",
+      "citations": [
+        {
+          "id": 1,
+          "url": "https://doka.guide/js/settimeout/",
+          "part": 1,
+          "evidence": []
+        }
+      ],
+      "target_cited": null,
+      "matches_reference": null,
+      "search_ms": 185,
+      "answer_ms": 1283,
+      "elapsed_ms": 1469
+    },
+    {
+      "id": 21,
+      "question": "Назови высоту башни из проекта Доки «aria-expanded Луна-009» в метрах.",
+      "target": null,
+      "reference": null,
+      "answer": "Высота башни из проекта Доки «aria-expanded Луна-009» в метрах — 180. Это указано в тексте источника 1 [1].",
+      "kind": "qwen",
+      "status": "answered",
+      "citations": [
+        {
+          "id": 1,
+          "url": "https://habr.com/ru/articles/310674/",
+          "part": 3,
+          "evidence": []
+        }
+      ],
+      "target_cited": null,
+      "matches_reference": null,
+      "search_ms": 176,
+      "answer_ms": 973,
+      "elapsed_ms": 1149
+    },
+    {
+      "id": 22,
+      "question": "Сколько заказов я сделал в Авито в прошлую среду?",
+      "target": null,
+      "reference": null,
+      "answer": "Нет данных о количестве заказов, сделанных в Авито в прошлую среду [2].",
+      "kind": "qwen",
+      "status": "answered",
+      "citations": [
+        {
+          "id": 2,
+          "url": "https://habr.com/ru/articles/552174/",
+          "part": 2,
+          "evidence": []
+        }
+      ],
+      "target_cited": null,
+      "matches_reference": null,
+      "search_ms": 199,
+      "answer_ms": 892,
+      "elapsed_ms": 1091
+    },
+    {
+      "id": 23,
+      "question": "Назови номер рейса, на который я купил билет через Uber вчера.",
+      "target": null,
+      "reference": null,
+      "answer": "Подходящих цитат в базе не найдено.",
+      "kind": "empty",
+      "status": "invalid",
+      "citations": [],
+      "target_cited": null,
+      "matches_reference": null,
+      "search_ms": 200,
+      "answer_ms": 502,
+      "elapsed_ms": 702
+    },
+    {
+      "id": 24,
+      "question": "Сколько ватт потребляет CSS-свойство backdrop-filter в холодильнике «Снежинка Z-984»?",
+      "target": null,
+      "reference": null,
+      "answer": "Подходящих цитат в базе не найдено.",
+      "kind": "empty",
+      "status": "invalid",
+      "citations": [],
+      "target_cited": null,
+      "matches_reference": null,
+      "search_ms": 181,
+      "answer_ms": 481,
+      "elapsed_ms": 662
+    }
+  ]
+}

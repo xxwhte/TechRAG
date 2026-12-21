@@ -1,0 +1,220 @@
+[
+  {
+    "id": 1,
+    "question": "Что такое ХвостРадар в Авито?",
+    "target": "https://habr.com/ru/companies/avito/articles/1114182/",
+    "reference": "Поиск потерянных животных по фотографиям.",
+    "checks": [
+      "поиск|найти|наход|ищ",
+      "питом|животн|кошек|собак",
+      "фото|изображ|снимк"
+    ]
+  },
+  {
+    "id": 2,
+    "question": "Почему в Авито заменили токенизатор русскоязычной модели?",
+    "target": "https://habr.com/ru/companies/avito/articles/1118272/",
+    "reference": "Снизить задержку инференса за счёт более плотной токенизации русского текста.",
+    "checks": [
+      "ускор|задерж|быстр",
+      "токен|плотн"
+    ]
+  },
+  {
+    "id": 3,
+    "question": "Какой корпус данных выбрали в статье «Дистилляция BERT для задачи классификации»?",
+    "target": "https://habr.com/ru/articles/692570/",
+    "reference": "Открытый корпус русскоязычных твитов.",
+    "checks": [
+      "твит|tweet",
+      "русск"
+    ]
+  },
+  {
+    "id": 4,
+    "question": "Какую величину прогнозирует DeepETA в Uber?",
+    "target": "https://habr.com/ru/articles/653317/",
+    "reference": "Ожидаемое время прибытия.",
+    "checks": [
+      "врем",
+      "прибыти|приезд|подач"
+    ]
+  },
+  {
+    "id": 5,
+    "question": "Как зовут автора статьи Авито о проверке скилла через evals на примере падения CI?",
+    "target": "https://habr.com/ru/companies/avito/articles/1118918/",
+    "reference": "Стас Королев.",
+    "checks": [
+      "стас|станислав",
+      "корол[её]в"
+    ]
+  },
+  {
+    "id": 6,
+    "question": "До какого порога обнаружимого эффекта удалось дойти в офлайн-сплите на киосках Бургер Кинг Россия?",
+    "target": "https://habr.com/ru/companies/avito/articles/1119768/",
+    "reference": "До 1%.",
+    "checks": [
+      "\\b1\\s*%|одн.{0,4} процент"
+    ]
+  },
+  {
+    "id": 7,
+    "question": "Что определяет атрибут aria-atomic у живой области?",
+    "target": "https://doka.guide/a11y/aria-atomic/",
+    "reference": "Озвучивать всю область или изменившуюся часть.",
+    "checks": [
+      "всю|вс[её]|целиком|полност",
+      "измен|част"
+    ]
+  },
+  {
+    "id": 8,
+    "question": "Какие три состояния выбора описывает aria-checked?",
+    "target": "https://doka.guide/a11y/aria-checked/",
+    "reference": "Отмечен, не отмечен и промежуточное состояние.",
+    "checks": [
+      "true|отмечен|выбран",
+      "false|не отмечен|не выбран",
+      "mixed|промежут|частич"
+    ]
+  },
+  {
+    "id": 9,
+    "question": "Для чего кнопке нужен атрибут aria-expanded?",
+    "target": "https://doka.guide/a11y/aria-expanded/",
+    "reference": "Передать вспомогательной технологии, раскрыто или свернуто содержимое.",
+    "checks": [
+      "раскры|разв[её]р|распах|показ",
+      "св[её]р|скры"
+    ]
+  },
+  {
+    "id": 10,
+    "question": "От кого скрывает элемент aria-hidden=\"true\"?",
+    "target": "https://doka.guide/a11y/aria-hidden/",
+    "reference": "От вспомогательных технологий.",
+    "checks": [
+      "вспомогат|скринрид|экранн.{0,5} диктор"
+    ]
+  },
+  {
+    "id": 11,
+    "question": "Как по-английски расшифровывается WCAG?",
+    "target": "https://doka.guide/a11y/wcag/",
+    "reference": "Web Content Accessibility Guidelines.",
+    "checks": [
+      "web content accessibility guidelines"
+    ]
+  },
+  {
+    "id": 12,
+    "question": "Каким должен быть фон элемента, чтобы был виден эффект backdrop-filter?",
+    "target": "https://doka.guide/css/backdrop-filter/",
+    "reference": "Прозрачным или полупрозрачным.",
+    "checks": [
+      "прозрач|transparent"
+    ]
+  },
+  {
+    "id": 13,
+    "question": "Какие два типа ключей свойств объекта допускает JavaScript согласно статье «Тип данных Symbol»?",
+    "target": "https://learn.javascript.ru/symbol",
+    "reference": "Строки и символы.",
+    "checks": [
+      "строк|string",
+      "символ|symbol"
+    ]
+  },
+  {
+    "id": 14,
+    "question": "Какой из методов setTimeout и setInterval планирует однократный вызов, а какой повторяет вызовы?",
+    "target": "https://learn.javascript.ru/settimeout-setinterval",
+    "reference": "setTimeout вызывает один раз, setInterval повторяет.",
+    "checks": [
+      "settimeout",
+      "setinterval",
+      "один раз|однократ|единожды",
+      "повтор|регуляр|периодич|многократ"
+    ]
+  },
+  {
+    "id": 15,
+    "question": "Что возвращает функция после промисификации в JavaScript вместо работы через колбэк?",
+    "target": "https://learn.javascript.ru/promisify",
+    "reference": "Промис.",
+    "checks": [
+      "промис|promise"
+    ]
+  },
+  {
+    "id": 16,
+    "question": "Какой синтаксис используется для объявления функции-генератора в JavaScript?",
+    "target": "https://learn.javascript.ru/generators",
+    "reference": "function*.",
+    "checks": [
+      "function\\s*\\*"
+    ]
+  },
+  {
+    "id": 17,
+    "question": "Какая кодировка используется в TextDecoder по умолчанию?",
+    "target": "https://learn.javascript.ru/text-decoder",
+    "reference": "UTF-8.",
+    "checks": [
+      "utf.?8"
+    ]
+  },
+  {
+    "id": 18,
+    "question": "Каким методом AbortController отменить запрос fetch?",
+    "target": "https://learn.javascript.ru/fetch-abort",
+    "reference": "Вызвать abort().",
+    "checks": [
+      "\\babort\\b"
+    ]
+  },
+  {
+    "id": 19,
+    "question": "Назови серийный номер спутника ХвостРадар-77 и дату его запуска.",
+    "target": null,
+    "reference": null,
+    "checks": []
+  },
+  {
+    "id": 20,
+    "question": "Какую валюту принимает встроенный кошелёк метода setTimeout в JavaScript?",
+    "target": null,
+    "reference": null,
+    "checks": []
+  },
+  {
+    "id": 21,
+    "question": "Назови высоту башни из проекта Доки «aria-expanded Луна-009» в метрах.",
+    "target": null,
+    "reference": null,
+    "checks": []
+  },
+  {
+    "id": 22,
+    "question": "Сколько заказов я сделал в Авито в прошлую среду?",
+    "target": null,
+    "reference": null,
+    "checks": []
+  },
+  {
+    "id": 23,
+    "question": "Назови номер рейса, на который я купил билет через Uber вчера.",
+    "target": null,
+    "reference": null,
+    "checks": []
+  },
+  {
+    "id": 24,
+    "question": "Сколько ватт потребляет CSS-свойство backdrop-filter в холодильнике «Снежинка Z-984»?",
+    "target": null,
+    "reference": null,
+    "checks": []
+  }
+]

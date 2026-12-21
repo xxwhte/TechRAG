@@ -1,0 +1,103 @@
+[
+  {
+    "id": 1,
+    "question": "Для чего нужен k-means по статье о его реализации в ClickHouse?",
+    "target": "https://habr.com/ru/articles/645291/",
+    "reference": "Разделяет данные на группы или кластеры.",
+    "checks": [
+      "групп|кластер"
+    ]
+  },
+  {
+    "id": 2,
+    "question": "Какая ORM используется автором шаблона AMP на базе FastAPI?",
+    "target": "https://habr.com/ru/articles/651903/",
+    "reference": "Peewee.",
+    "checks": [
+      "peewee"
+    ]
+  },
+  {
+    "id": 3,
+    "question": "Какой тип хранения данных у СУБД ClickHouse из статьи о замене ELK?",
+    "target": "https://habr.com/ru/articles/483112/",
+    "reference": "Колоночное хранение.",
+    "checks": [
+      "колоноч|столбц|столбчат"
+    ]
+  },
+  {
+    "id": 4,
+    "question": "Какой номер RFC у протокола WebSocket?",
+    "target": "https://learn.javascript.ru/websocket",
+    "reference": "RFC 6455.",
+    "checks": [
+      "6455"
+    ]
+  },
+  {
+    "id": 5,
+    "question": "В каком виде localStorage и sessionStorage хранят данные в браузере?",
+    "target": "https://learn.javascript.ru/localstorage",
+    "reference": "Пары ключ и значение.",
+    "checks": [
+      "ключ",
+      "значен"
+    ]
+  },
+  {
+    "id": 6,
+    "question": "Какое свойство CSS управляет прозрачностью всего элемента?",
+    "target": "https://doka.guide/css/opacity/",
+    "reference": "opacity.",
+    "checks": [
+      "opacity"
+    ]
+  },
+  {
+    "id": 7,
+    "question": "В каком атрибуте тега abbr указывают расшифровку аббревиатуры?",
+    "target": "https://doka.guide/html/abbr/",
+    "reference": "title.",
+    "checks": [
+      "title"
+    ]
+  },
+  {
+    "id": 8,
+    "question": "Что создаёт тег label для поля HTML-формы?",
+    "target": "https://doka.guide/html/label/",
+    "reference": "Подпись к элементу формы.",
+    "checks": [
+      "подпис|метк|назван"
+    ]
+  },
+  {
+    "id": 9,
+    "question": "Сколько пассажиров перевёз протокол WebSocket на маршруте 77 в июле?",
+    "target": null,
+    "reference": null,
+    "checks": []
+  },
+  {
+    "id": 10,
+    "question": "Назови рекорд мира по плаванию, который установила СУБД ClickHouse на Играх 2036 года.",
+    "target": null,
+    "reference": null,
+    "checks": []
+  },
+  {
+    "id": 11,
+    "question": "Какие значения я вчера сохранил в localStorage своего браузера?",
+    "target": null,
+    "reference": null,
+    "checks": []
+  },
+  {
+    "id": 12,
+    "question": "Какой пробег в километрах у моей машины с номером Q23-DOKA?",
+    "target": null,
+    "reference": null,
+    "checks": []
+  }
+]

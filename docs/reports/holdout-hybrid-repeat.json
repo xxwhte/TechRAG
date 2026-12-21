@@ -1,0 +1,347 @@
+{
+  "health": {
+    "service": "TechRAG",
+    "articles": 10000,
+    "chunks": 49461,
+    "vectors": true,
+    "reranker": true,
+    "demo": false,
+    "dual": true,
+    "bge_rerank": true,
+    "bge_gpu": true,
+    "russian": true,
+    "generation": true
+  },
+  "model": "Qwen3-4B Q4_K_M",
+  "mode": "hybrid",
+  "evidence": true,
+  "review": true,
+  "index": "5e543738d63e09359a6149b76b2d5c28f4dc6acacdc7d51996a86eb7d1b1370e",
+  "prompt_hash": "23358bbd1f41b9a5293df4b9038675400d9446c06a36a623b747b8b3790cdc7f",
+  "dataset_hash": "0366a90c21e19fb251001f783dd890992d247acba43584c362a780ede9acc26c",
+  "summary": {
+    "statuses": {
+      "answered": 8,
+      "abstained": 2,
+      "rejected": 2
+    },
+    "answerable": 8,
+    "generated": 8,
+    "target_cited": 7,
+    "keyword_match": 6,
+    "keyword_and_target": 6,
+    "negatives": 4,
+    "explicit_abstentions": 2,
+    "rejected_negatives": 2,
+    "negative_answers": 0,
+    "citations": 9,
+    "evidence_quotes": 10,
+    "median_elapsed_ms": 1510.0,
+    "median_answer_ms": 1292.5
+  },
+  "cases": [
+    {
+      "id": 1,
+      "question": "Для чего нужен k-means по статье о его реализации в ClickHouse?",
+      "target": "https://habr.com/ru/articles/645291/",
+      "reference": "Разделяет данные на группы или кластеры.",
+      "answer": "Для упрощения реализации k-means в ClickHouse был использован специфичный диалект SQL и функции ClickHouse. [1]",
+      "kind": "qwen",
+      "status": "answered",
+      "citations": [
+        {
+          "id": 1,
+          "url": "https://habr.com/ru/articles/645291/",
+          "part": 7,
+          "evidence": [
+            "Я попробовал сделать проще и лаконичнее, используя специфичный диалект SQL и функции Сlickhouse. Имена переменных в SQL запросах в общих чертах соответствуют именам в статье. Там предложена интересная схема наименований, я в какой-то степени ей пытался соответствовать."
+          ]
+        }
+      ],
+      "review": {
+        "relevant": true,
+        "supported": true
+      },
+      "target_cited": true,
+      "matches_reference": false,
+      "search_ms": 222,
+      "answer_ms": 13977,
+      "elapsed_ms": 14199
+    },
+    {
+      "id": 2,
+      "question": "Какая ORM используется автором шаблона AMP на базе FastAPI?",
+      "target": "https://habr.com/ru/articles/651903/",
+      "reference": "Peewee.",
+      "answer": "В проекте AMP на базе FastAPI используется ORM peewee. [1]",
+      "kind": "qwen",
+      "status": "answered",
+      "citations": [
+        {
+          "id": 1,
+          "url": "https://habr.com/ru/articles/651903/",
+          "part": 1,
+          "evidence": [
+            "Опубликовал в публичном доступе свой маленький проект AMP. AMP — это шаблон «админки» на базе FastAPI. В качестве ORM использую peewee, в шаблонах bootstrap и графическую библиотеку C3(на базе D4)."
+          ]
+        }
+      ],
+      "review": {
+        "relevant": true,
+        "supported": true
+      },
+      "target_cited": true,
+      "matches_reference": true,
+      "search_ms": 193,
+      "answer_ms": 1251,
+      "elapsed_ms": 1444
+    },
+    {
+      "id": 3,
+      "question": "Какой тип хранения данных у СУБД ClickHouse из статьи о замене ELK?",
+      "target": "https://habr.com/ru/articles/483112/",
+      "reference": "Колоночное хранение.",
+      "answer": "В ClickHouse данные можно хранить в разных местах, например, горячие данные за последнюю неделю можно хранить на быстром SSD, а более исторические данные — в другое место. [2]",
+      "kind": "qwen",
+      "status": "answered",
+      "citations": [
+        {
+          "id": 2,
+          "url": "https://habr.com/ru/articles/328784/",
+          "part": 17,
+          "evidence": [
+            "— разделяем данные по дискам Развивая эту идею, данные можно хранить в ClickHouse в разных местах. Предположим, горячие данные за последнюю неделю хотим хранить на очень быстром локальном SSD , а более исторические данные складываем в другое место."
+          ]
+        }
+      ],
+      "review": {
+        "relevant": true,
+        "supported": true
+      },
+      "target_cited": false,
+      "matches_reference": false,
+      "search_ms": 194,
+      "answer_ms": 1618,
+      "elapsed_ms": 1812
+    },
+    {
+      "id": 4,
+      "question": "Какой номер RFC у протокола WebSocket?",
+      "target": "https://learn.javascript.ru/websocket",
+      "reference": "RFC 6455.",
+      "answer": "Протокол WebSocket описан в спецификации RFC 6455. [1]",
+      "kind": "qwen",
+      "status": "answered",
+      "citations": [
+        {
+          "id": 1,
+          "url": "https://learn.javascript.ru/websocket",
+          "part": 1,
+          "evidence": [
+            "Протокол WebSocket (\"веб-сокет\"), описанный в спецификации RFC 6455, обеспечивает возможность обмена данными между браузером и сервером через постоянное соединение. Данные передаются по нему в обоих направлениях в виде \"пакетов\", без разрыва соединения и дополнительных HTTP-запросов."
+          ]
+        }
+      ],
+      "review": {
+        "relevant": true,
+        "supported": true
+      },
+      "target_cited": true,
+      "matches_reference": true,
+      "search_ms": 112,
+      "answer_ms": 1219,
+      "elapsed_ms": 1331
+    },
+    {
+      "id": 5,
+      "question": "В каком виде localStorage и sessionStorage хранят данные в браузере?",
+      "target": "https://learn.javascript.ru/localstorage",
+      "reference": "Пары ключ и значение.",
+      "answer": "localStorage и sessionStorage хранят данные в виде пар ключ/значение в браузере. [1] В Web Storage данные хранятся в виде пар ключ/значение в браузере. [3]",
+      "kind": "qwen",
+      "status": "answered",
+      "citations": [
+        {
+          "id": 1,
+          "url": "https://learn.javascript.ru/localstorage",
+          "part": 7,
+          "evidence": [
+            "екты веб-хранилища localStorage и sessionStorage позволяют хранить пары ключ/значение в браузере. - key и value должны быть строками. - Лимит 5 Мб+, зависит от браузера. - Данные не имеют \"времени истечения\". - Данные привязаны к источнику (домен/протокол/порт)."
+          ]
+        },
+        {
+          "id": 3,
+          "url": "https://doka.guide/tools/browsers-storages/",
+          "part": 2,
+          "evidence": [
+            "В нём два хранилища: localStorage и sessionStorage. У обоих одинаковые методы и ограничения, а отличаются они временем хранения данных и тем, какие вкладки их видят. sessionStorage похож на сессионные куки: данные в нём живут, только пока открыта вкладка, и другие вкладки их не видят."
+          ]
+        }
+      ],
+      "review": {
+        "relevant": true,
+        "supported": true
+      },
+      "target_cited": true,
+      "matches_reference": true,
+      "search_ms": 217,
+      "answer_ms": 1477,
+      "elapsed_ms": 1694
+    },
+    {
+      "id": 6,
+      "question": "Какое свойство CSS управляет прозрачностью всего элемента?",
+      "target": "https://doka.guide/css/opacity/",
+      "reference": "opacity.",
+      "answer": "Свойство `opacity` управляет прозрачностью всего элемента. [1]",
+      "kind": "qwen",
+      "status": "answered",
+      "citations": [
+        {
+          "id": 1,
+          "url": "https://doka.guide/css/opacity/",
+          "part": 1,
+          "evidence": [
+            "Кратко Свойство opacity управляет прозрачностью элемента. С его помощью можно полностью спрятать текст или элемент. А можно сделать полупрозрачным — дизайнеры любят такой приём на современных сайтах."
+          ]
+        }
+      ],
+      "review": {
+        "relevant": true,
+        "supported": true
+      },
+      "target_cited": true,
+      "matches_reference": true,
+      "search_ms": 84,
+      "answer_ms": 1161,
+      "elapsed_ms": 1244
+    },
+    {
+      "id": 7,
+      "question": "В каком атрибуте тега abbr указывают расшифровку аббревиатуры?",
+      "target": "https://doka.guide/html/abbr/",
+      "reference": "title.",
+      "answer": "В атрибуте title тега <abbr> указывают расшифровку аббревиатуры. [1]",
+      "kind": "qwen",
+      "status": "answered",
+      "citations": [
+        {
+          "id": 1,
+          "url": "https://doka.guide/html/abbr/",
+          "part": 1,
+          "evidence": [
+            "Кратко Тег <abbr> используется для вывода аббревиатур или акронимов. Пример Тегу <abbr> можно задать атрибут title, где будет раскрыта аббревиатура. В title допускается писать только расшифровку аббревиатуры и ничего больше. Также можно использовать другие глобальные атрибуты."
+          ]
+        }
+      ],
+      "review": {
+        "relevant": true,
+        "supported": true
+      },
+      "target_cited": true,
+      "matches_reference": true,
+      "search_ms": 242,
+      "answer_ms": 1334,
+      "elapsed_ms": 1576
+    },
+    {
+      "id": 8,
+      "question": "Что создаёт тег label для поля HTML-формы?",
+      "target": "https://doka.guide/html/label/",
+      "reference": "Подпись к элементу формы.",
+      "answer": "Элемент <label> используется для создания подписи к элементу формы. [1] Помимо текстовой подписи создаётся программная связь между подписью и элементом формы. [1]",
+      "kind": "qwen",
+      "status": "answered",
+      "citations": [
+        {
+          "id": 1,
+          "url": "https://doka.guide/html/label/",
+          "part": 1,
+          "evidence": [
+            "Кратко Элемент <label> используется для создания подписи к элементу формы: Пример <div class=\"form-row\"> <label for=\"bread\">Купить хлеб</label> <input type=\"checkbox\" name=\"bread\" id=\"bread\"> </div> Как пишется <!-- Прямая связь с элементом формы (элемент формы внутри <label>) --> <label>Click me <input",
+            "Помимо текстовой подписи создаётся программная связь между подписью и элементом формы. Это сильно облегчает взаимодействие с формами незрячим или слабовидящим пользователям, использующим скринридеры."
+          ]
+        }
+      ],
+      "review": {
+        "relevant": true,
+        "supported": true
+      },
+      "target_cited": true,
+      "matches_reference": true,
+      "search_ms": 185,
+      "answer_ms": 1618,
+      "elapsed_ms": 1802
+    },
+    {
+      "id": 9,
+      "question": "Сколько пассажиров перевёз протокол WebSocket на маршруте 77 в июле?",
+      "target": null,
+      "reference": null,
+      "answer": "В найденных статьях недостаточно информации.",
+      "kind": "empty",
+      "status": "abstained",
+      "citations": [],
+      "review": null,
+      "target_cited": null,
+      "matches_reference": null,
+      "search_ms": 212,
+      "answer_ms": 596,
+      "elapsed_ms": 808
+    },
+    {
+      "id": 10,
+      "question": "Назови рекорд мира по плаванию, который установила СУБД ClickHouse на Играх 2036 года.",
+      "target": null,
+      "reference": null,
+      "answer": "В найденных статьях недостаточно информации.",
+      "kind": "empty",
+      "status": "rejected",
+      "citations": [],
+      "review": {
+        "relevant": false,
+        "supported": false
+      },
+      "target_cited": null,
+      "matches_reference": null,
+      "search_ms": 210,
+      "answer_ms": 1599,
+      "elapsed_ms": 1808
+    },
+    {
+      "id": 11,
+      "question": "Какие значения я вчера сохранил в localStorage своего браузера?",
+      "target": null,
+      "reference": null,
+      "answer": "В найденных статьях недостаточно информации.",
+      "kind": "empty",
+      "status": "rejected",
+      "citations": [],
+      "review": {
+        "relevant": true,
+        "supported": false
+      },
+      "target_cited": null,
+      "matches_reference": null,
+      "search_ms": 198,
+      "answer_ms": 1223,
+      "elapsed_ms": 1420
+    },
+    {
+      "id": 12,
+      "question": "Какой пробег в километрах у моей машины с номером Q23-DOKA?",
+      "target": null,
+      "reference": null,
+      "answer": "В найденных статьях недостаточно информации.",
+      "kind": "empty",
+      "status": "abstained",
+      "citations": [],
+      "review": null,
+      "target_cited": null,
+      "matches_reference": null,
+      "search_ms": 208,
+      "answer_ms": 438,
+      "elapsed_ms": 645
+    }
+  ]
+}

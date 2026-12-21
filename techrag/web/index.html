@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta name="referrer" content="no-referrer">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TechRAG · Поиск по техническим статьям</title>
+<meta name="theme-color" content="#0a0a0a">
+<link rel="stylesheet" href="/static/theme.css?v=153">
+</head>
+<body>
+<nav aria-label="Разделы">
+  <strong>&gt; СОДЕРЖАНИЕ</strong>
+  <a href="#search-area" class="current" id="searchLink">Поиск</a>
+  <a href="#examples" class="before">Примеры</a>
+  <a href="#output" class="after" id="answerLink" hidden>Ответ</a>
+  <a href="#sources" class="after" id="sourcesLink" hidden>Источники</a>
+  <button id="historyBtn">История</button>
+  <a href="/quality" target="_blank" rel="noopener">Метрики ↗</a>
+  <a href="/docs" target="_blank" rel="noopener">API ↗</a>
+</nav>
+<main>
+<header>
+  <h1><a class="brand" href="/">TechRAG</a></h1>
+  <p class="tagline">Технический поиск по Хабру, Доке и учебнику JavaScript</p>
+  <div class="stats"><span id="counts"></span><span id="engine"></span></div>
+  <div class="links"><a class="action" href="/">Новый запрос</a><button class="action" id="openHistory">История</button></div>
+</header>
+<section id="search-area">
+  <h2><label for="question">Поиск</label></h2>
+  <form id="search">
+    <div class="prompt"><span aria-hidden="true">&gt;</span><textarea id="question" aria-label="Вопрос" maxlength="300" required placeholder="Задайте вопрос о технологиях…"></textarea></div>
+    <div class="actions">
+      <div class="controls" id="simple">
+        <select id="speed" aria-label="Режим поиска"><option value="fast">Быстрый поиск</option><option value="deep">Глубокий поиск</option></select>
+        <label id="aiLabel" hidden><input type="checkbox" id="ai"> Сформировать ответ с помощью ИИ</label>
+      </div>
+      <label class="expertSwitch"><input type="checkbox" id="expert"> Экспертный режим</label>
+      <button id="cancel" class="action" type="button" hidden>Прервать ожидание</button>
+      <button class="send" id="send" disabled>Найти ↵</button>
+    </div>
+    <div id="advanced" hidden>
+      <div class="controls">
+        <label>Метод
+          <select id="mode" aria-label="Метод поиска" aria-describedby="methodHint">
+            <option value="unique_ru">По статьям · RU</option>
+            <option value="dual" disabled>По смыслу · E5 + BGE-M3</option>
+            <option value="bge_rerank" disabled>Перефразировки · BGE</option>
+            <option value="hybrid_ru">Гибридный · RU</option>
+            <option value="rerank_ru">Гибридный · RU + MiniLM</option>
+            <option value="bm25_ru">По словам · BM25 RU</option>
+            <option value="dense">По смыслу · E5</option>
+            <option value="hybrid">Гибридный поиск</option>
+            <option value="rerank" disabled>Гибридный + MiniLM</option>
+            <option value="bm25">По словам · BM25</option>
+          </select>
+        </label>
+        <label>Выдача
+          <select id="view" aria-label="Формат выдачи">
+            <option value="answer">Ответ</option>
+            <option value="quotes">Только цитаты</option>
+            <option value="fragments">Фрагменты</option>
+          </select>
+        </label>
+        <label>Результатов
+          <select id="limit"><option>3</option><option selected>5</option><option>10</option><option>20</option></select>
+        </label>
+        <label id="poolLabel">Кандидатов
+          <select id="pool"><option value="">Авто</option><option>10</option><option>20</option><option>32</option><option>48</option><option>60</option></select>
+        </label>
+        <label>Сравнить с
+          <select id="compare"><option value="">Без сравнения</option></select>
+        </label>
+      </div>
+      <div class="controls flags">
+        <label><input id="scores" type="checkbox" checked> Оценки и позиции</label>
+        <label><input id="times" type="checkbox" checked> Время запроса</label>
+      </div>
+    </div>
+    <p id="methodHint"></p>
+    <details id="filters">
+      <summary id="filterLabel">Фильтры</summary>
+      <div class="controls">
+        <select id="source" aria-label="Источник"><option value="">Все источники</option></select>
+        <select id="category" aria-label="Категория"><option value="">Все категории</option></select>
+        <select id="company" aria-label="Компания"><option value="">Все компании</option></select>
+        <select id="year" aria-label="Год публикации"><option value="">Все годы</option></select>
+        <input id="tag" aria-label="Тег" maxlength="80" placeholder="Точный тег, например python">
+        <button id="resetFilters" type="button">[ Сбросить фильтры ]</button>
+      </div>
+    </details>
+  </form>
+</section>
+<section id="examples" class="before">
+  <h2>Примеры запросов</h2>
+  <button class="example">Что такое ХвостРадар в Авито?</button>
+  <button class="example">Как работает модель DeepETA в Uber?</button>
+  <button class="example">Что такое генераторы JavaScript?</button>
+  <button class="example">Как отменить запрос fetch?</button>
+  <button class="example">Что такое WCAG?</button>
+</section>
+<div role="status" id="status" hidden></div>
+<div id="output" hidden>
+  <section><h2 id="heading">Ответ</h2><div id="answer"></div><aside id="timing"></aside></section>
+  <section id="sources"><h2>Источники</h2><div id="refs"></div></section>
+  <section id="related" hidden><h2>Ещё по теме</h2><div id="more"></div></section>
+</div>
+</main>
+<dialog id="history" aria-labelledby="historyTitle">
+  <div class="row"><h2 id="historyTitle">Последние вопросы</h2><button class="action" aria-label="Закрыть" id="close">Закрыть</button></div>
+  <p>До 12 последних вопросов хранятся в этом браузере.</p><div id="recent"></div><button class="action" id="clear">Очистить историю</button>
+</dialog>
+<script src="/static/app.js?v=153" defer></script></body></html>

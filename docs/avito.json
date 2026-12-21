@@ -1,0 +1,26 @@
+[
+  {
+    "title": "Как проверить пользу скилла с помощью evals — на примере падения CI",
+    "url": "https://habr.com/ru/companies/avito/articles/1118918/",
+    "date": "2026-12-17",
+    "sha256": "cf744e1d0c20254096206b1fb773807af363397ed788fb164af02af7efcac8a1"
+  },
+  {
+    "title": "Ищем хвостиков по фото: DS‑инженер Авито о том, как создавался ХвостРадар",
+    "url": "https://habr.com/ru/companies/avito/articles/1114182/",
+    "date": "2026-12-16",
+    "sha256": "250dbdd1eece0e7fe7062b64cd37d904d78f4beccfc3efa3365903026835e52f"
+  },
+  {
+    "title": "Офлайн‑сплит для киосков «Бургер Кинг Россия»: как мы снизили порог обнаружимого эффекта с 5–10% до 1%",
+    "url": "https://habr.com/ru/companies/avito/articles/1119768/",
+    "date": "2026-12-14",
+    "sha256": "da06b32de1e76a4da0f174ec0d6180013748039cab4b25a72b0f5c9b6b88822e"
+  },
+  {
+    "title": "Как мы обучаем языковые модели в Авито — от замены токенизатора до ассистента для поиска товаров",
+    "url": "https://habr.com/ru/companies/avito/articles/1118272/",
+    "date": "2026-12-11",
+    "sha256": "21745536b087c2bc759a1cde9a5205603829d49c73b7e083ffe17a6098eddc0e"
+  }
+]
