@@ -4,7 +4,7 @@ const node=(tag,text,cls='')=>{let e=document.createElement(tag);e.className=cls
 const key='techrag.history';
 const filterKeys=['source','category','company','year','tag'];
 const sourceNames={habr:'Хабр', doka:'Дока', javascript:'Учебник JavaScript',python:'Python 3.11',pandas:'pandas'};
-let reference=false;
+let reference=false, scope='all', combined=false;
 const sourceRoots=['https://habr.com/','https://doka.guide/','https://learn.javascript.ru/','https://docs.python.org/','https://pandas.pydata.org/'];
 function filterSummary(){
  const labels=filterKeys.filter(k=>$(k).value.trim()).map(k=>k==='source'?sourceNames[$(k).value]:$(k).value.trim());
@@ -63,6 +63,12 @@ function updateButton(){
    $('methodHint').textContent='Введите название функции или вопрос по-русски. Цитаты из документации показаны на английском.';
    return;
   }
+  if(combined&&scope==='all'){
+   $('methodHint').textContent=current()===deep
+    ?'Ищем в документации и повторно проверяем подходящие статьи.'
+    :'Ищем в обеих коллекциях. Для функций и методов сначала показываем документацию.';
+   return;
+  }
   $('methodHint').textContent=current()===deep
     ?'Повторно проверим найденные статьи. Это займёт больше времени.'
     :fast?.startsWith('bm25')?'Ищем по словам. Введите название технологии или вопрос с ключевыми словами.'
@@ -111,7 +117,7 @@ function card(s,i,fragment,linked=false){
  for(const quote of new Set(s.evidence||[]))el.append(node('blockquote',quote));
  if(expert()&&$('scores').checked){
   const change=s.hybrid_rank?' · Позиция '+s.hybrid_rank+' → '+(s.rank||i+1):'';
-  const reason={identifier:'Совпадение имени',terms:'Совпадение терминов',module:'Совпадение модуля'}[s.match];
+  const reason={identifier:'Совпадение имени',terms:'Совпадение терминов',module:'Совпадение модуля',definition:'Определение в тексте',suggestion:'Имя из подсказки Qwen',semantic:'Близость по смыслу · E5'}[s.match];
   el.append(node('div',reason||'Оценка '+s.score.toFixed(4)+change,'rank'));
  }
  if(fragment)el.append(node('p',s.excerpt,'preview'));
@@ -127,11 +133,14 @@ function render(data){
  refs.replaceChildren();more.replaceChildren();$('answer').replaceChildren();
  const fragments=data.kind==='fragments', comparison=!!data.columns;
  refs.classList.toggle('compare',comparison);
- $('heading').textContent=comparison?'Сравнение методов':fragments?'Результаты поиска':data.kind==='qwen'?'Ответ ИИ · Qwen3':data.kind==='empty'?'Нет точного ответа':reference?'Цитаты из документации':'Цитаты из статей';
+ $('heading').textContent=data.clarifications?'Какую тему вы имели в виду?':comparison?'Сравнение методов':fragments?'Результаты поиска':data.kind==='qwen'?'Ответ ИИ · Qwen3':data.kind==='empty'?'Нет точного ответа':(data.collection==='docs'||reference)?'Цитаты из документации':'Цитаты из статей';
  $('answerLink').textContent=fragments?'Результаты':'Ответ';
  const timings=fragments?duration(data.elapsed_ms):'поиск '+duration(data.search_ms)+'  ·  ответ '+duration(data.answer_ms);
  const hint={busy:'ИИ ещё занят предыдущим вопросом. Показаны результаты поиска.',answered:'Проверьте ответ по цитатам.',invalid:'Ответ ИИ не прошёл проверку ссылок.',error:'Ошибка генерации.',rejected:'При проверке модель отклонила ответ.',unavailable:'Модель недоступна.'}[data.generation_status];
- $('timing').textContent=[expert()&&!comparison?nameOf(data.mode):'',expert()&&$('times').checked&&!comparison?timings:'',hint].filter(Boolean).join('  ·  ');
+ const strength={high:'высокая',medium:'средняя',low:'низкая'}[data.confidence];
+ const correction=data.corrected_query||data.sources[0]?.corrected_query;
+ const confidence=strength?'Уверенность поиска — '+strength+'. '+data.confidence_reason+'.':'';
+ $('timing').textContent=[correction?'Искали «'+correction+'»':'',confidence,expert()&&!comparison?nameOf(data.mode):'',expert()&&$('times').checked&&!comparison?timings:'',hint].filter(Boolean).join('  ·  ');
  $('timing').hidden=!$('timing').textContent;
  if(comparison){
   for(const column of data.columns){
@@ -158,13 +167,24 @@ function render(data){
  }
  $('related').hidden=!more.childElementCount;
  $('sources').hidden=!refs.childElementCount;
- $('sourcesLink').textContent=$('sources').querySelector('h2').textContent=comparison?'Две выдачи':fragments?'Фрагменты':data.sources.length?'Источники':'Найденные статьи';
+ $('sourcesLink').textContent=$('sources').querySelector('h2').textContent=comparison?'Две выдачи':fragments?'Фрагменты':data.sources.length?'Источники':'Найденные материалы';
  for(let piece of data.answer.split(/(\[\d+\])/)){
   let n=Number(piece.slice(1,-1));
   if(/^\[\d+\]$/.test(piece)&&data.sources[n-1]&&$('source-'+n)){
    let link=node('a',n);link.href='#source-'+n;link.onclick=()=>{$('source-'+n).querySelector('details').open=true};
    $('answer').append(link)
   }else $('answer').append(piece)
+ }
+ if(data.clarifications){
+  const choices=node('div','','controls topics');
+  for(const {label,query} of data.clarifications){
+   const button=node('button',label);
+   button.type='button';
+   button.title=query;
+   button.onclick=()=>submit(query);
+   choices.append(button);
+  }
+  $('answer').append(choices);
  }
  $('output').hidden=false;
  $('answerLink').hidden=false;
@@ -223,7 +243,7 @@ form.onsubmit=async e=>{
  $('answerLink').hidden=$('sourcesLink').hidden=true;
  window.scrollTo(0,0);
  state.hidden=false;state.className='busy';
- state.textContent=compare?'Сравниваю методы…':reranks(current())?'Проверяю фрагменты. Первый запрос может занять больше времени…':reference?'Ищу в документации…':'Ищу в статьях…';
+ state.textContent=compare?'Сравниваю методы…':reranks(current())?'Проверяю фрагменты. Первый запрос может занять больше времени…':reference?'Ищу в документации…':combined&&scope==='all'?'Ищу в статьях и документации…':'Ищу в статьях…';
  const request=new AbortController();
  let timedOut=false,preview=false,timer;
  const deadline=(method)=>{
@@ -243,11 +263,14 @@ form.onsubmit=async e=>{
  deadline(current());
  try{
   const query=new URLSearchParams({q});
+  if(combined)query.set('scope',scope);
+  if(!$('expandLabel').hidden)query.set('expand',String($('expand').checked&&!compare));
   filterKeys.forEach(k=>{if($(k).value.trim())query.set(k,$(k).value.trim())});
   const url=new URLSearchParams(query);
   for(const id of expert()?['mode','view','compare','limit','pool']:['speed'])if($(id).value)url.set(id,$(id).value);
   if(!expert()&&$('ai').checked)url.set('ai','1');
   history.replaceState(null,'','/?'+url);highlight();
+  if(query.get('expand')==='true')state.textContent='Ищу материалы. Qwen может уточнить названия функций…';
   const data=await retrieve(query,current(),fragments,request.signal,showPreview);
   if(compare){
    deadline(compare);
@@ -280,70 +303,108 @@ async function init(){
   $('counts').textContent='v'+info.version+'   ·   Карточек: '+info.articles;
  }
  const params=new URLSearchParams(location.search);
- reference=info.reference;
+ combined=info.scopes.length===2;
+ $('scopes').hidden=!combined;
  for(const [id,manual] of Object.entries(info.manuals||{})){
   sourceNames[id]=[manual.label||id,manual.version].filter(Boolean).join(' ');
   if(manual.base?.startsWith('https://'))sourceRoots.push(manual.base);
  }
- const opts=await (await fetch('/filters',{signal:AbortSignal.timeout(15000)})).json();
- for(const [key,values] of Object.entries(opts)){
-  for(const [value,count] of Object.entries(values)){
-   const label=key==='source'?sourceNames[value]||value:value;
-   $(key).add(new Option(label+' ('+count+')',value));
-  }
-  if(!Object.keys(values).length)$(key).hidden=true;
+ const savedExamples=[...document.querySelectorAll('#examples button')].map(b=>b.textContent);
+ const scopes=combined?['all','articles','docs']:['all'];
+ const settings={};
+ async function load(path){
+  const res=await fetch(path,{signal:AbortSignal.timeout(15000)});
+  if(!res.ok)throw Error('Settings');
+  return res.json()
  }
- if(info.demo||!Object.keys(opts.category).length)$('tag').hidden=true;
- if(reference){
-  document.title='TechRAG · Python и pandas';
-  document.querySelector('.tagline').textContent='Документация '+sourceNames.python+' и '+sourceNames.pandas;
-  $('counts').textContent='v'+info.version+'   ·   Разделов: '+info.articles.toLocaleString('ru')+'   ·   Фрагментов: '+info.chunks.toLocaleString('ru');
-  input.placeholder='Например, как заполнить пропуски в pandas?';
-  $('category').options[0].textContent='Все разделы';
-  $('tag').placeholder='Имя, например read_csv';
-  if(info.manuals?.sklearn){
-   document.title='TechRAG · Python и машинное обучение';
-   document.querySelector('.tagline').textContent='Документация Python и библиотек для машинного обучения';
-   if(!info.manuals.torch?.listed)document.querySelector('.tagline').textContent+=' · Выборка';
-   $('source').options[0].textContent='Все источники ('+Object.keys(opts.source).length+')';
-   $('filters').open=true;
-   input.placeholder='Например, как разделить данные на обучение и тест?';
-   $('tag').placeholder='Имя, например StandardScaler';
-  }
+ await Promise.all(scopes.map(async name=>{
+  const useDefault=!info.reference&&name!=='docs'&&(!combined||name==='articles')&&(info.demo||info.articles>=10000);
+  const [filters,samples]=await Promise.all([
+   load('/filters?scope='+name),useDefault?savedExamples:load('/examples?scope='+name)
+  ]);
+  settings[name]={filters,samples};
+ }));
+ if(combined){
+  document.title='TechRAG · Статьи и документация';
+  document.querySelector('.tagline').textContent='Поиск по статьям и документации Python и библиотек для ML';
+  $('counts').textContent='v'+info.version+' · Статей: '+info.articles.toLocaleString('ru')+
+    ' · Разделов: '+info.sections.toLocaleString('ru')+' · Справочников: '+Object.keys(info.manuals).length;
+ }else if(info.reference){
+  document.title='TechRAG · Документация Python и библиотек';
+  document.querySelector('.tagline').textContent=info.manuals?.sklearn?'Документация Python и библиотек для машинного обучения':'Документация Python и pandas';
+  $('counts').textContent='v'+info.version+'   ·   Разделов: '+info.sections.toLocaleString('ru')+'   ·   Фрагментов: '+info.doc_chunks.toLocaleString('ru');
   document.querySelector('a[href="/quality"]').hidden=true;
+ }else if(!info.demo){
+  if(info.articles<10000)document.querySelector('.tagline').textContent='Локальный поиск по техническим статьям';
+  $('libraryNote').hidden=false;
+  $('libraryNote').textContent=info.warning||'Подключены только статьи. Как добавить документацию — см. docs/setup.md.';
  }
- if(reference||(!info.demo&&info.articles<10000)){
-  if(!reference)document.querySelector('.tagline').textContent='Локальный поиск по техническим статьям';
-  const examples=await (await fetch('/examples',{signal:AbortSignal.timeout(15000)})).json();
-  document.querySelectorAll('.example').forEach(b=>b.remove());
-  for(const q of examples){
+ if(info.library==='ml')document.querySelector('.tagline').textContent+=' · Выборка документации';
+ if(info.bge_rerank)mode.querySelector('[value="bge_rerank"]').textContent+=' · '+(info.bge_gpu?'GPU':'CPU, медленно');
+ function changeScope(next,initial=false){
+  scope=next;
+  reference=info.reference||scope==='docs';
+  $('expandLabel').hidden=!info.generation||!(reference||(combined&&scope==='all'));
+  for(const button of $('scopes').children)button.setAttribute('aria-pressed',String(button.dataset.scope===scope));
+  const {filters,samples}=settings[scope];
+  for(const [key,values] of Object.entries(filters)){
+   const select=$(key);
+   select.options.length=1;
+   for(const [value,count] of Object.entries(values)){
+    const label=key==='source'?sourceNames[value]||value:value;
+    select.add(new Option(label+' ('+count+')',value));
+   }
+   select.hidden=!Object.keys(values).length;
+  }
+  $('source').options[0].textContent='Все источники ('+Object.keys(filters.source).length+')';
+  $('category').options[0].textContent=reference?'Все разделы':'Все категории';
+  $('tag').hidden=info.demo||!Object.keys(filters.category).length;
+  $('tag').placeholder=reference?'Имя, например read_csv':'Точный тег, например python';
+  $('filters').open=reference&&Boolean(info.manuals?.sklearn);
+  input.placeholder=reference?'Введите функцию или вопрос по документации…':scope==='all'&&combined?'Например, как удалить дубликаты в pandas?':'Задайте вопрос о технологиях…';
+  document.querySelectorAll('#examples button').forEach(b=>b.remove());
+  for(const q of samples){
    const b=node('button',q,'example');b.onclick=()=>submit(q);$('examples').append(b);
   }
-  $('examples').hidden=!examples.length;
- }
- filterKeys.forEach(k=>{if(params.has(k))$(k).value=params.get(k)});
- filterSummary();
- for(const option of mode.options){
-  const name=option.value;
-  if(name==='dual'||name==='bge_rerank'){
-   option.disabled=!info[name];
-   if(name==='bge_rerank'&&info[name])option.textContent+=' · '+(info.bge_gpu?'GPU':'CPU, медленно');
-   continue;
+  $('examples').hidden=!samples.length;
+  for(const k of filterKeys)$(k).value=initial&&params.has(k)?params.get(k):'';
+  filterSummary();
+  for(const option of mode.options){
+   const name=option.value;
+   if(reference&&combined)option.disabled=name!=='bm25';
+   else if(name==='dual'||name==='bge_rerank')option.disabled=!info[name];
+   else option.disabled=(name.endsWith('_ru')&&!info.russian)||(name.startsWith('rerank')&&!info.reranker)||(!name.startsWith('bm25')&&!info.vectors);
   }
-  option.disabled=(name.endsWith('_ru')&&!info.russian)||(name.startsWith('rerank')&&!info.reranker)||(!name.startsWith('bm25')&&!info.vectors);
+  const available=[...mode.options].filter(o=>!o.disabled);
+  const find=names=>names.find(n=>available.some(o=>o.value===n));
+  fast=reference?'bm25':find(['dual','unique_ru','hybrid','bm25_ru','bm25']);
+  bgeOnCpu=info.bge_rerank&&!info.bge_gpu;
+  deep=find(bgeOnCpu?['rerank_ru','rerank']:['bge_rerank','rerank_ru','rerank']);
+  $('speed').hidden=!deep;
+  $('compare').options.length=1;
+  for(const item of available)$('compare').add(new Option(item.textContent,item.value));
+  $('compare').parentElement.hidden=available.length<2;
+  mode.value=initial&&find([params.get('mode')])||fast;
+  if(!initial){
+   $('pool').value='';
+   updateButton();
+   if(input.value.trim()&&document.body.classList.contains('active'))submit(input.value);
+   else{
+    document.body.classList.remove('active');
+    $('answerLink').hidden=$('sourcesLink').hidden=$('output').hidden=state.hidden=true;
+    history.replaceState(null,'','/?scope='+scope);
+   }
+  }
  }
- const available=[...mode.options].filter(o=>!o.disabled);
- const find=names=>names.find(n=>available.some(o=>o.value===n));
- fast=reference?'bm25':find(['dual','unique_ru','hybrid','bm25_ru','bm25']);
- bgeOnCpu=info.bge_rerank&&!info.bge_gpu;
- deep=find(bgeOnCpu?['rerank_ru','rerank']:['bge_rerank','rerank_ru','rerank']);
- $('speed').hidden=!deep;
+ for(const button of $('scopes').children)button.onclick=()=>{
+  if(button.dataset.scope!==scope)changeScope(button.dataset.scope)
+ };
+ changeScope(scopes.includes(params.get('scope'))?params.get('scope'):'all',true);
  if(deep&&params.get('speed')==='deep')$('speed').value='deep';
  $('aiLabel').hidden=!info.generation;
+ $('expand').checked=info.generation&&params.get('expand')!=='false';
  $('ai').checked=info.generation&&params.get('ai')==='1';
  $('expert').checked=params.has('mode')||params.has('view');
- for(const item of available)$('compare').add(new Option(item.textContent,item.value));
- mode.value=find([params.get('mode')])||fast;
  if(!info.generation)view.value='quotes';
  for(const id of ['view','limit','pool','compare']){
   if([...$(id).options].some(o=>o.value===params.get(id)&&!o.hidden))$(id).value=params.get(id);

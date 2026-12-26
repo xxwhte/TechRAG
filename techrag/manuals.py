@@ -3,6 +3,15 @@
 from dataclasses import dataclass
 
 
+def installed_manuals(root):
+    """Choose one installed snapshot. The larger builds already include Python and pandas."""
+    for name in ("full.sqlite", "ml.sqlite", "manuals.sqlite"):
+        path = root / "reference" / name
+        if path.is_file():
+            return path
+    return None
+
+
 @dataclass(frozen=True)
 class Manual:
     label: str

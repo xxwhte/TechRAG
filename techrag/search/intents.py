@@ -193,11 +193,24 @@ sklearn.model_selection.train_test_split split train test
 sklearn.model_selection.cross_val_score cross validation
 sklearn.model_selection.cross_val_score кроссвалидация
 sklearn.model_selection.StratifiedKFold stratified fold
+sklearn.model_selection.StratifiedKFold stratified fold class split
 sklearn.feature_extraction.text.TfidfVectorizer tf idf
 sklearn.neighbors.KNeighborsClassifier neighbors classifier
 sklearn.metrics.roc_auc_score roc area|auc
 sklearn.model_selection.GridSearchCV grid hyperparameter
 sklearn.preprocessing.StandardScaler scale feature|данные|sklearn
+sklearn.preprocessing.StandardScaler mean variance feature
+sklearn.preprocessing.StandardScaler unit variance feature
+sklearn.preprocessing.StandardScaler zero mean variance
+sklearn.pipeline.Pipeline leakage cross validation
+sklearn.pipeline.Pipeline leakage preprocessing|scale
+sklearn.pipeline.Pipeline pipeline train
+sklearn.model_selection.GridSearchCV grid parameter model
+sklearn.model_selection.train_test_split split stratified class
+sklearn.preprocessing.OneHotEncoder binary categorical feature
+numpy.reshape convert array dataframe
+numpy.reshape convert array matrix
+pandas.DataFrame.groupby,pandas.api.typing.SeriesGroupBy.transform,pandas.DataFrame.fillna fill missing group median|mean
 sklearn.preprocessing.MinMaxScaler scale интервал|диапазон
 sklearn.preprocessing.OneHotEncoder категориальный feature
 sklearn.impute.SimpleImputer fill missing feature|sklearn
@@ -233,11 +246,14 @@ xgboost.XGBRegressor xgboost|xgb regression
 lightgbm.LGBMClassifier lightgbm|lgbm|lgb classifier
 lightgbm.LGBMRegressor lightgbm|lgbm|lgb regression
 lightgbm.early_stopping ранняя|раннюю stop
+lightgbm.early_stopping lightgbm|lgbm|lgb stop train
+lightgbm.early_stopping stop train plateau
 optuna.create_study optuna|оптуна optimization|hyperparameter|исследование
 imblearn.over_sampling.SMOTE imbalanced класс|классов
 shap.TreeExplainer shap tree
 statsmodels.tsa.arima.model.ARIMA series прогноз|прогнозировать
 statsmodels.tsa.stattools.adfuller стационарность series
+statsmodels.tsa.stattools.adfuller unit root series
 matplotlib.pyplot.plot линейный|linear plot
 matplotlib.pyplot.savefig save plot
 matplotlib.pyplot.legend legend
@@ -259,6 +275,8 @@ nltk.tokenize.sent_tokenize sentence nltk|split|tokenize
 gensim.models.word2vec.Word2Vec вектор|векторы|эмбеддинги word
 skimage.filters.gaussian гаусса|гауссово image
 skimage.color.rgb2gray grayscale image
+skimage.color.rgb2gray grayscale color
+skimage.color.rgb2gray color remove image
 """
 
 

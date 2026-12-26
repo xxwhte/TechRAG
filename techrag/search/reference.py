@@ -4,6 +4,7 @@ import re
 from collections import defaultdict
 
 from techrag.manuals import CORE, MANUALS
+from techrag.search.definitions import definition_query
 from techrag.search.intents import patterns
 from techrag.search.retrieval import Retriever, diverse
 from techrag.search.russian import analyze
@@ -16,6 +17,7 @@ ALIASES = {
     for alias in [source, *manual.aliases.split()]
 }
 PREFIXES = {**ALIASES, "df": "pandas.dataframe", "plt": "matplotlib.pyplot", "px": "plotly.express"}
+PYTHON_TYPES = {"список": "lists", "кортеж": "tuples", "словарь": "mapping-types-dict"}
 
 
 def lookup_text(query):
@@ -59,6 +61,7 @@ class ReferenceRetriever(Retriever):
         self.by_source = defaultdict(set)
         self.passages = defaultdict(list)
         self.modules = defaultdict(set)
+        self.type_sections = {}
         targets = defaultdict(set)
         for url, source in db.execute("SELECT url,source FROM metadata"):
             self.by_source[source].add(url)
@@ -71,6 +74,8 @@ class ReferenceRetriever(Retriever):
             if any(part in url for part in ("/whatsnew/", "/whats_new/", "/release/")):
                 continue
             anchor = url.partition("#")[2]
+            if url in self.by_source["python"] and "/library/stdtypes.html#" in url:
+                self.type_sections[anchor] = url
             targets[anchor].add(url)
             if SYMBOL.fullmatch(title.lower()) and (anchor in {title, "c." + title, "import__"}):
                 parts = title.lower().split(".")
@@ -109,9 +114,20 @@ class ReferenceRetriever(Retriever):
         return found
 
     def resolve(self, query, allowed):
+        definition = definition_query(query)
+        if definition and definition[0] in PYTHON_TYPES:
+            term, topic = definition
+            if topic not in (None, "Python"):
+                return set(), allowed, "definition"
+            url = self.type_sections.get(PYTHON_TYPES[term])
+            if url:
+                return {url} if allowed is None or url in allowed else set(), allowed, "definition"
         text = lookup_text(query)
         words = set(analyze(text).split()) | concepts(text)
-        requested = {ALIASES[word] for word in words if word in ALIASES}
+        # A translated concept such as "series" may be an accidental homonym (серый / серия).
+        explicit_words = set(analyze(text).split())
+        requested = {ALIASES[word] for word in explicit_words if word in ALIASES}
+        requested.update(words & {"python", "pandas"})
         # A specific library takes priority over generic words like "Python" or "DataFrame".
         libraries = requested - set(CORE)
         if libraries:

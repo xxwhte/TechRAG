@@ -64,6 +64,17 @@ h2 { font-size: 1.3rem }
 form { padding: 16px 18px }
 form:focus-within { border-color: #29713b }
 .prompt { display: flex; align-items: baseline; gap: 10px; color: var(--green) }
+#scopes { display:flex; flex-wrap:wrap; gap:4px; margin:0 0 17px; font-size:.92rem }
+#scopes button { padding:5px 13px; border:1px solid var(--line); color:var(--muted) }
+#scopes button:hover { color:var(--green); border-color:#29713b }
+#scopes button[aria-pressed=true] { border-color:var(--green); background:#072411; color:var(--green) }
+#libraryNote { margin:0 0 14px; color:var(--muted) }
+#expandLabel { display:block; margin-top:12px; font-size:.87rem }
+#timing { overflow-wrap:anywhere }
+@media (max-width:480px) {
+  #scopes { font-size:.81rem }
+  #scopes button { flex:auto; padding:7px 4px; text-align:center }
+}
 textarea {
   display: block; width: 100%; min-width: 0; height: 58px; resize: vertical;
   padding: 0; background: transparent; color: #eee; border: none; outline: none !important;
@@ -93,6 +104,9 @@ select { background: #101010; border: 1px solid #303030; padding: 7px 10px; max-
 .example:hover { border-color: #317b47 }
 .meta,aside { color: var(--muted) }
 #answer { line-height: 1.8; white-space: pre-line; overflow-wrap: anywhere }
+.topics { margin-top: 16px }
+.topics button { padding: 5px 14px; color: var(--link); border: 1px solid #29605e }
+.topics button:hover { color: var(--green); border-color: var(--green) }
 #answer a,.num { white-space: nowrap; color: var(--link) }
 #answer a::before,.num::before { content: "[" }
 #answer a::after,.num::after { content: "]" }

@@ -6,7 +6,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>TechRAG · Поиск по техническим статьям</title>
 <meta name="theme-color" content="#0a0a0a">
-<link rel="stylesheet" href="/static/theme.css?v=170">
+<link rel="stylesheet" href="/static/theme.css?v=171q">
 </head>
 <body>
 <nav aria-label="Разделы">
@@ -29,6 +29,12 @@
 <section id="search-area">
   <h2><label for="question">Поиск</label></h2>
   <form id="search">
+    <div id="scopes" role="group" aria-label="Где искать" hidden>
+      <button type="button" data-scope="all" aria-pressed="true">Всё</button>
+      <button type="button" data-scope="articles" aria-pressed="false">Статьи</button>
+      <button type="button" data-scope="docs" aria-pressed="false">Документация</button>
+    </div>
+    <aside id="libraryNote" hidden></aside>
     <div class="prompt"><span aria-hidden="true">&gt;</span><textarea id="question" aria-label="Вопрос" maxlength="300" required placeholder="Задайте вопрос о технологиях…"></textarea></div>
     <div class="actions">
       <div class="controls" id="simple">
@@ -39,6 +45,7 @@
       <button id="cancel" class="action" type="button" hidden>Прервать ожидание</button>
       <button class="send" id="send" disabled>Найти ↵</button>
     </div>
+    <label id="expandLabel" hidden><input type="checkbox" id="expand"> Уточнять запрос к документации через Qwen</label>
     <div id="advanced" hidden>
       <div class="controls">
         <label>Метод
@@ -110,4 +117,4 @@
   <div class="row"><h2 id="historyTitle">Последние вопросы</h2><button class="action" aria-label="Закрыть" id="close">Закрыть</button></div>
   <p>До 12 последних вопросов хранятся в этом браузере.</p><div id="recent"></div><button class="action" id="clear">Очистить историю</button>
 </dialog>
-<script src="/static/app.js?v=170" defer></script></body></html>
+<script src="/static/app.js?v=171q" defer></script></body></html>

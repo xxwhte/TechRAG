@@ -5,9 +5,10 @@ import logging
 import re
 import sqlite3
 import time
-from contextlib import asynccontextmanager, closing
+from contextlib import ExitStack, asynccontextmanager, closing
 from pathlib import Path
 from threading import Lock
+from typing import Literal
 
 import httpx
 from fastapi import Depends, FastAPI, HTTPException, Query
@@ -17,7 +18,11 @@ from fastapi.staticfiles import StaticFiles
 from techrag import __version__
 from techrag.catalog import allowed_urls, load_catalog, options
 from techrag.generation import generate, generate_with_evidence, local_model, verify
-from techrag.manuals import MANUALS
+from techrag.manuals import MANUALS, installed_manuals
+from techrag.search.combined import matching_example, merge
+from techrag.search.definitions import article_topic, definition_query, definition_quotes, definitions
+from techrag.search.manual_vectors import ManualVectors
+from techrag.search.query import QueryTools, can_expand, relevance, suggestions
 from techrag.search.reference import ReferenceRetriever, reference_quotes
 from techrag.search.retrieval import CACHE, Mode, Retriever
 from techrag.search.russian import stem
@@ -45,6 +50,13 @@ STOP = set(
         "за",
         "не",
         "что",
+        "кто",
+        "когда",
+        "мне",
+        "можно",
+        "нужно",
+        "надо",
+        "хочу",
         "это",
         "как",
         "зачем",
@@ -55,7 +67,6 @@ STOP = set(
         "какая",
         "чем",
         "чего",
-        "можно",
         "ли",
         "или",
         "при",
@@ -122,8 +133,44 @@ def context_for(hits):
     return selected
 
 
+Scope = Literal["all", "articles", "docs"]
+
+
+def open_db(stack, path):
+    db = stack.enter_context(
+        closing(sqlite3.connect(path.resolve().as_uri() + "?mode=ro", uri=True, check_same_thread=False))
+    )
+    build_index(db)
+    db.commit()
+    return db
+
+
+def manual_info(db):
+    if not db.execute("SELECT 1 FROM sqlite_master WHERE name='coverage'").fetchone():
+        return {}
+    manuals = json.loads(db.execute("SELECT report FROM coverage").fetchone()[0])
+    for source, stats in manuals.items():
+        if source in MANUALS:
+            manual = MANUALS[source]
+            stats.update(
+                label=manual.label,
+                base=manual.base,
+                scope="inventory" if "listed" in stats else "selected" if manual.pages else "archive",
+            )
+    return manuals
+
+
 def create_app(
-    path=DB, *, enable_llm=False, use_evidence=True, review=True, demo=False, reference=False, lexical=False
+    path=DB,
+    *,
+    enable_llm=False,
+    use_evidence=True,
+    review=True,
+    demo=False,
+    reference=False,
+    lexical=False,
+    passage_vectors=True,
+    manual_path=None,
 ):
     lock, inference = Lock(), Lock()
 
@@ -131,36 +178,53 @@ def create_app(
     async def lifespan(app):
         if not path.is_file():
             raise RuntimeError("Нет базы данных. Запусти python -m techrag seed")
-        with closing(
-            sqlite3.connect(path.resolve().as_uri() + "?mode=ro", uri=True, check_same_thread=False)
-        ) as db:
-            build_index(db)
-            db.commit()
-            app.state.db = db
-            app.state.catalog = load_catalog(db)
+        with ExitStack() as stack:
+            db = app.state.db = open_db(stack, path)
+            collections = app.state.collections = {}
             app.state.manuals = {}
-            if reference:
-                app.state.engine = ReferenceRetriever(db, None if lexical else path.with_suffix(".npz"))
-                if db.execute("SELECT 1 FROM sqlite_master WHERE name='coverage'").fetchone():
-                    app.state.manuals = json.loads(db.execute("SELECT report FROM coverage").fetchone()[0])
-                    for source, stats in app.state.manuals.items():
-                        if source in MANUALS:
-                            manual = MANUALS[source]
-                            stats.update(
-                                label=manual.label,
-                                base=manual.base,
-                                scope="inventory"
-                                if "listed" in stats
-                                else "selected"
-                                if manual.pages
-                                else "archive",
-                            )
-            else:
+            app.state.docs = None
+            app.state.library = ""
+            app.state.warning = ""
+            if not reference:
+                collections["articles"] = load_catalog(db)
                 app.state.engine = Retriever(
                     db,
                     CACHE if path == DB else None,
                     russian_index=path.with_name("russian.sqlite") if demo else None,
                 )
+            manual = path if reference else manual_path
+            if not manual and not demo and path == DB:
+                manual = installed_manuals(path.parent)
+            if manual:
+                try:
+                    ref = db if reference else open_db(stack, manual)
+                    catalog = load_catalog(ref)
+                    if not catalog:
+                        raise ValueError("Пустой справочник")
+                    manuals = manual_info(ref)
+                    # Only the standalone docs command uses the large passage index.
+                    use_passages = reference and passage_vectors and not lexical
+                    engine = ReferenceRetriever(ref, manual.with_suffix(".npz") if use_passages else None)
+                except (sqlite3.Error, OSError, ValueError, TypeError, KeyError, AttributeError):
+                    if reference:
+                        raise
+                    logging.getLogger("uvicorn.error").exception("Не удалось открыть справочник")
+                    app.state.warning = "Справочник не открылся. Доступен поиск по статьям."
+                else:
+                    app.state.library = manual.stem
+                    app.state.manuals = manuals
+                    app.state.docs = engine
+                    collections["docs"] = catalog
+                    if reference:
+                        app.state.engine = engine
+            app.state.catalog = collections.get("articles", {}) | collections.get("docs", {})
+            vectors = None
+            if app.state.docs and not (reference and lexical):
+                try:
+                    vectors = ManualVectors(manual, app.state.docs)
+                except (OSError, ValueError, KeyError, EOFError):
+                    logging.getLogger("uvicorn.error").warning("Индекс имён E5 недоступен")
+            app.state.tools = QueryTools(app.state.docs, vectors)
             with local_model(enable_llm) as model:
                 app.state.model = model
                 yield
@@ -180,8 +244,14 @@ def create_app(
     def health():
         return {
             "service": "TechRAG",
-            "articles": len(app.state.catalog),
-            "chunks": len(app.state.engine.rows),
+            "articles": len(app.state.collections.get("articles", {})),
+            "sections": len(app.state.collections.get("docs", {})),
+            "doc_chunks": len(app.state.docs.rows) if app.state.docs else 0,
+            "api_vectors": bool(app.state.tools.vectors and app.state.tools.vectors.encoder),
+            "library": app.state.library,
+            "warning": app.state.warning,
+            "scopes": list(app.state.collections),
+            "chunks": 0 if reference else len(app.state.engine.rows),
             "vectors": bool(app.state.engine.encoder),
             "reranker": bool(app.state.engine.reranker),
             "demo": demo,
@@ -195,9 +265,24 @@ def create_app(
             "version": app.version,
         }
 
+    def catalog_for(scope):
+        if scope == "all":
+            return app.state.catalog
+        if scope not in app.state.collections:
+            raise HTTPException(422, "Коллекция не подключена")
+        return app.state.collections[scope]
+
     @app.get("/examples")
-    def examples():
-        if "sklearn" in app.state.manuals:
+    def examples(scope: Scope = "all"):
+        catalog_for(scope)
+        if scope == "all" and len(app.state.collections) == 2:
+            return [
+                "Что такое список?",
+                "Как удалить дубликаты строк в pandas?",
+                "Как отменить запрос fetch?",
+                "Как отсортировать список в Python?",
+            ] + (["Как разбить выборку на обучение и тест?"] if "sklearn" in app.state.manuals else [])
+        if scope != "articles" and "sklearn" in app.state.manuals:
             samples = {
                 "sklearn": "Как разбить выборку на обучение и тест?",
                 "numpy": "Как изменить форму массива в NumPy?",
@@ -207,7 +292,7 @@ def create_app(
                 "pandas": "Как удалить дубликаты строк в pandas?",
             }
             return [q for src, q in samples.items() if src in app.state.manuals]
-        if reference:
+        if reference or scope == "docs":
             return [
                 "Как удалить дубликаты строк в pandas?",
                 "Как отсортировать список в Python?",
@@ -225,21 +310,24 @@ def create_app(
             return [r[0] for r in rows]
 
     @app.get("/filters", summary="Справочник фильтров с числом документов")
-    def filters():
-        return options(app.state.catalog)
+    def filters(scope: Scope = "all"):
+        return options(catalog_for(scope))
 
     def selection(
+        scope: Scope = "all",
         source: str | None = None,
         category: str | None = None,
         company: str | None = None,
         year: int | None = Query(None, ge=1900, le=2100),
         tag: str | None = None,
     ):
-        return allowed_urls(
-            app.state.catalog, source=source, category=category, company=company, year=year, tag=tag
+        return scope, allowed_urls(
+            catalog_for(scope), source=source, category=category, company=company, year=year, tag=tag
         )
 
-    def resolve(mode):
+    def resolve(mode, scope):
+        if scope == "docs" and not reference:
+            return "bm25"
         if mode in {"dual", "bge_rerank"}:
             index = app.state.engine.articles
             if not index or (mode == "bge_rerank" and not index.can_rerank):
@@ -264,59 +352,168 @@ def create_app(
             raise HTTPException(422, "Число кандидатов должно покрывать выдачу и требует переранжирования")
         return {"pool_size": size}
 
+    def retrieve(q, k, scope, allowed, mode, kwargs, *, answering, expand):
+        original = q
+        q = app.state.tools.correct(original)
+        combined = scope == "all" and len(app.state.collections) == 2
+
+        def permitted(name):
+            if scope not in ("all", name) or name not in app.state.collections:
+                return set()
+            if allowed is None or not combined:
+                return allowed
+            return allowed.intersection(app.state.collections[name])
+
+        article_urls, doc_urls = permitted("articles"), permitted("docs")
+        articles, docs = [], []
+        names = None
+        if (
+            expand
+            and app.state.model
+            and (doc_urls is None or doc_urls)
+            and can_expand(original)
+            and not definition_query(original)
+            and inference.acquire(blocking=False)
+        ):
+            try:
+                names = suggestions(app.state.model, original)
+            except (httpx.HTTPError, ValueError, TypeError, KeyError):
+                logging.getLogger("uvicorn.error").warning("Не удалось уточнить запрос")
+            finally:
+                inference.release()
+        with lock:
+            if doc_urls is None or doc_urls:
+                doc_mode = mode if reference else "bm25"
+                docs = app.state.docs.find(
+                    q, k, doc_mode, body=True, allowed=doc_urls, **(kwargs if reference else {})
+                )
+                if doc_mode == "bm25" and (names or app.state.tools.vectors):
+                    docs = app.state.tools.expand(q, docs, names, doc_urls, k)
+                for hit in docs:
+                    hit.update(collection="docs", mode=doc_mode)
+            if article_urls is None or article_urls:
+                definition = definition_query(q) if answering or combined else None
+                direct = (
+                    definitions(app.state.db, app.state.collections["articles"], definition, article_urls)
+                    if definition
+                    else None
+                )
+                if direct:
+                    articles = direct
+                else:
+                    articles = app.state.engine.find(q, k, mode, body=True, allowed=article_urls, **kwargs)
+                    if definition and definition[1]:
+                        articles = [
+                            hit
+                            for hit in articles
+                            if article_topic(hit, app.state.catalog[hit["url"]]) == definition[1]
+                        ]
+                for hit in articles:
+                    hit.update(collection="articles", mode=mode)
+        if combined and (article_urls is None or article_urls) and (doc_urls is None or doc_urls):
+            hits = merge(q, articles, docs, k)
+        else:
+            hits = (articles or docs)[:k]
+        if q != original:
+            for hit in hits:
+                hit["corrected_query"] = q
+        return hits
+
     @app.get("/search", summary="Найти фрагменты")
     def find(
         q: str = Query(min_length=1, max_length=300),
         k: int = Query(5, ge=1, le=20),
         mode: Mode = "hybrid",
         full: bool = False,
+        expand: bool = False,
         candidates: int | None = Query(None, ge=1, le=60),
         allowed=Depends(selection),
     ):
-        mode = resolve(mode)
-        with lock:
-            hits = app.state.engine.find(
-                q, k, mode, body=full, allowed=allowed, **pool(mode, candidates, k)
-            )
-            for hit in hits:
-                hit.update(app.state.catalog[hit["url"]], mode=mode)
-            return hits
+        scope, urls = allowed
+        mode = resolve(mode, scope)
+        hits = retrieve(q, k, scope, urls, mode, pool(mode, candidates, k), answering=False, expand=expand)
+        for hit in hits:
+            hit.update(app.state.catalog[hit["url"]])
+            if not full:
+                hit.pop("body", None)
+        return hits
 
     @app.get("/ask", summary="Ответить по статьям и показать источники")
     def answer(
         q: str = Query(min_length=1, max_length=300),
         mode: Mode = "hybrid",
         generate_answer: bool = True,
+        expand: bool = False,
         stream: bool = False,
         result_count: int = Query(0, ge=0, le=20),
         candidates: int | None = Query(None, ge=1, le=60),
         allowed=Depends(selection),
     ):
         start = time.perf_counter()
-        mode = resolve(mode)
+        scope, urls = allowed
+        mode = resolve(mode, scope)
         kwargs = pool(mode, candidates, result_count)
-        with lock:
-            hits = (
-                app.state.engine.find(
-                    q, min(20, candidates or 20), mode, body=True, allowed=allowed, **kwargs
-                )
-                if tokens(q)
-                else []
-            )
+        hits = (
+            retrieve(q, min(20, candidates or 20), scope, urls, mode, kwargs, answering=True, expand=expand)
+            if tokens(q)
+            else []
+        )
+        primary = hits[0]["collection"] if hits else "docs" if reference or scope == "docs" else "articles"
+        corrected = hits[0].get("corrected_query") if hits else None
+        q = corrected or q
+        evidence = [hit for hit in hits if hit["collection"] == primary]
+        confidence, reason = relevance(q, evidence, tokens(q, True))
+        if confidence == "low":
+            evidence = []
+        elif primary == "docs" and evidence[0].get("match") in {
+            "terms",
+            "identifier",
+            "definition",
+            "module",
+        }:
+            # Related suggestions can be useful for browsing but do not override the direct evidence.
+            evidence = [hit for hit in evidence if hit.get("match") == evidence[0].get("match")]
+        example = None
+        if (
+            primary == "docs"
+            and evidence
+            and evidence[0].get("match") in {"identifier", "terms", "suggestion"}
+        ):
+            example = matching_example(hits, evidence[0]["title"])
+        clarify = len(evidence) > 1 and "followup" in evidence[0]
         if result_count:
             for i, hit in enumerate(hits, 1):
                 hit["rank"] = i
-        results = [{**hit, **app.state.catalog[hit["url"]], "mode": mode} for hit in hits[:result_count]]
+        results = [{**hit, **app.state.catalog[hit["url"]]} for hit in hits[:result_count]]
         searched = time.perf_counter()
 
         def finish(generate):
-            data = make_answer(hits, q, mode, generate, start, searched)
+            data = make_answer(
+                evidence, q, mode, generate and not clarify, start, searched, primary == "docs", example
+            )
+            data.update(
+                scope=scope,
+                collection=primary,
+                confidence=confidence,
+                confidence_reason=reason,
+                corrected_query=corrected,
+            )
+            if confidence == "low":
+                data["answer"] = (
+                    "Надёжного ответа в выбранных материалах нет. Уточните технологию или название функции."
+                )
+            if clarify:
+                data["clarifications"] = [
+                    {"label": hit["topic"], "query": hit["followup"]} for hit in evidence
+                ]
+                if generate:
+                    data["generation_status"] = "needs_context"
             if result_count:
-                data["results"] = results
+                data["results"] = results if confidence != "low" else []
             return data
 
         def events():
-            if generate_answer and app.state.model and hits:
+            if generate_answer and app.state.model and evidence and not clarify:
                 yield json.dumps({"preview": finish(False)}, ensure_ascii=False) + "\n"
             yield json.dumps({"final": finish(generate_answer)}, ensure_ascii=False) + "\n"
 
@@ -326,8 +523,11 @@ def create_app(
             )
         return finish(generate_answer)
 
-    def make_answer(hits, q, mode, generate_answer, start, searched):
-        sources = context_for(hits)
+    def make_answer(hits, q, mode, generate_answer, start, searched, from_docs, example):
+        defining = bool(not from_docs and hits and hits[0].get("match") == "definition")
+        sources = [dict(hit, body=hit["quote"]) for hit in hits] if defining else context_for(hits)
+        if example and generate_answer and app.state.model:
+            sources = [*sources[:2], example]
         result = None
         verdict = None
         generation_status = "disabled" if not generate_answer else "unavailable"
@@ -357,8 +557,10 @@ def create_app(
         if result is None:
             for hit in sources:
                 hit.pop("evidence", None)
-            if reference:
-                data = reference_quotes(sources)
+            if from_docs:
+                data = reference_quotes(context_for(hits))
+            elif defining:
+                data = definition_quotes(hits)
             else:
                 data = ask(hits, q, russian=mode.endswith("_ru") or mode in {"dual", "bge_rerank"})
             kind = "quotes" if data["sources"] else "empty"

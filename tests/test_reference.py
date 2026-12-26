@@ -33,6 +33,22 @@ def articles():
 
 
 class ReferenceTests(unittest.TestCase):
+    def test_type_definition_precedes_constructor_and_respects_source(self):
+        entries = list(articles())
+        url = PYTHON + "library/stdtypes.html#lists"
+        entries.append(dict(entries[0], title="Lists", url=url, text="Lists are mutable sequences."))
+        rebuild(self.path, entries)
+        with TestClient(create_app(self.path, reference=True, lexical=True)) as c:
+            q = "Что такое список?"
+            response = c.get("/ask", params={"q": q}).json()
+            self.assertIn("mutable sequences", response["answer"])
+            self.assertEqual(response["sources"][0]["url"], url)
+            self.assertEqual(c.get("/search", params={"q": q, "source": "pandas"}).json(), [])
+            self.assertEqual(
+                c.get("/ask", params={"q": "Что такое список в HTML?"}).json()["kind"], "empty"
+            )
+            self.assertEqual(c.get("/search", params={"q": "list()"}).json()[0]["title"], "list")
+
     def test_running_server_must_match_requested_mode(self):
         with patch("techrag.launch.httpx.get") as get:
             get.return_value.json.return_value = {"service": "TechRAG", "demo": True, "reference": False}
