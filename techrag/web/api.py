@@ -17,6 +17,7 @@ from fastapi.staticfiles import StaticFiles
 from techrag import __version__
 from techrag.catalog import allowed_urls, load_catalog, options
 from techrag.generation import generate, generate_with_evidence, local_model, verify
+from techrag.manuals import MANUALS
 from techrag.search.reference import ReferenceRetriever, reference_quotes
 from techrag.search.retrieval import CACHE, Mode, Retriever
 from techrag.search.russian import stem
@@ -142,6 +143,18 @@ def create_app(
                 app.state.engine = ReferenceRetriever(db, None if lexical else path.with_suffix(".npz"))
                 if db.execute("SELECT 1 FROM sqlite_master WHERE name='coverage'").fetchone():
                     app.state.manuals = json.loads(db.execute("SELECT report FROM coverage").fetchone()[0])
+                    for source, stats in app.state.manuals.items():
+                        if source in MANUALS:
+                            manual = MANUALS[source]
+                            stats.update(
+                                label=manual.label,
+                                base=manual.base,
+                                scope="inventory"
+                                if "listed" in stats
+                                else "selected"
+                                if manual.pages
+                                else "archive",
+                            )
             else:
                 app.state.engine = Retriever(
                     db,
@@ -184,6 +197,16 @@ def create_app(
 
     @app.get("/examples")
     def examples():
+        if "sklearn" in app.state.manuals:
+            samples = {
+                "sklearn": "Как разбить выборку на обучение и тест?",
+                "numpy": "Как изменить форму массива в NumPy?",
+                "torch": "Как загружать данные батчами в PyTorch?",
+                "seaborn": "Как построить тепловую карту в seaborn?",
+                "scipy": "Как вычислить корреляцию Пирсона в SciPy?",
+                "pandas": "Как удалить дубликаты строк в pandas?",
+            }
+            return [q for src, q in samples.items() if src in app.state.manuals]
         if reference:
             return [
                 "Как удалить дубликаты строк в pandas?",
@@ -340,7 +363,7 @@ def create_app(
                 data = ask(hits, q, russian=mode.endswith("_ru") or mode in {"dual", "bge_rerank"})
             kind = "quotes" if data["sources"] else "empty"
         elif not result:
-            data = {"answer": "В найденных статьях недостаточно информации.", "sources": []}
+            data = {"answer": "В найденных материалах недостаточно информации.", "sources": []}
             kind = "empty"
         else:
             data = {"answer": result, "sources": sources}

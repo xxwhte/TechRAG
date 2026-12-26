@@ -32,6 +32,19 @@ class StreamingTests(unittest.TestCase):
         response = self.client.get("/ask", params={**PARAMS, "q": "?"})
         self.assertEqual(response.json()["final"]["generation_status"], "no_context")
 
+    def test_malformed_model_response_returns_quotes_and_releases_lock(self):
+        from unittest.mock import Mock
+
+        model = self.app.state.model = Mock()
+        for reply in [None, {"choices": [None]}, {"choices": [{"message": None}]}]:
+            model.post.return_value.raise_for_status.return_value.json.return_value = reply
+            with self.assertLogs("uvicorn.error", level="WARNING"):
+                response = self.client.get("/ask", params=PARAMS)
+            preview, done = [json.loads(line) for line in response.iter_lines()]
+            self.assertEqual(done["final"]["generation_status"], "error")
+            self.assertEqual(done["final"]["answer"], preview["preview"]["answer"])
+            self.assertTrue(done["final"]["sources"])
+
     def test_single_lookup_preview_and_final(self):
         self.app.state.model = object()
         engine = self.app.state.engine

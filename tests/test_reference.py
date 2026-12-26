@@ -8,6 +8,7 @@ from zipfile import ZipFile
 from fastapi.testclient import TestClient
 
 from techrag.ingest.reference import PANDAS, PYTHON, parse_page, prepare_reference, read_archives, rebuild
+from techrag.launch import ready
 from techrag.search.reference import reference_quotes
 from techrag.web.api import create_app
 
@@ -32,6 +33,30 @@ def articles():
 
 
 class ReferenceTests(unittest.TestCase):
+    def test_running_server_must_match_requested_mode(self):
+        with patch("techrag.launch.httpx.get") as get:
+            get.return_value.json.return_value = {"service": "TechRAG", "demo": True, "reference": False}
+            self.assertTrue(ready("url", demo=True, reference=False))
+            self.assertFalse(ready("url", demo=False, reference=False))
+            self.assertFalse(ready("url", demo=False, reference=True))
+
+    def test_interrupted_download_leaves_no_temporary_archives(self):
+        cached = self.path.parent / "python-full.zip"
+        cached.write_bytes(b"previous")
+        self.path.write_bytes(b"database")
+
+        def interrupted(client, source, dest):
+            dest.write_bytes(b"partial")
+            if source == "pandas":
+                raise OSError("offline")
+
+        with patch("techrag.ingest.reference.fetch", side_effect=interrupted):
+            with self.assertRaisesRegex(OSError, "offline"):
+                prepare_reference(self.path, refresh=True)
+        self.assertEqual(self.path.read_bytes(), b"database")
+        self.assertEqual(cached.read_bytes(), b"previous")
+        self.assertEqual(set(self.path.parent.iterdir()), {cached, self.path})
+
     def test_archive_coverage_and_section_boundaries(self):
         archive = self.path.with_suffix(".zip")
         with ZipFile(archive, "w") as z:

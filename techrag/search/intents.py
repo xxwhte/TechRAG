@@ -151,6 +151,114 @@ pandas.DataFrame.mean mean column
 pandas.DataFrame.sum sum column
 pandas.DataFrame.median median column
 pandas.DataFrame.plot plot dataframe
+datetime.datetime.strptime string date format
+threading.Thread,concurrent.futures.ThreadPoolExecutor thread function run
+time.sleep sleep seconds|run
+dict.update merge dictionary
+pandas.DataFrame.head first row dataframe
+pandas.DataFrame.dropna remove missing row
+pandas.get_dummies categorical binary
+pandas.DataFrame.memory_usage memory dataframe
+numpy.array create array
+numpy.reshape reshape shape array
+numpy.reshape shape array
+numpy.zeros zero array|matrix
+numpy.arange array шаг
+numpy.linspace uniform interval
+numpy.linalg.svd singular decomposition
+numpy.isnan nan array
+numpy.mean mean array|numpy|np
+numpy.median median array|numpy|np
+numpy.std deviation array|numpy|np
+numpy.sum sum array|numpy|np
+numpy.concatenate concatenate array
+numpy.matmul multiply matrix
+numpy.linalg.inv inverse matrix
+numpy.dot скалярное multiply
+numpy.unique unique array
+numpy.transpose transpose matrix|array
+numpy.random.default_rng generator random
+scipy.stats.ttest_ind независимый|независимых sample
+scipy.stats.pearsonr correlation пирсона
+scipy.stats.spearmanr correlation спирмена
+scipy.optimize.minimize minimize function
+scipy.integrate.quad integrate function|scipy
+scipy.signal.find_peaks peak signal
+scipy.spatial.distance.cosine cosine distance
+scipy.stats.shapiro шапиро
+scipy.stats.mannwhitneyu манна уитни
+sklearn.model_selection.train_test_split train test
+sklearn.model_selection.train_test_split split sample
+sklearn.model_selection.train_test_split split train test
+sklearn.model_selection.cross_val_score cross validation
+sklearn.model_selection.cross_val_score кроссвалидация
+sklearn.model_selection.StratifiedKFold stratified fold
+sklearn.feature_extraction.text.TfidfVectorizer tf idf
+sklearn.neighbors.KNeighborsClassifier neighbors classifier
+sklearn.metrics.roc_auc_score roc area|auc
+sklearn.model_selection.GridSearchCV grid hyperparameter
+sklearn.preprocessing.StandardScaler scale feature|данные|sklearn
+sklearn.preprocessing.MinMaxScaler scale интервал|диапазон
+sklearn.preprocessing.OneHotEncoder категориальный feature
+sklearn.impute.SimpleImputer fill missing feature|sklearn
+sklearn.linear_model.LinearRegression linear regression
+sklearn.linear_model.LogisticRegression logistic regression
+sklearn.ensemble.RandomForestClassifier random forest
+sklearn.ensemble.RandomForestRegressor random forest regression
+sklearn.decomposition.PCA reduce shape
+sklearn.decomposition.PCA главных component
+sklearn.cluster.KMeans cluster kmeans|средних
+sklearn.metrics.confusion_matrix matrix confusion
+sklearn.metrics.f1_score f1
+sklearn.metrics.f1_score f1 classification
+sklearn.metrics.accuracy_score accuracy|точность classification
+sklearn.metrics.classification_report report classification
+sklearn.metrics.mean_squared_error среднеквадратичная confusion
+sklearn.pipeline.Pipeline конвейер|пайплайн
+torch.tensor create tensor
+torch.manual_seed seed torch|pytorch
+torch.cat concatenate tensor
+torch.stack tensor новая|новой ось|оси
+torch.utils.data.DataLoader batch
+torch.nn.Linear layer linear
+torch.nn.Conv2d слой|слоя|layer сверточный|свертка
+torch.nn.CrossEntropyLoss entropy
+torch.nn.MSELoss loss среднеквадратичная
+torch.no_grad gradient отключить|выключить|без
+torch.save save model|tensor
+torch.load load model|tensor
+torchvision.models.resnet50 resnet50
+xgboost.XGBClassifier xgboost|xgb classifier
+xgboost.XGBRegressor xgboost|xgb regression
+lightgbm.LGBMClassifier lightgbm|lgbm|lgb classifier
+lightgbm.LGBMRegressor lightgbm|lgbm|lgb regression
+lightgbm.early_stopping ранняя|раннюю stop
+optuna.create_study optuna|оптуна optimization|hyperparameter|исследование
+imblearn.over_sampling.SMOTE imbalanced класс|классов
+shap.TreeExplainer shap tree
+statsmodels.tsa.arima.model.ARIMA series прогноз|прогнозировать
+statsmodels.tsa.stattools.adfuller стационарность series
+matplotlib.pyplot.plot линейный|linear plot
+matplotlib.pyplot.savefig save plot
+matplotlib.pyplot.legend legend
+matplotlib.pyplot.boxplot,seaborn.boxplot boxplot
+matplotlib.pyplot.hist,seaborn.histplot,plotly.express.histogram histogram
+matplotlib.pyplot.scatter,seaborn.scatterplot,plotly.express.scatter scatter
+seaborn.heatmap heatmap карта|карту|correlation
+seaborn.pairplot попарные plot
+polars.read_csv polars|pl csv read
+polars.DataFrame.filter polars|pl filter
+polars.DataFrame.group_by polars|pl group
+polars.DataFrame.join polars|pl merge
+pyarrow.parquet.read_table pyarrow|pa|arrow parquet read
+common-usage joblib parallel
+use-case joblib cache
+networkx.algorithms.shortest_paths.generic.shortest_path кратчайший|короткий path|graph
+nltk.tokenize.word_tokenize tokenize|split word
+nltk.tokenize.sent_tokenize sentence nltk|split|tokenize
+gensim.models.word2vec.Word2Vec вектор|векторы|эмбеддинги word
+skimage.filters.gaussian гаусса|гауссово image
+skimage.color.rgb2gray grayscale image
 """
 
 

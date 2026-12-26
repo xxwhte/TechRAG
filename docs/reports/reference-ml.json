@@ -1,0 +1,2268 @@
+{
+  "coverage": {
+    "python": {
+      "sha256": "0a113caaa03d6d1cc72bc86135875cc574e73733c622bd045f0f0b2c294d3fae",
+      "html": 533,
+      "version": "3.11.18",
+      "service": 33,
+      "pages": 499,
+      "entries": 15526,
+      "navigation": [
+        "https://docs.python.org/3.11/faq/index.html"
+      ],
+      "indexed": 499,
+      "sections": 15444
+    },
+    "pandas": {
+      "sha256": "46b9e62c68473ec81ffaf4d5b014bb9a6423953bcd776ebe34d17166c1e48486",
+      "html": 4036,
+      "redirects": 2153,
+      "service": 4,
+      "version": "3.1.2",
+      "pages": 1876,
+      "entries": 4413,
+      "navigation": [
+        "https://pandas.pydata.org/docs/development/index.html",
+        "https://pandas.pydata.org/docs/getting_started/comparison/index.html",
+        "https://pandas.pydata.org/docs/getting_started/intro_tutorials/index.html"
+      ],
+      "indexed": 1876,
+      "sections": 4392
+    },
+    "numpy": {
+      "sha256": "42fe2b5d198db7f13669d7b51e849199afcb8c0a338d63fd70bf0dc4a93a15bb",
+      "html": 2682,
+      "service": 14,
+      "version": "2.5",
+      "pages": 2660,
+      "entries": 7352,
+      "navigation": [
+        "https://numpy.org/doc/2.5/dev/governance/index.html",
+        "https://numpy.org/doc/2.5/f2py/f2py-reference.html",
+        "https://numpy.org/doc/2.5/f2py/f2py-user.html",
+        "https://numpy.org/doc/2.5/getting_started.html",
+        "https://numpy.org/doc/2.5/reference/swig.html",
+        "https://numpy.org/doc/2.5/release.html",
+        "https://numpy.org/doc/2.5/user/basics.io.html",
+        "https://numpy.org/doc/2.5/user/c-info.html"
+      ],
+      "indexed": 2659,
+      "sections": 6148
+    },
+    "scipy": {
+      "sha256": "104a6fb25067eb7c75f26ba931cb36b9bb9f05b3624b575e2d8496a0783c4400",
+      "html": 4981,
+      "service": 14,
+      "version": "1.18.0",
+      "pages": 4965,
+      "entries": 6718,
+      "navigation": [
+        "https://docs.scipy.org/doc/scipy-1.18.0/dev/api-dev/api-dev-toc.html",
+        "https://docs.scipy.org/doc/scipy-1.18.0/tutorial/_LaTeXMathMacros.html"
+      ],
+      "indexed": 4961,
+      "sections": 6617
+    },
+    "sklearn": {
+      "sha256": "f1bbce0e7666e157d0a8c85af95f5a5e677871e9164a1a41327ef21ae58c3c81",
+      "html": 1124,
+      "service": 14,
+      "version": "1.9.1",
+      "redirects": 34,
+      "pages": 1068,
+      "entries": 6587,
+      "navigation": [
+        "https://scikit-learn.org/1.9/computing.html",
+        "https://scikit-learn.org/1.9/developers/index.html",
+        "https://scikit-learn.org/1.9/min_dependency_substitutions.html",
+        "https://scikit-learn.org/1.9/model_selection.html",
+        "https://scikit-learn.org/1.9/supervised_learning.html",
+        "https://scikit-learn.org/1.9/unsupervised_learning.html",
+        "https://scikit-learn.org/1.9/user_guide.html",
+        "https://scikit-learn.org/1.9/whats_new/_contributors.html"
+      ],
+      "indexed": 1052,
+      "sections": 4818
+    },
+    "torch": {
+      "sha256": "d08c336e10823394f16947b89ed78c9a0ef1306fad813ba857e5e89f2d87b5a8",
+      "html": 18,
+      "pages": 18,
+      "entries": 179,
+      "navigation": [],
+      "indexed": 18,
+      "sections": 155
+    },
+    "torchvision": {
+      "sha256": "e3917f74b6091db1ba06e9d5563f4ba032dfc637a14ecb70660f4e5bdff72066",
+      "html": 4,
+      "pages": 4,
+      "entries": 62,
+      "navigation": [],
+      "indexed": 4,
+      "sections": 62
+    },
+    "xgboost": {
+      "sha256": "b661bbe2b134b0f18a1918779970b210abf94c291283410c69a31002422e56b2",
+      "html": 4,
+      "pages": 4,
+      "entries": 495,
+      "navigation": [],
+      "indexed": 4,
+      "sections": 223
+    },
+    "lightgbm": {
+      "sha256": "579caf50b0fcf9a684b873eeb46af4f300213a62b0c052ff5abf86a5b7b34679",
+      "html": 8,
+      "pages": 8,
+      "entries": 119,
+      "navigation": [],
+      "indexed": 8,
+      "sections": 97
+    },
+    "optuna": {
+      "sha256": "21c0d95ac15bdcf8330f6857ffcd73fe329da37dc58228ed8f0e4648524719e2",
+      "html": 5,
+      "pages": 5,
+      "entries": 48,
+      "navigation": [],
+      "indexed": 5,
+      "sections": 48
+    },
+    "imblearn": {
+      "sha256": "77f10f2927a14a81f4db28718fdc344e712f6a2f3682159c2c140a54621af302",
+      "html": 4,
+      "pages": 4,
+      "entries": 49,
+      "navigation": [],
+      "indexed": 4,
+      "sections": 18
+    },
+    "shap": {
+      "sha256": "3ace9346b515649b85dbf308caa29b77e1b2491e9d1f0bb4fe1755b82b62e0d8",
+      "html": 4,
+      "pages": 4,
+      "entries": 16,
+      "navigation": [],
+      "indexed": 4,
+      "sections": 12
+    },
+    "statsmodels": {
+      "sha256": "00dd6e60a97225e879429c649abc18904fb60553afa3b1bd8f3ca4df89df34d7",
+      "html": 6,
+      "pages": 6,
+      "entries": 6,
+      "navigation": [],
+      "indexed": 6,
+      "sections": 6
+    },
+    "matplotlib": {
+      "sha256": "e7e39a83372171a8be04e371d6a9e1ad1b762d5cb91f5171e07502fa5c2ba6c4",
+      "html": 14,
+      "pages": 14,
+      "entries": 28,
+      "navigation": [],
+      "indexed": 14,
+      "sections": 28
+    },
+    "seaborn": {
+      "sha256": "d3918c7028502db67527a87b40ea95eb7f29cfbc2c1c0dccb163d14cbee9521f",
+      "html": 11,
+      "pages": 11,
+      "entries": 11,
+      "navigation": [],
+      "indexed": 11,
+      "sections": 11
+    },
+    "plotly": {
+      "sha256": "e5ffd3894b76e0fb29401d195c49de1550bc641ddcd46c6957cf5ff61957a699",
+      "html": 7,
+      "pages": 7,
+      "entries": 7,
+      "navigation": [],
+      "indexed": 7,
+      "sections": 7
+    },
+    "polars": {
+      "sha256": "bed0e2444a48f6062aa91e233a082beb0c58cbf051e12d8b1005e546f7b23c6e",
+      "html": 9,
+      "pages": 9,
+      "entries": 9,
+      "navigation": [],
+      "indexed": 9,
+      "sections": 9
+    },
+    "pyarrow": {
+      "sha256": "4968acedfb46d473b881cf364aaf62ae96dc50cd4f507aa6226f429172a3e018",
+      "html": 7,
+      "pages": 7,
+      "entries": 118,
+      "navigation": [],
+      "indexed": 7,
+      "sections": 118
+    },
+    "joblib": {
+      "sha256": "0bfa829184018cdd87333b922b7e629ce2da4c09fc0a7b2d618e830c7ddd8235",
+      "html": 2,
+      "pages": 2,
+      "entries": 37,
+      "navigation": [],
+      "indexed": 2,
+      "sections": 37
+    },
+    "networkx": {
+      "sha256": "e0cd12009bab218e5c3d0ad0e7cb5994eefe8bbf3b457ab6a79c7eb14facca0c",
+      "html": 4,
+      "pages": 4,
+      "entries": 37,
+      "navigation": [],
+      "indexed": 4,
+      "sections": 37
+    },
+    "nltk": {
+      "sha256": "c8d6f7220c3b35353082870b6347c1807ee2c6c389816e45724142230dcf9801",
+      "html": 4,
+      "pages": 4,
+      "entries": 78,
+      "navigation": [],
+      "indexed": 4,
+      "sections": 78
+    },
+    "gensim": {
+      "sha256": "20476fea6ee08cf58e9066bb67c0d92e3c6cc0d9b85f762d957a6656680d1545",
+      "html": 5,
+      "pages": 5,
+      "entries": 237,
+      "navigation": [],
+      "indexed": 5,
+      "sections": 187
+    },
+    "skimage": {
+      "sha256": "dc81954ac7fe7c178cf11c7c31d37b1bf4d7584833e3f2c7185c1aca1b935fea",
+      "html": 5,
+      "pages": 5,
+      "entries": 257,
+      "navigation": [],
+      "indexed": 5,
+      "sections": 235
+    }
+  },
+  "sections": 38787,
+  "fragments": 57821,
+  "reference": {
+    "Retriever/bm25": {
+      "hits_at_1": 1,
+      "hits_at_5": 2,
+      "questions": 50,
+      "details": [
+        {
+          "rank": null,
+          "first": null
+        },
+        {
+          "rank": null,
+          "first": "https://numpy.org/doc/2.5/reference/generated/numpy.pad.html#numpy.pad"
+        },
+        {
+          "rank": null,
+          "first": null
+        },
+        {
+          "rank": null,
+          "first": null
+        },
+        {
+          "rank": null,
+          "first": null
+        },
+        {
+          "rank": null,
+          "first": null
+        },
+        {
+          "rank": null,
+          "first": null
+        },
+        {
+          "rank": null,
+          "first": null
+        },
+        {
+          "rank": null,
+          "first": null
+        },
+        {
+          "rank": null,
+          "first": "https://numpy.org/doc/2.5/reference/random/examples/numba_cffi.html#extending-via-numba-and-cffi"
+        },
+        {
+          "rank": null,
+          "first": null
+        },
+        {
+          "rank": null,
+          "first": null
+        },
+        {
+          "rank": null,
+          "first": null
+        },
+        {
+          "rank": null,
+          "first": null
+        },
+        {
+          "rank": null,
+          "first": null
+        },
+        {
+          "rank": null,
+          "first": null
+        },
+        {
+          "rank": null,
+          "first": null
+        },
+        {
+          "rank": null,
+          "first": null
+        },
+        {
+          "rank": null,
+          "first": null
+        },
+        {
+          "rank": null,
+          "first": "https://docs.python.org/3.11/whatsnew/2.6.html#the-json-module-javascript-object-notation"
+        },
+        {
+          "rank": null,
+          "first": "https://docs.python.org/3.11/library/pathlib.html#pathlib.Path.rglob"
+        },
+        {
+          "rank": null,
+          "first": null
+        },
+        {
+          "rank": 1,
+          "first": "https://docs.python.org/3.11/reference/simple_stmts.html#the-yield-statement"
+        },
+        {
+          "rank": null,
+          "first": "https://docs.python.org/3.11/library/test.html#test.support.script_helper.make_zip_script"
+        },
+        {
+          "rank": null,
+          "first": null
+        },
+        {
+          "rank": null,
+          "first": "https://pandas.pydata.org/docs/reference/io.html#excel"
+        },
+        {
+          "rank": null,
+          "first": "https://pandas.pydata.org/docs/reference/io.html#parquet"
+        },
+        {
+          "rank": 4,
+          "first": "https://pandas.pydata.org/docs/reference/io.html#sql"
+        },
+        {
+          "rank": null,
+          "first": null
+        },
+        {
+          "rank": null,
+          "first": null
+        },
+        {
+          "rank": null,
+          "first": null
+        },
+        {
+          "rank": null,
+          "first": null
+        },
+        {
+          "rank": null,
+          "first": null
+        },
+        {
+          "rank": null,
+          "first": null
+        },
+        {
+          "rank": null,
+          "first": null
+        },
+        {
+          "rank": null,
+          "first": "https://pandas.pydata.org/docs/whatsnew/v0.20.0.html#modules-privacy-has-changed"
+        },
+        {
+          "rank": null,
+          "first": null
+        },
+        {
+          "rank": null,
+          "first": null
+        },
+        {
+          "rank": null,
+          "first": null
+        },
+        {
+          "rank": null,
+          "first": "https://pandas.pydata.org/docs/whatsnew/v0.20.0.html#modules-privacy-has-changed"
+        },
+        {
+          "rank": null,
+          "first": null
+        },
+        {
+          "rank": null,
+          "first": null
+        },
+        {
+          "rank": null,
+          "first": null
+        },
+        {
+          "rank": null,
+          "first": "https://pandas.pydata.org/docs/whatsnew/v0.20.0.html#modules-privacy-has-changed"
+        },
+        {
+          "rank": null,
+          "first": null
+        },
+        {
+          "rank": null,
+          "first": null
+        },
+        {
+          "rank": null,
+          "first": null
+        },
+        {
+          "rank": null,
+          "first": null
+        },
+        {
+          "rank": null,
+          "first": null
+        },
+        {
+          "rank": null,
+          "first": "https://docs.python.org/3.11/library/csv.html#examples"
+        }
+      ]
+    },
+    "ReferenceRetriever/bm25": {
+      "hits_at_1": 50,
+      "hits_at_5": 50,
+      "questions": 50,
+      "details": [
+        {
+          "rank": 1,
+          "first": "https://docs.python.org/3.11/library/pathlib.html#pathlib.Path.exists"
+        },
+        {
+          "rank": 1,
+          "first": "https://docs.python.org/3.11/library/random.html#random.randint"
+        },
+        {
+          "rank": 1,
+          "first": "https://docs.python.org/3.11/library/random.html#random.choice"
+        },
+        {
+          "rank": 1,
+          "first": "https://docs.python.org/3.11/library/re.html#re.sub"
+        },
+        {
+          "rank": 1,
+          "first": "https://docs.python.org/3.11/library/stdtypes.html#str.lower"
+        },
+        {
+          "rank": 1,
+          "first": "https://docs.python.org/3.11/library/stdtypes.html#str.join"
+        },
+        {
+          "rank": 1,
+          "first": "https://docs.python.org/3.11/library/functions.html#len"
+        },
+        {
+          "rank": 1,
+          "first": "https://docs.python.org/3.11/library/functions.html#zip"
+        },
+        {
+          "rank": 1,
+          "first": "https://docs.python.org/3.11/library/os.html#os.environ"
+        },
+        {
+          "rank": 1,
+          "first": "https://docs.python.org/3.11/library/shutil.html#shutil.copy"
+        },
+        {
+          "rank": 1,
+          "first": "https://docs.python.org/3.11/library/subprocess.html#subprocess.run"
+        },
+        {
+          "rank": 1,
+          "first": "https://docs.python.org/3.11/library/functools.html#functools.lru_cache"
+        },
+        {
+          "rank": 1,
+          "first": "https://docs.python.org/3.11/library/venv.html#creating-virtual-environments"
+        },
+        {
+          "rank": 1,
+          "first": "https://docs.python.org/3.11/howto/urllib2.html#handling-exceptions"
+        },
+        {
+          "rank": 1,
+          "first": "https://docs.python.org/3.11/library/contextlib.html#contextlib.contextmanager"
+        },
+        {
+          "rank": 1,
+          "first": "https://docs.python.org/3.11/library/argparse.html#type"
+        },
+        {
+          "rank": 1,
+          "first": "https://docs.python.org/3.11/library/functions.html#isinstance"
+        },
+        {
+          "rank": 1,
+          "first": "https://docs.python.org/3.11/library/datetime.html#datetime.date.today"
+        },
+        {
+          "rank": 1,
+          "first": "https://docs.python.org/3.11/library/datetime.html#datetime.timedelta"
+        },
+        {
+          "rank": 1,
+          "first": "https://docs.python.org/3.11/library/json.html#json.load"
+        },
+        {
+          "rank": 1,
+          "first": "https://docs.python.org/3.11/library/pathlib.html#pathlib.Path.read_text"
+        },
+        {
+          "rank": 1,
+          "first": "https://docs.python.org/3.11/library/re.html#re.findall"
+        },
+        {
+          "rank": 1,
+          "first": "https://docs.python.org/3.11/reference/simple_stmts.html#the-yield-statement"
+        },
+        {
+          "rank": 1,
+          "first": "https://docs.python.org/3.11/library/shutil.html#shutil.unpack_archive"
+        },
+        {
+          "rank": 1,
+          "first": "https://docs.python.org/3.11/library/stdtypes.html#set"
+        },
+        {
+          "rank": 1,
+          "first": "https://pandas.pydata.org/docs/reference/api/pandas.read_excel.html#pandas.read_excel"
+        },
+        {
+          "rank": 1,
+          "first": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.to_parquet.html#pandas.DataFrame.to_parquet"
+        },
+        {
+          "rank": 1,
+          "first": "https://pandas.pydata.org/docs/reference/api/pandas.read_sql.html#pandas.read_sql"
+        },
+        {
+          "rank": 1,
+          "first": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.fillna.html#pandas.DataFrame.fillna"
+        },
+        {
+          "rank": 1,
+          "first": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.isna.html#pandas.DataFrame.isna"
+        },
+        {
+          "rank": 1,
+          "first": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.drop_duplicates.html#pandas.DataFrame.drop_duplicates"
+        },
+        {
+          "rank": 1,
+          "first": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.drop.html#pandas.DataFrame.drop"
+        },
+        {
+          "rank": 1,
+          "first": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.rename.html#pandas.DataFrame.rename"
+        },
+        {
+          "rank": 1,
+          "first": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.reset_index.html#pandas.DataFrame.reset_index"
+        },
+        {
+          "rank": 1,
+          "first": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.set_index.html#pandas.DataFrame.set_index"
+        },
+        {
+          "rank": 1,
+          "first": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.sort_index.html#pandas.DataFrame.sort_index"
+        },
+        {
+          "rank": 1,
+          "first": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.tail.html#pandas.DataFrame.tail"
+        },
+        {
+          "rank": 1,
+          "first": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.iloc.html#pandas.DataFrame.iloc"
+        },
+        {
+          "rank": 1,
+          "first": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.merge.html#pandas.DataFrame.merge"
+        },
+        {
+          "rank": 1,
+          "first": "https://pandas.pydata.org/docs/reference/api/pandas.concat.html#pandas.concat"
+        },
+        {
+          "rank": 1,
+          "first": "https://pandas.pydata.org/docs/reference/api/pandas.pivot_table.html#pandas.pivot_table"
+        },
+        {
+          "rank": 1,
+          "first": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.nunique.html#pandas.DataFrame.nunique"
+        },
+        {
+          "rank": 1,
+          "first": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.mean.html#pandas.DataFrame.mean"
+        },
+        {
+          "rank": 1,
+          "first": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.rolling.html#pandas.DataFrame.rolling"
+        },
+        {
+          "rank": 1,
+          "first": "https://pandas.pydata.org/docs/reference/api/pandas.melt.html#pandas.melt"
+        },
+        {
+          "rank": 1,
+          "first": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.corr.html#pandas.DataFrame.corr"
+        },
+        {
+          "rank": 1,
+          "first": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.apply.html#pandas.DataFrame.apply"
+        },
+        {
+          "rank": 1,
+          "first": "https://pandas.pydata.org/docs/reference/api/pandas.date_range.html#pandas.date_range"
+        },
+        {
+          "rank": 1,
+          "first": "https://pandas.pydata.org/docs/reference/api/pandas.to_numeric.html#pandas.to_numeric"
+        },
+        {
+          "rank": 1,
+          "first": "https://pandas.pydata.org/docs/reference/api/pandas.read_csv.html#pandas.read_csv"
+        }
+      ]
+    }
+  },
+  "reference_check": {
+    "Retriever/bm25": {
+      "hits_at_1": 0,
+      "hits_at_5": 2,
+      "questions": 32,
+      "details": [
+        {
+          "rank": null,
+          "first": null
+        },
+        {
+          "rank": null,
+          "first": null
+        },
+        {
+          "rank": null,
+          "first": null
+        },
+        {
+          "rank": 2,
+          "first": "https://docs.python.org/3.11/library/sqlite3.html#adapter-and-converter-recipes"
+        },
+        {
+          "rank": null,
+          "first": null
+        },
+        {
+          "rank": null,
+          "first": null
+        },
+        {
+          "rank": null,
+          "first": null
+        },
+        {
+          "rank": null,
+          "first": null
+        },
+        {
+          "rank": null,
+          "first": null
+        },
+        {
+          "rank": null,
+          "first": null
+        },
+        {
+          "rank": null,
+          "first": null
+        },
+        {
+          "rank": null,
+          "first": null
+        },
+        {
+          "rank": null,
+          "first": null
+        },
+        {
+          "rank": null,
+          "first": "https://numpy.org/doc/2.5/reference/random/examples/numba_cffi.html#extending-via-numba-and-cffi"
+        },
+        {
+          "rank": null,
+          "first": null
+        },
+        {
+          "rank": null,
+          "first": null
+        },
+        {
+          "rank": null,
+          "first": "https://pandas.pydata.org/docs/getting_started/comparison/comparison_with_sas.html#date-functionality"
+        },
+        {
+          "rank": null,
+          "first": null
+        },
+        {
+          "rank": null,
+          "first": "https://pandas.pydata.org/docs/reference/io.html#parquet"
+        },
+        {
+          "rank": null,
+          "first": null
+        },
+        {
+          "rank": null,
+          "first": null
+        },
+        {
+          "rank": null,
+          "first": null
+        },
+        {
+          "rank": null,
+          "first": null
+        },
+        {
+          "rank": null,
+          "first": "https://pandas.pydata.org/docs/whatsnew/v0.20.0.html#modules-privacy-has-changed"
+        },
+        {
+          "rank": null,
+          "first": null
+        },
+        {
+          "rank": null,
+          "first": null
+        },
+        {
+          "rank": 3,
+          "first": "https://docs.python.org/3.11/library/csv.html#examples"
+        },
+        {
+          "rank": null,
+          "first": "https://pandas.pydata.org/docs/reference/series.html#computations-descriptive-stats"
+        },
+        {
+          "rank": null,
+          "first": "https://pandas.pydata.org/docs/whatsnew/v0.20.0.html#modules-privacy-has-changed"
+        },
+        {
+          "rank": null,
+          "first": null
+        },
+        {
+          "rank": null,
+          "first": null
+        },
+        {
+          "rank": null,
+          "first": "https://pandas.pydata.org/docs/whatsnew/v0.20.0.html#modules-privacy-has-changed"
+        }
+      ]
+    },
+    "ReferenceRetriever/bm25": {
+      "hits_at_1": 29,
+      "hits_at_5": 32,
+      "questions": 32,
+      "details": [
+        {
+          "rank": 1,
+          "first": "https://docs.python.org/3.11/library/stdtypes.html#str.strip"
+        },
+        {
+          "rank": 1,
+          "first": "https://docs.python.org/3.11/library/functions.html#len"
+        },
+        {
+          "rank": 1,
+          "first": "https://docs.python.org/3.11/library/functions.html#reversed"
+        },
+        {
+          "rank": 1,
+          "first": "https://docs.python.org/3.11/library/datetime.html#datetime.datetime.strptime"
+        },
+        {
+          "rank": 1,
+          "first": "https://docs.python.org/3.11/library/concurrent.futures.html#concurrent.futures.ThreadPoolExecutor"
+        },
+        {
+          "rank": 1,
+          "first": "https://docs.python.org/3.11/library/pathlib.html#pathlib.Path.mkdir"
+        },
+        {
+          "rank": 1,
+          "first": "https://docs.python.org/3.11/library/os.html#os.remove"
+        },
+        {
+          "rank": 1,
+          "first": "https://docs.python.org/3.11/library/pathlib.html#pathlib.Path.iterdir"
+        },
+        {
+          "rank": 1,
+          "first": "https://docs.python.org/3.11/library/stdtypes.html#str.join"
+        },
+        {
+          "rank": 1,
+          "first": "https://docs.python.org/3.11/library/collections.html#collections.Counter"
+        },
+        {
+          "rank": 1,
+          "first": "https://docs.python.org/3.11/library/dataclasses.html#inheritance"
+        },
+        {
+          "rank": 1,
+          "first": "https://docs.python.org/3.11/library/time.html#time.sleep"
+        },
+        {
+          "rank": 1,
+          "first": "https://docs.python.org/3.11/library/functions.html#int"
+        },
+        {
+          "rank": 1,
+          "first": "https://docs.python.org/3.11/tutorial/controlflow.html#function-annotations"
+        },
+        {
+          "rank": 1,
+          "first": "https://docs.python.org/3.11/library/random.html#random.shuffle"
+        },
+        {
+          "rank": 1,
+          "first": "https://docs.python.org/3.11/library/stdtypes.html#dict.update"
+        },
+        {
+          "rank": 1,
+          "first": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.head.html#pandas.DataFrame.head"
+        },
+        {
+          "rank": 1,
+          "first": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.dropna.html#pandas.DataFrame.dropna"
+        },
+        {
+          "rank": 1,
+          "first": "https://pandas.pydata.org/docs/reference/api/pandas.read_parquet.html#pandas.read_parquet"
+        },
+        {
+          "rank": 1,
+          "first": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.astype.html#pandas.DataFrame.astype"
+        },
+        {
+          "rank": 1,
+          "first": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.median.html#pandas.DataFrame.median"
+        },
+        {
+          "rank": 2,
+          "first": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.shape.html#pandas.DataFrame.shape"
+        },
+        {
+          "rank": 1,
+          "first": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.describe.html#pandas.DataFrame.describe"
+        },
+        {
+          "rank": 1,
+          "first": "https://pandas.pydata.org/docs/reference/api/pandas.get_dummies.html#pandas.get_dummies"
+        },
+        {
+          "rank": 1,
+          "first": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.sort_values.html#pandas.DataFrame.sort_values"
+        },
+        {
+          "rank": 1,
+          "first": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.sample.html#pandas.DataFrame.sample"
+        },
+        {
+          "rank": 1,
+          "first": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.to_csv.html#pandas.DataFrame.to_csv"
+        },
+        {
+          "rank": 2,
+          "first": "https://pandas.pydata.org/docs/user_guide/text.html#method-summary"
+        },
+        {
+          "rank": 5,
+          "first": "https://pandas.pydata.org/docs/reference/frame.html#missing-data-handling"
+        },
+        {
+          "rank": 1,
+          "first": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.transpose.html#pandas.DataFrame.transpose"
+        },
+        {
+          "rank": 1,
+          "first": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.memory_usage.html#pandas.DataFrame.memory_usage"
+        },
+        {
+          "rank": 1,
+          "first": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.plot.hist.html#pandas.DataFrame.plot.hist"
+        }
+      ]
+    }
+  },
+  "reference_ml": {
+    "Retriever/bm25": {
+      "hits_at_1": 13,
+      "hits_at_5": 27,
+      "questions": 120,
+      "details": [
+        {
+          "rank": null,
+          "first": "https://pandas.pydata.org/docs/user_guide/basics.html#selecting-columns-based-on-dtype"
+        },
+        {
+          "rank": null,
+          "first": null
+        },
+        {
+          "rank": null,
+          "first": null
+        },
+        {
+          "rank": null,
+          "first": "https://pandas.pydata.org/docs/user_guide/basics.html#selecting-columns-based-on-dtype"
+        },
+        {
+          "rank": null,
+          "first": "https://pandas.pydata.org/docs/user_guide/basics.html#selecting-columns-based-on-dtype"
+        },
+        {
+          "rank": null,
+          "first": "https://pandas.pydata.org/docs/user_guide/basics.html#selecting-columns-based-on-dtype"
+        },
+        {
+          "rank": null,
+          "first": "https://pandas.pydata.org/docs/user_guide/basics.html#selecting-columns-based-on-dtype"
+        },
+        {
+          "rank": null,
+          "first": null
+        },
+        {
+          "rank": null,
+          "first": null
+        },
+        {
+          "rank": null,
+          "first": null
+        },
+        {
+          "rank": null,
+          "first": "https://pandas.pydata.org/docs/user_guide/basics.html#selecting-columns-based-on-dtype"
+        },
+        {
+          "rank": null,
+          "first": null
+        },
+        {
+          "rank": null,
+          "first": null
+        },
+        {
+          "rank": null,
+          "first": null
+        },
+        {
+          "rank": null,
+          "first": null
+        },
+        {
+          "rank": null,
+          "first": "https://pandas.pydata.org/docs/user_guide/basics.html#selecting-columns-based-on-dtype"
+        },
+        {
+          "rank": null,
+          "first": "https://pandas.pydata.org/docs/user_guide/basics.html#selecting-columns-based-on-dtype"
+        },
+        {
+          "rank": null,
+          "first": "https://numpy.org/doc/2.5/release/1.19.0-notes.html#equal-nan-parameter-for-numpy-array-equal"
+        },
+        {
+          "rank": 3,
+          "first": "https://numpy.org/doc/2.5/reference/generated/numpy.ufunc.reduce.html#numpy.ufunc.reduce"
+        },
+        {
+          "rank": 1,
+          "first": "https://numpy.org/doc/2.5/reference/generated/numpy.stack.html#numpy.stack"
+        },
+        {
+          "rank": null,
+          "first": "https://docs.scipy.org/doc/scipy-1.18.0/reference/index.html#api-definition"
+        },
+        {
+          "rank": null,
+          "first": "https://docs.scipy.org/doc/scipy-1.18.0/reference/index.html#api-definition"
+        },
+        {
+          "rank": null,
+          "first": null
+        },
+        {
+          "rank": null,
+          "first": "https://docs.scipy.org/doc/scipy-1.18.0/reference/index.html#api-definition"
+        },
+        {
+          "rank": null,
+          "first": null
+        },
+        {
+          "rank": null,
+          "first": "https://docs.scipy.org/doc/scipy-1.18.0/reference/index.html#api-definition"
+        },
+        {
+          "rank": null,
+          "first": null
+        },
+        {
+          "rank": 2,
+          "first": "https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.html#curve-fitting"
+        },
+        {
+          "rank": null,
+          "first": "https://docs.scipy.org/doc/scipy-1.18.0/reference/index.html#api-definition"
+        },
+        {
+          "rank": null,
+          "first": "https://docs.scipy.org/doc/scipy-1.18.0/reference/index.html#api-definition"
+        },
+        {
+          "rank": null,
+          "first": null
+        },
+        {
+          "rank": null,
+          "first": "https://scikit-learn.org/1.9/auto_examples/index.html#release-highlights"
+        },
+        {
+          "rank": null,
+          "first": null
+        },
+        {
+          "rank": null,
+          "first": "https://scikit-learn.org/1.9/metadata_routing.html#metadata-routing-support-status"
+        },
+        {
+          "rank": null,
+          "first": "https://scikit-learn.org/1.9/metadata_routing.html#metadata-routing-support-status"
+        },
+        {
+          "rank": null,
+          "first": null
+        },
+        {
+          "rank": null,
+          "first": null
+        },
+        {
+          "rank": null,
+          "first": null
+        },
+        {
+          "rank": null,
+          "first": null
+        },
+        {
+          "rank": null,
+          "first": null
+        },
+        {
+          "rank": null,
+          "first": null
+        },
+        {
+          "rank": null,
+          "first": null
+        },
+        {
+          "rank": null,
+          "first": "https://scikit-learn.org/1.9/modules/cross_decomposition.html#plscanonical"
+        },
+        {
+          "rank": null,
+          "first": null
+        },
+        {
+          "rank": 3,
+          "first": "https://numpy.org/doc/2.5/reference/generated/numpy.dtype.html#numpy.dtype"
+        },
+        {
+          "rank": null,
+          "first": "https://scikit-learn.org/1.9/metadata_routing.html#metadata-routing-support-status"
+        },
+        {
+          "rank": null,
+          "first": "https://numpy.org/doc/2.5/reference/generated/numpy.char.str_len.html#numpy.char.str_len"
+        },
+        {
+          "rank": null,
+          "first": null
+        },
+        {
+          "rank": null,
+          "first": "https://scikit-learn.org/1.9/metadata_routing.html#metadata-routing-support-status"
+        },
+        {
+          "rank": 1,
+          "first": "https://scikit-learn.org/1.9/modules/generated/sklearn.model_selection.KFold.html#sklearn.model_selection.KFold"
+        },
+        {
+          "rank": null,
+          "first": null
+        },
+        {
+          "rank": 2,
+          "first": "https://scikit-learn.org/1.9/modules/generated/sklearn.feature_extraction.text.TfidfTransformer.html#sklearn.feature_extraction.text.TfidfTransformer"
+        },
+        {
+          "rank": null,
+          "first": "https://scikit-learn.org/1.9/auto_examples/model_selection/plot_roc.html#roc-curve-using-micro-averaged-ovr"
+        },
+        {
+          "rank": 2,
+          "first": "https://scikit-learn.org/1.9/auto_examples/calibration/plot_calibration_curve.html#linear-support-vector-classifier"
+        },
+        {
+          "rank": null,
+          "first": null
+        },
+        {
+          "rank": null,
+          "first": "https://scikit-learn.org/1.9/modules/array_api.html#note-on-mps-device-support"
+        },
+        {
+          "rank": null,
+          "first": "https://docs.pytorch.org/docs/2.16/generated/torch.nn.Module.html#torch.nn.Module.to"
+        },
+        {
+          "rank": null,
+          "first": null
+        },
+        {
+          "rank": null,
+          "first": "https://scikit-learn.org/1.9/modules/array_api.html#note-on-mps-device-support"
+        },
+        {
+          "rank": null,
+          "first": "https://scikit-learn.org/1.9/modules/array_api.html#note-on-mps-device-support"
+        },
+        {
+          "rank": null,
+          "first": "https://docs.pytorch.org/docs/2.16/generated/torch.nn.Module.html#torch.nn.Module.to"
+        },
+        {
+          "rank": null,
+          "first": "https://scikit-learn.org/1.9/modules/array_api.html#note-on-mps-device-support"
+        },
+        {
+          "rank": null,
+          "first": "https://docs.pytorch.org/docs/2.16/generated/torch.nn.Module.html#torch.nn.Module.to"
+        },
+        {
+          "rank": null,
+          "first": "https://scikit-learn.org/1.9/modules/array_api.html#note-on-mps-device-support"
+        },
+        {
+          "rank": null,
+          "first": "https://scikit-learn.org/1.9/modules/array_api.html#note-on-mps-device-support"
+        },
+        {
+          "rank": null,
+          "first": "https://docs.pytorch.org/docs/2.16/generated/torch.nn.Module.html#torch.nn.Module.to"
+        },
+        {
+          "rank": 4,
+          "first": "https://scikit-learn.org/1.9/modules/generated/sklearn.neural_network.MLPRegressor.html#sklearn.neural_network.MLPRegressor"
+        },
+        {
+          "rank": 1,
+          "first": "https://docs.pytorch.org/docs/2.16/generated/torch.optim.AdamW.html#torch.optim.AdamW"
+        },
+        {
+          "rank": 4,
+          "first": "https://scikit-learn.org/1.9/auto_examples/neural_networks/plot_mlp_training_curves.html#compare-stochastic-learning-strategies-for-mlpclassifier"
+        },
+        {
+          "rank": 2,
+          "first": "https://docs.pytorch.org/docs/2.16/generated/torch.nn.Dropout.html#torch.nn.Dropout.forward"
+        },
+        {
+          "rank": null,
+          "first": "https://docs.pytorch.org/docs/2.16/generated/torch.nn.Module.html#torch.nn.Module.to"
+        },
+        {
+          "rank": 2,
+          "first": "https://docs.pytorch.org/vision/stable/models.html#initializing-pre-trained-models"
+        },
+        {
+          "rank": null,
+          "first": "https://xgboost.readthedocs.io/en/stable/python/python_api.html#xgboost.spark.SparkXGBClassifier"
+        },
+        {
+          "rank": null,
+          "first": "https://xgboost.readthedocs.io/en/stable/python/python_api.html#xgboost.spark.SparkXGBClassifier"
+        },
+        {
+          "rank": null,
+          "first": "https://xgboost.readthedocs.io/en/stable/python/python_api.html#xgboost.QuantileDMatrix"
+        },
+        {
+          "rank": null,
+          "first": "https://xgboost.readthedocs.io/en/stable/python/python_api.html#xgboost.spark.SparkXGBClassifier"
+        },
+        {
+          "rank": null,
+          "first": "https://lightgbm.readthedocs.io/en/stable/Parameters-Tuning.html#use-a-gpu-enabled-version-of-lightgbm"
+        },
+        {
+          "rank": null,
+          "first": "https://lightgbm.readthedocs.io/en/stable/Parameters-Tuning.html#use-a-gpu-enabled-version-of-lightgbm"
+        },
+        {
+          "rank": null,
+          "first": "https://lightgbm.readthedocs.io/en/stable/Parameters-Tuning.html#use-a-gpu-enabled-version-of-lightgbm"
+        },
+        {
+          "rank": null,
+          "first": "https://lightgbm.readthedocs.io/en/stable/pythonapi/lightgbm.Dataset.html#lightgbm.Dataset.get_field"
+        },
+        {
+          "rank": null,
+          "first": "https://optuna.readthedocs.io/en/stable/reference/generated/optuna.load_study.html#optuna.load_study"
+        },
+        {
+          "rank": 1,
+          "first": "https://optuna.readthedocs.io/en/stable/reference/generated/optuna.load_study.html#optuna.load_study"
+        },
+        {
+          "rank": 1,
+          "first": "https://optuna.readthedocs.io/en/stable/reference/generated/optuna.trial.Trial.html#optuna.trial.Trial.suggest_float"
+        },
+        {
+          "rank": null,
+          "first": "https://imbalanced-learn.org/stable/references/generated/imblearn.pipeline.Pipeline.html#imblearn.pipeline.Pipeline.classes_"
+        },
+        {
+          "rank": 1,
+          "first": "https://imbalanced-learn.org/stable/references/generated/imblearn.under_sampling.RandomUnderSampler.html#imblearn.under_sampling.RandomUnderSampler"
+        },
+        {
+          "rank": 1,
+          "first": "https://shap.readthedocs.io/en/latest/generated/shap.TreeExplainer.html#shap.TreeExplainer"
+        },
+        {
+          "rank": 1,
+          "first": "https://shap.readthedocs.io/en/latest/generated/shap.plots.beeswarm.html#shap.plots.beeswarm"
+        },
+        {
+          "rank": null,
+          "first": "https://www.statsmodels.org/stable/generated/statsmodels.tsa.seasonal.seasonal_decompose.html#statsmodels.tsa.seasonal.seasonal_decompose"
+        },
+        {
+          "rank": null,
+          "first": "https://www.statsmodels.org/stable/generated/statsmodels.tsa.seasonal.seasonal_decompose.html#statsmodels.tsa.seasonal.seasonal_decompose"
+        },
+        {
+          "rank": 3,
+          "first": "https://scikit-learn.org/1.9/auto_examples/linear_model/plot_nnls.html#non-negative-least-squares"
+        },
+        {
+          "rank": null,
+          "first": "https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.stats._result_classes.EmpiricalDistributionFunction.plot.html#scipy.stats._result_classes.EmpiricalDistributionFunction.plot"
+        },
+        {
+          "rank": null,
+          "first": "https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.stats._result_classes.EmpiricalDistributionFunction.plot.html#scipy.stats._result_classes.EmpiricalDistributionFunction.plot"
+        },
+        {
+          "rank": null,
+          "first": "https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.stats._result_classes.EmpiricalDistributionFunction.plot.html#scipy.stats._result_classes.EmpiricalDistributionFunction.plot"
+        },
+        {
+          "rank": null,
+          "first": "https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.stats._result_classes.EmpiricalDistributionFunction.plot.html#scipy.stats._result_classes.EmpiricalDistributionFunction.plot"
+        },
+        {
+          "rank": 1,
+          "first": "https://matplotlib.org/stable/api/_as_gen/matplotlib.pyplot.subplots.html#matplotlib.pyplot.subplots"
+        },
+        {
+          "rank": null,
+          "first": "https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.stats._result_classes.EmpiricalDistributionFunction.plot.html#scipy.stats._result_classes.EmpiricalDistributionFunction.plot"
+        },
+        {
+          "rank": null,
+          "first": "https://seaborn.pydata.org/generated/seaborn.scatterplot.html#seaborn.scatterplot"
+        },
+        {
+          "rank": 1,
+          "first": "https://seaborn.pydata.org/generated/seaborn.scatterplot.html#seaborn.scatterplot"
+        },
+        {
+          "rank": null,
+          "first": "https://seaborn.pydata.org/generated/seaborn.scatterplot.html#seaborn.scatterplot"
+        },
+        {
+          "rank": 5,
+          "first": "https://seaborn.pydata.org/generated/seaborn.scatterplot.html#seaborn.scatterplot"
+        },
+        {
+          "rank": 3,
+          "first": "https://seaborn.pydata.org/generated/seaborn.scatterplot.html#seaborn.scatterplot"
+        },
+        {
+          "rank": 2,
+          "first": "https://plotly.com/python-api-reference/generated/plotly.express.line.html#plotly.express.line"
+        },
+        {
+          "rank": null,
+          "first": "https://plotly.com/python-api-reference/generated/plotly.express.line.html#plotly.express.line"
+        },
+        {
+          "rank": null,
+          "first": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.plot.pie.html#pandas.DataFrame.plot.pie"
+        },
+        {
+          "rank": 1,
+          "first": "https://docs.polars.io/api/python/stable/reference/api/polars.read_csv.html#polars.read_csv"
+        },
+        {
+          "rank": null,
+          "first": "https://scikit-learn.org/1.9/modules/generated/sklearn.pipeline.Pipeline.html#sklearn.pipeline.Pipeline.set_output"
+        },
+        {
+          "rank": null,
+          "first": "https://scikit-learn.org/1.9/modules/generated/sklearn.pipeline.Pipeline.html#sklearn.pipeline.Pipeline.set_output"
+        },
+        {
+          "rank": null,
+          "first": "https://scikit-learn.org/1.9/modules/generated/sklearn.pipeline.Pipeline.html#sklearn.pipeline.Pipeline.set_output"
+        },
+        {
+          "rank": null,
+          "first": "https://pandas.pydata.org/docs/user_guide/io.html#parquet"
+        },
+        {
+          "rank": 1,
+          "first": "https://arrow.apache.org/docs/python/generated/pyarrow.Table.html#pyarrow.Table"
+        },
+        {
+          "rank": null,
+          "first": "https://numpy.org/doc/2.5/user/basics.performant_code.html#joblib"
+        },
+        {
+          "rank": null,
+          "first": "https://numpy.org/doc/2.5/user/basics.performant_code.html#joblib"
+        },
+        {
+          "rank": null,
+          "first": "https://networkx.org/documentation/stable/tutorial.html#automatic-dispatch"
+        },
+        {
+          "rank": 1,
+          "first": "https://networkx.org/documentation/stable/reference/algorithms/generated/networkx.algorithms.link_analysis.pagerank_alg.pagerank.html#networkx.algorithms.link_analysis.pagerank_alg.pagerank"
+        },
+        {
+          "rank": null,
+          "first": "https://www.nltk.org/api/nltk.util.html#module-nltk.util"
+        },
+        {
+          "rank": 5,
+          "first": "https://www.nltk.org/api/nltk.util.html#module-nltk.util"
+        },
+        {
+          "rank": null,
+          "first": "https://radimrehurek.com/gensim/models/fasttext.html#gensim.models.fasttext.FastTextVocab"
+        },
+        {
+          "rank": null,
+          "first": "https://radimrehurek.com/gensim/models/doc2vec.html#gensim.models.doc2vec.Doc2Vec.load"
+        },
+        {
+          "rank": null,
+          "first": "https://scikit-image.org/docs/stable/api/skimage.color.html#skimage.color.xyz2luv"
+        },
+        {
+          "rank": null,
+          "first": "https://scikit-image.org/docs/stable/api/skimage.color.html#skimage.color.xyz2luv"
+        }
+      ]
+    },
+    "ReferenceRetriever/bm25": {
+      "hits_at_1": 120,
+      "hits_at_5": 120,
+      "questions": 120,
+      "details": [
+        {
+          "rank": 1,
+          "first": "https://numpy.org/doc/2.5/reference/generated/numpy.reshape.html#numpy.reshape"
+        },
+        {
+          "rank": 1,
+          "first": "https://numpy.org/doc/2.5/reference/generated/numpy.mean.html#numpy.mean"
+        },
+        {
+          "rank": 1,
+          "first": "https://numpy.org/doc/2.5/reference/generated/numpy.std.html#numpy.std"
+        },
+        {
+          "rank": 1,
+          "first": "https://numpy.org/doc/2.5/reference/generated/numpy.array.html#numpy.array"
+        },
+        {
+          "rank": 1,
+          "first": "https://numpy.org/doc/2.5/reference/generated/numpy.zeros.html#numpy.zeros"
+        },
+        {
+          "rank": 1,
+          "first": "https://numpy.org/doc/2.5/reference/generated/numpy.concatenate.html#numpy.concatenate"
+        },
+        {
+          "rank": 1,
+          "first": "https://numpy.org/doc/2.5/reference/generated/numpy.matmul.html#numpy.matmul"
+        },
+        {
+          "rank": 1,
+          "first": "https://numpy.org/doc/2.5/reference/generated/numpy.linalg.inv.html#numpy.linalg.inv"
+        },
+        {
+          "rank": 1,
+          "first": "https://numpy.org/doc/2.5/reference/generated/numpy.dot.html#numpy.dot"
+        },
+        {
+          "rank": 1,
+          "first": "https://numpy.org/doc/2.5/reference/generated/numpy.unique.html#numpy.unique"
+        },
+        {
+          "rank": 1,
+          "first": "https://numpy.org/doc/2.5/reference/generated/numpy.transpose.html#numpy.transpose"
+        },
+        {
+          "rank": 1,
+          "first": "https://numpy.org/doc/2.5/reference/generated/numpy.arange.html#numpy.arange"
+        },
+        {
+          "rank": 1,
+          "first": "https://numpy.org/doc/2.5/reference/generated/numpy.linspace.html#numpy.linspace"
+        },
+        {
+          "rank": 1,
+          "first": "https://numpy.org/doc/2.5/reference/generated/numpy.median.html#numpy.median"
+        },
+        {
+          "rank": 1,
+          "first": "https://numpy.org/doc/2.5/reference/generated/numpy.sum.html#numpy.sum"
+        },
+        {
+          "rank": 1,
+          "first": "https://numpy.org/doc/2.5/reference/random/generator.html#numpy.random.default_rng"
+        },
+        {
+          "rank": 1,
+          "first": "https://numpy.org/doc/2.5/reference/generated/numpy.linalg.svd.html#numpy.linalg.svd"
+        },
+        {
+          "rank": 1,
+          "first": "https://numpy.org/doc/2.5/reference/generated/numpy.isnan.html#numpy.isnan"
+        },
+        {
+          "rank": 1,
+          "first": "https://numpy.org/doc/2.5/reference/generated/numpy.where.html#numpy.where"
+        },
+        {
+          "rank": 1,
+          "first": "https://numpy.org/doc/2.5/reference/generated/numpy.stack.html#numpy.stack"
+        },
+        {
+          "rank": 1,
+          "first": "https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.stats.ttest_ind.html#scipy.stats.ttest_ind"
+        },
+        {
+          "rank": 1,
+          "first": "https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.stats.pearsonr.html#scipy.stats.pearsonr"
+        },
+        {
+          "rank": 1,
+          "first": "https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.stats.spearmanr.html#scipy.stats.spearmanr"
+        },
+        {
+          "rank": 1,
+          "first": "https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.optimize.minimize.html#scipy.optimize.minimize"
+        },
+        {
+          "rank": 1,
+          "first": "https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.integrate.quad.html#scipy.integrate.quad"
+        },
+        {
+          "rank": 1,
+          "first": "https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.stats.shapiro.html#scipy.stats.shapiro"
+        },
+        {
+          "rank": 1,
+          "first": "https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.stats.mannwhitneyu.html#scipy.stats.mannwhitneyu"
+        },
+        {
+          "rank": 1,
+          "first": "https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.optimize.curve_fit.html#scipy.optimize.curve_fit"
+        },
+        {
+          "rank": 1,
+          "first": "https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.signal.find_peaks.html#scipy.signal.find_peaks"
+        },
+        {
+          "rank": 1,
+          "first": "https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.spatial.distance.cosine.html#scipy.spatial.distance.cosine"
+        },
+        {
+          "rank": 1,
+          "first": "https://scikit-learn.org/1.9/modules/generated/sklearn.model_selection.train_test_split.html#sklearn.model_selection.train_test_split"
+        },
+        {
+          "rank": 1,
+          "first": "https://scikit-learn.org/1.9/modules/generated/sklearn.preprocessing.StandardScaler.html#sklearn.preprocessing.StandardScaler"
+        },
+        {
+          "rank": 1,
+          "first": "https://scikit-learn.org/1.9/modules/generated/sklearn.preprocessing.MinMaxScaler.html#sklearn.preprocessing.MinMaxScaler"
+        },
+        {
+          "rank": 1,
+          "first": "https://scikit-learn.org/1.9/modules/generated/sklearn.preprocessing.OneHotEncoder.html#sklearn.preprocessing.OneHotEncoder"
+        },
+        {
+          "rank": 1,
+          "first": "https://scikit-learn.org/1.9/modules/generated/sklearn.impute.SimpleImputer.html#sklearn.impute.SimpleImputer"
+        },
+        {
+          "rank": 1,
+          "first": "https://scikit-learn.org/1.9/modules/generated/sklearn.linear_model.LinearRegression.html#sklearn.linear_model.LinearRegression"
+        },
+        {
+          "rank": 1,
+          "first": "https://scikit-learn.org/1.9/modules/generated/sklearn.linear_model.LogisticRegression.html#sklearn.linear_model.LogisticRegression"
+        },
+        {
+          "rank": 1,
+          "first": "https://scikit-learn.org/1.9/modules/generated/sklearn.ensemble.RandomForestClassifier.html#sklearn.ensemble.RandomForestClassifier"
+        },
+        {
+          "rank": 1,
+          "first": "https://scikit-learn.org/1.9/modules/generated/sklearn.ensemble.RandomForestRegressor.html#sklearn.ensemble.RandomForestRegressor"
+        },
+        {
+          "rank": 1,
+          "first": "https://scikit-learn.org/1.9/modules/generated/sklearn.model_selection.GridSearchCV.html#sklearn.model_selection.GridSearchCV"
+        },
+        {
+          "rank": 1,
+          "first": "https://scikit-learn.org/1.9/modules/generated/sklearn.model_selection.cross_val_score.html#sklearn.model_selection.cross_val_score"
+        },
+        {
+          "rank": 1,
+          "first": "https://scikit-learn.org/1.9/modules/generated/sklearn.decomposition.PCA.html#sklearn.decomposition.PCA"
+        },
+        {
+          "rank": 1,
+          "first": "https://scikit-learn.org/1.9/modules/generated/sklearn.cluster.KMeans.html#sklearn.cluster.KMeans"
+        },
+        {
+          "rank": 1,
+          "first": "https://scikit-learn.org/1.9/modules/generated/sklearn.metrics.confusion_matrix.html#sklearn.metrics.confusion_matrix"
+        },
+        {
+          "rank": 1,
+          "first": "https://scikit-learn.org/1.9/modules/generated/sklearn.metrics.f1_score.html#sklearn.metrics.f1_score"
+        },
+        {
+          "rank": 1,
+          "first": "https://scikit-learn.org/1.9/modules/generated/sklearn.metrics.accuracy_score.html#sklearn.metrics.accuracy_score"
+        },
+        {
+          "rank": 1,
+          "first": "https://scikit-learn.org/1.9/modules/generated/sklearn.metrics.classification_report.html#sklearn.metrics.classification_report"
+        },
+        {
+          "rank": 1,
+          "first": "https://scikit-learn.org/1.9/modules/generated/sklearn.metrics.mean_squared_error.html#sklearn.metrics.mean_squared_error"
+        },
+        {
+          "rank": 1,
+          "first": "https://scikit-learn.org/1.9/modules/generated/sklearn.pipeline.Pipeline.html#sklearn.pipeline.Pipeline"
+        },
+        {
+          "rank": 1,
+          "first": "https://scikit-learn.org/1.9/modules/generated/sklearn.model_selection.KFold.html#sklearn.model_selection.KFold"
+        },
+        {
+          "rank": 1,
+          "first": "https://scikit-learn.org/1.9/modules/generated/sklearn.model_selection.StratifiedKFold.html#sklearn.model_selection.StratifiedKFold"
+        },
+        {
+          "rank": 1,
+          "first": "https://scikit-learn.org/1.9/modules/generated/sklearn.feature_extraction.text.TfidfVectorizer.html#sklearn.feature_extraction.text.TfidfVectorizer"
+        },
+        {
+          "rank": 1,
+          "first": "https://scikit-learn.org/1.9/modules/generated/sklearn.metrics.roc_auc_score.html#sklearn.metrics.roc_auc_score"
+        },
+        {
+          "rank": 1,
+          "first": "https://scikit-learn.org/1.9/modules/generated/sklearn.svm.SVC.html#sklearn.svm.SVC"
+        },
+        {
+          "rank": 1,
+          "first": "https://scikit-learn.org/1.9/modules/generated/sklearn.neighbors.KNeighborsClassifier.html#sklearn.neighbors.KNeighborsClassifier"
+        },
+        {
+          "rank": 1,
+          "first": "https://docs.pytorch.org/docs/2.16/generated/torch.tensor.html#torch.tensor"
+        },
+        {
+          "rank": 1,
+          "first": "https://docs.pytorch.org/docs/2.16/generated/torch.cat.html#torch.cat"
+        },
+        {
+          "rank": 1,
+          "first": "https://docs.pytorch.org/docs/2.16/generated/torch.stack.html#torch.stack"
+        },
+        {
+          "rank": 1,
+          "first": "https://docs.pytorch.org/docs/2.16/utils/data.html#torch.utils.data.DataLoader"
+        },
+        {
+          "rank": 1,
+          "first": "https://docs.pytorch.org/docs/2.16/generated/torch.nn.Linear.html#torch.nn.Linear"
+        },
+        {
+          "rank": 1,
+          "first": "https://docs.pytorch.org/docs/2.16/generated/torch.nn.Conv2d.html#torch.nn.Conv2d"
+        },
+        {
+          "rank": 1,
+          "first": "https://docs.pytorch.org/docs/2.16/generated/torch.nn.CrossEntropyLoss.html#torch.nn.CrossEntropyLoss"
+        },
+        {
+          "rank": 1,
+          "first": "https://docs.pytorch.org/docs/2.16/generated/torch.nn.MSELoss.html#torch.nn.MSELoss"
+        },
+        {
+          "rank": 1,
+          "first": "https://docs.pytorch.org/docs/2.16/generated/torch.no_grad.html#torch.no_grad"
+        },
+        {
+          "rank": 1,
+          "first": "https://docs.pytorch.org/docs/2.16/generated/torch.save.html#torch.save"
+        },
+        {
+          "rank": 1,
+          "first": "https://docs.pytorch.org/docs/2.16/generated/torch.load.html#torch.load"
+        },
+        {
+          "rank": 1,
+          "first": "https://docs.pytorch.org/docs/2.16/generated/torch.optim.Adam.html#torch.optim.Adam"
+        },
+        {
+          "rank": 1,
+          "first": "https://docs.pytorch.org/docs/2.16/generated/torch.optim.AdamW.html#torch.optim.AdamW"
+        },
+        {
+          "rank": 1,
+          "first": "https://docs.pytorch.org/docs/2.16/generated/torch.optim.SGD.html#torch.optim.SGD"
+        },
+        {
+          "rank": 1,
+          "first": "https://docs.pytorch.org/docs/2.16/generated/torch.nn.Dropout.html#torch.nn.Dropout"
+        },
+        {
+          "rank": 1,
+          "first": "https://docs.pytorch.org/docs/2.16/generated/torch.manual_seed.html#torch.manual_seed"
+        },
+        {
+          "rank": 1,
+          "first": "https://docs.pytorch.org/vision/stable/models/generated/torchvision.models.resnet50.html#torchvision.models.resnet50"
+        },
+        {
+          "rank": 1,
+          "first": "https://xgboost.readthedocs.io/en/stable/python/python_api.html#xgboost.XGBClassifier"
+        },
+        {
+          "rank": 1,
+          "first": "https://xgboost.readthedocs.io/en/stable/python/python_api.html#xgboost.XGBRegressor"
+        },
+        {
+          "rank": 1,
+          "first": "https://xgboost.readthedocs.io/en/stable/python/python_api.html#xgboost.DMatrix"
+        },
+        {
+          "rank": 1,
+          "first": "https://xgboost.readthedocs.io/en/stable/python/python_api.html#xgboost.train"
+        },
+        {
+          "rank": 1,
+          "first": "https://lightgbm.readthedocs.io/en/stable/pythonapi/lightgbm.LGBMClassifier.html#lightgbm.LGBMClassifier"
+        },
+        {
+          "rank": 1,
+          "first": "https://lightgbm.readthedocs.io/en/stable/pythonapi/lightgbm.LGBMRegressor.html#lightgbm.LGBMRegressor"
+        },
+        {
+          "rank": 1,
+          "first": "https://lightgbm.readthedocs.io/en/stable/pythonapi/lightgbm.early_stopping.html#lightgbm.early_stopping"
+        },
+        {
+          "rank": 1,
+          "first": "https://lightgbm.readthedocs.io/en/stable/pythonapi/lightgbm.Dataset.html#lightgbm.Dataset"
+        },
+        {
+          "rank": 1,
+          "first": "https://optuna.readthedocs.io/en/stable/reference/generated/optuna.create_study.html#optuna.create_study"
+        },
+        {
+          "rank": 1,
+          "first": "https://optuna.readthedocs.io/en/stable/reference/generated/optuna.load_study.html#optuna.load_study"
+        },
+        {
+          "rank": 1,
+          "first": "https://optuna.readthedocs.io/en/stable/reference/generated/optuna.trial.Trial.html#optuna.trial.Trial.suggest_float"
+        },
+        {
+          "rank": 1,
+          "first": "https://imbalanced-learn.org/stable/references/generated/imblearn.over_sampling.SMOTE.html#imblearn.over_sampling.SMOTE"
+        },
+        {
+          "rank": 1,
+          "first": "https://imbalanced-learn.org/stable/references/generated/imblearn.under_sampling.RandomUnderSampler.html#imblearn.under_sampling.RandomUnderSampler"
+        },
+        {
+          "rank": 1,
+          "first": "https://shap.readthedocs.io/en/latest/generated/shap.TreeExplainer.html#shap.TreeExplainer"
+        },
+        {
+          "rank": 1,
+          "first": "https://shap.readthedocs.io/en/latest/generated/shap.plots.beeswarm.html#shap.plots.beeswarm"
+        },
+        {
+          "rank": 1,
+          "first": "https://www.statsmodels.org/stable/generated/statsmodels.tsa.arima.model.ARIMA.html#statsmodels.tsa.arima.model.ARIMA"
+        },
+        {
+          "rank": 1,
+          "first": "https://www.statsmodels.org/stable/generated/statsmodels.tsa.stattools.adfuller.html#statsmodels.tsa.stattools.adfuller"
+        },
+        {
+          "rank": 1,
+          "first": "https://www.statsmodels.org/stable/generated/statsmodels.regression.linear_model.OLS.html#statsmodels.regression.linear_model.OLS"
+        },
+        {
+          "rank": 1,
+          "first": "https://matplotlib.org/stable/api/_as_gen/matplotlib.pyplot.plot.html#matplotlib.pyplot.plot"
+        },
+        {
+          "rank": 1,
+          "first": "https://matplotlib.org/stable/api/_as_gen/matplotlib.pyplot.savefig.html#matplotlib.pyplot.savefig"
+        },
+        {
+          "rank": 1,
+          "first": "https://matplotlib.org/stable/api/_as_gen/matplotlib.pyplot.hist.html#matplotlib.pyplot.hist"
+        },
+        {
+          "rank": 1,
+          "first": "https://matplotlib.org/stable/api/_as_gen/matplotlib.pyplot.scatter.html#matplotlib.pyplot.scatter"
+        },
+        {
+          "rank": 1,
+          "first": "https://matplotlib.org/stable/api/_as_gen/matplotlib.pyplot.subplots.html#matplotlib.pyplot.subplots"
+        },
+        {
+          "rank": 1,
+          "first": "https://matplotlib.org/stable/api/_as_gen/matplotlib.pyplot.legend.html#matplotlib.pyplot.legend"
+        },
+        {
+          "rank": 1,
+          "first": "https://seaborn.pydata.org/generated/seaborn.heatmap.html#seaborn.heatmap"
+        },
+        {
+          "rank": 1,
+          "first": "https://seaborn.pydata.org/generated/seaborn.scatterplot.html#seaborn.scatterplot"
+        },
+        {
+          "rank": 1,
+          "first": "https://seaborn.pydata.org/generated/seaborn.histplot.html#seaborn.histplot"
+        },
+        {
+          "rank": 1,
+          "first": "https://seaborn.pydata.org/generated/seaborn.pairplot.html#seaborn.pairplot"
+        },
+        {
+          "rank": 1,
+          "first": "https://seaborn.pydata.org/generated/seaborn.boxplot.html#seaborn.boxplot"
+        },
+        {
+          "rank": 1,
+          "first": "https://plotly.com/python-api-reference/generated/plotly.express.scatter.html#plotly.express.scatter"
+        },
+        {
+          "rank": 1,
+          "first": "https://plotly.com/python-api-reference/generated/plotly.express.histogram.html#plotly.express.histogram"
+        },
+        {
+          "rank": 1,
+          "first": "https://plotly.com/python-api-reference/generated/plotly.express.pie.html#plotly.express.pie"
+        },
+        {
+          "rank": 1,
+          "first": "https://docs.polars.io/api/python/stable/reference/api/polars.read_csv.html#polars.read_csv"
+        },
+        {
+          "rank": 1,
+          "first": "https://docs.polars.io/api/python/stable/reference/dataframe/api/polars.DataFrame.filter.html#polars.DataFrame.filter"
+        },
+        {
+          "rank": 1,
+          "first": "https://docs.polars.io/api/python/stable/reference/dataframe/api/polars.DataFrame.group_by.html#polars.DataFrame.group_by"
+        },
+        {
+          "rank": 1,
+          "first": "https://docs.polars.io/api/python/stable/reference/dataframe/api/polars.DataFrame.join.html#polars.DataFrame.join"
+        },
+        {
+          "rank": 1,
+          "first": "https://arrow.apache.org/docs/python/generated/pyarrow.parquet.read_table.html#pyarrow.parquet.read_table"
+        },
+        {
+          "rank": 1,
+          "first": "https://arrow.apache.org/docs/python/generated/pyarrow.Table.html#pyarrow.Table"
+        },
+        {
+          "rank": 1,
+          "first": "https://joblib.readthedocs.io/en/stable/user_guide/parallel.html#common-usage"
+        },
+        {
+          "rank": 1,
+          "first": "https://joblib.readthedocs.io/en/stable/user_guide/memory.html#use-case"
+        },
+        {
+          "rank": 1,
+          "first": "https://networkx.org/documentation/stable/reference/algorithms/generated/networkx.algorithms.shortest_paths.generic.shortest_path.html#networkx.algorithms.shortest_paths.generic.shortest_path"
+        },
+        {
+          "rank": 1,
+          "first": "https://networkx.org/documentation/stable/reference/algorithms/generated/networkx.algorithms.link_analysis.pagerank_alg.pagerank.html#networkx.algorithms.link_analysis.pagerank_alg.pagerank"
+        },
+        {
+          "rank": 1,
+          "first": "https://www.nltk.org/api/nltk.tokenize.html#nltk.tokenize.word_tokenize"
+        },
+        {
+          "rank": 1,
+          "first": "https://www.nltk.org/api/nltk.tokenize.html#nltk.tokenize.sent_tokenize"
+        },
+        {
+          "rank": 1,
+          "first": "https://radimrehurek.com/gensim/models/word2vec.html#gensim.models.word2vec.Word2Vec"
+        },
+        {
+          "rank": 1,
+          "first": "https://radimrehurek.com/gensim/models/doc2vec.html#gensim.models.doc2vec.Doc2Vec"
+        },
+        {
+          "rank": 1,
+          "first": "https://scikit-image.org/docs/stable/api/skimage.filters.html#skimage.filters.gaussian"
+        },
+        {
+          "rank": 1,
+          "first": "https://scikit-image.org/docs/stable/api/skimage.color.html#skimage.color.rgb2gray"
+        }
+      ]
+    }
+  },
+  "reference_holdout": {
+    "Retriever/bm25": {
+      "hits_at_1": 5,
+      "hits_at_5": 11,
+      "questions": 42,
+      "details": [
+        {
+          "rank": null,
+          "first": null
+        },
+        {
+          "rank": null,
+          "first": null
+        },
+        {
+          "rank": null,
+          "first": "https://scikit-learn.org/1.9/metadata_routing.html#metadata-routing-support-status"
+        },
+        {
+          "rank": null,
+          "first": null
+        },
+        {
+          "rank": null,
+          "first": null
+        },
+        {
+          "rank": null,
+          "first": null
+        },
+        {
+          "rank": null,
+          "first": null
+        },
+        {
+          "rank": null,
+          "first": "https://scikit-learn.org/1.9/modules/generated/sklearn.cluster.KMeans.html#gallery-examples"
+        },
+        {
+          "rank": 3,
+          "first": "https://numpy.org/doc/2.5/reference/generated/numpy.dtype.html#numpy.dtype"
+        },
+        {
+          "rank": null,
+          "first": "https://docs.scipy.org/doc/scipy-1.18.0/tutorial/integrate.html#solving-a-system-with-a-banded-jacobian-matrix"
+        },
+        {
+          "rank": null,
+          "first": "https://numpy.org/doc/2.5/reference/generated/numpy.ufunc.outer.html#numpy.ufunc.outer"
+        },
+        {
+          "rank": null,
+          "first": "https://pandas.pydata.org/docs/user_guide/basics.html#selecting-columns-based-on-dtype"
+        },
+        {
+          "rank": null,
+          "first": "https://pandas.pydata.org/docs/reference/api/pandas.Series.std.html#pandas.Series.std"
+        },
+        {
+          "rank": null,
+          "first": null
+        },
+        {
+          "rank": null,
+          "first": null
+        },
+        {
+          "rank": null,
+          "first": "https://numpy.org/doc/2.5/reference/generated/numpy.char.str_len.html#numpy.char.str_len"
+        },
+        {
+          "rank": null,
+          "first": "https://docs.scipy.org/doc/scipy-1.18.0/reference/index.html#api-definition"
+        },
+        {
+          "rank": null,
+          "first": "https://docs.scipy.org/doc/scipy-1.18.0/reference/index.html#api-definition"
+        },
+        {
+          "rank": null,
+          "first": "https://docs.python.org/3.11/library/stdtypes.html#hashing-of-numeric-types"
+        },
+        {
+          "rank": null,
+          "first": "https://docs.pytorch.org/docs/2.16/utils/data.html#torch.utils.data.Sampler"
+        },
+        {
+          "rank": null,
+          "first": "https://scikit-learn.org/1.9/modules/array_api.html#note-on-mps-device-support"
+        },
+        {
+          "rank": null,
+          "first": null
+        },
+        {
+          "rank": null,
+          "first": "https://scikit-learn.org/1.9/modules/array_api.html#note-on-mps-device-support"
+        },
+        {
+          "rank": 1,
+          "first": "https://docs.pytorch.org/docs/2.16/generated/torch.optim.AdamW.html#torch.optim.AdamW"
+        },
+        {
+          "rank": 4,
+          "first": "https://docs.pytorch.org/vision/stable/models/generated/torchvision.models.resnet50.html#torchvision.models.ResNet50_Weights"
+        },
+        {
+          "rank": null,
+          "first": "https://xgboost.readthedocs.io/en/stable/python/python_api.html#xgboost.spark.SparkXGBClassifier"
+        },
+        {
+          "rank": null,
+          "first": "https://lightgbm.readthedocs.io/en/stable/Parameters-Tuning.html#use-a-gpu-enabled-version-of-lightgbm"
+        },
+        {
+          "rank": null,
+          "first": "https://optuna.readthedocs.io/en/stable/reference/generated/optuna.load_study.html#optuna.load_study"
+        },
+        {
+          "rank": 1,
+          "first": "https://imbalanced-learn.org/stable/references/generated/imblearn.over_sampling.SMOTE.html#imblearn.over_sampling.SMOTE"
+        },
+        {
+          "rank": 1,
+          "first": "https://shap.readthedocs.io/en/latest/generated/shap.TreeExplainer.html#shap.TreeExplainer"
+        },
+        {
+          "rank": null,
+          "first": "https://www.statsmodels.org/stable/generated/statsmodels.tsa.seasonal.seasonal_decompose.html#statsmodels.tsa.seasonal.seasonal_decompose"
+        },
+        {
+          "rank": 3,
+          "first": "https://matplotlib.org/stable/api/_as_gen/matplotlib.pyplot.legend.html#matplotlib.pyplot.legend"
+        },
+        {
+          "rank": 1,
+          "first": "https://seaborn.pydata.org/generated/seaborn.heatmap.html#seaborn.heatmap"
+        },
+        {
+          "rank": 2,
+          "first": "https://plotly.com/python-api-reference/generated/plotly.express.line.html#plotly.express.line"
+        },
+        {
+          "rank": 1,
+          "first": "https://docs.polars.io/api/python/stable/reference/api/polars.read_csv.html#polars.read_csv"
+        },
+        {
+          "rank": null,
+          "first": "https://pandas.pydata.org/docs/user_guide/io.html#parquet"
+        },
+        {
+          "rank": null,
+          "first": "https://numpy.org/doc/2.5/user/basics.performant_code.html#joblib"
+        },
+        {
+          "rank": null,
+          "first": "https://networkx.org/documentation/stable/tutorial.html#automatic-dispatch"
+        },
+        {
+          "rank": 5,
+          "first": "https://www.nltk.org/api/nltk.util.html#module-nltk.util"
+        },
+        {
+          "rank": null,
+          "first": "https://radimrehurek.com/gensim/models/doc2vec.html#gensim.models.doc2vec.Doc2Vec.load"
+        },
+        {
+          "rank": null,
+          "first": null
+        },
+        {
+          "rank": 3,
+          "first": "https://scikit-learn.org/1.9/auto_examples/inspection/plot_linear_model_coefficient_interpretation.html#preprocessing-numerical-variables"
+        }
+      ]
+    },
+    "ReferenceRetriever/bm25": {
+      "hits_at_1": 36,
+      "hits_at_5": 36,
+      "questions": 42,
+      "details": [
+        {
+          "rank": 1,
+          "first": "https://scikit-learn.org/1.9/modules/generated/sklearn.model_selection.train_test_split.html#sklearn.model_selection.train_test_split"
+        },
+        {
+          "rank": null,
+          "first": "https://docs.python.org/3.11/library/statistics.html#statistics.harmonic_mean"
+        },
+        {
+          "rank": 1,
+          "first": "https://scikit-learn.org/1.9/modules/generated/sklearn.decomposition.PCA.html#sklearn.decomposition.PCA"
+        },
+        {
+          "rank": 1,
+          "first": "https://scikit-learn.org/1.9/modules/generated/sklearn.metrics.confusion_matrix.html#sklearn.metrics.confusion_matrix"
+        },
+        {
+          "rank": null,
+          "first": "https://scikit-learn.org/1.9/modules/generated/sklearn.model_selection.check_cv.html#sklearn.model_selection.check_cv"
+        },
+        {
+          "rank": 1,
+          "first": "https://scikit-learn.org/1.9/modules/generated/sklearn.linear_model.LogisticRegression.html#sklearn.linear_model.LogisticRegression"
+        },
+        {
+          "rank": 1,
+          "first": "https://scikit-learn.org/1.9/modules/generated/sklearn.pipeline.Pipeline.html#sklearn.pipeline.Pipeline"
+        },
+        {
+          "rank": 1,
+          "first": "https://scikit-learn.org/1.9/modules/generated/sklearn.cluster.KMeans.html#sklearn.cluster.KMeans"
+        },
+        {
+          "rank": 1,
+          "first": "https://scikit-learn.org/1.9/modules/generated/sklearn.metrics.f1_score.html#sklearn.metrics.f1_score"
+        },
+        {
+          "rank": 1,
+          "first": "https://numpy.org/doc/2.5/reference/generated/numpy.mean.html#numpy.mean"
+        },
+        {
+          "rank": null,
+          "first": "https://numpy.org/doc/2.5/reference/generated/numpy.polynomial.chebyshev.cheb2poly.html#numpy.polynomial.chebyshev.cheb2poly"
+        },
+        {
+          "rank": 1,
+          "first": "https://numpy.org/doc/2.5/reference/generated/numpy.zeros.html#numpy.zeros"
+        },
+        {
+          "rank": 1,
+          "first": "https://numpy.org/doc/2.5/reference/generated/numpy.std.html#numpy.std"
+        },
+        {
+          "rank": 1,
+          "first": "https://numpy.org/doc/2.5/reference/generated/numpy.concatenate.html#numpy.concatenate"
+        },
+        {
+          "rank": 1,
+          "first": "https://numpy.org/doc/2.5/reference/generated/numpy.matmul.html#numpy.matmul"
+        },
+        {
+          "rank": 1,
+          "first": "https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.stats.ttest_ind.html#scipy.stats.ttest_ind"
+        },
+        {
+          "rank": 1,
+          "first": "https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.integrate.quad.html#scipy.integrate.quad"
+        },
+        {
+          "rank": 1,
+          "first": "https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.optimize.minimize.html#scipy.optimize.minimize"
+        },
+        {
+          "rank": 1,
+          "first": "https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.stats.pearsonr.html#scipy.stats.pearsonr"
+        },
+        {
+          "rank": 1,
+          "first": "https://docs.pytorch.org/docs/2.16/utils/data.html#torch.utils.data.DataLoader"
+        },
+        {
+          "rank": 1,
+          "first": "https://docs.pytorch.org/docs/2.16/generated/torch.nn.Linear.html#torch.nn.Linear"
+        },
+        {
+          "rank": 1,
+          "first": "https://docs.pytorch.org/docs/2.16/generated/torch.no_grad.html#torch.no_grad"
+        },
+        {
+          "rank": 1,
+          "first": "https://docs.pytorch.org/docs/2.16/generated/torch.cat.html#torch.cat"
+        },
+        {
+          "rank": 1,
+          "first": "https://docs.pytorch.org/docs/2.16/generated/torch.optim.AdamW.html#torch.optim.AdamW"
+        },
+        {
+          "rank": 1,
+          "first": "https://docs.pytorch.org/vision/stable/models/generated/torchvision.models.resnet50.html#torchvision.models.resnet50"
+        },
+        {
+          "rank": 1,
+          "first": "https://xgboost.readthedocs.io/en/stable/python/python_api.html#xgboost.XGBClassifier"
+        },
+        {
+          "rank": null,
+          "first": "https://lightgbm.readthedocs.io/en/stable/pythonapi/lightgbm.train.html#lightgbm.train"
+        },
+        {
+          "rank": 1,
+          "first": "https://optuna.readthedocs.io/en/stable/reference/generated/optuna.create_study.html#optuna.create_study"
+        },
+        {
+          "rank": 1,
+          "first": "https://imbalanced-learn.org/stable/references/generated/imblearn.over_sampling.SMOTE.html#imblearn.over_sampling.SMOTE"
+        },
+        {
+          "rank": 1,
+          "first": "https://shap.readthedocs.io/en/latest/generated/shap.TreeExplainer.html#shap.TreeExplainer"
+        },
+        {
+          "rank": null,
+          "first": "https://www.statsmodels.org/stable/generated/statsmodels.discrete.discrete_model.Logit.html#statsmodels.discrete.discrete_model.Logit"
+        },
+        {
+          "rank": 1,
+          "first": "https://matplotlib.org/stable/api/_as_gen/matplotlib.pyplot.savefig.html#matplotlib.pyplot.savefig"
+        },
+        {
+          "rank": 1,
+          "first": "https://seaborn.pydata.org/generated/seaborn.heatmap.html#seaborn.heatmap"
+        },
+        {
+          "rank": 1,
+          "first": "https://plotly.com/python-api-reference/generated/plotly.express.scatter.html#plotly.express.scatter"
+        },
+        {
+          "rank": 1,
+          "first": "https://docs.polars.io/api/python/stable/reference/api/polars.read_csv.html#polars.read_csv"
+        },
+        {
+          "rank": 1,
+          "first": "https://arrow.apache.org/docs/python/generated/pyarrow.parquet.read_table.html#pyarrow.parquet.read_table"
+        },
+        {
+          "rank": 1,
+          "first": "https://joblib.readthedocs.io/en/stable/user_guide/parallel.html#common-usage"
+        },
+        {
+          "rank": 1,
+          "first": "https://networkx.org/documentation/stable/reference/algorithms/generated/networkx.algorithms.shortest_paths.generic.shortest_path.html#networkx.algorithms.shortest_paths.generic.shortest_path"
+        },
+        {
+          "rank": 1,
+          "first": "https://www.nltk.org/api/nltk.tokenize.html#nltk.tokenize.sent_tokenize"
+        },
+        {
+          "rank": 1,
+          "first": "https://radimrehurek.com/gensim/models/word2vec.html#gensim.models.word2vec.Word2Vec"
+        },
+        {
+          "rank": null,
+          "first": "https://pandas.pydata.org/docs/getting_started/comparison/comparison_with_sql.html#delete"
+        },
+        {
+          "rank": 1,
+          "first": "https://scikit-learn.org/1.9/modules/generated/sklearn.preprocessing.OneHotEncoder.html#sklearn.preprocessing.OneHotEncoder"
+        }
+      ]
+    }
+  }
+}

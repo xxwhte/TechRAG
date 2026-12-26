@@ -3,12 +3,37 @@
 import re
 from collections import defaultdict
 
+from techrag.manuals import CORE, MANUALS
 from techrag.search.intents import patterns
 from techrag.search.retrieval import Retriever, diverse
 from techrag.search.russian import analyze
 from techrag.search.vocabulary import concepts
 
 SYMBOL = re.compile(r"[a-z_][a-z_0-9]*(?:\.[a-z_][a-z_0-9]*)*")
+ALIASES = {
+    analyze(alias): source
+    for source, manual in MANUALS.items()
+    for alias in [source, *manual.aliases.split()]
+}
+PREFIXES = {**ALIASES, "df": "pandas.dataframe", "plt": "matplotlib.pyplot", "px": "plotly.express"}
+
+
+def lookup_text(query):
+    """Keep names of outer calls, without interpreting arguments as search terms."""
+    text = query.lower()
+    result = []
+    depth = 0
+    for i, char in enumerate(text):
+        if depth:
+            depth += (char == "(") - (char == ")")
+        elif char == "(" and i and re.search(r"[a-z0-9_]\s*$", text[:i]):
+            depth = 1
+            result.append("()")
+        else:
+            result.append(char)
+    return "".join(result)
+
+
 CONTEXT = {
     "python",
     "pandas",
@@ -35,14 +60,15 @@ class ReferenceRetriever(Retriever):
         self.passages = defaultdict(list)
         self.modules = defaultdict(set)
         targets = defaultdict(set)
+        for url, source in db.execute("SELECT url,source FROM metadata"):
+            self.by_source[source].add(url)
         for row in self.rows:
             title, url = row["title"], row["url"]
             self.passages[url].append(row)
             if row["part"] != 1:
                 continue
             self.first[url] = row
-            self.by_source["pandas" if "pandas.pydata.org/" in url else "python"].add(url)
-            if "/whatsnew/" in url:
+            if any(part in url for part in ("/whatsnew/", "/whats_new/", "/release/")):
                 continue
             anchor = url.partition("#")[2]
             targets[anchor].add(url)
@@ -60,33 +86,46 @@ class ReferenceRetriever(Retriever):
             (set().union(*(targets[name] for name in names)), groups) for names, groups in patterns()
         ]
 
-    def symbols(self, query, words):
-        tokens = SYMBOL.findall(query.lower())
+    def symbols(self, query, words, tokens, explicit):
         found = set()
         for token in tokens:
             if token == "zip" and "archive" in words:
                 continue
             if token == "yield" and "yield(" not in query.lower():
                 continue
-            name = re.sub(r"^pd\.", "pandas.", token)
-            name = re.sub(r"^df\.", "dataframe.", name)
-            if token in CONTEXT and query.lower().strip() != token:
+            prefix, dot, suffix = token.partition(".")
+            name = PREFIXES.get(prefix, prefix) + dot + suffix if dot else token
+            if not explicit and (token in CONTEXT or token in ALIASES) and query.lower().strip() != token:
                 continue
             urls = self.names.get(name, set())
+            if not urls and dot:
+                urls = self.modules.get(name, set())
+            if not urls and dot and prefix in ALIASES:
+                urls = self.names.get(suffix, set()) & self.by_source[ALIASES[prefix]]
             # A bare Python builtin takes precedence over unrelated methods called e.g. 'get'.
             exact = {url for url in urls if self.first[url]["title"].lower() == name}
-            found.update(exact or urls)
+            spelling = {url for url in exact if self.first[url]["title"] in query}
+            found.update(spelling or exact or urls)
         return found
 
     def resolve(self, query, allowed):
-        words = set(analyze(query).split()) | concepts(query)
-        pandas = bool(words & {"pandas", "df", "pd", "dataframe", "series"})
-        python = "python" in words
-        if pandas != python and allowed is None:
-            source = self.by_source["pandas" if pandas else "python"]
-            allowed = source
-        matches = self.symbols(query, words)
-        if matches and (allowed is None or matches & allowed):
+        text = lookup_text(query)
+        words = set(analyze(text).split()) | concepts(text)
+        requested = {ALIASES[word] for word in words if word in ALIASES}
+        # A specific library takes priority over generic words like "Python" or "DataFrame".
+        libraries = requested - set(CORE)
+        if libraries:
+            requested = libraries
+        if len(requested) == 1:
+            source = self.by_source[requested.pop()]
+            allowed = source if allowed is None else allowed & source
+        tokens = SYMBOL.findall(text)
+        calls = re.findall(rf"(?<![\w.])({SYMBOL.pattern})\s*\(", text)
+        qualified = [name for name in tokens if "." in name]
+        explicit = bool(calls or qualified)
+        tokens = calls or qualified or tokens
+        matches = self.symbols(query, words, tokens, explicit)
+        if explicit and (matches or any(t.partition(".")[0] in ALIASES and "." in t for t in tokens)):
             return matches if allowed is None else matches & allowed, allowed, "identifier"
         scored = defaultdict(set)
         for urls, groups in self.rules:
@@ -101,10 +140,12 @@ class ReferenceRetriever(Retriever):
             if words & {"csv", "excel", "parquet", "sql"} and targets & self.by_source["pandas"]:
                 targets = targets & self.by_source["pandas"]
             return targets, allowed, "terms"
+        if matches:
+            return matches if allowed is None else matches & allowed, allowed, "identifier"
         modules = self.modules.get(query.lower().strip())
         if modules:
             return modules if allowed is None else modules & allowed, allowed, "module"
-        return set(), allowed, "identifier" if matches else None
+        return set(), allowed, None
 
     def primary(self, url, query):
         """Prefer a parameter definition over its occurrence in the function signature."""
@@ -144,7 +185,7 @@ class ReferenceRetriever(Retriever):
                 if not body:
                     hit.pop("body")
             return hits[:k]
-        english = sorted(concepts(query) - {"python", "pandas", "df", "pd"})
+        english = sorted(concepts(query) - ALIASES.keys())
         expanded = query
         if re.search("[а-яё]", query.lower()) and english:
             expanded = query + " " + " ".join(english[:24])
@@ -153,7 +194,9 @@ class ReferenceRetriever(Retriever):
             return super().find(query, k, mode, body=body, allowed=allowed, pool_size=pool_size)
         hits = super().find(expanded, max(k, 40), mode, body=body, allowed=allowed)
         for hit in hits:
-            if "/whatsnew/" in hit["url"] and not re.search(r"\d\.\d|измен|верси|нового", query.lower()):
+            if any(
+                segment in hit["url"] for segment in ("/whatsnew/", "/whats_new/", "/release/")
+            ) and not re.search(r"\d\.\d|измен|верси|нового", query.lower()):
                 hit["score"] *= 0.4
             if hit["part"] == 1:
                 hit["score"] *= 1.15

@@ -159,6 +159,19 @@ def numbered_context(sources):
     return context, spans
 
 
+def model_choice(client, payload):
+    """Validate the local server's response before interpreting the generated text."""
+    data = client.post("/v1/chat/completions", json=payload).raise_for_status().json()
+    choices = data.get("choices") if isinstance(data, dict) else None
+    if not isinstance(choices, list) or not choices or not isinstance(choices[0], dict):
+        raise ValueError("Missing completion")
+    choice = choices[0]
+    message = choice.get("message")
+    if not isinstance(message, dict) or not isinstance(message.get("content"), str):
+        raise ValueError("Missing message content")
+    return choice
+
+
 def completion(client, question, sources, *, numbered=None):
     context = [{"id": i, "title": hit["title"], "text": hit["body"]} for i, hit in enumerate(sources, 1)]
     if numbered is not None:
@@ -179,7 +192,7 @@ def completion(client, question, sources, *, numbered=None):
             "type": "json_schema",
             "json_schema": {"name": "grounded_answer", "strict": True, "schema": SCHEMA},
         }
-    return client.post("/v1/chat/completions", json=payload).raise_for_status().json()["choices"][0]
+    return model_choice(client, payload)
 
 
 def generate(client, question, sources):
@@ -265,7 +278,7 @@ def verify(client, question, answer, sources):
             "json_schema": {"name": "review", "strict": True, "schema": VERIFY_SCHEMA},
         },
     }
-    choice = client.post("/v1/chat/completions", json=payload).raise_for_status().json()["choices"][0]
+    choice = model_choice(client, payload)
     if choice.get("finish_reason") != "stop":
         raise ValueError("Incomplete review")
     verdict = json.loads(choice["message"]["content"])

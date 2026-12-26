@@ -9,7 +9,7 @@ from techrag import __version__
 COMMANDS = {
     "demo": ("techrag.launch", "Демо на встроенных карточках, без скачивания моделей"),
     "serve": ("techrag.launch", "Локальный поиск в основной базе"),
-    "docs": ("techrag.launch", "Поиск по документации Python и pandas на порту 8771"),
+    "docs": ("techrag.launch", "Справочник Python и pandas, --ml для выборки, --full для всех источников"),
     "seed": ("techrag.ingest.corpus", "Загрузить начальные 250 статей Хабра"),
     "collect": ("techrag.ingest.rss", "Дополнить коллекцию статьями AvitoTech"),
     "models": ("techrag.models", "Загрузить модели с проверкой SHA-256"),

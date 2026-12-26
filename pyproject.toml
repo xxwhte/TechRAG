@@ -1,6 +1,6 @@
 [project]
 name = "techrag"
-version = "1.6.0"
+version = "1.7.0"
 description = "Local Russian technical search and retrieval-augmented answers with verifiable excerpts"
 readme = "README.md"
 requires-python = ">=3.11,<3.12"

@@ -9,6 +9,7 @@ import tempfile
 from collections import Counter
 from concurrent.futures import ProcessPoolExecutor
 from contextlib import closing, nullcontext
+from itertools import islice
 from pathlib import Path
 from urllib.parse import urljoin
 from zipfile import BadZipFile, ZipFile
@@ -16,6 +17,9 @@ from zipfile import BadZipFile, ZipFile
 import httpx
 from bs4 import BeautifulSoup
 
+from techrag.ingest.full import full_archives, inventory
+from techrag.ingest.manuals import cache_name, fetch_selected
+from techrag.manuals import BASE, CORE, MANUALS
 from techrag.models import ROOT
 from techrag.search.chunking import TOKENIZER
 from techrag.search.retrieval import index_vectors
@@ -23,7 +27,8 @@ from techrag.storage import DB, build_index, insert_unique, prepare_catalog
 
 log = logging.getLogger(__name__)
 REFERENCE = DB.parent / "reference" / "manuals.sqlite"
-BASE = {"python": "https://docs.python.org/3.11/", "pandas": "https://pandas.pydata.org/docs/"}
+ML_REFERENCE = REFERENCE.with_name("ml.sqlite")
+FULL_REFERENCE = REFERENCE.with_name("full.sqlite")
 PYTHON = BASE["python"] + "library/"
 PANDAS = BASE["pandas"] + "reference/api/"
 CATEGORIES = {
@@ -70,7 +75,7 @@ def parse_page(html, source, name, url):
             tag.insert_after(" ")
     path = url.removeprefix(BASE[source])
     category = CATEGORIES.get(path.split("/")[0], "Общие сведения")
-    if path.startswith("reference/api/"):
+    if source == "pandas" and path.startswith("reference/api/"):
         category = "API pandas"
     entries = []
 
@@ -88,7 +93,7 @@ def parse_page(html, source, name, url):
                 text=body,
                 language="en",
                 source=source,
-                category=category,
+                category=("API" if kind == "api" else "Руководства") if source not in CORE else category,
                 tags=list(dict.fromkeys(tags)),
                 origin=url,
             )
@@ -129,7 +134,7 @@ def parse_page(html, source, name, url):
 
 def fetch(client, source, dest):
     base = BASE[source]
-    link = base + "pandas.zip"
+    link = MANUALS[source].archive or base + "pandas.zip"
     if source == "python":
         page = client.get(base + "download.html").raise_for_status()
         anchor = BeautifulSoup(page.content, "html.parser").select_one('a[href$="-docs-html.zip"]')
@@ -154,10 +159,10 @@ def inputs(archive, source, stats):
         if not rel.endswith(".html"):
             continue
         rel = re.sub(r"^python-[^/]+-docs-html/", "", rel)
-        if not re.fullmatch(r"[\w./+-]+", rel) or ".." in rel or rel.startswith("/"):
+        if not re.fullmatch(r"(?:[\w./+-]|%2[089Bb])+", rel) or ".." in rel or rel.startswith("/"):
             raise ValueError(f"Недопустимый путь в архиве: {rel}")
         stats["html"] += 1
-        if rel.startswith(("_static/", "genindex")) or rel in {
+        if rel.startswith(("_static/", "genindex", "lite/")) or rel in {
             "search.html",
             "py-modindex.html",
             "contents.html",
@@ -171,7 +176,10 @@ def inputs(archive, source, stats):
             stats["redirects"] += 1
             continue
         if "version" not in stats:
-            found = re.search(rb"(?:Python|pandas) ([\d.]+) documentation", data[:8192])
+            found = re.search(
+                rb"(?:Python|pandas|scikit-learn|NumPy|SciPy) v?([\d.]+) (?:documentation|Manual)",
+                data[:8192],
+            )
             if found:
                 stats["version"] = found[1].decode()
         yield data, source, Path(rel).stem, BASE[source] + rel
@@ -181,16 +189,30 @@ def parse_entry(args):
     return args[-1], parse_page(*args)
 
 
+def parse_batches(pool, pages):
+    # ProcessPoolExecutor.map consumes its input eagerly on Python 3.11.
+    while batch := list(islice(pages, 96)):
+        yield from pool.map(parse_entry, batch, chunksize=4)
+
+
 def read_archives(paths, report, workers=1):
     with ProcessPoolExecutor(workers) if workers > 1 else nullcontext() as pool:
         for source, path in paths.items():
             stats = Counter()
-            stats["sha256"] = hashlib.sha256(path.read_bytes()).hexdigest()
+            with path.open("rb") as stream:
+                stats["sha256"] = hashlib.file_digest(stream, "sha256").hexdigest()
             with ZipFile(path) as archive:
                 if sum(member.file_size for member in archive.infolist()) > 1024**3:
                     raise ValueError("Архив после распаковки превышает 1 ГБ")
+                if "objects.inv" in archive.namelist() and source not in CORE and MANUALS[source].pages:
+                    listed, version = inventory(archive.read("objects.inv"), source)
+                    stats["listed"] = len(listed)
+                    stats["version"] = version
+                    stats["missing"] = sorted(set(listed) - set(archive.namelist()))
+                    if stats["missing"]:
+                        raise ValueError(f"{source}: неполный кеш. Запустите обновление с --refresh.")
                 pages = inputs(archive, source, stats)
-                results = pool.map(parse_entry, pages, chunksize=4) if pool else map(parse_entry, pages)
+                results = parse_batches(pool, pages) if pool else map(parse_entry, pages)
                 empty = []
                 for url, items in results:
                     if not items:
@@ -217,13 +239,17 @@ def rebuild(path, articles, *, report=None, workers=1):
             if not count:
                 raise ValueError("Не удалось получить документацию")
             if report is not None:
-                for source, minimum in (("python", 400), ("pandas", 1400)):
-                    stats = report[source]
-                    if stats.get("pages", 0) < minimum or not stats.get("version"):
+                for source in dict.fromkeys((*CORE, *report)):
+                    stats = report.get(source, {})
+                    manual = MANUALS[source]
+                    minimum = len(manual.pages.split()) or manual.minimum
+                    if stats.get("pages", 0) < minimum or (not manual.pages and not stats.get("version")):
                         raise ValueError(f"Неполный архив {source}")
                     stats["indexed"], stats["sections"] = db.execute(
                         "SELECT count(DISTINCT origin), count(*) FROM metadata WHERE source=?", (source,)
                     ).fetchone()
+                    if not stats["sections"]:
+                        raise ValueError(f"Нет разделов {source}")
                 with db:
                     db.execute("CREATE TABLE coverage(report TEXT)")
                     db.execute("INSERT INTO coverage VALUES (?)", (json.dumps(report),))
@@ -234,34 +260,59 @@ def rebuild(path, articles, *, report=None, workers=1):
         staged.unlink(missing_ok=True)
 
 
-def download(folder, refresh):
+def download(folder, refresh, staging, *, ml=False, full=False):
     paths = {}
+    selected = []
     with httpx.Client(
         timeout=120, follow_redirects=True, transport=httpx.HTTPTransport(retries=2)
     ) as client:
-        for source in BASE:
-            cached = folder / f"{source}-full.zip"
+        for source in MANUALS if ml or full else CORE:
+            if full and MANUALS[source].pages:
+                continue
+            cached = folder / cache_name(source)
             if refresh or not cached.is_file():
-                dest = cached.with_suffix(".partial")
+                if MANUALS[source].pages:
+                    selected.append(source)
+                    continue
+                dest = staging / cached.name
                 fetch(client, source, dest)
                 paths[source] = dest
             else:
                 paths[source] = cached
-    return paths
+        failures = []
+        for source, result in fetch_selected(client, selected, staging):
+            if isinstance(result, Path):
+                paths[source] = result
+                log.info("Загружено: %s", source)
+            else:
+                failures.append(f"{source}: {result}")
+        if failures and refresh:
+            raise ValueError("Не удалось загрузить страницы. " + " / ".join(failures))
+        for error in failures:
+            log.warning(
+                "Пропускаем недоступный источник. Для повторной загрузки используйте --refresh. %s", error
+            )
+    if full:
+        paths.update(full_archives(folder / "full", refresh))
+    return {s: paths[s] for s in MANUALS if s in paths}
 
 
-def prepare_reference(path=REFERENCE, *, refresh=False, gpu=False, lexical=False):
+def prepare_reference(path=None, *, refresh=False, gpu=False, lexical=False, ml=False, full=False):
+    if path is None:
+        path = FULL_REFERENCE if full else ML_REFERENCE if ml else REFERENCE
     if refresh or not path.is_file():
         path.parent.mkdir(parents=True, exist_ok=True)
-        paths = download(path.parent, refresh)
-        report = {}
-        try:
-            rebuild(path, read_archives(paths, report, workers=4), report=report, workers=4)
-        except BadZipFile as exc:
-            raise ValueError("Ошибка чтения архива. Повторите запуск с --refresh.") from exc
-        for archive in paths.values():
-            if archive.suffix == ".partial":
-                archive.replace(archive.with_suffix(".zip"))
+        with tempfile.TemporaryDirectory(dir=path.parent) as tmp:
+            staging = Path(tmp)
+            paths = download(path.parent, refresh, staging, ml=ml, full=full)
+            report = {}
+            try:
+                rebuild(path, read_archives(paths, report, workers=4), report=report, workers=4)
+            except BadZipFile as exc:
+                raise ValueError("Ошибка чтения архива. Повторите запуск с --refresh.") from exc
+            for archive in paths.values():
+                if archive.parent == staging:
+                    archive.replace(path.parent / archive.name)
     if not lexical and TOKENIZER.is_file() and (ROOT / "e5.onnx").is_file():
         with closing(sqlite3.connect(path)) as db:
             build_index(db, persist=True)

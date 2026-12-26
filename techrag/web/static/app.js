@@ -5,6 +5,7 @@ const key='techrag.history';
 const filterKeys=['source','category','company','year','tag'];
 const sourceNames={habr:'Хабр', doka:'Дока', javascript:'Учебник JavaScript',python:'Python 3.11',pandas:'pandas'};
 let reference=false;
+const sourceRoots=['https://habr.com/','https://doka.guide/','https://learn.javascript.ru/','https://docs.python.org/','https://pandas.pydata.org/'];
 function filterSummary(){
  const labels=filterKeys.filter(k=>$(k).value.trim()).map(k=>k==='source'?sourceNames[$(k).value]:$(k).value.trim());
  $('filterLabel').textContent=labels.length?'Фильтры · '+labels.join(' / '):'Фильтры';
@@ -37,7 +38,7 @@ $('close').onclick=()=>$('history').close();
 $('clear').onclick=()=>{try{localStorage.removeItem(key)}catch{}$('history').close()};
 document.querySelectorAll('#examples button').forEach(b=>b.onclick=()=>submit(b.textContent));
 input.onkeydown=e=>{if(e.key==='Enter'&&!e.shiftKey){e.preventDefault();form.requestSubmit()}};
-let fast, deep;
+let fast, deep, bgeOnCpu=false;
 const expert=()=>$('expert').checked;
 const current=()=>expert()?mode.value:$('speed').value==='deep'&&deep?deep:fast;
 const reranks=name=>['rerank','rerank_ru','bge_rerank'].includes(name);
@@ -72,6 +73,10 @@ function updateButton(){
   $('methodHint').textContent='Сравнение показывает фрагменты без генерации. Оценки разных методов имеют разные шкалы.';
   return;
  }
+ if(bgeOnCpu&&mode.value==='bge_rerank'){
+  $('methodHint').textContent='BGE работает на процессоре. Проверка может занять несколько минут. Для ускорения уменьшите число кандидатов.';
+  return;
+ }
  if(reference&&mode.value!=='dense'){
   $('methodHint').textContent='Ищем по имени функции и русским терминам. Для остальных запросов используем выбранный метод.';
   return;
@@ -98,7 +103,7 @@ function card(s,i,fragment,linked=false){
  const row=node('div','','row');
  row.append(node('span',i+1,'num'),node('span',[sourceNames[s.source]||s.source,date,expert()?'Фрагмент '+s.part:''].filter(Boolean).join(' · '),'meta'));
  const link=node('a',s.title+' ↗');
- if(['https://habr.com/','https://doka.guide/','https://learn.javascript.ru/','https://docs.python.org/','https://pandas.pydata.org/'].some(origin=>s.url.startsWith(origin)))link.href=s.url;
+ if(sourceRoots.some(origin=>s.url.startsWith(origin)))link.href=s.url;
  link.target='_blank';link.rel='noopener noreferrer';
  el.append(row,link);
  const byline=[s.category!==s.source?s.category:null,s.company,s.author].filter(Boolean).join(' · ');
@@ -218,22 +223,24 @@ form.onsubmit=async e=>{
  $('answerLink').hidden=$('sourcesLink').hidden=true;
  window.scrollTo(0,0);
  state.hidden=false;state.className='busy';
- state.textContent=compare?'Сравниваю методы…':reranks(current())?'Проверяю фрагменты. Первый запрос может занять больше времени…':'Ищу в статьях…';
+ state.textContent=compare?'Сравниваю методы…':reranks(current())?'Проверяю фрагменты. Первый запрос может занять больше времени…':reference?'Ищу в документации…':'Ищу в статьях…';
  const request=new AbortController();
  let timedOut=false,preview=false,timer;
- const deadline=()=>{
+ const deadline=(method)=>{
   clearTimeout(timer);
-  timer=setTimeout(()=>{timedOut=true;request.abort()},60000);
+  const slow=bgeOnCpu&&method==='bge_rerank';
+  if(slow)state.textContent='BGE проверяет фрагменты на процессоре. Это может занять несколько минут…';
+  timer=setTimeout(()=>{timedOut=true;request.abort()},slow?300000:60000);
  };
  const showPreview=data=>{
   preview=true;
   render(data);
-  state.textContent='Статьи найдены. Qwen готовит и проверяет ответ…';
+  state.textContent='Материалы найдены. Qwen готовит и проверяет ответ…';
   deadline();
  };
  $('cancel').hidden=false;
  $('cancel').onclick=()=>request.abort();
- deadline();
+ deadline(current());
  try{
   const query=new URLSearchParams({q});
   filterKeys.forEach(k=>{if($(k).value.trim())query.set(k,$(k).value.trim())});
@@ -243,7 +250,7 @@ form.onsubmit=async e=>{
   history.replaceState(null,'','/?'+url);highlight();
   const data=await retrieve(query,current(),fragments,request.signal,showPreview);
   if(compare){
-   deadline();
+   deadline(compare);
    const other=await retrieve(query,compare,true,request.signal,showPreview);
    render({kind:'fragments',columns:[data,other],sources:[],answer:'Оценки разных методов напрямую не сравниваются. Обратите внимание на порядок статей.'});
   }else render(data);
@@ -274,9 +281,9 @@ async function init(){
  }
  const params=new URLSearchParams(location.search);
  reference=info.reference;
- if(reference&&info.manuals?.python&&info.manuals?.pandas){
-  sourceNames.python='Python '+info.manuals.python.version;
-  sourceNames.pandas='pandas '+info.manuals.pandas.version;
+ for(const [id,manual] of Object.entries(info.manuals||{})){
+  sourceNames[id]=[manual.label||id,manual.version].filter(Boolean).join(' ');
+  if(manual.base?.startsWith('https://'))sourceRoots.push(manual.base);
  }
  const opts=await (await fetch('/filters',{signal:AbortSignal.timeout(15000)})).json();
  for(const [key,values] of Object.entries(opts)){
@@ -294,6 +301,15 @@ async function init(){
   input.placeholder='Например, как заполнить пропуски в pandas?';
   $('category').options[0].textContent='Все разделы';
   $('tag').placeholder='Имя, например read_csv';
+  if(info.manuals?.sklearn){
+   document.title='TechRAG · Python и машинное обучение';
+   document.querySelector('.tagline').textContent='Документация Python и библиотек для машинного обучения';
+   if(!info.manuals.torch?.listed)document.querySelector('.tagline').textContent+=' · Выборка';
+   $('source').options[0].textContent='Все источники ('+Object.keys(opts.source).length+')';
+   $('filters').open=true;
+   input.placeholder='Например, как разделить данные на обучение и тест?';
+   $('tag').placeholder='Имя, например StandardScaler';
+  }
   document.querySelector('a[href="/quality"]').hidden=true;
  }
  if(reference||(!info.demo&&info.articles<10000)){
@@ -319,7 +335,8 @@ async function init(){
  const available=[...mode.options].filter(o=>!o.disabled);
  const find=names=>names.find(n=>available.some(o=>o.value===n));
  fast=reference?'bm25':find(['dual','unique_ru','hybrid','bm25_ru','bm25']);
- deep=find(['bge_rerank','rerank_ru','rerank']);
+ bgeOnCpu=info.bge_rerank&&!info.bge_gpu;
+ deep=find(bgeOnCpu?['rerank_ru','rerank']:['bge_rerank','rerank_ru','rerank']);
  $('speed').hidden=!deep;
  if(deep&&params.get('speed')==='deep')$('speed').value='deep';
  $('aiLabel').hidden=!info.generation;

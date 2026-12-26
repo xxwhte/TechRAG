@@ -15,6 +15,7 @@ from pathlib import Path
 import httpx
 import uvicorn
 
+from techrag import __version__
 from techrag.demo import prepare_demo
 from techrag.storage import DB
 from techrag.web.api import create_app
@@ -33,10 +34,26 @@ def running():
     return occupied(PORT)
 
 
-def ready(url):
+def ready(url, *, demo=None, reference=None, ml=None, full=None, no_llm=False, lexical=False):
     try:
         r = httpx.get(url + "/health", timeout=1, trust_env=False)
-        return r.is_success and r.json().get("service") == "TechRAG"
+        info = r.json()
+        if not isinstance(info, dict):
+            return False
+        manuals = info.get("manuals", {})
+        if not isinstance(manuals, dict) or not isinstance(manuals.get("torch", {}), dict):
+            return False
+        return (
+            r.is_success
+            and info.get("service") == "TechRAG"
+            and info.get("version", __version__) == __version__
+            and not (no_llm and info.get("generation"))
+            and not (lexical and info.get("vectors"))
+            and (demo is None or info.get("demo") is demo)
+            and (reference is None or info.get("reference") is reference)
+            and (ml is None or ("sklearn" in manuals) is ml)
+            and (full is None or ("listed" in manuals.get("torch", {})) is full)
+        )
     except (httpx.HTTPError, ValueError, AttributeError):
         return False
 
@@ -60,6 +77,10 @@ if __name__ == "__main__":
     modes.add_argument("--demo", action="store_true", help=argparse.SUPPRESS)
     modes.add_argument("--docs", action="store_true", help=argparse.SUPPRESS)
     if "--docs" in sys.argv:
+        parser.add_argument(
+            "--full", action="store_true", help="Загрузить страницы по указателям всех 23 источников"
+        )
+        parser.add_argument("--ml", action="store_true", help="Подключить библиотеки Python и ML")
         parser.add_argument("--refresh", action="store_true", help="Заново загрузить документацию")
         parser.add_argument(
             "--build-only", action="store_true", help="Собрать справочник без запуска сервера"
@@ -72,8 +93,18 @@ if __name__ == "__main__":
     port = REFERENCE_PORT if args.docs else PORT
     url = f"http://127.0.0.1:{port}"
     if occupied(port):
-        if not ready(url) or (args.docs and (args.refresh or args.build_only)):
-            raise SystemExit(f"Порт {port} занят. Остановите приложение перед повторным запуском.")
+        if not ready(
+            url,
+            demo=args.demo,
+            reference=args.docs,
+            ml=args.docs and (args.ml or args.full),
+            full=args.docs and args.full,
+            no_llm=args.no_llm,
+            lexical=args.docs and args.lexical,
+        ) or (args.docs and (args.refresh or args.build_only)):
+            raise SystemExit(
+                f"Порт {port} занят. Остановите предыдущий сервер (Ctrl+C) и повторите запуск."
+            )
         print("TechRAG уже запущен", url)
         if not args.no_browser:
             webbrowser.open(url)
@@ -87,9 +118,12 @@ if __name__ == "__main__":
 
             logging.basicConfig(format="%(message)s")
             log.setLevel(logging.INFO)
+            logging.getLogger("techrag.ingest.full").setLevel(logging.INFO)
 
             try:
-                path = prepare_reference(refresh=args.refresh, gpu=args.gpu, lexical=args.lexical)
+                path = prepare_reference(
+                    refresh=args.refresh, gpu=args.gpu, lexical=args.lexical, ml=args.ml, full=args.full
+                )
             except (httpx.HTTPError, ValueError, OSError, RuntimeError) as exc:
                 raise SystemExit(f"Ошибка подготовки документации: {exc}") from exc
             if args.build_only:
