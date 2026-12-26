@@ -1,6 +1,7 @@
 """Start TechRAG locally and open the browser once the app is ready."""
 
 import argparse
+import logging
 import socket
 import subprocess
 import sys
@@ -82,14 +83,17 @@ if __name__ == "__main__":
             folder = Path(stack.enter_context(tempfile.TemporaryDirectory()))
             app = create_app(prepare_demo(folder), demo=True)
         elif args.docs:
-            from techrag.ingest.reference import prepare_reference
+            from techrag.ingest.reference import log, prepare_reference
+
+            logging.basicConfig(format="%(message)s")
+            log.setLevel(logging.INFO)
 
             try:
                 path = prepare_reference(refresh=args.refresh, gpu=args.gpu, lexical=args.lexical)
             except (httpx.HTTPError, ValueError, OSError, RuntimeError) as exc:
                 raise SystemExit(f"Ошибка подготовки документации: {exc}") from exc
             if args.build_only:
-                print("Справочник готов", path)
+                log.info("Справочник готов %s", path)
                 raise SystemExit(0)
             app = create_app(path, reference=True, lexical=args.lexical, enable_llm=not args.no_llm)
         else:

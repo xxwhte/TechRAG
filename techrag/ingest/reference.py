@@ -2,6 +2,7 @@
 
 import hashlib
 import json
+import logging
 import re
 import sqlite3
 import tempfile
@@ -20,6 +21,7 @@ from techrag.search.chunking import TOKENIZER
 from techrag.search.retrieval import index_vectors
 from techrag.storage import DB, build_index, insert_unique, prepare_catalog
 
+log = logging.getLogger(__name__)
 REFERENCE = DB.parent / "reference" / "manuals.sqlite"
 BASE = {"python": "https://docs.python.org/3.11/", "pandas": "https://pandas.pydata.org/docs/"}
 PYTHON = BASE["python"] + "library/"
@@ -136,7 +138,7 @@ def fetch(client, source, dest):
         link = urljoin(base, anchor["href"])
         if not link.startswith(base + "archives/"):
             raise ValueError("Неизвестный адрес архива Python")
-    print("Загрузка", link, flush=True)
+    log.info("Загрузка %s", link)
     with client.stream("GET", link) as r, dest.open("wb") as out:
         r.raise_for_status()
         for block in r.iter_bytes(1024**2):
@@ -197,10 +199,10 @@ def read_archives(paths, report, workers=1):
                     stats["pages"] += 1
                     stats["entries"] += len(items)
                     if stats["pages"] % 250 == 0:
-                        print(source, stats["pages"], flush=True)
+                        log.info("%s: %d страниц", source, stats["pages"])
                     yield from items
                 report[source] = dict(stats, navigation=empty)
-                print(source, dict(stats), "Без текста:", len(empty), flush=True)
+                log.info("%s: %s. Без текста: %d", source, dict(stats), len(empty))
 
 
 def rebuild(path, articles, *, report=None, workers=1):
@@ -225,7 +227,7 @@ def rebuild(path, articles, *, report=None, workers=1):
                 with db:
                     db.execute("CREATE TABLE coverage(report TEXT)")
                     db.execute("INSERT INTO coverage VALUES (?)", (json.dumps(report),))
-            print("Индексация разделов:", count, flush=True)
+            log.info("Индексация разделов: %d", count)
             build_index(db, persist=True, workers=workers)
         staged.replace(path)
     finally:
