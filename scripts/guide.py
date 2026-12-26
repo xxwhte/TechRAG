@@ -2,6 +2,7 @@
 
 import base64
 import re
+import tomllib
 from pathlib import Path
 
 import mistune
@@ -78,6 +79,8 @@ document.querySelectorAll('.command button').forEach(button=>{
 
 
 def render():
+    project = (DOCS.parent / "pyproject.toml").read_text(encoding="utf-8")
+    version = tomllib.loads(project)["project"]["version"]
     markdown = mistune.create_markdown(escape=True, plugins=["table"])
     body = markdown((DOCS / "guide.md").read_text(encoding="utf-8"))
     sections = []
@@ -99,7 +102,7 @@ def render():
     return f"""<!doctype html>
 <html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>TechRAG · Руководство пользователя</title><style>{STYLE}</style></head>
-<body id="top"><main><aside><div class="brand"><span>&gt;</span> TechRAG</div><small>РУКОВОДСТВО / 1.5.3</small>
+<body id="top"><main><aside><div class="brand"><span>&gt;</span> TechRAG</div><small>РУКОВОДСТВО / {version}</small>
 <nav aria-label="Оглавление">{"".join(sections)}</nav>
 <button class="print">Печать / PDF</button></aside><article>{body}</article></main>
 <a class="home" href="#top" aria-label="К оглавлению">↑</a><script>{JS}</script></body></html>"""

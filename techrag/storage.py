@@ -18,6 +18,7 @@ __all__ = [
     "index_key",
     "insert_unique",
     "prepare",
+    "prepare_catalog",
     "search",
 ]
 
@@ -28,6 +29,19 @@ def prepare(db):
     db.execute("""CREATE TABLE IF NOT EXISTS articles (
         url TEXT PRIMARY KEY, title TEXT NOT NULL, date TEXT NOT NULL, text TEXT NOT NULL
     )""")
+
+
+def prepare_catalog(db):
+    prepare(db)
+    db.execute("""CREATE TABLE IF NOT EXISTS metadata (
+        url TEXT PRIMARY KEY REFERENCES articles(url), author TEXT, company TEXT,
+        source TEXT NOT NULL, category TEXT NOT NULL, tags TEXT NOT NULL,
+        language TEXT NOT NULL, word_count INTEGER NOT NULL, text_hash TEXT UNIQUE,
+        parsed_at TEXT NOT NULL, origin TEXT NOT NULL)""")
+    db.execute("""CREATE VIEW IF NOT EXISTS documents AS
+      SELECT a.rowid AS document_id, a.title, a.url, a.text, nullif(a.date,'') AS publication_date,
+             m.author,m.company,m.source,m.category,m.tags,m.language,m.word_count,m.text_hash,
+             m.parsed_at,m.origin FROM articles a JOIN metadata m ON a.url=m.url""")
 
 
 def fingerprint(text):

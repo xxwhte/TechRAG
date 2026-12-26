@@ -19,7 +19,7 @@ from techrag.storage import DB
 from techrag.web.api import create_app
 
 PORT = 8770
-URL = f"http://127.0.0.1:{PORT}"
+REFERENCE_PORT = 8771
 
 
 def occupied(port):
@@ -55,25 +55,48 @@ def run(*args):
 if __name__ == "__main__":
     parser = argparse.ArgumentParser()
     parser.add_argument("--no-browser", action="store_true")
-    parser.add_argument("--demo", action="store_true", help=argparse.SUPPRESS)
+    modes = parser.add_mutually_exclusive_group()
+    modes.add_argument("--demo", action="store_true", help=argparse.SUPPRESS)
+    modes.add_argument("--docs", action="store_true", help=argparse.SUPPRESS)
+    if "--docs" in sys.argv:
+        parser.add_argument("--refresh", action="store_true", help="Заново загрузить документацию")
+        parser.add_argument(
+            "--build-only", action="store_true", help="Собрать справочник без запуска сервера"
+        )
+        speeds = parser.add_mutually_exclusive_group()
+        speeds.add_argument("--gpu", action="store_true", help="Построить индекс E5 через DirectML")
+        speeds.add_argument("--lexical", action="store_true", help="Поиск по словам без E5 и MiniLM")
     parser.add_argument("--no-llm", action="store_true", help="Не загружать Qwen")
     args = parser.parse_args()
-    if running():
-        if not ready(URL):
-            raise SystemExit("Порт 8770 занят. Проверьте уже запущенное приложение.")
-        print("TechRAG уже запущен", URL)
+    port = REFERENCE_PORT if args.docs else PORT
+    url = f"http://127.0.0.1:{port}"
+    if occupied(port):
+        if not ready(url) or (args.docs and (args.refresh or args.build_only)):
+            raise SystemExit(f"Порт {port} занят. Остановите приложение перед повторным запуском.")
+        print("TechRAG уже запущен", url)
         if not args.no_browser:
-            webbrowser.open(URL)
+            webbrowser.open(url)
         raise SystemExit(0)
     with ExitStack() as stack:
         if args.demo:
             folder = Path(stack.enter_context(tempfile.TemporaryDirectory()))
             app = create_app(prepare_demo(folder), demo=True)
+        elif args.docs:
+            from techrag.ingest.reference import prepare_reference
+
+            try:
+                path = prepare_reference(refresh=args.refresh, gpu=args.gpu, lexical=args.lexical)
+            except (httpx.HTTPError, ValueError, OSError, RuntimeError) as exc:
+                raise SystemExit(f"Ошибка подготовки документации: {exc}") from exc
+            if args.build_only:
+                print("Справочник готов", path)
+                raise SystemExit(0)
+            app = create_app(path, reference=True, lexical=args.lexical, enable_llm=not args.no_llm)
         else:
             if not DB.exists():
                 run("-m", "techrag.ingest.corpus")
             run("-m", "techrag.search.index")
             app = create_app(enable_llm=not args.no_llm)
         if not args.no_browser:
-            threading.Thread(target=open_when_ready, args=(URL,), daemon=True).start()
-        uvicorn.run(app, host="127.0.0.1", port=PORT, access_log=False)
+            threading.Thread(target=open_when_ready, args=(url,), daemon=True).start()
+        uvicorn.run(app, host="127.0.0.1", port=port, access_log=False)

@@ -13,7 +13,7 @@ import yaml
 
 from techrag.ingest.archives import REPOS, SHARDS, repo, shard
 from techrag.search.chunking import TOKENIZER
-from techrag.storage import DB, add_metadata, build_index, fingerprint, prepare
+from techrag.storage import DB, add_metadata, build_index, fingerprint, prepare_catalog
 
 TOPICS = {
     "Машинное обучение": "machine_learning data_mining",
@@ -152,7 +152,7 @@ def markdown(key):
 
 
 def build(db, paths, target=TARGET):
-    prepare(db)
+    prepare_catalog(db)
     existing = dict(db.execute("SELECT url,text FROM articles"))
     docs = {}
     seen = {fingerprint(text) for text in existing.values()}
@@ -182,21 +182,12 @@ def build(db, paths, target=TARGET):
     if len(existing) < target:
         raise ValueError(f"Only {len(existing)} articles")
     with db:
-        db.execute("""CREATE TABLE IF NOT EXISTS metadata (
-            url TEXT PRIMARY KEY REFERENCES articles(url), author TEXT, company TEXT,
-            source TEXT NOT NULL, category TEXT NOT NULL, tags TEXT NOT NULL,
-            language TEXT NOT NULL, word_count INTEGER NOT NULL, text_hash TEXT UNIQUE,
-            parsed_at TEXT NOT NULL, origin TEXT NOT NULL)""")
         db.executemany(
             "INSERT OR IGNORE INTO articles(url,title,date,text) VALUES (?,?,?,?)",
             ((r["url"], r["title"], r["date"] or "", r["text"]) for r in docs.values()),
         )
         for url, text in existing.items():
             add_metadata(db, url, text, docs.get(url, {}), fingerprint(text))
-        db.execute("""CREATE VIEW IF NOT EXISTS documents AS
-          SELECT a.rowid AS document_id, a.title, a.url, a.text, nullif(a.date,'') AS publication_date,
-                 m.author,m.company,m.source,m.category,m.tags,m.language,m.word_count,m.text_hash,
-                 m.parsed_at,m.origin FROM articles a JOIN metadata m ON a.url=m.url""")
 
 
 def stage():

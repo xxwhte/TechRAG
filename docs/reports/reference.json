@@ -1,0 +1,2089 @@
+{
+  "coverage": {
+    "python": {
+      "sha256": "0a113caaa03d6d1cc72bc86135875cc574e73733c622bd045f0f0b2c294d3fae",
+      "html": 533,
+      "version": "3.11.18",
+      "service": 33,
+      "pages": 499,
+      "entries": 15526,
+      "navigation": [
+        "https://docs.python.org/3.11/faq/index.html"
+      ],
+      "indexed": 499,
+      "sections": 15444
+    },
+    "pandas": {
+      "sha256": "46b9e62c68473ec81ffaf4d5b014bb9a6423953bcd776ebe34d17166c1e48486",
+      "html": 4036,
+      "redirects": 2153,
+      "service": 4,
+      "version": "3.1.2",
+      "pages": 1876,
+      "entries": 4413,
+      "navigation": [
+        "https://pandas.pydata.org/docs/development/index.html",
+        "https://pandas.pydata.org/docs/getting_started/comparison/index.html",
+        "https://pandas.pydata.org/docs/getting_started/intro_tutorials/index.html"
+      ],
+      "indexed": 1876,
+      "sections": 4392
+    }
+  },
+  "reference": {
+    "Retriever/bm25": {
+      "hits_at_1": 1,
+      "hits_at_5": 3,
+      "questions": 50,
+      "details": [
+        {
+          "rank": null,
+          "first": null
+        },
+        {
+          "rank": null,
+          "first": "https://pandas.pydata.org/docs/whatsnew/v0.14.0.html#enhancements"
+        },
+        {
+          "rank": null,
+          "first": null
+        },
+        {
+          "rank": null,
+          "first": null
+        },
+        {
+          "rank": null,
+          "first": null
+        },
+        {
+          "rank": null,
+          "first": null
+        },
+        {
+          "rank": null,
+          "first": null
+        },
+        {
+          "rank": null,
+          "first": null
+        },
+        {
+          "rank": null,
+          "first": null
+        },
+        {
+          "rank": null,
+          "first": "https://docs.python.org/3.11/library/sysconfig.html#posix-home"
+        },
+        {
+          "rank": null,
+          "first": null
+        },
+        {
+          "rank": null,
+          "first": null
+        },
+        {
+          "rank": null,
+          "first": null
+        },
+        {
+          "rank": null,
+          "first": null
+        },
+        {
+          "rank": null,
+          "first": null
+        },
+        {
+          "rank": null,
+          "first": null
+        },
+        {
+          "rank": null,
+          "first": null
+        },
+        {
+          "rank": null,
+          "first": null
+        },
+        {
+          "rank": null,
+          "first": null
+        },
+        {
+          "rank": null,
+          "first": "https://docs.python.org/3.11/whatsnew/2.6.html#the-json-module-javascript-object-notation"
+        },
+        {
+          "rank": null,
+          "first": "https://docs.python.org/3.11/library/pathlib.html#pathlib.Path.rglob"
+        },
+        {
+          "rank": null,
+          "first": null
+        },
+        {
+          "rank": 1,
+          "first": "https://docs.python.org/3.11/reference/simple_stmts.html#the-yield-statement"
+        },
+        {
+          "rank": null,
+          "first": "https://docs.python.org/3.11/library/test.html#test.support.script_helper.make_zip_script"
+        },
+        {
+          "rank": null,
+          "first": null
+        },
+        {
+          "rank": null,
+          "first": "https://pandas.pydata.org/docs/reference/io.html#excel"
+        },
+        {
+          "rank": 4,
+          "first": "https://pandas.pydata.org/docs/reference/io.html#parquet"
+        },
+        {
+          "rank": 4,
+          "first": "https://pandas.pydata.org/docs/reference/io.html#sql"
+        },
+        {
+          "rank": null,
+          "first": null
+        },
+        {
+          "rank": null,
+          "first": null
+        },
+        {
+          "rank": null,
+          "first": null
+        },
+        {
+          "rank": null,
+          "first": null
+        },
+        {
+          "rank": null,
+          "first": null
+        },
+        {
+          "rank": null,
+          "first": null
+        },
+        {
+          "rank": null,
+          "first": null
+        },
+        {
+          "rank": null,
+          "first": "https://pandas.pydata.org/docs/whatsnew/v0.20.0.html#modules-privacy-has-changed"
+        },
+        {
+          "rank": null,
+          "first": null
+        },
+        {
+          "rank": null,
+          "first": null
+        },
+        {
+          "rank": null,
+          "first": null
+        },
+        {
+          "rank": null,
+          "first": "https://pandas.pydata.org/docs/whatsnew/v0.20.0.html#modules-privacy-has-changed"
+        },
+        {
+          "rank": null,
+          "first": null
+        },
+        {
+          "rank": null,
+          "first": null
+        },
+        {
+          "rank": null,
+          "first": null
+        },
+        {
+          "rank": null,
+          "first": "https://pandas.pydata.org/docs/whatsnew/v0.20.0.html#modules-privacy-has-changed"
+        },
+        {
+          "rank": null,
+          "first": null
+        },
+        {
+          "rank": null,
+          "first": null
+        },
+        {
+          "rank": null,
+          "first": null
+        },
+        {
+          "rank": null,
+          "first": null
+        },
+        {
+          "rank": null,
+          "first": null
+        },
+        {
+          "rank": null,
+          "first": "https://pandas.pydata.org/docs/reference/api/pandas.Series.to_csv.html#pandas.Series.to_csv"
+        }
+      ]
+    },
+    "Retriever/hybrid": {
+      "hits_at_1": 1,
+      "hits_at_5": 7,
+      "questions": 50,
+      "details": [
+        {
+          "rank": null,
+          "first": "https://docs.python.org/3.11/library/sysconfig.html#nt"
+        },
+        {
+          "rank": null,
+          "first": "https://pandas.pydata.org/docs/reference/api/pandas.Series.copy.html#pandas.Series.copy"
+        },
+        {
+          "rank": null,
+          "first": "https://docs.python.org/3.11/library/multiprocessing.shared_memory.html#multiprocessing.shared_memory.ShareableList.index"
+        },
+        {
+          "rank": null,
+          "first": "https://docs.python.org/3.11/c-api/stable.html#contents-of-limited-api"
+        },
+        {
+          "rank": null,
+          "first": "https://docs.python.org/3.11/library/winreg.html#winreg.REG_DWORD"
+        },
+        {
+          "rank": null,
+          "first": "https://pandas.pydata.org/docs/reference/api/pandas.Series.str.strip.html#pandas.Series.str.strip"
+        },
+        {
+          "rank": null,
+          "first": "https://docs.python.org/3.11/library/enum.html#enum.EnumType.__len__"
+        },
+        {
+          "rank": null,
+          "first": "https://docs.python.org/3.11/library/graphlib.html#graphlib.CycleError"
+        },
+        {
+          "rank": null,
+          "first": "https://docs.python.org/3.11/library/sysconfig.html#sysconfig.get_config_var"
+        },
+        {
+          "rank": null,
+          "first": "https://docs.python.org/3.11/library/importlib.html#importlib.machinery.FileFinder.path_hook"
+        },
+        {
+          "rank": null,
+          "first": "https://pandas.pydata.org/docs/whatsnew/v3.0.0.html#contributors"
+        },
+        {
+          "rank": 4,
+          "first": "https://docs.python.org/3.11/whatsnew/3.2.html#functools"
+        },
+        {
+          "rank": null,
+          "first": "https://docs.python.org/3.11/library/venv.html#venv.EnvBuilder.create"
+        },
+        {
+          "rank": null,
+          "first": "https://docs.python.org/3.11/library/threading.html#threading.excepthook"
+        },
+        {
+          "rank": null,
+          "first": "https://docs.python.org/3.11/library/test.html#test.support.socket_helper.transient_internet"
+        },
+        {
+          "rank": null,
+          "first": "https://docs.python.org/3.11/library/stdtypes.html#type-objects"
+        },
+        {
+          "rank": null,
+          "first": "https://docs.python.org/3.11/library/unittest.html#unittest.TestCase.assertIsInstance"
+        },
+        {
+          "rank": 1,
+          "first": "https://docs.python.org/3.11/library/datetime.html#datetime.date.today"
+        },
+        {
+          "rank": null,
+          "first": "https://pandas.pydata.org/docs/reference/api/pandas.api.typing.DataFrameGroupBy.corrwith.html#pandas.api.typing.DataFrameGroupBy.corrwith"
+        },
+        {
+          "rank": null,
+          "first": "https://pandas.pydata.org/docs/reference/io.html#json"
+        },
+        {
+          "rank": 4,
+          "first": "https://docs.python.org/3.11/whatsnew/3.9.html#pathlib"
+        },
+        {
+          "rank": 4,
+          "first": "https://pandas.pydata.org/docs/user_guide/text.html#method-summary"
+        },
+        {
+          "rank": 2,
+          "first": "https://docs.python.org/3.11/library/ast.html#ast.Yield"
+        },
+        {
+          "rank": null,
+          "first": "https://docs.python.org/3.11/library/test.html#test.support.script_helper.make_zip_script"
+        },
+        {
+          "rank": null,
+          "first": "https://docs.python.org/3.11/library/turtle.html#turtle.undobufferentries"
+        },
+        {
+          "rank": null,
+          "first": "https://pandas.pydata.org/docs/getting_started/comparison/comparison_with_spreadsheets.html#excel-files"
+        },
+        {
+          "rank": 5,
+          "first": "https://pandas.pydata.org/docs/reference/io.html#parquet"
+        },
+        {
+          "rank": 3,
+          "first": "https://pandas.pydata.org/docs/reference/io.html#sql"
+        },
+        {
+          "rank": null,
+          "first": "https://pandas.pydata.org/docs/whatsnew/v1.4.0.html#null-values-are-no-longer-coerced-to-nan-value-in-value-counts-and-mode"
+        },
+        {
+          "rank": null,
+          "first": "https://pandas.pydata.org/docs/reference/groupby.html#dataframegroupby-computations-descriptive-stats"
+        },
+        {
+          "rank": null,
+          "first": "https://docs.python.org/3.11/library/dbm.html#dbm.dumb.dumbdbm.close"
+        },
+        {
+          "rank": null,
+          "first": "https://docs.python.org/3.11/library/stat.html#stat.FILE_ATTRIBUTE_NO_SCRUB_DATA"
+        },
+        {
+          "rank": null,
+          "first": "https://pandas.pydata.org/docs/getting_started/comparison/comparison_with_r.html#transforming"
+        },
+        {
+          "rank": null,
+          "first": "https://docs.python.org/3.11/library/stat.html#stat.IO_REPARSE_TAG_SYMLINK"
+        },
+        {
+          "rank": null,
+          "first": "https://pandas.pydata.org/docs/reference/indexing.html#modifying-and-computations"
+        },
+        {
+          "rank": null,
+          "first": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.to_xml.html#pandas.DataFrame.to_xml"
+        },
+        {
+          "rank": null,
+          "first": "https://pandas.pydata.org/docs/reference/api/pandas.RangeIndex.html#pandas.RangeIndex"
+        },
+        {
+          "rank": null,
+          "first": "https://docs.python.org/3.11/library/msilib.html#msilib.Record.GetString"
+        },
+        {
+          "rank": null,
+          "first": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.join.html#pandas.DataFrame.join"
+        },
+        {
+          "rank": null,
+          "first": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.join.html#pandas.DataFrame.join"
+        },
+        {
+          "rank": null,
+          "first": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.to_xml.html#pandas.DataFrame.to_xml"
+        },
+        {
+          "rank": null,
+          "first": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.to_xml.html#pandas.DataFrame.to_xml"
+        },
+        {
+          "rank": null,
+          "first": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.to_xml.html#pandas.DataFrame.to_xml"
+        },
+        {
+          "rank": null,
+          "first": "https://pandas.pydata.org/docs/reference/api/pandas.api.typing.DataFrameGroupBy.ohlc.html#pandas.api.typing.DataFrameGroupBy.ohlc"
+        },
+        {
+          "rank": null,
+          "first": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.to_xml.html#pandas.DataFrame.to_xml"
+        },
+        {
+          "rank": null,
+          "first": "https://pandas.pydata.org/docs/reference/api/pandas.api.typing.DataFrameGroupBy.corrwith.html#pandas.api.typing.DataFrameGroupBy.corrwith"
+        },
+        {
+          "rank": null,
+          "first": "https://pandas.pydata.org/docs/user_guide/gotchas.html#mutating-with-user-defined-function-udf-methods"
+        },
+        {
+          "rank": null,
+          "first": "https://pandas.pydata.org/docs/reference/api/pandas.Series.rolling.html#pandas.Series.rolling"
+        },
+        {
+          "rank": null,
+          "first": "https://docs.python.org/3.11/library/decimal.html#decimal.Context.clear_traps"
+        },
+        {
+          "rank": null,
+          "first": "https://docs.python.org/3.11/library/csv.html#module-csv"
+        }
+      ]
+    },
+    "ReferenceRetriever/bm25": {
+      "hits_at_1": 50,
+      "hits_at_5": 50,
+      "questions": 50,
+      "details": [
+        {
+          "rank": 1,
+          "first": "https://docs.python.org/3.11/library/pathlib.html#pathlib.Path.exists"
+        },
+        {
+          "rank": 1,
+          "first": "https://docs.python.org/3.11/library/random.html#random.randint"
+        },
+        {
+          "rank": 1,
+          "first": "https://docs.python.org/3.11/library/random.html#random.choice"
+        },
+        {
+          "rank": 1,
+          "first": "https://docs.python.org/3.11/library/re.html#re.sub"
+        },
+        {
+          "rank": 1,
+          "first": "https://docs.python.org/3.11/library/stdtypes.html#str.lower"
+        },
+        {
+          "rank": 1,
+          "first": "https://docs.python.org/3.11/library/stdtypes.html#str.join"
+        },
+        {
+          "rank": 1,
+          "first": "https://docs.python.org/3.11/library/functions.html#len"
+        },
+        {
+          "rank": 1,
+          "first": "https://docs.python.org/3.11/library/functions.html#zip"
+        },
+        {
+          "rank": 1,
+          "first": "https://docs.python.org/3.11/library/os.html#os.environ"
+        },
+        {
+          "rank": 1,
+          "first": "https://docs.python.org/3.11/library/shutil.html#shutil.copy"
+        },
+        {
+          "rank": 1,
+          "first": "https://docs.python.org/3.11/library/subprocess.html#subprocess.run"
+        },
+        {
+          "rank": 1,
+          "first": "https://docs.python.org/3.11/library/functools.html#functools.lru_cache"
+        },
+        {
+          "rank": 1,
+          "first": "https://docs.python.org/3.11/library/venv.html#creating-virtual-environments"
+        },
+        {
+          "rank": 1,
+          "first": "https://docs.python.org/3.11/howto/urllib2.html#handling-exceptions"
+        },
+        {
+          "rank": 1,
+          "first": "https://docs.python.org/3.11/library/contextlib.html#contextlib.contextmanager"
+        },
+        {
+          "rank": 1,
+          "first": "https://docs.python.org/3.11/library/argparse.html#type"
+        },
+        {
+          "rank": 1,
+          "first": "https://docs.python.org/3.11/library/functions.html#isinstance"
+        },
+        {
+          "rank": 1,
+          "first": "https://docs.python.org/3.11/library/datetime.html#datetime.date.today"
+        },
+        {
+          "rank": 1,
+          "first": "https://docs.python.org/3.11/library/datetime.html#datetime.timedelta"
+        },
+        {
+          "rank": 1,
+          "first": "https://docs.python.org/3.11/library/json.html#json.load"
+        },
+        {
+          "rank": 1,
+          "first": "https://docs.python.org/3.11/library/pathlib.html#pathlib.Path.read_text"
+        },
+        {
+          "rank": 1,
+          "first": "https://docs.python.org/3.11/library/re.html#re.findall"
+        },
+        {
+          "rank": 1,
+          "first": "https://docs.python.org/3.11/reference/simple_stmts.html#the-yield-statement"
+        },
+        {
+          "rank": 1,
+          "first": "https://docs.python.org/3.11/library/shutil.html#shutil.unpack_archive"
+        },
+        {
+          "rank": 1,
+          "first": "https://docs.python.org/3.11/library/stdtypes.html#set"
+        },
+        {
+          "rank": 1,
+          "first": "https://pandas.pydata.org/docs/reference/api/pandas.read_excel.html#pandas.read_excel"
+        },
+        {
+          "rank": 1,
+          "first": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.to_parquet.html#pandas.DataFrame.to_parquet"
+        },
+        {
+          "rank": 1,
+          "first": "https://pandas.pydata.org/docs/reference/api/pandas.read_sql.html#pandas.read_sql"
+        },
+        {
+          "rank": 1,
+          "first": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.fillna.html#pandas.DataFrame.fillna"
+        },
+        {
+          "rank": 1,
+          "first": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.isna.html#pandas.DataFrame.isna"
+        },
+        {
+          "rank": 1,
+          "first": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.drop_duplicates.html#pandas.DataFrame.drop_duplicates"
+        },
+        {
+          "rank": 1,
+          "first": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.drop.html#pandas.DataFrame.drop"
+        },
+        {
+          "rank": 1,
+          "first": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.rename.html#pandas.DataFrame.rename"
+        },
+        {
+          "rank": 1,
+          "first": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.reset_index.html#pandas.DataFrame.reset_index"
+        },
+        {
+          "rank": 1,
+          "first": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.set_index.html#pandas.DataFrame.set_index"
+        },
+        {
+          "rank": 1,
+          "first": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.sort_index.html#pandas.DataFrame.sort_index"
+        },
+        {
+          "rank": 1,
+          "first": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.tail.html#pandas.DataFrame.tail"
+        },
+        {
+          "rank": 1,
+          "first": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.iloc.html#pandas.DataFrame.iloc"
+        },
+        {
+          "rank": 1,
+          "first": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.merge.html#pandas.DataFrame.merge"
+        },
+        {
+          "rank": 1,
+          "first": "https://pandas.pydata.org/docs/reference/api/pandas.concat.html#pandas.concat"
+        },
+        {
+          "rank": 1,
+          "first": "https://pandas.pydata.org/docs/reference/api/pandas.pivot_table.html#pandas.pivot_table"
+        },
+        {
+          "rank": 1,
+          "first": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.nunique.html#pandas.DataFrame.nunique"
+        },
+        {
+          "rank": 1,
+          "first": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.mean.html#pandas.DataFrame.mean"
+        },
+        {
+          "rank": 1,
+          "first": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.rolling.html#pandas.DataFrame.rolling"
+        },
+        {
+          "rank": 1,
+          "first": "https://pandas.pydata.org/docs/reference/api/pandas.melt.html#pandas.melt"
+        },
+        {
+          "rank": 1,
+          "first": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.corr.html#pandas.DataFrame.corr"
+        },
+        {
+          "rank": 1,
+          "first": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.apply.html#pandas.DataFrame.apply"
+        },
+        {
+          "rank": 1,
+          "first": "https://pandas.pydata.org/docs/reference/api/pandas.date_range.html#pandas.date_range"
+        },
+        {
+          "rank": 1,
+          "first": "https://pandas.pydata.org/docs/reference/api/pandas.to_numeric.html#pandas.to_numeric"
+        },
+        {
+          "rank": 1,
+          "first": "https://pandas.pydata.org/docs/reference/api/pandas.read_csv.html#pandas.read_csv"
+        }
+      ]
+    },
+    "ReferenceRetriever/hybrid": {
+      "hits_at_1": 50,
+      "hits_at_5": 50,
+      "questions": 50,
+      "details": [
+        {
+          "rank": 1,
+          "first": "https://docs.python.org/3.11/library/pathlib.html#pathlib.Path.exists"
+        },
+        {
+          "rank": 1,
+          "first": "https://docs.python.org/3.11/library/random.html#random.randint"
+        },
+        {
+          "rank": 1,
+          "first": "https://docs.python.org/3.11/library/random.html#random.choice"
+        },
+        {
+          "rank": 1,
+          "first": "https://docs.python.org/3.11/library/re.html#re.sub"
+        },
+        {
+          "rank": 1,
+          "first": "https://docs.python.org/3.11/library/stdtypes.html#str.lower"
+        },
+        {
+          "rank": 1,
+          "first": "https://docs.python.org/3.11/library/stdtypes.html#str.join"
+        },
+        {
+          "rank": 1,
+          "first": "https://docs.python.org/3.11/library/functions.html#len"
+        },
+        {
+          "rank": 1,
+          "first": "https://docs.python.org/3.11/library/functions.html#zip"
+        },
+        {
+          "rank": 1,
+          "first": "https://docs.python.org/3.11/library/os.html#os.environ"
+        },
+        {
+          "rank": 1,
+          "first": "https://docs.python.org/3.11/library/shutil.html#shutil.copy"
+        },
+        {
+          "rank": 1,
+          "first": "https://docs.python.org/3.11/library/subprocess.html#subprocess.run"
+        },
+        {
+          "rank": 1,
+          "first": "https://docs.python.org/3.11/library/functools.html#functools.lru_cache"
+        },
+        {
+          "rank": 1,
+          "first": "https://docs.python.org/3.11/library/venv.html#creating-virtual-environments"
+        },
+        {
+          "rank": 1,
+          "first": "https://docs.python.org/3.11/howto/urllib2.html#handling-exceptions"
+        },
+        {
+          "rank": 1,
+          "first": "https://docs.python.org/3.11/library/contextlib.html#contextlib.contextmanager"
+        },
+        {
+          "rank": 1,
+          "first": "https://docs.python.org/3.11/library/argparse.html#type"
+        },
+        {
+          "rank": 1,
+          "first": "https://docs.python.org/3.11/library/functions.html#isinstance"
+        },
+        {
+          "rank": 1,
+          "first": "https://docs.python.org/3.11/library/datetime.html#datetime.date.today"
+        },
+        {
+          "rank": 1,
+          "first": "https://docs.python.org/3.11/library/datetime.html#datetime.timedelta"
+        },
+        {
+          "rank": 1,
+          "first": "https://docs.python.org/3.11/library/json.html#json.load"
+        },
+        {
+          "rank": 1,
+          "first": "https://docs.python.org/3.11/library/pathlib.html#pathlib.Path.read_text"
+        },
+        {
+          "rank": 1,
+          "first": "https://docs.python.org/3.11/library/re.html#re.findall"
+        },
+        {
+          "rank": 1,
+          "first": "https://docs.python.org/3.11/reference/expressions.html#yield-expressions"
+        },
+        {
+          "rank": 1,
+          "first": "https://docs.python.org/3.11/library/shutil.html#shutil.unpack_archive"
+        },
+        {
+          "rank": 1,
+          "first": "https://docs.python.org/3.11/library/stdtypes.html#set"
+        },
+        {
+          "rank": 1,
+          "first": "https://pandas.pydata.org/docs/reference/api/pandas.read_excel.html#pandas.read_excel"
+        },
+        {
+          "rank": 1,
+          "first": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.to_parquet.html#pandas.DataFrame.to_parquet"
+        },
+        {
+          "rank": 1,
+          "first": "https://pandas.pydata.org/docs/reference/api/pandas.read_sql.html#pandas.read_sql"
+        },
+        {
+          "rank": 1,
+          "first": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.fillna.html#pandas.DataFrame.fillna"
+        },
+        {
+          "rank": 1,
+          "first": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.isna.html#pandas.DataFrame.isna"
+        },
+        {
+          "rank": 1,
+          "first": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.drop_duplicates.html#pandas.DataFrame.drop_duplicates"
+        },
+        {
+          "rank": 1,
+          "first": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.drop.html#pandas.DataFrame.drop"
+        },
+        {
+          "rank": 1,
+          "first": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.rename.html#pandas.DataFrame.rename"
+        },
+        {
+          "rank": 1,
+          "first": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.reset_index.html#pandas.DataFrame.reset_index"
+        },
+        {
+          "rank": 1,
+          "first": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.set_index.html#pandas.DataFrame.set_index"
+        },
+        {
+          "rank": 1,
+          "first": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.sort_index.html#pandas.DataFrame.sort_index"
+        },
+        {
+          "rank": 1,
+          "first": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.tail.html#pandas.DataFrame.tail"
+        },
+        {
+          "rank": 1,
+          "first": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.iloc.html#pandas.DataFrame.iloc"
+        },
+        {
+          "rank": 1,
+          "first": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.merge.html#pandas.DataFrame.merge"
+        },
+        {
+          "rank": 1,
+          "first": "https://pandas.pydata.org/docs/reference/api/pandas.concat.html#pandas.concat"
+        },
+        {
+          "rank": 1,
+          "first": "https://pandas.pydata.org/docs/reference/api/pandas.pivot_table.html#pandas.pivot_table"
+        },
+        {
+          "rank": 1,
+          "first": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.nunique.html#pandas.DataFrame.nunique"
+        },
+        {
+          "rank": 1,
+          "first": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.mean.html#pandas.DataFrame.mean"
+        },
+        {
+          "rank": 1,
+          "first": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.rolling.html#pandas.DataFrame.rolling"
+        },
+        {
+          "rank": 1,
+          "first": "https://pandas.pydata.org/docs/reference/api/pandas.melt.html#pandas.melt"
+        },
+        {
+          "rank": 1,
+          "first": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.corr.html#pandas.DataFrame.corr"
+        },
+        {
+          "rank": 1,
+          "first": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.apply.html#pandas.DataFrame.apply"
+        },
+        {
+          "rank": 1,
+          "first": "https://pandas.pydata.org/docs/reference/api/pandas.date_range.html#pandas.date_range"
+        },
+        {
+          "rank": 1,
+          "first": "https://pandas.pydata.org/docs/reference/api/pandas.to_numeric.html#pandas.to_numeric"
+        },
+        {
+          "rank": 1,
+          "first": "https://pandas.pydata.org/docs/reference/api/pandas.read_csv.html#pandas.read_csv"
+        }
+      ]
+    },
+    "prototype/hybrid": {
+      "hits_at_1": 5,
+      "hits_at_5": 8,
+      "questions": 50,
+      "details": [
+        {
+          "rank": null,
+          "first": "https://docs.python.org/3.11/library/sysconfig.html#nt"
+        },
+        {
+          "rank": null,
+          "first": "https://pandas.pydata.org/docs/reference/api/pandas.Series.copy.html#pandas.Series.copy"
+        },
+        {
+          "rank": null,
+          "first": "https://docs.python.org/3.11/library/functions.html#len"
+        },
+        {
+          "rank": null,
+          "first": "https://docs.python.org/3.11/c-api/stable.html#contents-of-limited-api"
+        },
+        {
+          "rank": null,
+          "first": "https://docs.python.org/3.11/library/winreg.html#winreg.REG_DWORD"
+        },
+        {
+          "rank": 2,
+          "first": "https://docs.python.org/3.11/library/functions.html#len"
+        },
+        {
+          "rank": null,
+          "first": "https://docs.python.org/3.11/library/enum.html#enum.EnumType.__len__"
+        },
+        {
+          "rank": null,
+          "first": "https://docs.python.org/3.11/library/graphlib.html#graphlib.CycleError"
+        },
+        {
+          "rank": null,
+          "first": "https://docs.python.org/3.11/library/sysconfig.html#sysconfig.get_config_var"
+        },
+        {
+          "rank": null,
+          "first": "https://docs.python.org/3.11/library/importlib.html#importlib.machinery.FileFinder.path_hook"
+        },
+        {
+          "rank": null,
+          "first": "https://pandas.pydata.org/docs/whatsnew/v3.0.0.html#contributors"
+        },
+        {
+          "rank": 4,
+          "first": "https://docs.python.org/3.11/whatsnew/3.2.html#functools"
+        },
+        {
+          "rank": null,
+          "first": "https://docs.python.org/3.11/library/venv.html#venv.EnvBuilder.create"
+        },
+        {
+          "rank": null,
+          "first": "https://docs.python.org/3.11/library/threading.html#threading.excepthook"
+        },
+        {
+          "rank": null,
+          "first": "https://docs.python.org/3.11/library/test.html#test.support.socket_helper.transient_internet"
+        },
+        {
+          "rank": null,
+          "first": "https://docs.python.org/3.11/library/stdtypes.html#type-objects"
+        },
+        {
+          "rank": null,
+          "first": "https://docs.python.org/3.11/library/unittest.html#unittest.TestCase.assertIsInstance"
+        },
+        {
+          "rank": 1,
+          "first": "https://docs.python.org/3.11/library/datetime.html#datetime.date.today"
+        },
+        {
+          "rank": null,
+          "first": "https://pandas.pydata.org/docs/reference/api/pandas.api.typing.DataFrameGroupBy.corrwith.html#pandas.api.typing.DataFrameGroupBy.corrwith"
+        },
+        {
+          "rank": null,
+          "first": "https://docs.python.org/3.11/whatsnew/3.5.html#json"
+        },
+        {
+          "rank": null,
+          "first": "https://docs.python.org/3.11/whatsnew/3.10.html#pathlib"
+        },
+        {
+          "rank": 4,
+          "first": "https://pandas.pydata.org/docs/user_guide/text.html#method-summary"
+        },
+        {
+          "rank": null,
+          "first": "https://docs.python.org/3.11/library/ast.html#ast.Yield"
+        },
+        {
+          "rank": null,
+          "first": "https://docs.python.org/3.11/library/functions.html#zip"
+        },
+        {
+          "rank": null,
+          "first": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.drop_duplicates.html#pandas.DataFrame.drop_duplicates"
+        },
+        {
+          "rank": null,
+          "first": "https://docs.python.org/3.11/library/csv.html#csv.excel"
+        },
+        {
+          "rank": null,
+          "first": "https://pandas.pydata.org/docs/reference/io.html#parquet"
+        },
+        {
+          "rank": null,
+          "first": "https://pandas.pydata.org/docs/reference/io.html#sql"
+        },
+        {
+          "rank": null,
+          "first": "https://pandas.pydata.org/docs/whatsnew/v1.4.0.html#null-values-are-no-longer-coerced-to-nan-value-in-value-counts-and-mode"
+        },
+        {
+          "rank": null,
+          "first": "https://pandas.pydata.org/docs/reference/groupby.html#dataframegroupby-computations-descriptive-stats"
+        },
+        {
+          "rank": null,
+          "first": "https://docs.python.org/3.11/library/dbm.html#dbm.dumb.dumbdbm.close"
+        },
+        {
+          "rank": null,
+          "first": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.sort_values.html#pandas.DataFrame.sort_values"
+        },
+        {
+          "rank": 1,
+          "first": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.rename.html#pandas.DataFrame.rename"
+        },
+        {
+          "rank": null,
+          "first": "https://docs.python.org/3.11/library/stat.html#stat.IO_REPARSE_TAG_SYMLINK"
+        },
+        {
+          "rank": null,
+          "first": "https://pandas.pydata.org/docs/reference/indexing.html#modifying-and-computations"
+        },
+        {
+          "rank": null,
+          "first": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.to_xml.html#pandas.DataFrame.to_xml"
+        },
+        {
+          "rank": null,
+          "first": "https://pandas.pydata.org/docs/reference/api/pandas.RangeIndex.html#pandas.RangeIndex"
+        },
+        {
+          "rank": null,
+          "first": "https://docs.python.org/3.11/library/msilib.html#msilib.Record.GetString"
+        },
+        {
+          "rank": 1,
+          "first": "https://pandas.pydata.org/docs/reference/api/pandas.merge.html#pandas.merge"
+        },
+        {
+          "rank": 1,
+          "first": "https://pandas.pydata.org/docs/reference/api/pandas.concat.html#pandas.concat"
+        },
+        {
+          "rank": 1,
+          "first": "https://pandas.pydata.org/docs/reference/api/pandas.pivot_table.html#pandas.pivot_table"
+        },
+        {
+          "rank": null,
+          "first": "https://pandas.pydata.org/docs/reference/api/pandas.Series.value_counts.html#pandas.Series.value_counts"
+        },
+        {
+          "rank": null,
+          "first": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.to_xml.html#pandas.DataFrame.to_xml"
+        },
+        {
+          "rank": null,
+          "first": "https://pandas.pydata.org/docs/reference/api/pandas.api.typing.DataFrameGroupBy.ohlc.html#pandas.api.typing.DataFrameGroupBy.ohlc"
+        },
+        {
+          "rank": null,
+          "first": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.to_xml.html#pandas.DataFrame.to_xml"
+        },
+        {
+          "rank": null,
+          "first": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.sort_values.html#pandas.DataFrame.sort_values"
+        },
+        {
+          "rank": null,
+          "first": "https://pandas.pydata.org/docs/user_guide/gotchas.html#mutating-with-user-defined-function-udf-methods"
+        },
+        {
+          "rank": null,
+          "first": "https://pandas.pydata.org/docs/reference/api/pandas.Series.rolling.html#pandas.Series.rolling"
+        },
+        {
+          "rank": null,
+          "first": "https://docs.python.org/3.11/library/decimal.html#decimal.Context.clear_traps"
+        },
+        {
+          "rank": null,
+          "first": "https://docs.python.org/3.11/whatsnew/3.2.html#csv"
+        }
+      ]
+    },
+    "ReferenceRetriever/rerank": {
+      "hits_at_1": 50,
+      "hits_at_5": 50,
+      "questions": 50,
+      "details": [
+        {
+          "rank": 1,
+          "first": "https://docs.python.org/3.11/library/pathlib.html#pathlib.Path.exists"
+        },
+        {
+          "rank": 1,
+          "first": "https://docs.python.org/3.11/library/random.html#random.randint"
+        },
+        {
+          "rank": 1,
+          "first": "https://docs.python.org/3.11/library/random.html#random.choice"
+        },
+        {
+          "rank": 1,
+          "first": "https://docs.python.org/3.11/library/re.html#re.sub"
+        },
+        {
+          "rank": 1,
+          "first": "https://docs.python.org/3.11/library/stdtypes.html#str.lower"
+        },
+        {
+          "rank": 1,
+          "first": "https://docs.python.org/3.11/library/stdtypes.html#str.join"
+        },
+        {
+          "rank": 1,
+          "first": "https://docs.python.org/3.11/library/functions.html#len"
+        },
+        {
+          "rank": 1,
+          "first": "https://docs.python.org/3.11/library/functions.html#zip"
+        },
+        {
+          "rank": 1,
+          "first": "https://docs.python.org/3.11/library/os.html#os.environ"
+        },
+        {
+          "rank": 1,
+          "first": "https://docs.python.org/3.11/library/shutil.html#shutil.copy"
+        },
+        {
+          "rank": 1,
+          "first": "https://docs.python.org/3.11/library/subprocess.html#subprocess.run"
+        },
+        {
+          "rank": 1,
+          "first": "https://docs.python.org/3.11/library/functools.html#functools.lru_cache"
+        },
+        {
+          "rank": 1,
+          "first": "https://docs.python.org/3.11/library/venv.html#creating-virtual-environments"
+        },
+        {
+          "rank": 1,
+          "first": "https://docs.python.org/3.11/howto/urllib2.html#handling-exceptions"
+        },
+        {
+          "rank": 1,
+          "first": "https://docs.python.org/3.11/library/contextlib.html#contextlib.contextmanager"
+        },
+        {
+          "rank": 1,
+          "first": "https://docs.python.org/3.11/library/argparse.html#type"
+        },
+        {
+          "rank": 1,
+          "first": "https://docs.python.org/3.11/library/functions.html#isinstance"
+        },
+        {
+          "rank": 1,
+          "first": "https://docs.python.org/3.11/library/datetime.html#datetime.date.today"
+        },
+        {
+          "rank": 1,
+          "first": "https://docs.python.org/3.11/library/datetime.html#datetime.timedelta"
+        },
+        {
+          "rank": 1,
+          "first": "https://docs.python.org/3.11/library/json.html#json.load"
+        },
+        {
+          "rank": 1,
+          "first": "https://docs.python.org/3.11/library/pathlib.html#pathlib.Path.read_text"
+        },
+        {
+          "rank": 1,
+          "first": "https://docs.python.org/3.11/library/re.html#re.findall"
+        },
+        {
+          "rank": 1,
+          "first": "https://docs.python.org/3.11/reference/expressions.html#yield-expressions"
+        },
+        {
+          "rank": 1,
+          "first": "https://docs.python.org/3.11/library/shutil.html#shutil.unpack_archive"
+        },
+        {
+          "rank": 1,
+          "first": "https://docs.python.org/3.11/library/stdtypes.html#set"
+        },
+        {
+          "rank": 1,
+          "first": "https://pandas.pydata.org/docs/reference/api/pandas.read_excel.html#pandas.read_excel"
+        },
+        {
+          "rank": 1,
+          "first": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.to_parquet.html#pandas.DataFrame.to_parquet"
+        },
+        {
+          "rank": 1,
+          "first": "https://pandas.pydata.org/docs/reference/api/pandas.read_sql.html#pandas.read_sql"
+        },
+        {
+          "rank": 1,
+          "first": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.fillna.html#pandas.DataFrame.fillna"
+        },
+        {
+          "rank": 1,
+          "first": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.isna.html#pandas.DataFrame.isna"
+        },
+        {
+          "rank": 1,
+          "first": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.drop_duplicates.html#pandas.DataFrame.drop_duplicates"
+        },
+        {
+          "rank": 1,
+          "first": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.drop.html#pandas.DataFrame.drop"
+        },
+        {
+          "rank": 1,
+          "first": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.rename.html#pandas.DataFrame.rename"
+        },
+        {
+          "rank": 1,
+          "first": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.reset_index.html#pandas.DataFrame.reset_index"
+        },
+        {
+          "rank": 1,
+          "first": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.set_index.html#pandas.DataFrame.set_index"
+        },
+        {
+          "rank": 1,
+          "first": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.sort_index.html#pandas.DataFrame.sort_index"
+        },
+        {
+          "rank": 1,
+          "first": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.tail.html#pandas.DataFrame.tail"
+        },
+        {
+          "rank": 1,
+          "first": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.iloc.html#pandas.DataFrame.iloc"
+        },
+        {
+          "rank": 1,
+          "first": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.merge.html#pandas.DataFrame.merge"
+        },
+        {
+          "rank": 1,
+          "first": "https://pandas.pydata.org/docs/reference/api/pandas.concat.html#pandas.concat"
+        },
+        {
+          "rank": 1,
+          "first": "https://pandas.pydata.org/docs/reference/api/pandas.pivot_table.html#pandas.pivot_table"
+        },
+        {
+          "rank": 1,
+          "first": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.nunique.html#pandas.DataFrame.nunique"
+        },
+        {
+          "rank": 1,
+          "first": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.mean.html#pandas.DataFrame.mean"
+        },
+        {
+          "rank": 1,
+          "first": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.rolling.html#pandas.DataFrame.rolling"
+        },
+        {
+          "rank": 1,
+          "first": "https://pandas.pydata.org/docs/reference/api/pandas.melt.html#pandas.melt"
+        },
+        {
+          "rank": 1,
+          "first": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.corr.html#pandas.DataFrame.corr"
+        },
+        {
+          "rank": 1,
+          "first": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.apply.html#pandas.DataFrame.apply"
+        },
+        {
+          "rank": 1,
+          "first": "https://pandas.pydata.org/docs/reference/api/pandas.date_range.html#pandas.date_range"
+        },
+        {
+          "rank": 1,
+          "first": "https://pandas.pydata.org/docs/reference/api/pandas.to_numeric.html#pandas.to_numeric"
+        },
+        {
+          "rank": 1,
+          "first": "https://pandas.pydata.org/docs/reference/api/pandas.read_csv.html#pandas.read_csv"
+        }
+      ]
+    }
+  },
+  "reference_check": {
+    "Retriever/bm25": {
+      "hits_at_1": 0,
+      "hits_at_5": 2,
+      "questions": 32,
+      "details": [
+        {
+          "rank": null,
+          "first": null
+        },
+        {
+          "rank": null,
+          "first": null
+        },
+        {
+          "rank": null,
+          "first": null
+        },
+        {
+          "rank": 2,
+          "first": "https://docs.python.org/3.11/library/sqlite3.html#adapter-and-converter-recipes"
+        },
+        {
+          "rank": null,
+          "first": null
+        },
+        {
+          "rank": null,
+          "first": null
+        },
+        {
+          "rank": null,
+          "first": null
+        },
+        {
+          "rank": null,
+          "first": null
+        },
+        {
+          "rank": null,
+          "first": null
+        },
+        {
+          "rank": null,
+          "first": null
+        },
+        {
+          "rank": null,
+          "first": null
+        },
+        {
+          "rank": null,
+          "first": null
+        },
+        {
+          "rank": null,
+          "first": null
+        },
+        {
+          "rank": null,
+          "first": "https://docs.python.org/3.11/library/sysconfig.html#posix-home"
+        },
+        {
+          "rank": null,
+          "first": null
+        },
+        {
+          "rank": null,
+          "first": null
+        },
+        {
+          "rank": null,
+          "first": "https://pandas.pydata.org/docs/getting_started/comparison/comparison_with_sas.html#date-functionality"
+        },
+        {
+          "rank": null,
+          "first": null
+        },
+        {
+          "rank": null,
+          "first": "https://pandas.pydata.org/docs/reference/io.html#parquet"
+        },
+        {
+          "rank": null,
+          "first": null
+        },
+        {
+          "rank": null,
+          "first": null
+        },
+        {
+          "rank": null,
+          "first": null
+        },
+        {
+          "rank": null,
+          "first": null
+        },
+        {
+          "rank": null,
+          "first": "https://pandas.pydata.org/docs/whatsnew/v0.20.0.html#modules-privacy-has-changed"
+        },
+        {
+          "rank": null,
+          "first": null
+        },
+        {
+          "rank": null,
+          "first": null
+        },
+        {
+          "rank": 2,
+          "first": "https://pandas.pydata.org/docs/reference/api/pandas.Series.to_csv.html#pandas.Series.to_csv"
+        },
+        {
+          "rank": null,
+          "first": "https://pandas.pydata.org/docs/reference/series.html#computations-descriptive-stats"
+        },
+        {
+          "rank": null,
+          "first": "https://pandas.pydata.org/docs/whatsnew/v0.20.0.html#modules-privacy-has-changed"
+        },
+        {
+          "rank": null,
+          "first": null
+        },
+        {
+          "rank": null,
+          "first": null
+        },
+        {
+          "rank": null,
+          "first": "https://pandas.pydata.org/docs/whatsnew/v0.20.0.html#modules-privacy-has-changed"
+        }
+      ]
+    },
+    "Retriever/hybrid": {
+      "hits_at_1": 2,
+      "hits_at_5": 4,
+      "questions": 32,
+      "details": [
+        {
+          "rank": null,
+          "first": "https://docs.python.org/3.11/library/token.html#token.LBRACE"
+        },
+        {
+          "rank": null,
+          "first": "https://docs.python.org/3.11/library/stdtypes.html#str.count"
+        },
+        {
+          "rank": null,
+          "first": "https://docs.python.org/3.11/library/collections.html#collections.deque.reverse"
+        },
+        {
+          "rank": null,
+          "first": "https://pandas.pydata.org/docs/reference/general_functions.html#datetime-formats"
+        },
+        {
+          "rank": null,
+          "first": "https://docs.python.org/3.11/library/_thread.html#thread.start_new_thread"
+        },
+        {
+          "rank": null,
+          "first": "https://docs.python.org/3.11/library/sysconfig.html#nt"
+        },
+        {
+          "rank": 1,
+          "first": "https://docs.python.org/3.11/library/os.html#os.unlink"
+        },
+        {
+          "rank": null,
+          "first": "https://docs.python.org/3.11/library/mailbox.html#mailbox.Maildir.list_folders"
+        },
+        {
+          "rank": null,
+          "first": "https://pandas.pydata.org/docs/whatsnew/v3.0.0.html#contributors"
+        },
+        {
+          "rank": null,
+          "first": "https://pandas.pydata.org/docs/reference/api/pandas.api.typing.SeriesGroupBy.kurt.html#pandas.api.typing.SeriesGroupBy.kurt"
+        },
+        {
+          "rank": null,
+          "first": "https://docs.python.org/3.11/library/inspect.html#inspect.getclasstree"
+        },
+        {
+          "rank": null,
+          "first": "https://docs.python.org/3.11/library/errno.html#errno.EMSGSIZE"
+        },
+        {
+          "rank": null,
+          "first": "https://docs.python.org/3.11/library/decimal.html#decimal.Context.logical_invert"
+        },
+        {
+          "rank": null,
+          "first": "https://docs.python.org/3.11/library/typing.html#typing.TYPE_CHECKING"
+        },
+        {
+          "rank": null,
+          "first": "https://pandas.pydata.org/docs/getting_started/comparison/comparison_with_sql.html#update"
+        },
+        {
+          "rank": null,
+          "first": "https://docs.python.org/3.11/distutils/apiref.html#distutils.util.split_quoted"
+        },
+        {
+          "rank": null,
+          "first": "https://pandas.pydata.org/docs/user_guide/io.html#hdf5-pytables"
+        },
+        {
+          "rank": null,
+          "first": "https://docs.python.org/3.11/faq/programming.html#is-there-an-equivalent-to-perl-s-chomp-for-removing-trailing-newlines-from-strings"
+        },
+        {
+          "rank": 5,
+          "first": "https://pandas.pydata.org/docs/user_guide/10min.html#parquet"
+        },
+        {
+          "rank": null,
+          "first": "https://docs.python.org/3.11/library/symtable.html#symtable.SymbolTable.get_type"
+        },
+        {
+          "rank": null,
+          "first": "https://docs.python.org/3.11/library/statistics.html#statistics.median"
+        },
+        {
+          "rank": null,
+          "first": "https://pandas.pydata.org/docs/reference/api/pandas.api.typing.DataFrameGroupBy.cumsum.html#pandas.api.typing.DataFrameGroupBy.cumsum"
+        },
+        {
+          "rank": null,
+          "first": "https://docs.python.org/3.11/library/profile.html#the-stats-class"
+        },
+        {
+          "rank": null,
+          "first": "https://pandas.pydata.org/docs/reference/api/pandas.cut.html#pandas.cut"
+        },
+        {
+          "rank": null,
+          "first": "https://pandas.pydata.org/docs/whatsnew/v2.2.0.html#groupby-resample-rolling"
+        },
+        {
+          "rank": null,
+          "first": "https://docs.python.org/3.11/library/stringprep.html#stringprep.map_table_b3"
+        },
+        {
+          "rank": null,
+          "first": "https://pandas.pydata.org/docs/reference/api/pandas.Index.isna.html#pandas.Index.isna"
+        },
+        {
+          "rank": null,
+          "first": "https://pandas.pydata.org/docs/reference/series.html#string-handling"
+        },
+        {
+          "rank": 1,
+          "first": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.interpolate.html#pandas.DataFrame.interpolate"
+        },
+        {
+          "rank": 5,
+          "first": "https://docs.python.org/3.11/library/stdtypes.html#str.translate"
+        },
+        {
+          "rank": null,
+          "first": "https://docs.python.org/3.11/library/tracemalloc.html#tracemalloc.Traceback"
+        },
+        {
+          "rank": null,
+          "first": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.to_xml.html#pandas.DataFrame.to_xml"
+        }
+      ]
+    },
+    "ReferenceRetriever/bm25": {
+      "hits_at_1": 21,
+      "hits_at_5": 24,
+      "questions": 32,
+      "details": [
+        {
+          "rank": 1,
+          "first": "https://docs.python.org/3.11/library/stdtypes.html#str.strip"
+        },
+        {
+          "rank": 1,
+          "first": "https://docs.python.org/3.11/library/functions.html#len"
+        },
+        {
+          "rank": 1,
+          "first": "https://docs.python.org/3.11/library/functions.html#reversed"
+        },
+        {
+          "rank": null,
+          "first": "https://docs.python.org/3.11/library/datetime.html#datetime.datetime"
+        },
+        {
+          "rank": null,
+          "first": "https://docs.python.org/3.11/library/_thread.html#thread.start_new_thread"
+        },
+        {
+          "rank": 1,
+          "first": "https://docs.python.org/3.11/library/pathlib.html#pathlib.Path.mkdir"
+        },
+        {
+          "rank": 1,
+          "first": "https://docs.python.org/3.11/library/os.html#os.remove"
+        },
+        {
+          "rank": 1,
+          "first": "https://docs.python.org/3.11/library/pathlib.html#pathlib.Path.iterdir"
+        },
+        {
+          "rank": 1,
+          "first": "https://docs.python.org/3.11/library/stdtypes.html#str.join"
+        },
+        {
+          "rank": 1,
+          "first": "https://docs.python.org/3.11/library/collections.html#collections.Counter"
+        },
+        {
+          "rank": 1,
+          "first": "https://docs.python.org/3.11/library/dataclasses.html#inheritance"
+        },
+        {
+          "rank": null,
+          "first": "https://docs.python.org/3.11/library/multiprocessing.html#multiprocessing.Process.start"
+        },
+        {
+          "rank": 1,
+          "first": "https://docs.python.org/3.11/library/functions.html#int"
+        },
+        {
+          "rank": 1,
+          "first": "https://docs.python.org/3.11/tutorial/controlflow.html#function-annotations"
+        },
+        {
+          "rank": 1,
+          "first": "https://docs.python.org/3.11/library/random.html#random.shuffle"
+        },
+        {
+          "rank": null,
+          "first": "https://pandas.pydata.org/docs/user_guide/merging.html#merge-join-concatenate-and-compare"
+        },
+        {
+          "rank": null,
+          "first": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.select.html#pandas.DataFrame.select"
+        },
+        {
+          "rank": null,
+          "first": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.drop.html#pandas.DataFrame.drop"
+        },
+        {
+          "rank": 1,
+          "first": "https://pandas.pydata.org/docs/reference/api/pandas.read_parquet.html#pandas.read_parquet"
+        },
+        {
+          "rank": 1,
+          "first": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.astype.html#pandas.DataFrame.astype"
+        },
+        {
+          "rank": 1,
+          "first": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.median.html#pandas.DataFrame.median"
+        },
+        {
+          "rank": 2,
+          "first": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.shape.html#pandas.DataFrame.shape"
+        },
+        {
+          "rank": 1,
+          "first": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.describe.html#pandas.DataFrame.describe"
+        },
+        {
+          "rank": null,
+          "first": "https://pandas.pydata.org/docs/reference/api/pandas.Categorical.reorder_categories.html#pandas.Categorical.reorder_categories"
+        },
+        {
+          "rank": 1,
+          "first": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.sort_values.html#pandas.DataFrame.sort_values"
+        },
+        {
+          "rank": 1,
+          "first": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.sample.html#pandas.DataFrame.sample"
+        },
+        {
+          "rank": 1,
+          "first": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.to_csv.html#pandas.DataFrame.to_csv"
+        },
+        {
+          "rank": 2,
+          "first": "https://pandas.pydata.org/docs/user_guide/text.html#method-summary"
+        },
+        {
+          "rank": 4,
+          "first": "https://pandas.pydata.org/docs/reference/frame.html#missing-data-handling"
+        },
+        {
+          "rank": 1,
+          "first": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.transpose.html#pandas.DataFrame.transpose"
+        },
+        {
+          "rank": null,
+          "first": "https://pandas.pydata.org/docs/user_guide/categorical.html#memory-usage"
+        },
+        {
+          "rank": 1,
+          "first": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.plot.hist.html#pandas.DataFrame.plot.hist"
+        }
+      ]
+    },
+    "ReferenceRetriever/hybrid": {
+      "hits_at_1": 21,
+      "hits_at_5": 23,
+      "questions": 32,
+      "details": [
+        {
+          "rank": 1,
+          "first": "https://docs.python.org/3.11/library/stdtypes.html#str.strip"
+        },
+        {
+          "rank": 1,
+          "first": "https://docs.python.org/3.11/library/functions.html#len"
+        },
+        {
+          "rank": 1,
+          "first": "https://docs.python.org/3.11/library/functions.html#reversed"
+        },
+        {
+          "rank": null,
+          "first": "https://docs.python.org/3.11/library/datetime.html#datetime.datetime"
+        },
+        {
+          "rank": null,
+          "first": "https://docs.python.org/3.11/library/_thread.html#thread.start_new_thread"
+        },
+        {
+          "rank": 1,
+          "first": "https://docs.python.org/3.11/library/pathlib.html#pathlib.Path.mkdir"
+        },
+        {
+          "rank": 1,
+          "first": "https://docs.python.org/3.11/library/os.html#os.remove"
+        },
+        {
+          "rank": 1,
+          "first": "https://docs.python.org/3.11/library/pathlib.html#pathlib.Path.iterdir"
+        },
+        {
+          "rank": 1,
+          "first": "https://docs.python.org/3.11/library/stdtypes.html#str.join"
+        },
+        {
+          "rank": 1,
+          "first": "https://docs.python.org/3.11/library/collections.html#collections.Counter"
+        },
+        {
+          "rank": 1,
+          "first": "https://docs.python.org/3.11/library/dataclasses.html#inheritance"
+        },
+        {
+          "rank": null,
+          "first": "https://docs.python.org/3.11/library/threading.html#threading.Thread.start"
+        },
+        {
+          "rank": 1,
+          "first": "https://docs.python.org/3.11/library/functions.html#int"
+        },
+        {
+          "rank": 1,
+          "first": "https://docs.python.org/3.11/tutorial/controlflow.html#function-annotations"
+        },
+        {
+          "rank": 1,
+          "first": "https://docs.python.org/3.11/library/random.html#random.shuffle"
+        },
+        {
+          "rank": null,
+          "first": "https://pandas.pydata.org/docs/getting_started/comparison/comparison_with_sql.html#inner-join"
+        },
+        {
+          "rank": null,
+          "first": "https://pandas.pydata.org/docs/reference/api/pandas.HDFStore.select.html#pandas.HDFStore.select"
+        },
+        {
+          "rank": null,
+          "first": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.drop.html#pandas.DataFrame.drop"
+        },
+        {
+          "rank": 1,
+          "first": "https://pandas.pydata.org/docs/reference/api/pandas.read_parquet.html#pandas.read_parquet"
+        },
+        {
+          "rank": 1,
+          "first": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.astype.html#pandas.DataFrame.astype"
+        },
+        {
+          "rank": 1,
+          "first": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.median.html#pandas.DataFrame.median"
+        },
+        {
+          "rank": 2,
+          "first": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.shape.html#pandas.DataFrame.shape"
+        },
+        {
+          "rank": 1,
+          "first": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.describe.html#pandas.DataFrame.describe"
+        },
+        {
+          "rank": null,
+          "first": "https://pandas.pydata.org/docs/reference/api/pandas.Series.astype.html#pandas.Series.astype"
+        },
+        {
+          "rank": 1,
+          "first": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.sort_values.html#pandas.DataFrame.sort_values"
+        },
+        {
+          "rank": 1,
+          "first": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.sample.html#pandas.DataFrame.sample"
+        },
+        {
+          "rank": 1,
+          "first": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.to_csv.html#pandas.DataFrame.to_csv"
+        },
+        {
+          "rank": null,
+          "first": "https://pandas.pydata.org/docs/user_guide/text.html#method-summary"
+        },
+        {
+          "rank": 5,
+          "first": "https://pandas.pydata.org/docs/reference/frame.html#missing-data-handling"
+        },
+        {
+          "rank": 1,
+          "first": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.transpose.html#pandas.DataFrame.transpose"
+        },
+        {
+          "rank": null,
+          "first": "https://pandas.pydata.org/docs/reference/api/pandas.Series.memory_usage.html#pandas.Series.memory_usage"
+        },
+        {
+          "rank": 1,
+          "first": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.plot.hist.html#pandas.DataFrame.plot.hist"
+        }
+      ]
+    },
+    "prototype/hybrid": {
+      "hits_at_1": 3,
+      "hits_at_5": 4,
+      "questions": 32,
+      "details": [
+        {
+          "rank": null,
+          "first": "https://docs.python.org/3.11/library/token.html#token.LBRACE"
+        },
+        {
+          "rank": null,
+          "first": "https://docs.python.org/3.11/library/stdtypes.html#str.count"
+        },
+        {
+          "rank": null,
+          "first": "https://docs.python.org/3.11/library/functions.html#len"
+        },
+        {
+          "rank": null,
+          "first": "https://docs.python.org/3.11/library/datetime.html#datetime.datetime"
+        },
+        {
+          "rank": null,
+          "first": "https://docs.python.org/3.11/library/_thread.html#thread.start_new_thread"
+        },
+        {
+          "rank": null,
+          "first": "https://docs.python.org/3.11/library/sysconfig.html#nt"
+        },
+        {
+          "rank": 1,
+          "first": "https://docs.python.org/3.11/library/os.html#os.unlink"
+        },
+        {
+          "rank": null,
+          "first": "https://docs.python.org/3.11/library/mailbox.html#mailbox.Maildir.list_folders"
+        },
+        {
+          "rank": null,
+          "first": "https://docs.python.org/3.11/library/stdtypes.html#str.split"
+        },
+        {
+          "rank": null,
+          "first": "https://pandas.pydata.org/docs/reference/api/pandas.api.typing.SeriesGroupBy.kurt.html#pandas.api.typing.SeriesGroupBy.kurt"
+        },
+        {
+          "rank": null,
+          "first": "https://docs.python.org/3.11/library/inspect.html#inspect.getclasstree"
+        },
+        {
+          "rank": null,
+          "first": "https://docs.python.org/3.11/library/errno.html#errno.EMSGSIZE"
+        },
+        {
+          "rank": null,
+          "first": "https://docs.python.org/3.11/library/decimal.html#decimal.Context.logical_invert"
+        },
+        {
+          "rank": null,
+          "first": "https://docs.python.org/3.11/library/typing.html#typing.TYPE_CHECKING"
+        },
+        {
+          "rank": null,
+          "first": "https://docs.python.org/3.11/library/stdtypes.html#list.sort"
+        },
+        {
+          "rank": null,
+          "first": "https://docs.python.org/3.11/distutils/apiref.html#distutils.util.split_quoted"
+        },
+        {
+          "rank": null,
+          "first": "https://pandas.pydata.org/docs/user_guide/io.html#hdf5-pytables"
+        },
+        {
+          "rank": null,
+          "first": "https://docs.python.org/3.11/faq/programming.html#is-there-an-equivalent-to-perl-s-chomp-for-removing-trailing-newlines-from-strings"
+        },
+        {
+          "rank": null,
+          "first": "https://pandas.pydata.org/docs/reference/io.html#parquet"
+        },
+        {
+          "rank": null,
+          "first": "https://docs.python.org/3.11/library/symtable.html#symtable.SymbolTable.get_type"
+        },
+        {
+          "rank": null,
+          "first": "https://docs.python.org/3.11/library/statistics.html#statistics.median"
+        },
+        {
+          "rank": null,
+          "first": "https://pandas.pydata.org/docs/reference/api/pandas.api.typing.DataFrameGroupBy.cumsum.html#pandas.api.typing.DataFrameGroupBy.cumsum"
+        },
+        {
+          "rank": null,
+          "first": "https://docs.python.org/3.11/library/profile.html#the-stats-class"
+        },
+        {
+          "rank": null,
+          "first": "https://pandas.pydata.org/docs/reference/api/pandas.cut.html#pandas.cut"
+        },
+        {
+          "rank": 1,
+          "first": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.sort_values.html#pandas.DataFrame.sort_values"
+        },
+        {
+          "rank": null,
+          "first": "https://docs.python.org/3.11/library/stringprep.html#stringprep.map_table_b3"
+        },
+        {
+          "rank": null,
+          "first": "https://docs.python.org/3.11/whatsnew/3.2.html#csv"
+        },
+        {
+          "rank": null,
+          "first": "https://pandas.pydata.org/docs/getting_started/comparison/comparison_with_sas.html#series"
+        },
+        {
+          "rank": 1,
+          "first": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.interpolate.html#pandas.DataFrame.interpolate"
+        },
+        {
+          "rank": 5,
+          "first": "https://docs.python.org/3.11/library/stdtypes.html#str.translate"
+        },
+        {
+          "rank": null,
+          "first": "https://docs.python.org/3.11/library/tracemalloc.html#tracemalloc.Traceback"
+        },
+        {
+          "rank": null,
+          "first": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.to_xml.html#pandas.DataFrame.to_xml"
+        }
+      ]
+    },
+    "ReferenceRetriever/rerank": {
+      "hits_at_1": 21,
+      "hits_at_5": 24,
+      "questions": 32,
+      "details": [
+        {
+          "rank": 1,
+          "first": "https://docs.python.org/3.11/library/stdtypes.html#str.strip"
+        },
+        {
+          "rank": 1,
+          "first": "https://docs.python.org/3.11/library/functions.html#len"
+        },
+        {
+          "rank": 1,
+          "first": "https://docs.python.org/3.11/library/functions.html#reversed"
+        },
+        {
+          "rank": null,
+          "first": "https://docs.python.org/3.11/library/datetime.html#datetime.datetime"
+        },
+        {
+          "rank": null,
+          "first": "https://docs.python.org/3.11/library/asyncio-runner.html#asyncio.Runner.run"
+        },
+        {
+          "rank": 1,
+          "first": "https://docs.python.org/3.11/library/pathlib.html#pathlib.Path.mkdir"
+        },
+        {
+          "rank": 1,
+          "first": "https://docs.python.org/3.11/library/os.html#os.remove"
+        },
+        {
+          "rank": 1,
+          "first": "https://docs.python.org/3.11/library/pathlib.html#pathlib.Path.iterdir"
+        },
+        {
+          "rank": 1,
+          "first": "https://docs.python.org/3.11/library/stdtypes.html#str.join"
+        },
+        {
+          "rank": 1,
+          "first": "https://docs.python.org/3.11/library/collections.html#collections.Counter"
+        },
+        {
+          "rank": 1,
+          "first": "https://docs.python.org/3.11/library/dataclasses.html#inheritance"
+        },
+        {
+          "rank": null,
+          "first": "https://docs.python.org/3.11/faq/library.html#none-of-my-threads-seem-to-run-why"
+        },
+        {
+          "rank": 1,
+          "first": "https://docs.python.org/3.11/library/functions.html#int"
+        },
+        {
+          "rank": 1,
+          "first": "https://docs.python.org/3.11/tutorial/controlflow.html#function-annotations"
+        },
+        {
+          "rank": 1,
+          "first": "https://docs.python.org/3.11/library/random.html#random.shuffle"
+        },
+        {
+          "rank": null,
+          "first": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.corrwith.html#pandas.DataFrame.corrwith"
+        },
+        {
+          "rank": null,
+          "first": "https://pandas.pydata.org/docs/user_guide/dsintro.html#selecting-columns-in-method-chains"
+        },
+        {
+          "rank": null,
+          "first": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.drop.html#pandas.DataFrame.drop"
+        },
+        {
+          "rank": 1,
+          "first": "https://pandas.pydata.org/docs/reference/api/pandas.read_parquet.html#pandas.read_parquet"
+        },
+        {
+          "rank": 1,
+          "first": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.astype.html#pandas.DataFrame.astype"
+        },
+        {
+          "rank": 1,
+          "first": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.median.html#pandas.DataFrame.median"
+        },
+        {
+          "rank": 2,
+          "first": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.shape.html#pandas.DataFrame.shape"
+        },
+        {
+          "rank": 1,
+          "first": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.describe.html#pandas.DataFrame.describe"
+        },
+        {
+          "rank": null,
+          "first": "https://pandas.pydata.org/docs/reference/api/pandas.Categorical.reorder_categories.html#pandas.Categorical.reorder_categories"
+        },
+        {
+          "rank": 1,
+          "first": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.sort_values.html#pandas.DataFrame.sort_values"
+        },
+        {
+          "rank": 1,
+          "first": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.sample.html#pandas.DataFrame.sample"
+        },
+        {
+          "rank": 1,
+          "first": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.to_csv.html#pandas.DataFrame.to_csv"
+        },
+        {
+          "rank": null,
+          "first": "https://pandas.pydata.org/docs/reference/api/pandas.Series.str.partition.html#pandas.Series.str.partition"
+        },
+        {
+          "rank": 5,
+          "first": "https://pandas.pydata.org/docs/getting_started/comparison/comparison_with_spss.html#missing-data"
+        },
+        {
+          "rank": 1,
+          "first": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.transpose.html#pandas.DataFrame.transpose"
+        },
+        {
+          "rank": 3,
+          "first": "https://pandas.pydata.org/docs/user_guide/gotchas.html#dataframe-memory-usage"
+        },
+        {
+          "rank": 1,
+          "first": "https://pandas.pydata.org/docs/reference/api/pandas.Series.plot.hist.html#pandas.Series.plot.hist"
+        }
+      ]
+    }
+  }
+}

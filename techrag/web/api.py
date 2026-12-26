@@ -17,6 +17,7 @@ from fastapi.staticfiles import StaticFiles
 from techrag import __version__
 from techrag.catalog import allowed_urls, load_catalog, options
 from techrag.generation import generate, generate_with_evidence, local_model, verify
+from techrag.search.reference import ReferenceRetriever, reference_quotes
 from techrag.search.retrieval import CACHE, Mode, Retriever
 from techrag.search.russian import stem
 from techrag.storage import DB, build_index
@@ -120,7 +121,9 @@ def context_for(hits):
     return selected
 
 
-def create_app(path=DB, *, enable_llm=False, use_evidence=True, review=True, demo=False):
+def create_app(
+    path=DB, *, enable_llm=False, use_evidence=True, review=True, demo=False, reference=False, lexical=False
+):
     lock, inference = Lock(), Lock()
 
     @asynccontextmanager
@@ -134,11 +137,17 @@ def create_app(path=DB, *, enable_llm=False, use_evidence=True, review=True, dem
             db.commit()
             app.state.db = db
             app.state.catalog = load_catalog(db)
-            app.state.engine = Retriever(
-                db,
-                CACHE if path == DB else None,
-                russian_index=path.with_name("russian.sqlite") if demo else None,
-            )
+            app.state.manuals = {}
+            if reference:
+                app.state.engine = ReferenceRetriever(db, None if lexical else path.with_suffix(".npz"))
+                if db.execute("SELECT 1 FROM sqlite_master WHERE name='coverage'").fetchone():
+                    app.state.manuals = json.loads(db.execute("SELECT report FROM coverage").fetchone()[0])
+            else:
+                app.state.engine = Retriever(
+                    db,
+                    CACHE if path == DB else None,
+                    russian_index=path.with_name("russian.sqlite") if demo else None,
+                )
             with local_model(enable_llm) as model:
                 app.state.model = model
                 yield
@@ -163,6 +172,8 @@ def create_app(path=DB, *, enable_llm=False, use_evidence=True, review=True, dem
             "vectors": bool(app.state.engine.encoder),
             "reranker": bool(app.state.engine.reranker),
             "demo": demo,
+            "reference": reference,
+            "manuals": app.state.manuals,
             "dual": bool(app.state.engine.articles),
             "bge_rerank": bool(app.state.engine.articles and app.state.engine.articles.can_rerank),
             "bge_gpu": bool(app.state.engine.articles and app.state.engine.articles.gpu),
@@ -173,6 +184,15 @@ def create_app(path=DB, *, enable_llm=False, use_evidence=True, review=True, dem
 
     @app.get("/examples")
     def examples():
+        if reference:
+            return [
+                "Как удалить дубликаты строк в pandas?",
+                "Как отсортировать список в Python?",
+                "Чем отличаются df.loc и df.iloc?",
+                "Как прочитать CSV в pandas?",
+                "Как создать виртуальное окружение?",
+                "Как переименовать столбец в таблице?",
+            ]
         if demo:
             return []
         with lock:
@@ -314,7 +334,10 @@ def create_app(path=DB, *, enable_llm=False, use_evidence=True, review=True, dem
         if result is None:
             for hit in sources:
                 hit.pop("evidence", None)
-            data = ask(hits, q, russian=mode.endswith("_ru") or mode in {"dual", "bge_rerank"})
+            if reference:
+                data = reference_quotes(sources)
+            else:
+                data = ask(hits, q, russian=mode.endswith("_ru") or mode in {"dual", "bge_rerank"})
             kind = "quotes" if data["sources"] else "empty"
         elif not result:
             data = {"answer": "В найденных статьях недостаточно информации.", "sources": []}

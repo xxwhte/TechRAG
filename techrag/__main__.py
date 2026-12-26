@@ -9,6 +9,7 @@ from techrag import __version__
 COMMANDS = {
     "demo": ("techrag.launch", "Демо на встроенных карточках, без скачивания моделей"),
     "serve": ("techrag.launch", "Локальный поиск в основной базе"),
+    "docs": ("techrag.launch", "Поиск по документации Python и pandas на порту 8771"),
     "seed": ("techrag.ingest.corpus", "Загрузить начальные 250 статей Хабра"),
     "collect": ("techrag.ingest.rss", "Дополнить коллекцию статьями AvitoTech"),
     "models": ("techrag.models", "Загрузить модели с проверкой SHA-256"),
@@ -29,8 +30,8 @@ def main():
     args, rest = parser.parse_known_args()
     module = COMMANDS[args.command][0]
     sys.argv = [f"python -m techrag {args.command}", *rest]
-    if args.command == "demo":
-        sys.argv.append("--demo")
+    if args.command in {"demo", "docs"}:
+        sys.argv.append("--" + args.command)
     runpy.run_module(module, run_name="__main__")
 
 
