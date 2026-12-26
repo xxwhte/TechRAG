@@ -31,6 +31,8 @@ PATTERNS = [
     "docs/avito.json",
     "docs/reports/*.json",
     "docs/media/Демо.mp4",
+    "docs/media/python-search.gif",
+    "docs/media/python-search.mp4",
     "docs/media/preview.png",
     "docs/media/guide-search.png",
 ]

@@ -10,6 +10,8 @@ if __package__:
 else:
     from release import ROOT, files
 
+MEDIA_SUFFIXES = {".gif", ".mp4", ".png"}
+
 PATTERNS = {
     "private key": r"-----BEGIN (?:OPENSSH |RSA |EC |DSA |ENCRYPTED )?PRIVATE KEY-----",
     "token": r"(?:github_pat_|gh[pousr]_|hf_|sk-(?:proj-)?|xox[baprs]-)[\w-]{16,}|AKIA[A-Z0-9]{16}",
@@ -21,7 +23,7 @@ PATTERNS = {
 
 
 def inspect(path, content):
-    if path.suffix in {".mp4", ".png"}:
+    if path.suffix in MEDIA_SUFFIXES:
         return []
     text = content.decode("utf-8")
     flags = [label for label, pattern in PATTERNS.items() if re.search(pattern, text)]
@@ -59,7 +61,7 @@ def main():
             issues += 1
         # The index can differ from the current worktree. Check its contents separately.
         for filename in git("ls-files", "-z", "--cached").split("\0"):
-            if filename and Path(filename) in allowed and not filename.endswith((".png", ".mp4")):
+            if filename and Path(filename) in allowed and Path(filename).suffix not in MEDIA_SUFFIXES:
                 if inspect(Path(filename), git("show", ":" + filename).encode("utf-8")):
                     print("Review staged content:", filename)
                     issues += 1
