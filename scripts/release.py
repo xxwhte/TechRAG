@@ -18,6 +18,7 @@ PATTERNS = [
     "uv.lock",
     ".github/workflows/*.yml",
     "techrag/**/*.py",
+    "techrag/search/ranker.json",
     "techrag/web/index.html",
     "techrag/web/static/*.js",
     "techrag/web/static/*.css",

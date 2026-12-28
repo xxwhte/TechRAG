@@ -28,7 +28,7 @@ def merge(query, articles, docs, limit):
         # A bare method name (e.g. fetch) can occur in many unrelated APIs.
         if match == "identifier" and "." in docs[0]["title"] and not re.search(r"[._(]", query.rstrip(".")):
             docs = []
-        elif not match or match == "semantic":
+        elif not match or match in {"semantic", "bge"}:
             words = concepts(query)
             docs = [hit for hit in docs if hit["title"].lower() in words]
     if names and not docs:

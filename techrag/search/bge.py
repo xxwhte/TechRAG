@@ -44,7 +44,7 @@ class CrossEncoder:
         self.batch = 8 if gpu else 2
         self.gpu = gpu
 
-    def score(self, query, hits):
+    def score(self, query, hits, *, max_length=512):
         if not hits:
             return np.empty(0, dtype=np.float32)
         self.tokenizer.no_padding()
@@ -52,12 +52,13 @@ class CrossEncoder:
         offsets = self.tokenizer.encode(query, add_special_tokens=False).offsets
         if len(offsets) > 64:
             query = query[: offsets[63][1]]
-        self.tokenizer.enable_truncation(max_length=512, strategy="only_second")
-        self.tokenizer.enable_padding(length=512 if self.gpu else None, pad_id=1, pad_token="<pad>")
+        self.tokenizer.enable_truncation(max_length=max_length, strategy="only_second")
+        self.tokenizer.enable_padding(length=max_length if self.gpu else None, pad_id=1, pad_token="<pad>")
         scores = []
         for start in range(0, len(hits), self.batch):
             pairs = [
-                (query, f"{model_title(h['title'])}. {h['body']}") for h in hits[start : start + self.batch]
+                (query, f"{model_title(h['title'])}. {h['body']}" if h["title"] else h["body"])
+                for h in hits[start : start + self.batch]
             ]
             items = self.tokenizer.encode_batch(pairs)
             inputs = {
