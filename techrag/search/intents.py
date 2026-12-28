@@ -20,6 +20,8 @@ enumerate index loop
 zip parallel list
 zip iterate list одновременно
 zip iterate list loop
+itertools.chain iterator chain
+itertools.chain iterator concatenate
 zipfile.ZipFile.extractall,shutil.unpack_archive archive extract
 shutil.make_archive create archive
 type type check
@@ -64,6 +66,9 @@ os.getenv environment value
 os.environ environment переменн
 shutil.copy copy file
 shutil.rmtree remove directory
+tempfile.TemporaryDirectory temporary directory
+tempfile.TemporaryDirectory temporary directory context|remove
+tempfile.NamedTemporaryFile temporary file
 subprocess.run run command
 time.sleep приостановить run
 datetime.datetime.now текущий time
@@ -93,6 +98,7 @@ function-annotations annotation type
 inheritance inheritance class
 generators generator
 function-definitions decorator
+dataclasses.dataclass decorator class field|initialization
 pandas.read_csv csv read
 pandas.read_excel excel read
 pandas.read_sql sql read
@@ -112,6 +118,11 @@ pandas.DataFrame.fillna fill|replace missing
 pandas.DataFrame.isna find missing
 pandas.DataFrame.drop remove column
 pandas.DataFrame.rename rename column
+pandas.DataFrame.filter column name|label regex
+pandas.DataFrame.filter column filter name|label
+pandas.DataFrame.nlargest row max dataframe|pandas
+pandas.DataFrame.nsmallest row min dataframe|pandas
+pandas.DataFrame.to_string display dataframe limit
 pandas.DataFrame.groupby group column|dataframe|данные
 pandas.DataFrame.agg aggregate function
 pandas.DataFrame.sort_values sort column|dataframe
@@ -163,6 +174,12 @@ numpy.array create array
 numpy.reshape reshape shape array
 numpy.reshape shape array
 numpy.zeros zero array|matrix
+numpy.ones ones array|matrix
+numpy.eye identity matrix
+numpy.expand_dims axis add array|numpy
+numpy.squeeze axis remove array|numpy
+numpy.allclose array equal|check tolerance
+numpy.array_equal array equal
 numpy.arange array шаг
 numpy.linspace uniform interval
 numpy.linalg.svd singular decomposition
@@ -182,6 +199,8 @@ scipy.stats.ttest_ind независимый|независимых sample
 scipy.stats.pearsonr correlation пирсона
 scipy.stats.spearmanr correlation спирмена
 scipy.optimize.minimize minimize function
+scipy.optimize.root equation система|систему|nonlinear
+scipy.stats.zscore standardize deviation|mean
 scipy.integrate.quad integrate function|scipy
 scipy.signal.find_peaks peak signal
 scipy.spatial.distance.cosine cosine distance
@@ -197,6 +216,9 @@ sklearn.model_selection.StratifiedKFold stratified fold class split
 sklearn.feature_extraction.text.TfidfVectorizer tf idf
 sklearn.neighbors.KNeighborsClassifier neighbors classifier
 sklearn.metrics.roc_auc_score roc area|auc
+sklearn.metrics.roc_curve tpr fpr
+sklearn.metrics.recall_score recall classifier|sklearn|метрика
+sklearn.model_selection.cross_val_predict predict fold|validation
 sklearn.model_selection.GridSearchCV grid hyperparameter
 sklearn.preprocessing.StandardScaler scale feature|данные|sklearn
 sklearn.preprocessing.StandardScaler mean variance feature
@@ -232,6 +254,11 @@ torch.tensor create tensor
 torch.manual_seed seed torch|pytorch
 torch.cat concatenate tensor
 torch.stack tensor новая|новой ось|оси
+torch.unsqueeze tensor add axis
+torch.squeeze tensor remove axis
+torch.nn.Embedding embedding index|word|layer
+torch.nn.MaxPool2d pooling max двумерный|2d
+torch.nn.AvgPool2d pooling mean двумерный|2d
 torch.utils.data.DataLoader batch
 torch.nn.Linear layer linear
 torch.nn.Conv2d слой|слоя|layer сверточный|свертка
@@ -245,6 +272,8 @@ xgboost.XGBClassifier xgboost|xgb classifier
 xgboost.XGBRegressor xgboost|xgb regression
 lightgbm.LGBMClassifier lightgbm|lgbm|lgb classifier
 lightgbm.LGBMRegressor lightgbm|lgbm|lgb regression
+lightgbm.train,xgboost.train train booster|dataset
+lightgbm.log_evaluation metric log|display callback
 lightgbm.early_stopping ранняя|раннюю stop
 lightgbm.early_stopping lightgbm|lgbm|lgb stop train
 lightgbm.early_stopping stop train plateau
@@ -257,6 +286,10 @@ statsmodels.tsa.stattools.adfuller unit root series
 matplotlib.pyplot.plot линейный|linear plot
 matplotlib.pyplot.savefig save plot
 matplotlib.pyplot.legend legend
+matplotlib.pyplot.subplot grid axis add
+matplotlib.pyplot.bar,seaborn.barplot,plotly.express.bar bar plot
+matplotlib.pyplot.barh bar plot horizontal
+seaborn.violinplot,matplotlib.pyplot.violinplot violin plot
 matplotlib.pyplot.boxplot,seaborn.boxplot boxplot
 matplotlib.pyplot.hist,seaborn.histplot,plotly.express.histogram histogram
 matplotlib.pyplot.scatter,seaborn.scatterplot,plotly.express.scatter scatter

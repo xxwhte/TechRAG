@@ -138,13 +138,18 @@ class Spelling:
         return matches[0] if len(matches) == 1 else word
 
 
-def can_expand(query):
+def can_expand(query, docs=None):
     if not re.search("[а-яё]", query.lower()):
         return False
     text = lookup_text(query)
-    if re.search(r"\b(?:html|css|javascript|js|wcag|dom|fetch|хабр|авито)\b", text):
+    web_topic = re.search(r"\b(?:html|css|javascript|js|wcag|dom|fetch|хабр|авито)\b", text)
+    if web_topic and not set(analyze(text).split()).intersection(ALIASES):
         return False
-    return not any("." in name and name.split(".")[0] in ALIASES for name in SYMBOL.findall(text))
+    for name in SYMBOL.findall(text):
+        if "." in name and name.split(".")[0] in ALIASES:
+            if not docs or not docs.namespace(name) or re.search(re.escape(name) + r"\s*\(", text):
+                return False
+    return True
 
 
 class QueryTools:
@@ -157,10 +162,29 @@ class QueryTools:
         self.spelling = Spelling(words | {w for w in ALIASES if w.isascii()})
         names = {name for name in docs.names if "." not in name and 5 <= len(name) <= 48} if docs else set()
         self.symbols = Spelling(names)
+        # Some libraries expose CamelCase classes beside snake_case functions.
+        # Use the compact form only as a fallback for an unresolved model suggestion.
+        self.compact = defaultdict(set)
+        for name in names:
+            self.compact[name.replace("_", "")].add(name)
 
     def correct(self, query):
+        # A submodule can be absent as a standalone name while its full path is valid.
+        protected = set()
+        if self.docs:
+            for path in SYMBOL.finditer(query.lower()):
+                name = path.group()
+                if "." not in name:
+                    continue
+                prefix, suffix = name.split(".", 1)
+                canonical = PREFIXES.get(prefix, prefix) + "." + suffix
+                if canonical in self.docs.names or canonical in self.docs.modules:
+                    protected.update(range(path.start(), path.end()))
+
         def fix(match):
             token = match.group()
+            if match.start() in protected:
+                return token
             name = token.lower()
             if name in {"найди", "напиши", "написать", "покажи", "сделай", "объясни"}:
                 return token
@@ -177,6 +201,18 @@ class QueryTools:
                 return token
             if not name.isascii() or query[match.end() :].startswith("."):
                 replacement = self.spelling.correct(name)
+                # Avoid rewriting Russian prefixes and inflections, or replacing one
+                # short valid word with another on a single substitution.
+                if not name.isascii() and (
+                    name[0] != replacement[0]
+                    or name[-1] != replacement[-1]
+                    or (
+                        len(name) == len(replacement)
+                        and len(name) < 8
+                        and sorted(name) != sorted(replacement)
+                    )
+                ):
+                    return token
                 if replacement != name:
                     return replacement
             if name.isascii():
@@ -239,21 +275,39 @@ class QueryTools:
                     results.append(url)
             if variant == name and results and self.docs.first[results[0]]["title"].lower() == name:
                 break
+        if not results and (source or allowed is not None):
+            leaf = name.rsplit(".", 1)[-1].replace("_", "")
+            matches = set()
+            for variant in self.compact.get(leaf, ()):
+                matches.update(self.docs.names[variant])
+            if source:
+                matches &= self.docs.by_source[source]
+            if allowed is not None:
+                matches &= allowed
+            if len(matches) == 1:
+                return list(matches)
         return results
 
     def expand(self, query, hits, names, allowed, limit):
         """Combine validated API names, direct matches and multilingual E5 neighbors."""
         head = hits[0] if hits else {}
-        if head.get("match") == "definition" or not can_expand(query):
+        if head.get("match") == "definition" or not can_expand(query, self.docs):
             return hits
         _, allowed, method = self.docs.resolve(query, allowed)
         if allowed == set() or (method and not hits):
             return []
         groups = [self.resolve_name(name, allowed) for name in names or ()]
-        urls = list(dict.fromkeys(group[i] for i in range(2) for group in groups if len(group) > i))
+        urls = list(
+            dict.fromkeys(
+                group[i]
+                for i in range(max(map(len, groups), default=0))
+                for group in groups
+                if len(group) > i
+            )
+        )
         identified = head.get("match") in {"terms", "identifier", "module"}
         semantic = {}
-        if self.vectors and self.vectors.encoder and not identified and concepts(query):
+        if self.vectors and self.vectors.encoder and concepts(query):
             semantic = {
                 url: score for url, score in self.vectors.find(query, allowed, limit + 2) if score >= 0.79
             }
@@ -297,12 +351,20 @@ def relevance(query, hits, terms):
         return "low", "Совпадений нет"
     first = hits[0]
     method = first.get("match")
+    if (
+        method in {"identifier", "module"}
+        and re.search("[а-яё]", query, re.I)
+        and not re.search(r"[a-z0-9_]\s*\(", query, re.I)
+    ):
+        return "medium", "Упомянуто имя из справочника"
     if method in {"identifier", "module", "definition"}:
         return "high", "Найдено имя или определение"
     if method == "terms":
         return "medium", "Совпали ключевые понятия"
     if method == "suggestion":
         return "medium", "Имя из подсказки Qwen найдено в документации"
+    if method == "consensus":
+        return "medium", "Раздел выбран по итогам поиска и повторной оценки"
     if first["collection"] == "docs":
         words = concepts(query) - ALIASES.keys()
         title = set(analyze(first["title"]).split()) - ALIASES.keys()

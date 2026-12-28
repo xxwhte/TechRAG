@@ -1,4 +1,4 @@
-"""Evaluate the frozen, unseen API questions without sending labels to retrieval."""
+"""Evaluate the frozen API development set without sending labels to retrieval."""
 
 import argparse
 import hashlib
@@ -26,8 +26,8 @@ def load_questions():
     return json.loads(text)
 
 
-def rank(hits, case):
-    urls = list(dict.fromkeys(hit["url"] for hit in hits))[:5]
+def rank(hits, case, k=5):
+    urls = list(dict.fromkeys(hit["url"] for hit in hits))[:k]
     return next(
         (
             i
@@ -63,7 +63,7 @@ def evaluate(engine, vectors, predict=None):
         if "e5" in ranks:
             ranks["e5"].append(rank(tools.expand(q, hits, None, None, 20), case))
         if predict:
-            names = predict(original) if can_expand(original) else None
+            names = predict(original) if can_expand(original, engine) else None
             ranks["qwen"].append(rank(tools.expand(q, hits, names, None, 20), case))
         if i % 50 == 0:
             print(i, "/", len(cases), flush=True)
