@@ -68,6 +68,19 @@ class EvidenceTests(unittest.TestCase):
             self.assertEqual(generate_with_evidence(client, "Тест", self.hits), expected)
         self.assertEqual(client.post.call_args.kwargs["json"]["response_format"]["type"], "json_schema")
 
+    def test_documentation_requires_russian_explanation_before_attaching_evidence(self):
+        self.hits[0]["collection"] = "docs"
+        payload = {
+            "claims": [
+                {"id": 1, "answer": "Используйте str.count."},
+                {"id": 2, "answer": "Return the count."},
+            ]
+        }
+        self.assertIsNone(validate_claims(payload, self.hits, self.spans))
+        self.assertNotIn("evidence", self.hits[0])
+        payload["claims"].pop()
+        self.assertEqual(validate_claims(payload, self.hits, self.spans), "Используйте str.count. [1]")
+
     def test_merge_identical_claims(self):
         ids = [row["excerpts"][0]["id"] for row in self.context]
         payload = {"claims": [{"id": k, "answer": "Итог."} for k in ids]}

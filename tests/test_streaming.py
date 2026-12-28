@@ -7,8 +7,9 @@ import threading
 import unittest
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
-from unittest.mock import patch
+from unittest.mock import Mock, patch
 
+import httpx
 from fastapi.testclient import TestClient
 
 from techrag.demo import prepare_demo
@@ -32,9 +33,18 @@ class StreamingTests(unittest.TestCase):
         response = self.client.get("/ask", params={**PARAMS, "q": "?"})
         self.assertEqual(response.json()["final"]["generation_status"], "no_context")
 
-    def test_malformed_model_response_returns_quotes_and_releases_lock(self):
-        from unittest.mock import Mock
+    def test_slow_generation_keeps_preview_sources_on_timeout(self):
+        model = self.app.state.model = Mock()
+        model.post.side_effect = httpx.ReadTimeout("slow model")
+        with self.assertLogs("uvicorn.error", level="WARNING"):
+            response = self.client.get("/ask", params=PARAMS)
+        preview, done = [json.loads(line) for line in response.iter_lines()]
+        self.assertEqual(model.post.call_args.kwargs["timeout"], 120)
+        self.assertEqual(done["final"]["generation_status"], "error")
+        self.assertTrue(preview["preview"]["sources"])
+        self.assertEqual(done["final"]["sources"], preview["preview"]["sources"])
 
+    def test_malformed_model_response_returns_quotes_and_releases_lock(self):
         model = self.app.state.model = Mock()
         for reply in [None, {"choices": [None]}, {"choices": [{"message": None}]}]:
             model.post.return_value.raise_for_status.return_value.json.return_value = reply

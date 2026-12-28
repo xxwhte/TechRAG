@@ -112,6 +112,12 @@ EVIDENCE_SYSTEM = """Ответь на вопрос пользователя п�
 полностью подтверждает тезис, и answer — одно предложение с прямым ответом.
 Номер id бери из текста отрывка, не из заголовка. Не добавляй номера ссылок в answer."""
 
+DOCS_INSTRUCTIONS = """
+Документация на английском, но пользователь читает по-русски.
+Выбери метод, который выполняет именно запрошенную операцию. Назови его в answer и
+объясни по-русски, как он работает. Оставь исходное написание имён API и параметров.
+Не копируй английские предложения. Каждый answer пиши на русском языке."""
+
 SCHEMA = {
     "type": "object",
     "additionalProperties": False,
@@ -159,9 +165,9 @@ def numbered_context(sources):
     return context, spans
 
 
-def model_choice(client, payload):
+def model_choice(client, payload, *, timeout=60):
     """Validate the local server's response before interpreting the generated text."""
-    data = client.post("/v1/chat/completions", json=payload).raise_for_status().json()
+    data = client.post("/v1/chat/completions", json=payload, timeout=timeout).raise_for_status().json()
     choices = data.get("choices") if isinstance(data, dict) else None
     if not isinstance(choices, list) or not choices or not isinstance(choices[0], dict):
         raise ValueError("Missing completion")
@@ -177,9 +183,12 @@ def completion(client, question, sources, *, numbered=None):
     if numbered is not None:
         context = numbered
     message = json.dumps({"question": question, "sources": context}, ensure_ascii=False)
+    system = EVIDENCE_SYSTEM if numbered is not None else SYSTEM
+    if sources and sources[0].get("collection") == "docs":
+        system += DOCS_INSTRUCTIONS
     payload = {
         "messages": [
-            {"role": "system", "content": EVIDENCE_SYSTEM if numbered is not None else SYSTEM},
+            {"role": "system", "content": system},
             {"role": "user", "content": message},
         ],
         "temperature": 0,
@@ -192,7 +201,8 @@ def completion(client, question, sources, *, numbered=None):
             "type": "json_schema",
             "json_schema": {"name": "grounded_answer", "strict": True, "schema": SCHEMA},
         }
-    return model_choice(client, payload)
+    # Long evidence prompts can take more than a minute on CPU.
+    return model_choice(client, payload, timeout=120)
 
 
 def generate(client, question, sources):
@@ -229,6 +239,7 @@ def validate_claims(payload, sources, spans):
             not quote
             or quote not in sources[idx - 1]["body"]
             or not answer
+            or (sources[0].get("collection") == "docs" and not re.search("[а-яё]", answer, re.I))
             or re.search(r"\[\d+\]", answer)
         ):
             return None
