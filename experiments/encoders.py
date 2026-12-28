@@ -48,9 +48,9 @@ class Embeddings:
         self.session = rt.InferenceSession(str(ROOT / (model + ".onnx")), options, providers=providers)
         self.names = {x.name for x in self.session.get_inputs()}
 
-    def encode(self, texts, width):
+    def encode(self, texts, width, *, batch_size=None, progress=True):
         self.tok.enable_padding(length=width, pad_id=1, pad_token="<pad>")
-        batch = 8 if self.name == "bge" else 16
+        batch = batch_size or (8 if self.name == "bge" else 16)
         results = []
         for i in range(0, len(texts), batch):
             group = self.tok.encode_batch(texts[i : i + batch])
@@ -71,7 +71,7 @@ class Embeddings:
             if not np.all(np.isfinite(norm) & (norm > 0)):
                 raise ValueError("Invalid embeddings")
             results.append(vectors / norm)
-            if i % 512 == 0:
+            if progress and i % 512 == 0:
                 print(self.name, i, "/", len(texts), flush=True)
         return np.vstack(results)
 
