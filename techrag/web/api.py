@@ -21,11 +21,13 @@ from techrag.generation import generate, generate_with_evidence, local_model, ve
 from techrag.manuals import MANUALS, installed_manuals
 from techrag.search.combined import matching_example, merge
 from techrag.search.definitions import article_topic, definition_query, definition_quotes, definitions
+from techrag.search.manual_bge import LIMIT, ManualBGE, answer_context
 from techrag.search.manual_vectors import ManualVectors
 from techrag.search.query import QueryTools, can_expand, relevance, suggestions
 from techrag.search.reference import ReferenceRetriever, reference_quotes
 from techrag.search.retrieval import CACHE, Mode, Retriever
 from techrag.search.russian import stem
+from techrag.search.translation import translate
 from techrag.storage import DB, build_index
 
 UI = Path(__file__).parent
@@ -225,6 +227,13 @@ def create_app(
                 except (OSError, ValueError, KeyError, EOFError):
                     logging.getLogger("uvicorn.error").warning("Индекс имён E5 недоступен")
             app.state.tools = QueryTools(app.state.docs, vectors)
+            app.state.manual_bge = None
+            if app.state.docs and not lexical:
+                try:
+                    app.state.manual_bge = ManualBGE.open(manual, app.state.docs, app.state.engine.articles)
+                except Exception:
+                    logging.getLogger("uvicorn.error").exception("Индекс BGE-M3 справочника недоступен")
+                    app.state.warning = "Обновите индекс документации командой python -m techrag docs-bge."
             with local_model(enable_llm) as model:
                 app.state.model = model
                 yield
@@ -248,6 +257,8 @@ def create_app(
             "sections": len(app.state.collections.get("docs", {})),
             "doc_chunks": len(app.state.docs.rows) if app.state.docs else 0,
             "api_vectors": bool(app.state.tools.vectors and app.state.tools.vectors.encoder),
+            "docs_bge": app.state.manual_bge is not None,
+            "docs_bge_gpu": bool(app.state.manual_bge and app.state.manual_bge.gpu),
             "library": app.state.library,
             "warning": app.state.warning,
             "scopes": list(app.state.collections),
@@ -352,8 +363,13 @@ def create_app(
             raise HTTPException(422, "Число кандидатов должно покрывать выдачу и требует переранжирования")
         return {"pool_size": size}
 
-    def retrieve(q, k, scope, allowed, mode, kwargs, *, answering, expand):
+    def retrieve(q, k, scope, allowed, mode, kwargs, *, answering, expand, deep_docs, catboost):
         original = q
+        if deep_docs:
+            if scope == "articles" or "docs" not in app.state.collections:
+                raise HTTPException(422, "Для глубокого поиска по документации выберите справочник")
+            if not app.state.manual_bge:
+                raise HTTPException(503, "Нужны модели BGE и индекс python -m techrag docs-bge")
         q = app.state.tools.correct(original)
         combined = scope == "all" and len(app.state.collections) == 2
 
@@ -367,30 +383,60 @@ def create_app(
         article_urls, doc_urls = permitted("articles"), permitted("docs")
         articles, docs = [], []
         names = None
+        english = None
         if (
             expand
             and app.state.model
             and (doc_urls is None or doc_urls)
-            and can_expand(original)
+            and can_expand(original, app.state.docs)
             and not definition_query(original)
             and inference.acquire(blocking=False)
         ):
             try:
-                names = suggestions(app.state.model, original)
-            except (httpx.HTTPError, ValueError, TypeError, KeyError):
-                logging.getLogger("uvicorn.error").warning("Не удалось уточнить запрос")
+                try:
+                    names = suggestions(app.state.model, original)
+                except (httpx.HTTPError, ValueError, TypeError, KeyError):
+                    logging.getLogger("uvicorn.error").warning("Не удалось уточнить запрос")
+                if deep_docs:
+                    try:
+                        english = translate(app.state.model, original)
+                    except (httpx.HTTPError, ValueError, TypeError, KeyError):
+                        logging.getLogger("uvicorn.error").warning("Поиск без перевода запроса")
             finally:
                 inference.release()
         with lock:
             if doc_urls is None or doc_urls:
-                doc_mode = mode if reference else "bm25"
+                doc_mode = mode if reference and not deep_docs else "bm25"
+                count = LIMIT if deep_docs else k
                 docs = app.state.docs.find(
-                    q, k, doc_mode, body=True, allowed=doc_urls, **(kwargs if reference else {})
+                    q,
+                    count,
+                    doc_mode,
+                    body=True,
+                    allowed=doc_urls,
+                    **(kwargs if reference and not deep_docs else {}),
                 )
                 if doc_mode == "bm25" and (names or app.state.tools.vectors):
-                    docs = app.state.tools.expand(q, docs, names, doc_urls, k)
+                    docs = app.state.tools.expand(q, docs, names, doc_urls, count)
+                if deep_docs:
+                    try:
+                        refined = app.state.manual_bge.refine(
+                            original, q, docs, doc_urls, english, catboost=catboost
+                        )
+                    except Exception as exc:
+                        logging.getLogger("uvicorn.error").exception(
+                            "Ошибка глубокого поиска по документации"
+                        )
+                        raise HTTPException(
+                            503, "Глубокий поиск недоступен. Выберите быстрый поиск."
+                        ) from exc
+                    if refined is not docs:
+                        doc_mode = "docs_bge"
+                    docs = refined
                 for hit in docs:
                     hit.update(collection="docs", mode=doc_mode)
+                    if doc_mode == "docs_bge" and english:
+                        hit["translated_query"] = english
             if article_urls is None or article_urls:
                 definition = definition_query(q) if answering or combined else None
                 direct = (
@@ -426,12 +472,25 @@ def create_app(
         mode: Mode = "hybrid",
         full: bool = False,
         expand: bool = False,
+        deep_docs: bool = False,
+        catboost: bool = False,
         candidates: int | None = Query(None, ge=1, le=60),
         allowed=Depends(selection),
     ):
         scope, urls = allowed
         mode = resolve(mode, scope)
-        hits = retrieve(q, k, scope, urls, mode, pool(mode, candidates, k), answering=False, expand=expand)
+        hits = retrieve(
+            q,
+            k,
+            scope,
+            urls,
+            mode,
+            pool(mode, candidates, k),
+            answering=False,
+            expand=expand,
+            deep_docs=deep_docs,
+            catboost=catboost,
+        )
         for hit in hits:
             hit.update(app.state.catalog[hit["url"]])
             if not full:
@@ -444,6 +503,8 @@ def create_app(
         mode: Mode = "hybrid",
         generate_answer: bool = True,
         expand: bool = False,
+        deep_docs: bool = False,
+        catboost: bool = False,
         stream: bool = False,
         result_count: int = Query(0, ge=0, le=20),
         candidates: int | None = Query(None, ge=1, le=60),
@@ -454,7 +515,18 @@ def create_app(
         mode = resolve(mode, scope)
         kwargs = pool(mode, candidates, result_count)
         hits = (
-            retrieve(q, min(20, candidates or 20), scope, urls, mode, kwargs, answering=True, expand=expand)
+            retrieve(
+                q,
+                min(20, candidates or 20),
+                scope,
+                urls,
+                mode,
+                kwargs,
+                answering=True,
+                expand=expand,
+                deep_docs=deep_docs,
+                catboost=catboost,
+            )
             if tokens(q)
             else []
         )
@@ -465,6 +537,12 @@ def create_app(
         confidence, reason = relevance(q, evidence, tokens(q, True))
         if confidence == "low":
             evidence = []
+        elif (
+            primary == "docs"
+            and evidence[0].get("mode") == "docs_bge"
+            and evidence[0].get("match") not in {"identifier", "module", "definition"}
+        ):
+            evidence = answer_context(evidence)
         elif primary == "docs" and evidence[0].get("match") in {
             "terms",
             "identifier",
@@ -493,6 +571,10 @@ def create_app(
             )
             data.update(
                 scope=scope,
+                deep_docs=any(hit.get("mode") == "docs_bge" for hit in hits),
+                translated_query=next(
+                    (hit["translated_query"] for hit in hits if "translated_query" in hit), None
+                ),
                 collection=primary,
                 confidence=confidence,
                 confidence_reason=reason,
