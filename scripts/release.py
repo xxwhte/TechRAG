@@ -25,7 +25,6 @@ PATTERNS = [
     "experiments/*.py",
     "scripts/*.py",
     "benchmarks/*.json",
-    "notebooks/*.ipynb",
     "docs/*.md",
     "docs/*.html",
     "docs/avito.json",

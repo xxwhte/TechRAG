@@ -198,7 +198,7 @@ Invoke-RestMethod 'http://127.0.0.1:8770/health'
 
 | Слой | Технологии и назначение |
 |---|---|
-| Язык и окружение | Python 3.11, uv, pyproject.toml и uv.lock. VS Code для разработки, Jupyter для исследования |
+| Язык и окружение | Python 3.11, uv, pyproject.toml и uv.lock |
 | Загрузка | HTTPX, Beautiful Soup, RSS, HTML, Markdown, PyYAML, PyArrow для файлов Parquet |
 | Хранение | SQLite с FTS5, представление documents, файлы NumPy NPZ для векторов |
 | Обработка языка | PyStemmer со Snowball для русского, Hugging Face Tokenizers для границ текста |
@@ -206,7 +206,7 @@ Invoke-RestMethod 'http://127.0.0.1:8770/health'
 | Повторная оценка результатов | multilingual MiniLM и BGE-reranker-v2-m3, ONNX Runtime, DirectML на Windows |
 | Генерация | Qwen3-4B в формате GGUF с квантованием Q4_K_M, llama.cpp и Vulkan |
 | Веб | FastAPI, Uvicorn, HTML, CSS, JavaScript. Отдельная сборка фронтенда не требуется |
-| Анализ и проверка | NumPy, pandas и Matplotlib в ноутбуках, unittest, FastAPI TestClient, Ruff, GitHub Actions |
+| Анализ и проверка | NumPy, unittest, FastAPI TestClient, Ruff, GitHub Actions |
 | Демонстрация | Playwright, Chrome и FFmpeg используются для записи видео |
 
 ## API на практике
@@ -301,7 +301,7 @@ uv run --locked ruff check techrag experiments scripts tests
 uv run --locked python -m experiments.compare_answers
 ```
 
-Последняя команда читает готовые JSON. Для новых замеров нужны модели и полный корпус. Инструкции приведены в разделах про [поиск](paraphrases.md) и [генерацию](qwen.md). Для работы с Jupyter выполните `uv sync --locked --group notebooks` и выберите ядро из `.venv` в VS Code.
+Последняя команда читает готовые JSON. Для новых замеров нужны модели и полный корпус. Инструкции приведены в разделах про [поиск](paraphrases.md) и [генерацию](qwen.md).
 
 | Где смотреть | Что там находится |
 |---|---|

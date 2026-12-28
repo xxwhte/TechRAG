@@ -131,8 +131,6 @@ uv run --locked python -m unittest discover -s tests -v
 | [techrag/web](techrag/web/) | HTTP API и веб-интерфейс |
 | [benchmarks](benchmarks/) | Вопросы, целевые URL и эталонные ответы |
 | [experiments](experiments/) | Сравнение моделей и расчёт метрик |
-| [notebooks](notebooks/) | Примеры парсинга, поиска и анализа коллекции |
 
-- Дополнительные зависимости для Jupyter устанавливаются командой `uv sync --locked --group notebooks`.
 - После правок в `docs/guide.md` обновите HTML командой `uv run --locked --with mistune==3.4.0 python scripts/guide.py`.
 - Команда `uv run --locked python scripts/release.py` проверяет ссылки на локальные файлы и собирает архив исходников в `dist/`.

@@ -292,7 +292,7 @@ try {
 <tbody>
 <tr>
   <td>Язык и окружение</td>
-  <td>Python 3.11, uv, pyproject.toml и uv.lock. VS Code для разработки, Jupyter для исследования</td>
+  <td>Python 3.11, uv, pyproject.toml и uv.lock</td>
 </tr>
 <tr>
   <td>Загрузка</td>
@@ -324,7 +324,7 @@ try {
 </tr>
 <tr>
   <td>Анализ и проверка</td>
-  <td>NumPy, pandas и Matplotlib в ноутбуках, unittest, FastAPI TestClient, Ruff, GitHub Actions</td>
+  <td>NumPy, unittest, FastAPI TestClient, Ruff, GitHub Actions</td>
 </tr>
 <tr>
   <td>Демонстрация</td>
@@ -482,7 +482,7 @@ uv run --locked python -m unittest discover -s tests -v
 uv run --locked ruff check techrag experiments scripts tests
 uv run --locked python -m experiments.compare_answers
 </code></pre></div>
-<p>Последняя команда читает готовые JSON. Для новых замеров нужны модели и полный корпус. Инструкции приведены в разделах про <a href="paraphrases.md">поиск</a> и <a href="qwen.md">генерацию</a>. Для работы с Jupyter выполните <code>uv sync --locked --group notebooks</code> и выберите ядро из <code>.venv</code> в VS Code.</p>
+<p>Последняя команда читает готовые JSON. Для новых замеров нужны модели и полный корпус. Инструкции приведены в разделах про <a href="paraphrases.md">поиск</a> и <a href="qwen.md">генерацию</a>.</p>
 <div class="box"><table>
 <thead>
 <tr>
