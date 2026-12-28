@@ -1,0 +1,5384 @@
+{
+  "sha256": "8b075fb2c42bcea44eb88d21cc5941a474ea259cb8f7a69cd28175d62a2916f5",
+  "prompt": "63d1e85d5dffdb31380f01d0355fca17d112945290a1b39e2a208571af60eef9",
+  "corpus": "b2814fe718e277023b1fb3b4059175045efae8c9add6790029811675aa5c7edd",
+  "code": "af11ced6c15d2b2e87d3bca789f325e65bf8f0db2a81e0c1cc84fcf9eb498b2c",
+  "gpu": true,
+  "translation": {
+    "count": 193,
+    "median_ms": 169.69
+  },
+  "metrics": {
+    "previous": {
+      "top1": 124,
+      "top5": 200,
+      "mrr5": 0.77325,
+      "sources": 171,
+      "abstained": 0
+    },
+    "ru": {
+      "top1": 139,
+      "top5": 200,
+      "mrr5": 0.81967,
+      "sources": 189,
+      "abstained": 0
+    },
+    "en": {
+      "top1": 154,
+      "top5": 198,
+      "mrr5": 0.8595,
+      "sources": 188,
+      "abstained": 0
+    },
+    "both": {
+      "top1": 158,
+      "top5": 200,
+      "mrr5": 0.878,
+      "sources": 193,
+      "abstained": 0
+    }
+  },
+  "paired": [
+    {
+      "baseline": "previous",
+      "candidate": "both",
+      "documents": 200,
+      "queries": 200,
+      "wins": 0,
+      "losses": 0,
+      "delta_pp": 0.0,
+      "interval95_pp": [
+        0.0,
+        0.0
+      ],
+      "samples": 10000,
+      "seed": 42
+    },
+    {
+      "baseline": "ru",
+      "candidate": "both",
+      "documents": 200,
+      "queries": 200,
+      "wins": 0,
+      "losses": 0,
+      "delta_pp": 0.0,
+      "interval95_pp": [
+        0.0,
+        0.0
+      ],
+      "samples": 10000,
+      "seed": 42
+    },
+    {
+      "baseline": "en",
+      "candidate": "both",
+      "documents": 200,
+      "queries": 200,
+      "wins": 2,
+      "losses": 0,
+      "delta_pp": 1.0,
+      "interval95_pp": [
+        0.0,
+        2.5
+      ],
+      "samples": 10000,
+      "seed": 42
+    }
+  ],
+  "paired_top1": [
+    {
+      "baseline": "previous",
+      "candidate": "both",
+      "documents": 200,
+      "queries": 200,
+      "wins": 52,
+      "losses": 18,
+      "delta_pp": 17.0,
+      "interval95_pp": [
+        9.0,
+        24.5
+      ],
+      "samples": 10000,
+      "seed": 42
+    },
+    {
+      "baseline": "ru",
+      "candidate": "both",
+      "documents": 200,
+      "queries": 200,
+      "wins": 23,
+      "losses": 4,
+      "delta_pp": 9.5,
+      "interval95_pp": [
+        5.0,
+        14.5
+      ],
+      "samples": 10000,
+      "seed": 42
+    },
+    {
+      "baseline": "en",
+      "candidate": "both",
+      "documents": 200,
+      "queries": 200,
+      "wins": 11,
+      "losses": 7,
+      "delta_pp": 2.0,
+      "interval95_pp": [
+        -2.0,
+        6.0
+      ],
+      "samples": 10000,
+      "seed": 42
+    }
+  ],
+  "paired_sources": [
+    {
+      "baseline": "previous",
+      "candidate": "both",
+      "documents": 200,
+      "queries": 200,
+      "wins": 25,
+      "losses": 3,
+      "delta_pp": 11.0,
+      "interval95_pp": [
+        6.0,
+        16.0
+      ],
+      "samples": 10000,
+      "seed": 42
+    },
+    {
+      "baseline": "ru",
+      "candidate": "both",
+      "documents": 200,
+      "queries": 200,
+      "wins": 6,
+      "losses": 2,
+      "delta_pp": 2.0,
+      "interval95_pp": [
+        -0.5,
+        5.0
+      ],
+      "samples": 10000,
+      "seed": 42
+    },
+    {
+      "baseline": "en",
+      "candidate": "both",
+      "documents": 200,
+      "queries": 200,
+      "wins": 5,
+      "losses": 0,
+      "delta_pp": 2.5,
+      "interval95_pp": [
+        0.5,
+        5.0
+      ],
+      "samples": 10000,
+      "seed": 42
+    }
+  ],
+  "rows": [
+    {
+      "id": 1,
+      "previous": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "ru": {
+        "result": 3,
+        "source": 3,
+        "confidence": "medium"
+      },
+      "en": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "both": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "translated": true,
+      "english": "How to invert the case of all characters in a string in Python?",
+      "translation_ms": 5184.13
+    },
+    {
+      "id": 2,
+      "previous": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "ru": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "en": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "both": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "translated": true,
+      "english": "How to pad a zero with leading zeros to make it 8 characters long in Python",
+      "translation_ms": 908.68
+    },
+    {
+      "id": 3,
+      "previous": {
+        "result": 4,
+        "source": 2,
+        "confidence": "medium"
+      },
+      "ru": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "en": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "both": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "translated": true,
+      "english": "Split text by first colon and save the separator as a separate part.",
+      "translation_ms": 673.84
+    },
+    {
+      "id": 4,
+      "previous": {
+        "result": 5,
+        "source": 3,
+        "confidence": "medium"
+      },
+      "ru": {
+        "result": 4,
+        "source": null,
+        "confidence": "medium"
+      },
+      "en": {
+        "result": null,
+        "source": null,
+        "confidence": "medium"
+      },
+      "both": {
+        "result": 4,
+        "source": null,
+        "confidence": "medium"
+      },
+      "translated": true,
+      "english": "How to check if a string contains only digits in Python?",
+      "translation_ms": 173.76
+    },
+    {
+      "id": 5,
+      "previous": {
+        "result": 4,
+        "source": 2,
+        "confidence": "medium"
+      },
+      "ru": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "en": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "both": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "translated": true,
+      "english": "How to remove only the leading prefix from a string in Python?",
+      "translation_ms": 169.69
+    },
+    {
+      "id": 6,
+      "previous": {
+        "result": 4,
+        "source": 2,
+        "confidence": "medium"
+      },
+      "ru": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "en": {
+        "result": 2,
+        "source": 2,
+        "confidence": "medium"
+      },
+      "both": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "translated": true,
+      "english": "How to count non-overlapping occurrences of a substring in Python?",
+      "translation_ms": 190.57
+    },
+    {
+      "id": 7,
+      "previous": {
+        "result": 2,
+        "source": null,
+        "confidence": "medium"
+      },
+      "ru": {
+        "result": 3,
+        "source": 3,
+        "confidence": "medium"
+      },
+      "en": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "both": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "translated": true,
+      "english": "Extract a list of individual lines from a text with different line breaks.",
+      "translation_ms": 197.31
+    },
+    {
+      "id": 8,
+      "previous": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "ru": {
+        "result": 2,
+        "source": 2,
+        "confidence": "medium"
+      },
+      "en": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "both": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "translated": true,
+      "english": "Pop and remove the first element from a Python deque.",
+      "translation_ms": 149.53
+    },
+    {
+      "id": 9,
+      "previous": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "ru": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "en": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "both": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "translated": true,
+      "english": "How to retrieve an element from a dictionary and create it with an initial value if the key does not exist?",
+      "translation_ms": 297.73
+    },
+    {
+      "id": 10,
+      "previous": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "ru": {
+        "result": 2,
+        "source": 2,
+        "confidence": "medium"
+      },
+      "en": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "both": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "translated": true,
+      "english": "Find the intersection of two sets in Python",
+      "translation_ms": 131.06
+    },
+    {
+      "id": 11,
+      "previous": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "ru": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "en": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "both": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "translated": true,
+      "english": "Elements that belong to exactly one of two sets in Python",
+      "translation_ms": 149.88
+    },
+    {
+      "id": 12,
+      "previous": {
+        "result": 2,
+        "source": null,
+        "confidence": "medium"
+      },
+      "ru": {
+        "result": 3,
+        "source": 3,
+        "confidence": "medium"
+      },
+      "en": {
+        "result": 4,
+        "source": null,
+        "confidence": "medium"
+      },
+      "both": {
+        "result": 3,
+        "source": 3,
+        "confidence": "medium"
+      },
+      "translated": true,
+      "english": "Which queue to use for fast addition of elements from both ends?",
+      "translation_ms": 171.06
+    },
+    {
+      "id": 13,
+      "previous": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "ru": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "en": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "both": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "translated": true,
+      "english": "Default factory dictionary in the collections module",
+      "translation_ms": 114.14
+    },
+    {
+      "id": 14,
+      "previous": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "ru": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "en": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "both": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "translated": true,
+      "english": "How to iterate through multiple iterators sequentially without copying in Python?",
+      "translation_ms": 184.07
+    },
+    {
+      "id": 15,
+      "previous": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "ru": {
+        "result": 4,
+        "source": null,
+        "confidence": "medium"
+      },
+      "en": {
+        "result": 3,
+        "source": 3,
+        "confidence": "medium"
+      },
+      "both": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "translated": true,
+      "english": "How to iterate over all unique pairs without considering order in Python?",
+      "translation_ms": 187.45
+    },
+    {
+      "id": 16,
+      "previous": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "ru": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "en": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "both": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "translated": true,
+      "english": "Cartesian product of lists in itertools",
+      "translation_ms": 133.55
+    },
+    {
+      "id": 17,
+      "previous": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "ru": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "en": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "both": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "translated": true,
+      "english": "How to fix part of the arguments of a function and get a new function?",
+      "translation_ms": 236.24
+    },
+    {
+      "id": 18,
+      "previous": {
+        "result": 4,
+        "source": 2,
+        "confidence": "medium"
+      },
+      "ru": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "en": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "both": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "translated": true,
+      "english": "Reduce sequence to a single value using a two-argument function",
+      "translation_ms": 160.19
+    },
+    {
+      "id": 19,
+      "previous": {
+        "result": 1,
+        "source": 1,
+        "confidence": "high"
+      },
+      "ru": {
+        "result": 1,
+        "source": 1,
+        "confidence": "high"
+      },
+      "en": {
+        "result": 1,
+        "source": 1,
+        "confidence": "high"
+      },
+      "both": {
+        "result": 1,
+        "source": 1,
+        "confidence": "high"
+      },
+      "translated": true,
+      "english": "What does Path.rename() return?",
+      "translation_ms": 504.98
+    },
+    {
+      "id": 20,
+      "previous": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "ru": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "en": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "both": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "translated": true,
+      "english": "Get absolute path resolving symbolic links with pathlib",
+      "translation_ms": 131.89
+    },
+    {
+      "id": 21,
+      "previous": {
+        "result": 3,
+        "source": null,
+        "confidence": "medium"
+      },
+      "ru": {
+        "result": 2,
+        "source": 2,
+        "confidence": "medium"
+      },
+      "en": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "both": {
+        "result": 2,
+        "source": 2,
+        "confidence": "medium"
+      },
+      "translated": true,
+      "english": "How to distinguish a regular file from a directory when working with the Path object in Python?",
+      "translation_ms": 260.63
+    },
+    {
+      "id": 22,
+      "previous": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "ru": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "en": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "both": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "translated": true,
+      "english": "How to correctly concatenate path components considering the operating system in os.path?",
+      "translation_ms": 197.17
+    },
+    {
+      "id": 23,
+      "previous": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "ru": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "en": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "both": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "translated": true,
+      "english": "Walk through Python directories and get subdirectories and files for each folder",
+      "translation_ms": 184.18
+    },
+    {
+      "id": 24,
+      "previous": {
+        "result": 2,
+        "source": null,
+        "confidence": "medium"
+      },
+      "ru": {
+        "result": 4,
+        "source": null,
+        "confidence": "medium"
+      },
+      "en": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "both": {
+        "result": 2,
+        "source": 2,
+        "confidence": "medium"
+      },
+      "translated": true,
+      "english": "How to move a file to another folder using the standard library in C++?",
+      "translation_ms": 235.39
+    },
+    {
+      "id": 25,
+      "previous": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "ru": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "en": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "both": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "translated": true,
+      "english": "Need a temporary folder in Python that deletes itself when exiting the context.",
+      "translation_ms": 184.86
+    },
+    {
+      "id": 26,
+      "previous": {
+        "result": 2,
+        "source": 3,
+        "confidence": "medium"
+      },
+      "ru": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "en": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "both": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "translated": true,
+      "english": "How to create a deep copy of a nested list in Python?",
+      "translation_ms": 199.91
+    },
+    {
+      "id": 27,
+      "previous": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "ru": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "en": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "both": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "translated": true,
+      "english": "Check if a string fully matches a regular expression, not just at the beginning.",
+      "translation_ms": 222.21
+    },
+    {
+      "id": 28,
+      "previous": {
+        "result": 2,
+        "source": 2,
+        "confidence": "medium"
+      },
+      "ru": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "en": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "both": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "translated": true,
+      "english": "Escape special characters in a regular expression template in Python",
+      "translation_ms": 143.72
+    },
+    {
+      "id": 29,
+      "previous": {
+        "result": 2,
+        "source": null,
+        "confidence": "medium"
+      },
+      "ru": {
+        "result": 2,
+        "source": 2,
+        "confidence": "medium"
+      },
+      "en": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "both": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "translated": true,
+      "english": "How to read CSV rows as dictionaries with keys from the header in standard CSV?",
+      "translation_ms": 209.4
+    },
+    {
+      "id": 30,
+      "previous": {
+        "result": 2,
+        "source": null,
+        "confidence": "medium"
+      },
+      "ru": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "en": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "both": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "translated": true,
+      "english": "Find median in Python without external packages using statistics",
+      "translation_ms": 126.09
+    },
+    {
+      "id": 31,
+      "previous": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "ru": {
+        "result": 2,
+        "source": 2,
+        "confidence": "medium"
+      },
+      "en": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "both": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "translated": true,
+      "english": "Compare two floating-point numbers with a given tolerance in math.",
+      "translation_ms": 166.1
+    },
+    {
+      "id": 32,
+      "previous": {
+        "result": 2,
+        "source": null,
+        "confidence": "medium"
+      },
+      "ru": {
+        "result": 2,
+        "source": 2,
+        "confidence": "medium"
+      },
+      "en": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "both": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "translated": true,
+      "english": "how to draw random elements with replacement and different weights using random in python",
+      "translation_ms": 196.29
+    },
+    {
+      "id": 33,
+      "previous": {
+        "result": 2,
+        "source": null,
+        "confidence": "medium"
+      },
+      "ru": {
+        "result": 2,
+        "source": 2,
+        "confidence": "medium"
+      },
+      "en": {
+        "result": 3,
+        "source": 3,
+        "confidence": "medium"
+      },
+      "both": {
+        "result": 2,
+        "source": 2,
+        "confidence": "medium"
+      },
+      "translated": true,
+      "english": "Limit the waiting time of a coroutine in asyncio",
+      "translation_ms": 133.91
+    },
+    {
+      "id": 34,
+      "previous": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "ru": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "en": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "both": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "translated": true,
+      "english": "How to schedule a background task from a coroutine in Python?",
+      "translation_ms": 169.92
+    },
+    {
+      "id": 35,
+      "previous": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "ru": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "en": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "both": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "translated": true,
+      "english": "What does max_workers do in ProcessPoolExecutor?",
+      "translation_ms": 160.57
+    },
+    {
+      "id": 36,
+      "previous": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "ru": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "en": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "both": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "translated": true,
+      "english": "How to configure the basic level of logging in logging?",
+      "translation_ms": 166.42
+    },
+    {
+      "id": 37,
+      "previous": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "ru": {
+        "result": 2,
+        "source": 2,
+        "confidence": "medium"
+      },
+      "en": {
+        "result": 2,
+        "source": 2,
+        "confidence": "medium"
+      },
+      "both": {
+        "result": 2,
+        "source": 2,
+        "confidence": "medium"
+      },
+      "translated": true,
+      "english": "How do you generate initialization methods and field-based comparison methods in a Python class using a decorator?",
+      "translation_ms": 282.11
+    },
+    {
+      "id": 38,
+      "previous": {
+        "result": 2,
+        "source": null,
+        "confidence": "medium"
+      },
+      "ru": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "en": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "both": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "translated": true,
+      "english": "Serialize Python object into bytes using pickle without writing to a file",
+      "translation_ms": 162.77
+    },
+    {
+      "id": 39,
+      "previous": {
+        "result": 5,
+        "source": null,
+        "confidence": "medium"
+      },
+      "ru": {
+        "result": 5,
+        "source": null,
+        "confidence": "medium"
+      },
+      "en": {
+        "result": 5,
+        "source": null,
+        "confidence": "medium"
+      },
+      "both": {
+        "result": 5,
+        "source": null,
+        "confidence": "medium"
+      },
+      "translated": true,
+      "english": "Parse URL into scheme, host, and path using standard Python library",
+      "translation_ms": 199.57
+    },
+    {
+      "id": 40,
+      "previous": {
+        "result": 2,
+        "source": null,
+        "confidence": "medium"
+      },
+      "ru": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "en": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "both": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "translated": true,
+      "english": "Generate a random UUID version 4 in Python",
+      "translation_ms": 149.35
+    },
+    {
+      "id": 41,
+      "previous": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "ru": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "en": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "both": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "translated": true,
+      "english": "How to keep only columns in pandas that match a regular expression?",
+      "translation_ms": 193.54
+    },
+    {
+      "id": 42,
+      "previous": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "ru": {
+        "result": 3,
+        "source": 3,
+        "confidence": "medium"
+      },
+      "en": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "both": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "translated": true,
+      "english": "Find ten rows with maximum revenue in the dataframe",
+      "translation_ms": 136.04
+    },
+    {
+      "id": 43,
+      "previous": {
+        "result": 4,
+        "source": 2,
+        "confidence": "medium"
+      },
+      "ru": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "en": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "both": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "translated": true,
+      "english": "Five rows with the smallest values in the column using pandas",
+      "translation_ms": 160.35
+    },
+    {
+      "id": 44,
+      "previous": {
+        "result": 2,
+        "source": 3,
+        "confidence": "medium"
+      },
+      "ru": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "en": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "both": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "translated": true,
+      "english": "How to expand products in each cell into separate rows using pandas?",
+      "translation_ms": 189.15
+    },
+    {
+      "id": 45,
+      "previous": {
+        "result": 2,
+        "source": null,
+        "confidence": "medium"
+      },
+      "ru": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "en": {
+        "result": 2,
+        "source": 2,
+        "confidence": "medium"
+      },
+      "both": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "translated": true,
+      "english": "How to add a computed column directly in the chain of operations to get a new DataFrame?",
+      "translation_ms": 262.56
+    },
+    {
+      "id": 46,
+      "previous": {
+        "result": 2,
+        "source": 2,
+        "confidence": "medium"
+      },
+      "ru": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "en": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "both": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "translated": true,
+      "english": "Convert a dataframe to the specified list of indices, filling new positions.",
+      "translation_ms": 221.24
+    },
+    {
+      "id": 47,
+      "previous": {
+        "result": 2,
+        "source": 2,
+        "confidence": "medium"
+      },
+      "ru": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "en": {
+        "result": 2,
+        "source": 2,
+        "confidence": "medium"
+      },
+      "both": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "translated": true,
+      "english": "Conditional replacement of values in a DataFrame where the mask is false",
+      "translation_ms": 170.46
+    },
+    {
+      "id": 48,
+      "previous": {
+        "result": 5,
+        "source": 3,
+        "confidence": "medium"
+      },
+      "ru": {
+        "result": 3,
+        "source": 3,
+        "confidence": "medium"
+      },
+      "en": {
+        "result": null,
+        "source": null,
+        "confidence": "medium"
+      },
+      "both": {
+        "result": 3,
+        "source": 3,
+        "confidence": "medium"
+      },
+      "translated": true,
+      "english": "Fill missing values with a previously known value in pandas",
+      "translation_ms": 146.16
+    },
+    {
+      "id": 49,
+      "previous": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "ru": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "en": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "both": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "translated": true,
+      "english": "Replace NA with the nearest next value in the dataframe",
+      "translation_ms": 152.58
+    },
+    {
+      "id": 50,
+      "previous": {
+        "result": 3,
+        "source": null,
+        "confidence": "medium"
+      },
+      "ru": {
+        "result": 5,
+        "source": null,
+        "confidence": "medium"
+      },
+      "en": {
+        "result": 5,
+        "source": null,
+        "confidence": "medium"
+      },
+      "both": {
+        "result": 5,
+        "source": null,
+        "confidence": "medium"
+      },
+      "translated": true,
+      "english": "Recalculate the time series from minutes to hourly intervals using pandas.",
+      "translation_ms": 185.86
+    },
+    {
+      "id": 51,
+      "previous": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "ru": {
+        "result": 2,
+        "source": 2,
+        "confidence": "medium"
+      },
+      "en": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "both": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "translated": true,
+      "english": "How to shift data across rows to create a lag in pandas?",
+      "translation_ms": 188.24
+    },
+    {
+      "id": 52,
+      "previous": {
+        "result": 2,
+        "source": 2,
+        "confidence": "medium"
+      },
+      "ru": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "en": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "both": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "translated": true,
+      "english": "Calculate the difference between consecutive rows in a DataFrame",
+      "translation_ms": 135.22
+    },
+    {
+      "id": 53,
+      "previous": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "ru": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "en": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "both": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "translated": true,
+      "english": "Relative dynamics of dataframe indicators compared to the previous period",
+      "translation_ms": 170.06
+    },
+    {
+      "id": 54,
+      "previous": {
+        "result": 2,
+        "source": null,
+        "confidence": "medium"
+      },
+      "ru": {
+        "result": 2,
+        "source": 2,
+        "confidence": "medium"
+      },
+      "en": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "both": {
+        "result": 2,
+        "source": 2,
+        "confidence": "medium"
+      },
+      "translated": true,
+      "english": "How to compute a cumulative sum row-wise for each column in pandas?",
+      "translation_ms": 193.38
+    },
+    {
+      "id": 55,
+      "previous": {
+        "result": 2,
+        "source": 3,
+        "confidence": "medium"
+      },
+      "ru": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "en": {
+        "result": 2,
+        "source": 2,
+        "confidence": "medium"
+      },
+      "both": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "translated": true,
+      "english": "Limit values in a table with upper and lower bounds in pandas",
+      "translation_ms": 167.51
+    },
+    {
+      "id": 56,
+      "previous": {
+        "result": 1,
+        "source": 1,
+        "confidence": "high"
+      },
+      "ru": {
+        "result": 1,
+        "source": 1,
+        "confidence": "high"
+      },
+      "en": {
+        "result": 1,
+        "source": 1,
+        "confidence": "high"
+      },
+      "both": {
+        "result": 1,
+        "source": 1,
+        "confidence": "high"
+      },
+      "translated": false,
+      "english": null,
+      "translation_ms": null
+    },
+    {
+      "id": 57,
+      "previous": {
+        "result": 5,
+        "source": 3,
+        "confidence": "medium"
+      },
+      "ru": {
+        "result": 2,
+        "source": 2,
+        "confidence": "medium"
+      },
+      "en": {
+        "result": 2,
+        "source": 2,
+        "confidence": "medium"
+      },
+      "both": {
+        "result": 2,
+        "source": 2,
+        "confidence": "medium"
+      },
+      "translated": true,
+      "english": "Move column levels to row indices in DataFrame",
+      "translation_ms": 119.44
+    },
+    {
+      "id": 58,
+      "previous": {
+        "result": 2,
+        "source": 2,
+        "confidence": "medium"
+      },
+      "ru": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "en": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "both": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "translated": true,
+      "english": "How to unstack one level of the index into columns in pandas?",
+      "translation_ms": 194.32
+    },
+    {
+      "id": 59,
+      "previous": {
+        "result": 3,
+        "source": 2,
+        "confidence": "medium"
+      },
+      "ru": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "en": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "both": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "translated": true,
+      "english": "Iterating over rows of a DataFrame as named tuples",
+      "translation_ms": 144.3
+    },
+    {
+      "id": 60,
+      "previous": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "ru": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "en": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "both": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "translated": true,
+      "english": "How to replace multiple values in a DataFrame in one call using a dictionary?",
+      "translation_ms": 199.69
+    },
+    {
+      "id": 61,
+      "previous": {
+        "result": 2,
+        "source": null,
+        "confidence": "medium"
+      },
+      "ru": {
+        "result": 2,
+        "source": 2,
+        "confidence": "medium"
+      },
+      "en": {
+        "result": 4,
+        "source": null,
+        "confidence": "medium"
+      },
+      "both": {
+        "result": 2,
+        "source": 2,
+        "confidence": "medium"
+      },
+      "translated": true,
+      "english": "How to select all numeric columns and exclude others in pandas?",
+      "translation_ms": 168.86
+    },
+    {
+      "id": 62,
+      "previous": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "ru": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "en": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "both": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "translated": true,
+      "english": "Conversion of DataFrame to list of dictionaries in pandas",
+      "translation_ms": 138.06
+    },
+    {
+      "id": 63,
+      "previous": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "ru": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "en": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "both": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "translated": true,
+      "english": "How to convert a pandas DataFrame to a NumPy array?",
+      "translation_ms": 176.79
+    },
+    {
+      "id": 64,
+      "previous": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "ru": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "en": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "both": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "translated": true,
+      "english": "Export DataFrame as Markdown table",
+      "translation_ms": 99.28
+    },
+    {
+      "id": 65,
+      "previous": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "ru": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "en": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "both": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "translated": true,
+      "english": "How to print a dataframe in text format with a limit on the number of rows?",
+      "translation_ms": 226.12
+    },
+    {
+      "id": 66,
+      "previous": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "ru": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "en": {
+        "result": 2,
+        "source": 2,
+        "confidence": "medium"
+      },
+      "both": {
+        "result": 2,
+        "source": 2,
+        "confidence": "medium"
+      },
+      "translated": true,
+      "english": "Find the 95th percentile for each column of the data frame",
+      "translation_ms": 192.05
+    },
+    {
+      "id": 67,
+      "previous": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "ru": {
+        "result": 3,
+        "source": 3,
+        "confidence": "medium"
+      },
+      "en": {
+        "result": 3,
+        "source": 3,
+        "confidence": "medium"
+      },
+      "both": {
+        "result": 2,
+        "source": 2,
+        "confidence": "medium"
+      },
+      "translated": true,
+      "english": "Replace codes in Series with their decodings from a dictionary",
+      "translation_ms": 155.09
+    },
+    {
+      "id": 68,
+      "previous": {
+        "result": 2,
+        "source": null,
+        "confidence": "medium"
+      },
+      "ru": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "en": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "both": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "translated": true,
+      "english": "How to check membership of elements in a Series against a given list in pandas?",
+      "translation_ms": 213.68
+    },
+    {
+      "id": 69,
+      "previous": {
+        "result": 1,
+        "source": 1,
+        "confidence": "high"
+      },
+      "ru": {
+        "result": 1,
+        "source": 1,
+        "confidence": "high"
+      },
+      "en": {
+        "result": 1,
+        "source": 1,
+        "confidence": "high"
+      },
+      "both": {
+        "result": 1,
+        "source": 1,
+        "confidence": "high"
+      },
+      "translated": false,
+      "english": null,
+      "translation_ms": null
+    },
+    {
+      "id": 70,
+      "previous": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "ru": {
+        "result": 2,
+        "source": 2,
+        "confidence": "medium"
+      },
+      "en": {
+        "result": 2,
+        "source": 2,
+        "confidence": "medium"
+      },
+      "both": {
+        "result": 2,
+        "source": 2,
+        "confidence": "medium"
+      },
+      "translated": true,
+      "english": "How to find a substring in each element of a text series in pandas?",
+      "translation_ms": 197.42
+    },
+    {
+      "id": 71,
+      "previous": {
+        "result": 2,
+        "source": 3,
+        "confidence": "medium"
+      },
+      "ru": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "en": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "both": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "translated": true,
+      "english": "Need a contingency table for two categorical features in pandas",
+      "translation_ms": 140.03
+    },
+    {
+      "id": 72,
+      "previous": {
+        "result": 4,
+        "source": 2,
+        "confidence": "medium"
+      },
+      "ru": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "en": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "both": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "translated": true,
+      "english": "Split data into quantiles into bins of approximately equal size",
+      "translation_ms": 176.39
+    },
+    {
+      "id": 73,
+      "previous": {
+        "result": 2,
+        "source": null,
+        "confidence": "medium"
+      },
+      "ru": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "en": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "both": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "translated": true,
+      "english": "How to match trades with quotes by closest time instead of exact match in pandas?",
+      "translation_ms": 284.7
+    },
+    {
+      "id": 74,
+      "previous": {
+        "result": 3,
+        "source": 2,
+        "confidence": "medium"
+      },
+      "ru": {
+        "result": 2,
+        "source": 2,
+        "confidence": "medium"
+      },
+      "en": {
+        "result": 2,
+        "source": 2,
+        "confidence": "medium"
+      },
+      "both": {
+        "result": 2,
+        "source": 2,
+        "confidence": "medium"
+      },
+      "translated": true,
+      "english": "Flatten nested JSON to a flat pandas DataFrame",
+      "translation_ms": 141.54
+    },
+    {
+      "id": 75,
+      "previous": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "ru": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "en": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "both": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "translated": true,
+      "english": "How to load all tables from an HTML page into pandas?",
+      "translation_ms": 186.36
+    },
+    {
+      "id": 76,
+      "previous": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "ru": {
+        "result": 2,
+        "source": 2,
+        "confidence": "medium"
+      },
+      "en": {
+        "result": 3,
+        "source": 3,
+        "confidence": "medium"
+      },
+      "both": {
+        "result": 3,
+        "source": 3,
+        "confidence": "medium"
+      },
+      "translated": true,
+      "english": "Create a matrix of ones in NumPy",
+      "translation_ms": 124.87
+    },
+    {
+      "id": 77,
+      "previous": {
+        "result": 2,
+        "source": 3,
+        "confidence": "medium"
+      },
+      "ru": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "en": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "both": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "translated": true,
+      "english": "How to fill a new NumPy array with a single specified number?",
+      "translation_ms": 224.37
+    },
+    {
+      "id": 78,
+      "previous": {
+        "result": 2,
+        "source": 2,
+        "confidence": "medium"
+      },
+      "ru": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "en": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "both": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "translated": true,
+      "english": "Get a rectangular matrix with ones on the diagonal using NumPy",
+      "translation_ms": 177.94
+    },
+    {
+      "id": 79,
+      "previous": {
+        "result": 3,
+        "source": 2,
+        "confidence": "medium"
+      },
+      "ru": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "en": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "both": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "translated": true,
+      "english": "Want a zero array of the same shape and data type as the original in NumPy",
+      "translation_ms": 218.02
+    },
+    {
+      "id": 80,
+      "previous": {
+        "result": 2,
+        "source": 2,
+        "confidence": "medium"
+      },
+      "ru": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "en": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "both": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "translated": true,
+      "english": "Concatenate NumPy arrays vertically, one below the other",
+      "translation_ms": 155.9
+    },
+    {
+      "id": 81,
+      "previous": {
+        "result": 2,
+        "source": null,
+        "confidence": "medium"
+      },
+      "ru": {
+        "result": 3,
+        "source": 3,
+        "confidence": "medium"
+      },
+      "en": {
+        "result": 2,
+        "source": 2,
+        "confidence": "medium"
+      },
+      "both": {
+        "result": 2,
+        "source": 2,
+        "confidence": "medium"
+      },
+      "translated": true,
+      "english": "Concatenate two NumPy arrays horizontally",
+      "translation_ms": 103.7
+    },
+    {
+      "id": 82,
+      "previous": {
+        "result": 3,
+        "source": null,
+        "confidence": "medium"
+      },
+      "ru": {
+        "result": 5,
+        "source": null,
+        "confidence": "medium"
+      },
+      "en": {
+        "result": 4,
+        "source": null,
+        "confidence": "medium"
+      },
+      "both": {
+        "result": 5,
+        "source": null,
+        "confidence": "medium"
+      },
+      "translated": true,
+      "english": "Split NumPy array into equal parts along the specified axis with an error on unequal division",
+      "translation_ms": 244.95
+    },
+    {
+      "id": 83,
+      "previous": {
+        "result": 4,
+        "source": 2,
+        "confidence": "medium"
+      },
+      "ru": {
+        "result": 2,
+        "source": 2,
+        "confidence": "medium"
+      },
+      "en": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "both": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "translated": true,
+      "english": "Flatten a NumPy array into a one-dimensional array with copying only when necessary.",
+      "translation_ms": 217.47
+    },
+    {
+      "id": 84,
+      "previous": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "ru": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "en": {
+        "result": 2,
+        "source": 2,
+        "confidence": "medium"
+      },
+      "both": {
+        "result": 2,
+        "source": 2,
+        "confidence": "medium"
+      },
+      "translated": true,
+      "english": "Remove axes of unit length from a numpy array",
+      "translation_ms": 134.83
+    },
+    {
+      "id": 85,
+      "previous": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "ru": {
+        "result": 2,
+        "source": 2,
+        "confidence": "medium"
+      },
+      "en": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "both": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "translated": true,
+      "english": "Add a new axis of size one to the specified position of a NumPy array.",
+      "translation_ms": 235.78
+    },
+    {
+      "id": 86,
+      "previous": {
+        "result": 3,
+        "source": 2,
+        "confidence": "medium"
+      },
+      "ru": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "en": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "both": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "translated": true,
+      "english": "How to select values from multiple numpy arrays using a list of conditions?",
+      "translation_ms": 184.12
+    },
+    {
+      "id": 87,
+      "previous": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "ru": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "en": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "both": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "translated": true,
+      "english": "How to get the index of the maximum value along rows in numpy?",
+      "translation_ms": 182.7
+    },
+    {
+      "id": 88,
+      "previous": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "ru": {
+        "result": 3,
+        "source": 3,
+        "confidence": "medium"
+      },
+      "en": {
+        "result": 3,
+        "source": 3,
+        "confidence": "medium"
+      },
+      "both": {
+        "result": 3,
+        "source": 3,
+        "confidence": "medium"
+      },
+      "translated": true,
+      "english": "How to get the sorted indices of an array in NumPy?",
+      "translation_ms": 171.77
+    },
+    {
+      "id": 89,
+      "previous": {
+        "result": 4,
+        "source": 2,
+        "confidence": "medium"
+      },
+      "ru": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "en": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "both": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "translated": true,
+      "english": "Find positions for inserting elements into a sorted NumPy array",
+      "translation_ms": 150.21
+    },
+    {
+      "id": 90,
+      "previous": {
+        "result": 2,
+        "source": 2,
+        "confidence": "medium"
+      },
+      "ru": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "en": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "both": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "translated": true,
+      "english": "Count the occurrences of each non-negative integer using numpy.",
+      "translation_ms": 150.52
+    },
+    {
+      "id": 91,
+      "previous": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "ru": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "en": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "both": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "translated": false,
+      "english": null,
+      "translation_ms": null
+    },
+    {
+      "id": 92,
+      "previous": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "ru": {
+        "result": 2,
+        "source": 2,
+        "confidence": "medium"
+      },
+      "en": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "both": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "translated": true,
+      "english": "Check if two arrays are identical considering tolerance in NumPy",
+      "translation_ms": 159.71
+    },
+    {
+      "id": 93,
+      "previous": {
+        "result": 3,
+        "source": null,
+        "confidence": "medium"
+      },
+      "ru": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "en": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "both": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "translated": true,
+      "english": "NumPy array mean ignoring NaN values",
+      "translation_ms": 103.96
+    },
+    {
+      "id": 94,
+      "previous": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "ru": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "en": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "both": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "translated": true,
+      "english": "Calculate the 90th percentile of a numpy array",
+      "translation_ms": 149.28
+    },
+    {
+      "id": 95,
+      "previous": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "ru": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "en": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "both": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "translated": true,
+      "english": "Evaluate the dispersion along the axis of an array in numpy",
+      "translation_ms": 148.66
+    },
+    {
+      "id": 96,
+      "previous": {
+        "result": 2,
+        "source": 2,
+        "confidence": "medium"
+      },
+      "ru": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "en": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "both": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "translated": true,
+      "english": "Find discrete differences of array elements in NumPy",
+      "translation_ms": 125.91
+    },
+    {
+      "id": 97,
+      "previous": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "ru": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "en": {
+        "result": 2,
+        "source": 2,
+        "confidence": "medium"
+      },
+      "both": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "translated": true,
+      "english": "NumPy cumulative sum function",
+      "translation_ms": 80.39
+    },
+    {
+      "id": 98,
+      "previous": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "ru": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "en": {
+        "result": 2,
+        "source": 2,
+        "confidence": "medium"
+      },
+      "both": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "translated": true,
+      "english": "NumPy linear algebra vector length calculation",
+      "translation_ms": 104.04
+    },
+    {
+      "id": 99,
+      "previous": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "ru": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "en": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "both": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "translated": true,
+      "english": "How to solve a system of linear equations with a square non-singular matrix in NumPy?",
+      "translation_ms": 247.97
+    },
+    {
+      "id": 100,
+      "previous": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "ru": {
+        "result": 2,
+        "source": 2,
+        "confidence": "medium"
+      },
+      "en": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "both": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "translated": true,
+      "english": "How to calculate the determinant of a matrix in NumPy?",
+      "translation_ms": 183.01
+    },
+    {
+      "id": 101,
+      "previous": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "ru": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "en": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "both": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "translated": true,
+      "english": "Get the eigenvalues and eigenvectors of a square matrix using numpy",
+      "translation_ms": 184.26
+    },
+    {
+      "id": 102,
+      "previous": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "ru": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "en": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "both": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "translated": false,
+      "english": null,
+      "translation_ms": null
+    },
+    {
+      "id": 103,
+      "previous": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "ru": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "en": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "both": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "translated": true,
+      "english": "Save one array to disk in npy format",
+      "translation_ms": 127.06
+    },
+    {
+      "id": 104,
+      "previous": {
+        "result": 2,
+        "source": null,
+        "confidence": "medium"
+      },
+      "ru": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "en": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "both": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "translated": true,
+      "english": "Form a coordinate grid from two one-dimensional NumPy arrays",
+      "translation_ms": 151.75
+    },
+    {
+      "id": 105,
+      "previous": {
+        "result": 2,
+        "source": null,
+        "confidence": "medium"
+      },
+      "ru": {
+        "result": 3,
+        "source": 3,
+        "confidence": "medium"
+      },
+      "en": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "both": {
+        "result": 2,
+        "source": 2,
+        "confidence": "medium"
+      },
+      "translated": true,
+      "english": "How to pad an array with zeros on both ends in numpy?",
+      "translation_ms": 172.54
+    },
+    {
+      "id": 106,
+      "previous": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "ru": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "en": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "both": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "translated": true,
+      "english": "Calculate precision for the positive class in sklearn",
+      "translation_ms": 115.98
+    },
+    {
+      "id": 107,
+      "previous": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "ru": {
+        "result": 3,
+        "source": 3,
+        "confidence": "medium"
+      },
+      "en": {
+        "result": 2,
+        "source": 2,
+        "confidence": "medium"
+      },
+      "both": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "translated": true,
+      "english": "How to determine the completeness of classification in scikit-learn?",
+      "translation_ms": 172.57
+    },
+    {
+      "id": 108,
+      "previous": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "ru": {
+        "result": 2,
+        "source": 2,
+        "confidence": "medium"
+      },
+      "en": {
+        "result": 2,
+        "source": 2,
+        "confidence": "medium"
+      },
+      "both": {
+        "result": 3,
+        "source": 3,
+        "confidence": "medium"
+      },
+      "translated": true,
+      "english": "How to calculate MAE of regression predictions in sklearn?",
+      "translation_ms": 149.99
+    },
+    {
+      "id": 109,
+      "previous": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "ru": {
+        "result": 2,
+        "source": 2,
+        "confidence": "medium"
+      },
+      "en": {
+        "result": 3,
+        "source": 3,
+        "confidence": "medium"
+      },
+      "both": {
+        "result": 2,
+        "source": 2,
+        "confidence": "medium"
+      },
+      "translated": true,
+      "english": "R-squared for predictions in scikit-learn",
+      "translation_ms": 138.7
+    },
+    {
+      "id": 110,
+      "previous": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "ru": {
+        "result": 2,
+        "source": 2,
+        "confidence": "medium"
+      },
+      "en": {
+        "result": 2,
+        "source": 2,
+        "confidence": "medium"
+      },
+      "both": {
+        "result": 2,
+        "source": 2,
+        "confidence": "medium"
+      },
+      "translated": true,
+      "english": "What are the values of TPR and FPR for different thresholds in scikit-learn?",
+      "translation_ms": 239.83
+    },
+    {
+      "id": 111,
+      "previous": {
+        "result": 2,
+        "source": 2,
+        "confidence": "medium"
+      },
+      "ru": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "en": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "both": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "translated": true,
+      "english": "How to calculate the average silhouette score for clusters in sklearn?",
+      "translation_ms": 161.51
+    },
+    {
+      "id": 112,
+      "previous": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "ru": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "en": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "both": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "translated": true,
+      "english": "Scikit-learn logarithmic loss function for probabilities",
+      "translation_ms": 144.29
+    },
+    {
+      "id": 113,
+      "previous": {
+        "result": 2,
+        "source": 2,
+        "confidence": "medium"
+      },
+      "ru": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "en": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "both": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "translated": true,
+      "english": "Build precision-recall pairs depending on the threshold in sklearn",
+      "translation_ms": 153.74
+    },
+    {
+      "id": 114,
+      "previous": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "ru": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "en": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "both": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "translated": true,
+      "english": "Encode target classes into integer labels in sklearn",
+      "translation_ms": 118.73
+    },
+    {
+      "id": 115,
+      "previous": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "ru": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "en": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "both": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "translated": true,
+      "english": "Get polynomial features and their interactions using scikit-learn",
+      "translation_ms": 151.8
+    },
+    {
+      "id": 116,
+      "previous": {
+        "result": 4,
+        "source": 2,
+        "confidence": "medium"
+      },
+      "ru": {
+        "result": 2,
+        "source": 2,
+        "confidence": "medium"
+      },
+      "en": {
+        "result": 2,
+        "source": 2,
+        "confidence": "medium"
+      },
+      "both": {
+        "result": 2,
+        "source": 2,
+        "confidence": "medium"
+      },
+      "translated": true,
+      "english": "How to scale features by median and interquartile range in sklearn when dealing with outliers?",
+      "translation_ms": 249.33
+    },
+    {
+      "id": 117,
+      "previous": {
+        "result": 5,
+        "source": 3,
+        "confidence": "medium"
+      },
+      "ru": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "en": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "both": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "translated": true,
+      "english": "Apply different transformers to different columns in sklearn",
+      "translation_ms": 115.78
+    },
+    {
+      "id": 118,
+      "previous": {
+        "result": 2,
+        "source": null,
+        "confidence": "medium"
+      },
+      "ru": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "en": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "both": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "translated": true,
+      "english": "Automatically selecting columns by type for ColumnTransformer in sklearn",
+      "translation_ms": 150.24
+    },
+    {
+      "id": 119,
+      "previous": {
+        "result": 5,
+        "source": 3,
+        "confidence": "medium"
+      },
+      "ru": {
+        "result": 4,
+        "source": null,
+        "confidence": "medium"
+      },
+      "en": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "both": {
+        "result": 2,
+        "source": 2,
+        "confidence": "medium"
+      },
+      "translated": true,
+      "english": "Randomized search for hyperparameters with cross-validation in sklearn",
+      "translation_ms": 149.99
+    },
+    {
+      "id": 120,
+      "previous": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "ru": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "en": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "both": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "translated": true,
+      "english": "How to split time series for validation in scikit-learn without mixing future with past?",
+      "translation_ms": 237.75
+    },
+    {
+      "id": 121,
+      "previous": {
+        "result": 5,
+        "source": 3,
+        "confidence": "medium"
+      },
+      "ru": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "en": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "both": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "translated": true,
+      "english": "How to split the dataset into folds without overlapping groups in sklearn?",
+      "translation_ms": 172.39
+    },
+    {
+      "id": 122,
+      "previous": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "ru": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "en": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "both": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "translated": true,
+      "english": "Get predictions for each object outside the training fold in sklearn",
+      "translation_ms": 150.77
+    },
+    {
+      "id": 123,
+      "previous": {
+        "result": 4,
+        "source": 2,
+        "confidence": "medium"
+      },
+      "ru": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "en": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "both": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "translated": true,
+      "english": "Get training and validation errors for different sample sizes in sklearn",
+      "translation_ms": 150.41
+    },
+    {
+      "id": 124,
+      "previous": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "ru": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "en": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "both": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "translated": false,
+      "english": null,
+      "translation_ms": null
+    },
+    {
+      "id": 125,
+      "previous": {
+        "result": 2,
+        "source": null,
+        "confidence": "medium"
+      },
+      "ru": {
+        "result": 2,
+        "source": 2,
+        "confidence": "medium"
+      },
+      "en": {
+        "result": 2,
+        "source": 2,
+        "confidence": "medium"
+      },
+      "both": {
+        "result": 2,
+        "source": 2,
+        "confidence": "medium"
+      },
+      "translated": true,
+      "english": "How to train linear regression with L2 penalty in sklearn?",
+      "translation_ms": 161.47
+    },
+    {
+      "id": 126,
+      "previous": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "ru": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "en": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "both": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "translated": true,
+      "english": "Scikit-learn linear model with L1 regularization for feature selection",
+      "translation_ms": 181.68
+    },
+    {
+      "id": 127,
+      "previous": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "ru": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "en": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "both": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "translated": true,
+      "english": "How to configure the decision tree for classification in sklearn?",
+      "translation_ms": 149.04
+    },
+    {
+      "id": 128,
+      "previous": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "ru": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "en": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "both": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "translated": true,
+      "english": "Which clustering algorithm in sklearn detects clusters based on density with parameters eps and min_samples?",
+      "translation_ms": 225.13
+    },
+    {
+      "id": 129,
+      "previous": {
+        "result": 2,
+        "source": 2,
+        "confidence": "medium"
+      },
+      "ru": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "en": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "both": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "translated": true,
+      "english": "Convert text corpus to token frequency matrix using sklearn",
+      "translation_ms": 126.68
+    },
+    {
+      "id": 130,
+      "previous": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "ru": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "en": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "both": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "translated": true,
+      "english": "How to assess feature importance using permutations in scikit-learn?",
+      "translation_ms": 172.24
+    },
+    {
+      "id": 131,
+      "previous": {
+        "result": 4,
+        "source": 2,
+        "confidence": "medium"
+      },
+      "ru": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "en": {
+        "result": 4,
+        "source": null,
+        "confidence": "medium"
+      },
+      "both": {
+        "result": 2,
+        "source": 2,
+        "confidence": "medium"
+      },
+      "translated": true,
+      "english": "Perform a t-test to compare the means of two paired samples using SciPy.",
+      "translation_ms": 205.68
+    },
+    {
+      "id": 132,
+      "previous": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "ru": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "en": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "both": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "translated": true,
+      "english": "Pandas chi2 independence test for contingency table in scipy",
+      "translation_ms": 174.6
+    },
+    {
+      "id": 133,
+      "previous": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "ru": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "en": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "both": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "translated": true,
+      "english": "Wilcoxon signed-rank test for paired samples in SciPy",
+      "translation_ms": 171.4
+    },
+    {
+      "id": 134,
+      "previous": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "ru": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "en": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "both": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "translated": true,
+      "english": "Scipy Kolmogorov-Smirnov test for two samples",
+      "translation_ms": 183.23
+    },
+    {
+      "id": 135,
+      "previous": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "ru": {
+        "result": 4,
+        "source": null,
+        "confidence": "medium"
+      },
+      "en": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "both": {
+        "result": 3,
+        "source": 3,
+        "confidence": "medium"
+      },
+      "translated": true,
+      "english": "Standardize values relative to mean and standard deviation in scipy.stats",
+      "translation_ms": 161.13
+    },
+    {
+      "id": 136,
+      "previous": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "ru": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "en": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "both": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "translated": true,
+      "english": "Construct a bootstrap confidence interval for an arbitrary statistic using SciPy",
+      "translation_ms": 168.54
+    },
+    {
+      "id": 137,
+      "previous": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "ru": {
+        "result": 2,
+        "source": 2,
+        "confidence": "medium"
+      },
+      "en": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "both": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "translated": true,
+      "english": "Find the root of the equation on an interval using Brent's method through SciPy.",
+      "translation_ms": 218.54
+    },
+    {
+      "id": 138,
+      "previous": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "ru": {
+        "result": 3,
+        "source": 3,
+        "confidence": "medium"
+      },
+      "en": {
+        "result": 4,
+        "source": null,
+        "confidence": "medium"
+      },
+      "both": {
+        "result": 4,
+        "source": null,
+        "confidence": "medium"
+      },
+      "translated": true,
+      "english": "Solve system of nonlinear equations in scipy.optimize",
+      "translation_ms": 128.49
+    },
+    {
+      "id": 139,
+      "previous": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "ru": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "en": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "both": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "translated": true,
+      "english": "Find pairwise distances between all points from two sets in scipy",
+      "translation_ms": 150.31
+    },
+    {
+      "id": 140,
+      "previous": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "ru": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "en": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "both": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "translated": true,
+      "english": "Smooth signal with Savitzky-Golay filter in SciPy",
+      "translation_ms": 172.1
+    },
+    {
+      "id": 141,
+      "previous": {
+        "result": 3,
+        "source": 2,
+        "confidence": "medium"
+      },
+      "ru": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "en": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "both": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "translated": true,
+      "english": "How to create a PyTorch tensor without copying memory from an ndarray?",
+      "translation_ms": 194.49
+    },
+    {
+      "id": 142,
+      "previous": {
+        "result": 2,
+        "source": null,
+        "confidence": "medium"
+      },
+      "ru": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "en": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "both": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "translated": true,
+      "english": "Create a one-dimensional tensor with a specified step in torch",
+      "translation_ms": 149.63
+    },
+    {
+      "id": 143,
+      "previous": {
+        "result": 2,
+        "source": null,
+        "confidence": "medium"
+      },
+      "ru": {
+        "result": 4,
+        "source": null,
+        "confidence": "medium"
+      },
+      "en": {
+        "result": 4,
+        "source": null,
+        "confidence": "medium"
+      },
+      "both": {
+        "result": 3,
+        "source": 3,
+        "confidence": "medium"
+      },
+      "translated": true,
+      "english": "How to generate a random tensor from the standard normal distribution in PyTorch?",
+      "translation_ms": 205.58
+    },
+    {
+      "id": 144,
+      "previous": {
+        "result": 2,
+        "source": 2,
+        "confidence": "medium"
+      },
+      "ru": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "en": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "both": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "translated": true,
+      "english": "Zero tensor of given shape in pytorch",
+      "translation_ms": 115.41
+    },
+    {
+      "id": 145,
+      "previous": {
+        "result": 3,
+        "source": 3,
+        "confidence": "medium"
+      },
+      "ru": {
+        "result": 2,
+        "source": 2,
+        "confidence": "medium"
+      },
+      "en": {
+        "result": 2,
+        "source": 2,
+        "confidence": "medium"
+      },
+      "both": {
+        "result": 2,
+        "source": 2,
+        "confidence": "medium"
+      },
+      "translated": true,
+      "english": "How to change the tensor shape in PyTorch while preserving the number of elements?",
+      "translation_ms": 218.36
+    },
+    {
+      "id": 146,
+      "previous": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "ru": {
+        "result": 2,
+        "source": 2,
+        "confidence": "medium"
+      },
+      "en": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "both": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "translated": true,
+      "english": "Insert unit measurement into tensor at specified index in PyTorch",
+      "translation_ms": 170.02
+    },
+    {
+      "id": 147,
+      "previous": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "ru": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "en": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "both": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "translated": true,
+      "english": "Permute the dimensions of a tensor in arbitrary order using PyTorch.",
+      "translation_ms": 194.5
+    },
+    {
+      "id": 148,
+      "previous": {
+        "result": 2,
+        "source": null,
+        "confidence": "medium"
+      },
+      "ru": {
+        "result": 3,
+        "source": 3,
+        "confidence": "medium"
+      },
+      "en": {
+        "result": 4,
+        "source": null,
+        "confidence": "medium"
+      },
+      "both": {
+        "result": 4,
+        "source": null,
+        "confidence": "medium"
+      },
+      "translated": true,
+      "english": "Tensor matrix multiplication in PyTorch",
+      "translation_ms": 104.34
+    },
+    {
+      "id": 149,
+      "previous": {
+        "result": 2,
+        "source": 2,
+        "confidence": "medium"
+      },
+      "ru": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "en": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "both": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "translated": true,
+      "english": "PyTorch tensor index of maximum element",
+      "translation_ms": 115.46
+    },
+    {
+      "id": 150,
+      "previous": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "ru": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "en": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "both": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "translated": true,
+      "english": "How to perform 2D max pooling in PyTorch?",
+      "translation_ms": 171.58
+    },
+    {
+      "id": 151,
+      "previous": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "ru": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "en": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "both": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "translated": false,
+      "english": null,
+      "translation_ms": null
+    },
+    {
+      "id": 152,
+      "previous": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "ru": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "en": {
+        "result": 2,
+        "source": 2,
+        "confidence": "medium"
+      },
+      "both": {
+        "result": 2,
+        "source": 2,
+        "confidence": "medium"
+      },
+      "translated": true,
+      "english": "Get a trainable embedding table for word indexes in PyTorch",
+      "translation_ms": 169.84
+    },
+    {
+      "id": 153,
+      "previous": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "ru": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "en": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "both": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "translated": true,
+      "english": "How to set the number of layers in a Long Short-Term Memory network in PyTorch?",
+      "translation_ms": 259.69
+    },
+    {
+      "id": 154,
+      "previous": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "ru": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "en": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "both": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "translated": true,
+      "english": "How to set the learning rate for the optimizer RMSprop in PyTorch?",
+      "translation_ms": 205.5
+    },
+    {
+      "id": 155,
+      "previous": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "ru": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "en": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "both": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "translated": true,
+      "english": "Lower the learning rate if the validation metric stops improving in torch.",
+      "translation_ms": 180.7
+    },
+    {
+      "id": 156,
+      "previous": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "ru": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "en": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "both": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "translated": true,
+      "english": "Add one axis to a grid of subplots using pyplot",
+      "translation_ms": 149.68
+    },
+    {
+      "id": 157,
+      "previous": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "ru": {
+        "result": 2,
+        "source": 2,
+        "confidence": "medium"
+      },
+      "en": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "both": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "translated": true,
+      "english": "How to create a vertical bar chart using pyplot?",
+      "translation_ms": 137.8
+    },
+    {
+      "id": 158,
+      "previous": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "ru": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "en": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "both": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "translated": true,
+      "english": "Add error bars to points on a graph with matplotlib",
+      "translation_ms": 137.96
+    },
+    {
+      "id": 159,
+      "previous": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "ru": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "en": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "both": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "translated": true,
+      "english": "Show a 2D array as an image using matplotlib",
+      "translation_ms": 149.86
+    },
+    {
+      "id": 160,
+      "previous": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "ru": {
+        "result": 2,
+        "source": 2,
+        "confidence": "medium"
+      },
+      "en": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "both": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "translated": true,
+      "english": "How to automatically adjust the spacing between subplots in matplotlib?",
+      "translation_ms": 160.91
+    },
+    {
+      "id": 161,
+      "previous": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "ru": {
+        "result": 2,
+        "source": 2,
+        "confidence": "medium"
+      },
+      "en": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "both": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "translated": true,
+      "english": "Seaborn distribution plot",
+      "translation_ms": 82.55
+    },
+    {
+      "id": 162,
+      "previous": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "ru": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "en": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "both": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "translated": true,
+      "english": "Show density estimate by group in seaborn",
+      "translation_ms": 103.97
+    },
+    {
+      "id": 163,
+      "previous": {
+        "result": 2,
+        "source": 2,
+        "confidence": "medium"
+      },
+      "ru": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "en": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "both": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "translated": true,
+      "english": "seaborn bar plot for counting observations by category",
+      "translation_ms": 137.72
+    },
+    {
+      "id": 164,
+      "previous": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "ru": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "en": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "both": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "translated": true,
+      "english": "Seaborn line plot with confidence interval",
+      "translation_ms": 114.98
+    },
+    {
+      "id": 165,
+      "previous": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "ru": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "en": {
+        "result": 2,
+        "source": 2,
+        "confidence": "medium"
+      },
+      "both": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "translated": true,
+      "english": "Interactive line chart along a time axis using Plotly Express",
+      "translation_ms": 149.42
+    },
+    {
+      "id": 166,
+      "previous": {
+        "result": 1,
+        "source": 1,
+        "confidence": "high"
+      },
+      "ru": {
+        "result": 1,
+        "source": 1,
+        "confidence": "high"
+      },
+      "en": {
+        "result": 1,
+        "source": 1,
+        "confidence": "high"
+      },
+      "both": {
+        "result": 1,
+        "source": 1,
+        "confidence": "high"
+      },
+      "translated": false,
+      "english": null,
+      "translation_ms": null
+    },
+    {
+      "id": 167,
+      "previous": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "ru": {
+        "result": 3,
+        "source": 3,
+        "confidence": "medium"
+      },
+      "en": {
+        "result": 2,
+        "source": 2,
+        "confidence": "medium"
+      },
+      "both": {
+        "result": 2,
+        "source": 2,
+        "confidence": "medium"
+      },
+      "translated": true,
+      "english": "Plotly Express map of countries filled by numerical value",
+      "translation_ms": 138.08
+    },
+    {
+      "id": 168,
+      "previous": {
+        "result": 2,
+        "source": null,
+        "confidence": "medium"
+      },
+      "ru": {
+        "result": 2,
+        "source": 2,
+        "confidence": "medium"
+      },
+      "en": {
+        "result": 3,
+        "source": 3,
+        "confidence": "medium"
+      },
+      "both": {
+        "result": 3,
+        "source": 3,
+        "confidence": "medium"
+      },
+      "translated": true,
+      "english": "Lazy loading CSV file in Polars",
+      "translation_ms": 103.44
+    },
+    {
+      "id": 169,
+      "previous": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "ru": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "en": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "both": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "translated": true,
+      "english": "Add several computed columns to a Polars DataFrame",
+      "translation_ms": 126.49
+    },
+    {
+      "id": 170,
+      "previous": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "ru": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "en": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "both": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "translated": true,
+      "english": "Save Polars DataFrame to Parquet with selected compression",
+      "translation_ms": 138.8
+    },
+    {
+      "id": 171,
+      "previous": {
+        "result": 2,
+        "source": 2,
+        "confidence": "medium"
+      },
+      "ru": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "en": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "both": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "translated": true,
+      "english": "Sort data by two columns in Polars",
+      "translation_ms": 115.73
+    },
+    {
+      "id": 172,
+      "previous": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "ru": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "en": {
+        "result": 2,
+        "source": 2,
+        "confidence": "medium"
+      },
+      "both": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "translated": true,
+      "english": "How to write an Arrow table to a Parquet file with a specified codec?",
+      "translation_ms": 205.86
+    },
+    {
+      "id": 173,
+      "previous": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "ru": {
+        "result": 3,
+        "source": 3,
+        "confidence": "medium"
+      },
+      "en": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "both": {
+        "result": 2,
+        "source": 2,
+        "confidence": "medium"
+      },
+      "translated": true,
+      "english": "Load CSV as Arrow table using pyarrow",
+      "translation_ms": 116.04
+    },
+    {
+      "id": 174,
+      "previous": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "ru": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "en": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "both": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "translated": true,
+      "english": "Find the threshold for binaryzation using Otsu's method through skimage",
+      "translation_ms": 195.97
+    },
+    {
+      "id": 175,
+      "previous": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "ru": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "en": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "both": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "translated": true,
+      "english": "How to scale an image to a specified resolution in scikit-image?",
+      "translation_ms": 184.98
+    },
+    {
+      "id": 176,
+      "previous": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "ru": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "en": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "both": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "translated": true,
+      "english": "Apply Canny edge detection algorithm in skimage to identify boundaries on an image.",
+      "translation_ms": 195.0
+    },
+    {
+      "id": 177,
+      "previous": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "ru": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "en": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "both": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "translated": true,
+      "english": "Normalize image channels by mean and standard deviation in torchvision",
+      "translation_ms": 137.96
+    },
+    {
+      "id": 178,
+      "previous": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "ru": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "en": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "both": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "translated": true,
+      "english": "Randomly flip an image horizontally with a given probability using torchvision.",
+      "translation_ms": 180.78
+    },
+    {
+      "id": 179,
+      "previous": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "ru": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "en": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "both": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "translated": true,
+      "english": "What is the class that represents the native booster model in XGBoost?",
+      "translation_ms": 194.8
+    },
+    {
+      "id": 180,
+      "previous": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "ru": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "en": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "both": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "translated": true,
+      "english": "Built-in cross-validation for boosting in XGBoost",
+      "translation_ms": 138.47
+    },
+    {
+      "id": 181,
+      "previous": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "ru": {
+        "result": 4,
+        "source": null,
+        "confidence": "medium"
+      },
+      "en": {
+        "result": 4,
+        "source": null,
+        "confidence": "medium"
+      },
+      "both": {
+        "result": 4,
+        "source": null,
+        "confidence": "medium"
+      },
+      "translated": true,
+      "english": "How to start training a booster on a dataset in LightGBM?",
+      "translation_ms": 183.65
+    },
+    {
+      "id": 182,
+      "previous": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "ru": {
+        "result": 3,
+        "source": 3,
+        "confidence": "medium"
+      },
+      "en": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "both": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "translated": true,
+      "english": "LightGBM callback to output metrics every 10th iteration",
+      "translation_ms": 172.51
+    },
+    {
+      "id": 183,
+      "previous": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "ru": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "en": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "both": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "translated": true,
+      "english": "How to use the TPE Bayesian sampler in Optuna?",
+      "translation_ms": 162.4
+    },
+    {
+      "id": 184,
+      "previous": {
+        "result": 4,
+        "source": 2,
+        "confidence": "medium"
+      },
+      "ru": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "en": {
+        "result": 2,
+        "source": 2,
+        "confidence": "medium"
+      },
+      "both": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "translated": true,
+      "english": "Cancel weak trials based on median of previous runs in Optuna",
+      "translation_ms": 172.39
+    },
+    {
+      "id": 185,
+      "previous": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "ru": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "en": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "both": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "translated": true,
+      "english": "How to reduce a large class by distance to nearest neighbors using NearMiss in imblearn?",
+      "translation_ms": 247.7
+    },
+    {
+      "id": 186,
+      "previous": {
+        "result": 4,
+        "source": 2,
+        "confidence": "medium"
+      },
+      "ru": {
+        "result": 2,
+        "source": 2,
+        "confidence": "medium"
+      },
+      "en": {
+        "result": 3,
+        "source": 3,
+        "confidence": "medium"
+      },
+      "both": {
+        "result": 2,
+        "source": 2,
+        "confidence": "medium"
+      },
+      "translated": true,
+      "english": "Increase a small class by random copying of examples in imblearn",
+      "translation_ms": 173.03
+    },
+    {
+      "id": 187,
+      "previous": {
+        "result": 3,
+        "source": 2,
+        "confidence": "medium"
+      },
+      "ru": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "en": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "both": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "translated": true,
+      "english": "Explain one prediction with a waterfall plot in SHAP",
+      "translation_ms": 149.83
+    },
+    {
+      "id": 188,
+      "previous": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "ru": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "en": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "both": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "translated": true,
+      "english": "Which explanation method in SHAP uses the Kernel SHAP approach?",
+      "translation_ms": 172.5
+    },
+    {
+      "id": 189,
+      "previous": {
+        "result": 3,
+        "source": null,
+        "confidence": "medium"
+      },
+      "ru": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "en": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "both": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "translated": true,
+      "english": "Weighted least squares in statsmodels",
+      "translation_ms": 104.33
+    },
+    {
+      "id": 190,
+      "previous": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "ru": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "en": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "both": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "translated": true,
+      "english": "Find the autocorrelation function of a time series in statsmodels",
+      "translation_ms": 171.67
+    },
+    {
+      "id": 191,
+      "previous": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "ru": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "en": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "both": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "translated": true,
+      "english": "How to save a joblib object to disk with compression?",
+      "translation_ms": 160.39
+    },
+    {
+      "id": 192,
+      "previous": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "ru": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "en": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "both": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "translated": true,
+      "english": "Load trained model from file using joblib",
+      "translation_ms": 115.53
+    },
+    {
+      "id": 193,
+      "previous": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "ru": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "en": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "both": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "translated": true,
+      "english": "Calculate node betweenness centrality in NetworkX",
+      "translation_ms": 127.11
+    },
+    {
+      "id": 194,
+      "previous": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "ru": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "en": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "both": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "translated": true,
+      "english": "Find all connected components of an undirected graph using NetworkX",
+      "translation_ms": 160.15
+    },
+    {
+      "id": 195,
+      "previous": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "ru": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "en": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "both": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "translated": true,
+      "english": "Porter stemming algorithm for English words in NLTK",
+      "translation_ms": 137.46
+    },
+    {
+      "id": 196,
+      "previous": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "ru": {
+        "result": 2,
+        "source": 2,
+        "confidence": "medium"
+      },
+      "en": {
+        "result": 2,
+        "source": 2,
+        "confidence": "medium"
+      },
+      "both": {
+        "result": 2,
+        "source": 2,
+        "confidence": "medium"
+      },
+      "translated": true,
+      "english": "Lemmatization of words using WordNet in NLTK",
+      "translation_ms": 159.53
+    },
+    {
+      "id": 197,
+      "previous": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "ru": {
+        "result": 3,
+        "source": 3,
+        "confidence": "medium"
+      },
+      "en": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "both": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "translated": true,
+      "english": "Train a topic model LDA using gensim",
+      "translation_ms": 126.43
+    },
+    {
+      "id": 198,
+      "previous": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "ru": {
+        "result": 4,
+        "source": null,
+        "confidence": "medium"
+      },
+      "en": {
+        "result": 3,
+        "source": 3,
+        "confidence": "medium"
+      },
+      "both": {
+        "result": 3,
+        "source": 3,
+        "confidence": "medium"
+      },
+      "translated": true,
+      "english": "Get vectors based on symbolic subwords from FastText in gensim",
+      "translation_ms": 171.78
+    },
+    {
+      "id": 199,
+      "previous": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "ru": {
+        "result": 2,
+        "source": 2,
+        "confidence": "medium"
+      },
+      "en": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "both": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "translated": true,
+      "english": "Take the first ten values from an infinite iterator using standard Python tools.",
+      "translation_ms": 191.78
+    },
+    {
+      "id": 200,
+      "previous": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "ru": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "en": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "both": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium"
+      },
+      "translated": true,
+      "english": "Find the pseudoinverse of a matrix using the Moore-Penrose method through numpy",
+      "translation_ms": 244.08
+    }
+  ]
+}

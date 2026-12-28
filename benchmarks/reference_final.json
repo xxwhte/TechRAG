@@ -1,0 +1,1602 @@
+[
+  {
+    "source": "python",
+    "q": "Как проверить, что в строке Python только буквы, включая кириллицу?",
+    "anchors": [
+      "str.isalpha"
+    ],
+    "kind": "natural"
+  },
+  {
+    "source": "python",
+    "q": "Хочу удалить пробельные символы только слева у строки в Python",
+    "anchors": [
+      "str.lstrip"
+    ],
+    "kind": "natural"
+  },
+  {
+    "source": "python",
+    "q": "Как узнать, есть ли в питоновской строке непечатаемые символы?",
+    "anchors": [
+      "str.isprintable"
+    ],
+    "kind": "natural"
+  },
+  {
+    "source": "python",
+    "q": "В Python ищу позицию последнего вхождения подстроки, при отсутствии нужен минус один",
+    "anchors": [
+      "str.rfind"
+    ],
+    "kind": "constraints"
+  },
+  {
+    "source": "python",
+    "q": "Как в Python разделить строку справа налево максимум на две части?",
+    "anchors": [
+      "str.rsplit"
+    ],
+    "kind": "constraints"
+  },
+  {
+    "source": "python",
+    "q": "Проверить строку в питоне на буквы и цыфры без знаков пунктуации",
+    "anchors": [
+      "str.isalnum"
+    ],
+    "kind": "typo"
+  },
+  {
+    "source": "python",
+    "q": "Как начать каждое слово в строке Python с заглавной буквы?",
+    "anchors": [
+      "str.title"
+    ],
+    "kind": "natural"
+  },
+  {
+    "source": "python",
+    "q": "Для чего нужен параметр errors в str.encode()?",
+    "anchors": [
+      "str.encode"
+    ],
+    "kind": "code"
+  },
+  {
+    "source": "python",
+    "q": "Чем дополнить строку справа пробелами до фиксированной длины в Python?",
+    "anchors": [
+      "str.ljust"
+    ],
+    "kind": "natural"
+  },
+  {
+    "source": "python",
+    "q": "Состоит ли строка целиком из пробельных символов в Python?",
+    "anchors": [
+      "str.isspace"
+    ],
+    "kind": "natural"
+  },
+  {
+    "source": "python",
+    "q": "Нужен итератор промежуточных результатов сложения чисел на Python",
+    "anchors": [
+      "itertools.accumulate"
+    ],
+    "kind": "natural"
+  },
+  {
+    "source": "python",
+    "q": "Как в itertools получить сочетания с повторениями, где порядок внутри пары не важен?",
+    "anchors": [
+      "itertools.combinations_with_replacement"
+    ],
+    "kind": "constraints"
+  },
+  {
+    "source": "python",
+    "q": "Как у итератора Python пропустить начальные элементы, пока условие истинно?",
+    "anchors": [
+      "itertools.dropwhile"
+    ],
+    "kind": "natural"
+  },
+  {
+    "source": "python",
+    "q": "Как отфильтровать один итератор в Python по значениям второго, который содержит нули и единицы?",
+    "anchors": [
+      "itertools.compress"
+    ],
+    "kind": "constraints"
+  },
+  {
+    "source": "python",
+    "q": "Как много раз выдать один и тот же обьект через итератор Python?",
+    "anchors": [
+      "itertools.repeat"
+    ],
+    "kind": "typo"
+  },
+  {
+    "source": "python",
+    "q": "Как превратить метод класса в свойство, вычисляемое один раз для каждого экземпляра?",
+    "anchors": [
+      "functools.cached_property"
+    ],
+    "kind": "natural"
+  },
+  {
+    "source": "python",
+    "q": "Чем в декораторе Python сохранить имя и описание оригинальной функции?",
+    "anchors": [
+      "functools.wraps"
+    ],
+    "kind": "natural"
+  },
+  {
+    "source": "python",
+    "q": "Можно ли в Python получить остальные операции сравнения автоматически из равенства и одного сравнения?",
+    "anchors": [
+      "functools.total_ordering"
+    ],
+    "kind": "natural"
+  },
+  {
+    "source": "python",
+    "q": "Как в pathlib взять имя файла без последнего расширения?",
+    "anchors": [
+      "pathlib.PurePath.stem"
+    ],
+    "kind": "natural"
+  },
+  {
+    "source": "python",
+    "q": "Как работает exist_ok в pathlib.Path.touch()?",
+    "anchors": [
+      "pathlib.Path.touch"
+    ],
+    "kind": "code"
+  },
+  {
+    "source": "python",
+    "q": "Как в pathlib получить домашний каталог текущего пользователя?",
+    "anchors": [
+      "pathlib.Path.home"
+    ],
+    "kind": "natural"
+  },
+  {
+    "source": "python",
+    "q": "Как с помощью pathlib узнать, указывает ли путь на символическую ссылку?",
+    "anchors": [
+      "pathlib.Path.is_symlink"
+    ],
+    "kind": "natural"
+  },
+  {
+    "source": "python",
+    "q": "Нужен флаг регулярного выражения Python, чтобы точка захватывала и перенос строки",
+    "anchors": [
+      "re.DOTALL"
+    ],
+    "kind": "constraints"
+  },
+  {
+    "source": "python",
+    "q": "Разрезать текст по регулярному выражению в Python",
+    "anchors": [
+      "re.split"
+    ],
+    "kind": "natural"
+  },
+  {
+    "source": "python",
+    "q": "Какой флаг в модуле re отключает учёт регситра?",
+    "anchors": [
+      "re.IGNORECASE"
+    ],
+    "kind": "typo"
+  },
+  {
+    "source": "python",
+    "q": "Как в Python лениво слить несколько уже отсортированных последовательностей в одну?",
+    "anchors": [
+      "heapq.merge"
+    ],
+    "kind": "constraints"
+  },
+  {
+    "source": "python",
+    "q": "Чем скопировать целое дерево каталогов в Python?",
+    "anchors": [
+      "shutil.copytree"
+    ],
+    "kind": "natural"
+  },
+  {
+    "source": "python",
+    "q": "Сколько места на диске осталось свободным, как узнать в Python?",
+    "anchors": [
+      "shutil.disk_usage"
+    ],
+    "kind": "natural"
+  },
+  {
+    "source": "python",
+    "q": "Как в Python получить объект пути текущего рабочего каталога средствами pathlib?",
+    "anchors": [
+      "pathlib.Path.cwd"
+    ],
+    "kind": "natural"
+  },
+  {
+    "source": "python",
+    "q": "Какой счётчик времени Python подойдёт для замера короткого участка кода?",
+    "anchors": [
+      "time.perf_counter"
+    ],
+    "kind": "natural"
+  },
+  {
+    "source": "python",
+    "q": "Как объединять подряд идущие одинаковые элементы итератора Python в группы?",
+    "anchors": [
+      "itertools.groupby"
+    ],
+    "kind": "natural"
+  },
+  {
+    "source": "python",
+    "q": "Где вставить число в отсортированный список Python перед всеми равными элементами?",
+    "anchors": [
+      "bisect.bisect_left"
+    ],
+    "kind": "constraints"
+  },
+  {
+    "source": "python",
+    "q": "Чем выбрать пять наименших значений из потока в стандартной библиотеке Python?",
+    "anchors": [
+      "heapq.nsmallest"
+    ],
+    "kind": "typo"
+  },
+  {
+    "source": "python",
+    "q": "Как в asyncio запретить двум корутинам одновременно заходить в критическую секцию?",
+    "anchors": [
+      "asyncio.Lock"
+    ],
+    "kind": "natural"
+  },
+  {
+    "source": "python",
+    "q": "Зачем нужен контекстный менеджер asyncio.TaskGroup?",
+    "anchors": [
+      "asyncio.TaskGroup"
+    ],
+    "kind": "code"
+  },
+  {
+    "source": "pandas",
+    "q": "Как в pandas дописать одинаковое окончание ко всем именам колонок?",
+    "anchors": [
+      "pandas.DataFrame.add_suffix"
+    ],
+    "kind": "natural"
+  },
+  {
+    "source": "pandas",
+    "q": "Мне нужны метки строк с минимумом в каждом столбце pandas",
+    "anchors": [
+      "pandas.DataFrame.idxmin"
+    ],
+    "kind": "natural"
+  },
+  {
+    "source": "pandas",
+    "q": "Как добавить новую колонку на конкретную позицию в датафрейме?",
+    "anchors": [
+      "pandas.DataFrame.insert"
+    ],
+    "kind": "natural"
+  },
+  {
+    "source": "pandas",
+    "q": "Как достать колонку pandas по имени и вернуть своё значение, если такого столбца нет?",
+    "anchors": [
+      "pandas.DataFrame.get"
+    ],
+    "kind": "constraints"
+  },
+  {
+    "source": "pandas",
+    "q": "Как перебрать строки датафрейма парами из индекса и серии?",
+    "anchors": [
+      "pandas.DataFrame.iterrows"
+    ],
+    "kind": "natural"
+  },
+  {
+    "source": "pandas",
+    "q": "Как поменять частоту временного ряда в пандасе без агрегации значенй?",
+    "anchors": [
+      "pandas.DataFrame.asfreq"
+    ],
+    "kind": "typo"
+  },
+  {
+    "source": "pandas",
+    "q": "Как в pandas оставить наблюдения за все дни ровно на девять часов утра?",
+    "anchors": [
+      "pandas.DataFrame.at_time"
+    ],
+    "kind": "constraints"
+  },
+  {
+    "source": "pandas",
+    "q": "Когда pandas.DataFrame.empty возвращает истину?",
+    "anchors": [
+      "pandas.DataFrame.empty"
+    ],
+    "kind": "code"
+  },
+  {
+    "source": "pandas",
+    "q": "Как в pandas получить одно число, равное количеству всех ячеек таблицы?",
+    "anchors": [
+      "pandas.DataFrame.size"
+    ],
+    "kind": "natural"
+  },
+  {
+    "source": "pandas",
+    "q": "Где посмотреть тип данных каждого столбца pandas?",
+    "anchors": [
+      "pandas.DataFrame.dtypes"
+    ],
+    "kind": "natural"
+  },
+  {
+    "source": "pandas",
+    "q": "Нужен накопительный максимум по столбцам таблицы pandas",
+    "anchors": [
+      "pandas.DataFrame.cummax"
+    ],
+    "kind": "natural"
+  },
+  {
+    "source": "pandas",
+    "q": "Как в pandas изменить название самого индекса?",
+    "anchors": [
+      "pandas.DataFrame.rename_axis"
+    ],
+    "kind": "natural"
+  },
+  {
+    "source": "pandas",
+    "q": "Как переставить уровни многоуровневого индекса таблицы pandas в произвольном порядке?",
+    "anchors": [
+      "pandas.DataFrame.reorder_levels"
+    ],
+    "kind": "constraints"
+  },
+  {
+    "source": "pandas",
+    "q": "Найти в pandas индекс последней строки с непустыми данными",
+    "anchors": [
+      "pandas.DataFrame.last_valid_index"
+    ],
+    "kind": "natural"
+  },
+  {
+    "source": "pandas",
+    "q": "Как сохронить таблицу pandas в формате Feather?",
+    "anchors": [
+      "pandas.DataFrame.to_feather"
+    ],
+    "kind": "typo"
+  },
+  {
+    "source": "pandas",
+    "q": "Выгрузить данные таблицы pandas в XML",
+    "anchors": [
+      "pandas.DataFrame.to_xml"
+    ],
+    "kind": "natural"
+  },
+  {
+    "source": "pandas",
+    "q": "Как в pandas задать каждому столбцу свою точность округления?",
+    "anchors": [
+      "pandas.DataFrame.round"
+    ],
+    "kind": "constraints"
+  },
+  {
+    "source": "pandas",
+    "q": "Как перемножить значения в каждом столбце pandas?",
+    "anchors": [
+      "pandas.DataFrame.prod"
+    ],
+    "kind": "natural"
+  },
+  {
+    "source": "pandas",
+    "q": "Какие значения встречаются чаще всего в каждом столбце pandas?",
+    "anchors": [
+      "pandas.DataFrame.mode"
+    ],
+    "kind": "natural"
+  },
+  {
+    "source": "pandas",
+    "q": "Как измерить асимметрию распределения по столбцам датафрейма?",
+    "anchors": [
+      "pandas.DataFrame.skew"
+    ],
+    "kind": "natural"
+  },
+  {
+    "source": "pandas",
+    "q": "Что считает pandas.DataFrame.sem()?",
+    "anchors": [
+      "pandas.DataFrame.sem"
+    ],
+    "kind": "code"
+  },
+  {
+    "source": "pandas",
+    "q": "Как назначить часовй пояс индексу pandas, у которого он ещё не задан?",
+    "anchors": [
+      "pandas.DataFrame.tz_localize"
+    ],
+    "kind": "typo"
+  },
+  {
+    "source": "pandas",
+    "q": "Как перевести уже локализованный индекс датафрейма из одного часового пояса в другой?",
+    "anchors": [
+      "pandas.DataFrame.tz_convert"
+    ],
+    "kind": "constraints"
+  },
+  {
+    "source": "pandas",
+    "q": "Как вытащить срез таблицы по выбранному уровню индекса в pandas?",
+    "anchors": [
+      "pandas.DataFrame.xs"
+    ],
+    "kind": "natural"
+  },
+  {
+    "source": "pandas",
+    "q": "Создать датафрейм pandas из списка записей с именованными полями",
+    "anchors": [
+      "pandas.DataFrame.from_records"
+    ],
+    "kind": "natural"
+  },
+  {
+    "source": "pandas",
+    "q": "Как заменить колонку pandas по порядковому номеру, если имена повторяются?",
+    "anchors": [
+      "pandas.DataFrame.isetitem"
+    ],
+    "kind": "natural"
+  },
+  {
+    "source": "pandas",
+    "q": "Хочу посчитать число непустых ячеек для каждого столбца в pandas",
+    "anchors": [
+      "pandas.DataFrame.count"
+    ],
+    "kind": "natural"
+  },
+  {
+    "source": "pandas",
+    "q": "Как вычислить строковое выражение над именами колонок в самом датафрейме?",
+    "anchors": [
+      "pandas.DataFrame.eval"
+    ],
+    "kind": "natural"
+  },
+  {
+    "source": "pandas",
+    "q": "Как в pandas.DataFrame.dot() выравниваются метки?",
+    "anchors": [
+      "pandas.DataFrame.dot"
+    ],
+    "kind": "code"
+  },
+  {
+    "source": "pandas",
+    "q": "Как сериализовать датафрейм pandas в pickle?",
+    "anchors": [
+      "pandas.DataFrame.to_pickle"
+    ],
+    "kind": "natural"
+  },
+  {
+    "source": "numpy",
+    "q": "Как узнать число ненулевых элементов в массиве NumPy?",
+    "anchors": [
+      "numpy.count_nonzero"
+    ],
+    "kind": "natural"
+  },
+  {
+    "source": "numpy",
+    "q": "В NumPy хочу ограничить каждое значение снизу и сверху, сохранив размер массива",
+    "anchors": [
+      "numpy.clip"
+    ],
+    "kind": "constraints"
+  },
+  {
+    "source": "numpy",
+    "q": "Найти размах значений массива NumPy",
+    "anchors": [
+      "numpy.ptp"
+    ],
+    "kind": "natural"
+  },
+  {
+    "source": "numpy",
+    "q": "Где находится минимальный элемент массива в NumPy?",
+    "anchors": [
+      "numpy.argmin"
+    ],
+    "kind": "natural"
+  },
+  {
+    "source": "numpy",
+    "q": "Как найти медиану в NumPy с игнорированием пропускв?",
+    "anchors": [
+      "numpy.nanmedian"
+    ],
+    "kind": "typo"
+  },
+  {
+    "source": "numpy",
+    "q": "Нужен индекс наибольшего элемента NumPy с пропуском NaN",
+    "anchors": [
+      "numpy.nanargmax"
+    ],
+    "kind": "constraints"
+  },
+  {
+    "source": "numpy",
+    "q": "Как в numpy заполнить главную диагональ на месте?",
+    "anchors": [
+      "numpy.fill_diagonal"
+    ],
+    "kind": "natural"
+  },
+  {
+    "source": "numpy",
+    "q": "Как оставить только нижний треугольник матрицы NumPy?",
+    "anchors": [
+      "numpy.tril"
+    ],
+    "kind": "natural"
+  },
+  {
+    "source": "numpy",
+    "q": "Как работает offset в numpy.trace()?",
+    "anchors": [
+      "numpy.trace"
+    ],
+    "kind": "code"
+  },
+  {
+    "source": "numpy",
+    "q": "Как в NumPy поменять местами две оси массива?",
+    "anchors": [
+      "numpy.swapaxes"
+    ],
+    "kind": "natural"
+  },
+  {
+    "source": "numpy",
+    "q": "Как повернуть матрицу NumPy на четверть оборота?",
+    "anchors": [
+      "numpy.rot90"
+    ],
+    "kind": "natural"
+  },
+  {
+    "source": "numpy",
+    "q": "Как в NumPy зеркалньо поменять порядок столбцов?",
+    "anchors": [
+      "numpy.fliplr"
+    ],
+    "kind": "typo"
+  },
+  {
+    "source": "numpy",
+    "q": "Как в numpy перевести плоский индекс в координаты многомерного массива?",
+    "anchors": [
+      "numpy.unravel_index"
+    ],
+    "kind": "natural"
+  },
+  {
+    "source": "numpy",
+    "q": "Хочу из набора координат получить индекс в одномерном представлении NumPy",
+    "anchors": [
+      "numpy.ravel_multi_index"
+    ],
+    "kind": "natural"
+  },
+  {
+    "source": "numpy",
+    "q": "Как найти отсортированное пересечение двух массивов NumPy?",
+    "anchors": [
+      "numpy.intersect1d"
+    ],
+    "kind": "natural"
+  },
+  {
+    "source": "numpy",
+    "q": "Получить уникальные элементы первого массива NumPy, которые не входят во второй",
+    "anchors": [
+      "numpy.setdiff1d"
+    ],
+    "kind": "constraints"
+  },
+  {
+    "source": "numpy",
+    "q": "Как в NumPy вычислить общую совместимую форму по нескольким кортежам размеров?",
+    "anchors": [
+      "numpy.broadcast_shapes"
+    ],
+    "kind": "natural"
+  },
+  {
+    "source": "numpy",
+    "q": "Каким аргументом в numpy.loadtxt выбираются столбцы?",
+    "anchors": [
+      "numpy.loadtxt"
+    ],
+    "kind": "code"
+  },
+  {
+    "source": "numpy",
+    "q": "Как в NumPy прочитать байты как массив без копирования?",
+    "anchors": [
+      "numpy.frombuffer"
+    ],
+    "kind": "natural"
+  },
+  {
+    "source": "numpy",
+    "q": "Выгрузить двумерный массив numpy в текстовый файл",
+    "anchors": [
+      "numpy.savetxt"
+    ],
+    "kind": "natural"
+  },
+  {
+    "source": "numpy",
+    "q": "Сохранить несколько именованных массивов NumPy в один сжатый архив",
+    "anchors": [
+      "numpy.savez_compressed"
+    ],
+    "kind": "constraints"
+  },
+  {
+    "source": "numpy",
+    "q": "Как отличить в NumPy конечные числа от бесконечнсти и NaN?",
+    "anchors": [
+      "numpy.isfinite"
+    ],
+    "kind": "typo"
+  },
+  {
+    "source": "numpy",
+    "q": "Как в NumPy посчитать взвешенное среднее?",
+    "anchors": [
+      "numpy.average"
+    ],
+    "kind": "natural"
+  },
+  {
+    "source": "numpy",
+    "q": "Нужна матрица коэффициентов корреляции Пирсона средствами NumPy",
+    "anchors": [
+      "numpy.corrcoef"
+    ],
+    "kind": "natural"
+  },
+  {
+    "source": "numpy",
+    "q": "Как в NumPy построить двумерную гистограмму для двух переменных?",
+    "anchors": [
+      "numpy.histogram2d"
+    ],
+    "kind": "natural"
+  },
+  {
+    "source": "numpy",
+    "q": "Как в numpy точно посчитать натуральный логарифм единицы плюс очень маленькое число?",
+    "anchors": [
+      "numpy.log1p"
+    ],
+    "kind": "constraints"
+  },
+  {
+    "source": "numpy",
+    "q": "Как в NumPy подсчитать рабочие дни между датами?",
+    "anchors": [
+      "numpy.busday_count"
+    ],
+    "kind": "natural"
+  },
+  {
+    "source": "numpy",
+    "q": "Можно ли временно отключить предупреждения через numpy.errstate?",
+    "anchors": [
+      "numpy.errstate"
+    ],
+    "kind": "code"
+  },
+  {
+    "source": "sklearn",
+    "q": "Как в sklearn отмасштабировать разреженные признаки по максимальному модулю без центрирования?",
+    "anchors": [
+      "sklearn.preprocessing.MaxAbsScaler"
+    ],
+    "kind": "constraints"
+  },
+  {
+    "source": "sklearn",
+    "q": "Как разбивать непрерывные признаки на интервалы в sklearn через трансформер?",
+    "anchors": [
+      "sklearn.preprocessing.KBinsDiscretizer"
+    ],
+    "kind": "natural"
+  },
+  {
+    "source": "sklearn",
+    "q": "Как закодировать категории в sklearn при помощи целевй переменной?",
+    "anchors": [
+      "sklearn.preprocessing.TargetEncoder"
+    ],
+    "kind": "typo"
+  },
+  {
+    "source": "sklearn",
+    "q": "Как в sklearn приблизить распределение признака к нормальному степенным преобразованием?",
+    "anchors": [
+      "sklearn.preprocessing.PowerTransformer"
+    ],
+    "kind": "natural"
+  },
+  {
+    "source": "sklearn",
+    "q": "Какой трансформер sklearn заменяет значения нулями и единицами по порогу?",
+    "anchors": [
+      "sklearn.preprocessing.Binarizer"
+    ],
+    "kind": "natural"
+  },
+  {
+    "source": "sklearn",
+    "q": "Как в sklearn на каждой итерации оставлять для проверки одну целую группу?",
+    "anchors": [
+      "sklearn.model_selection.LeaveOneGroupOut"
+    ],
+    "kind": "constraints"
+  },
+  {
+    "source": "sklearn",
+    "q": "Я уже назначил каждому наблюдению номер фолда, как передать это разбиение в sklearn?",
+    "anchors": [
+      "sklearn.model_selection.PredefinedSplit"
+    ],
+    "kind": "natural"
+  },
+  {
+    "source": "sklearn",
+    "q": "Повторить стратифицированную кросс-валидацию несколько раз с разными разбиениями в sklearn",
+    "anchors": [
+      "sklearn.model_selection.RepeatedStratifiedKFold"
+    ],
+    "kind": "constraints"
+  },
+  {
+    "source": "sklearn",
+    "q": "Как устроен случайный выбор параметров в sklearn.model_selection.ParameterSampler?",
+    "anchors": [
+      "sklearn.model_selection.ParameterSampler"
+    ],
+    "kind": "code"
+  },
+  {
+    "source": "sklearn",
+    "q": "Как в sklearn понять, лучше ли модель случайного угадывания, перемешивая целевые метки?",
+    "anchors": [
+      "sklearn.model_selection.permutation_test_score"
+    ],
+    "kind": "natural"
+  },
+  {
+    "source": "sklearn",
+    "q": "Как измерить в sklearn сходство двух кластеризаций индексом Рэнда с поправкой на случайность?",
+    "anchors": [
+      "sklearn.metrics.adjusted_rand_score"
+    ],
+    "kind": "natural"
+  },
+  {
+    "source": "sklearn",
+    "q": "Хочу узнать долю ошибочно предсказаных меток по Хэммингу в sklearn",
+    "anchors": [
+      "sklearn.metrics.hamming_loss"
+    ],
+    "kind": "typo"
+  },
+  {
+    "source": "sklearn",
+    "q": "Нужна оценка Брайера для вероятностей классов в sklearn",
+    "anchors": [
+      "sklearn.metrics.brier_score_loss"
+    ],
+    "kind": "natural"
+  },
+  {
+    "source": "sklearn",
+    "q": "Чем в sklearn измерить согласие двух экспертов с помощью каппы Коэна?",
+    "anchors": [
+      "sklearn.metrics.cohen_kappa_score"
+    ],
+    "kind": "natural"
+  },
+  {
+    "source": "sklearn",
+    "q": "Как в sklearn получить среднюю точность по порогам с весами по приросту полноты?",
+    "anchors": [
+      "sklearn.metrics.average_precision_score"
+    ],
+    "kind": "constraints"
+  },
+  {
+    "source": "sklearn",
+    "q": "Как вывести список доступных названий метрик для оценки моделей в sklearn?",
+    "anchors": [
+      "sklearn.metrics.get_scorer_names"
+    ],
+    "kind": "natural"
+  },
+  {
+    "source": "sklearn",
+    "q": "Как выделить независимые компоненты в sklearn?",
+    "anchors": [
+      "sklearn.decomposition.FastICA"
+    ],
+    "kind": "natural"
+  },
+  {
+    "source": "sklearn",
+    "q": "Каким классом sklearn факторизовать матрицу на два неотрицательных множителя?",
+    "anchors": [
+      "sklearn.decomposition.NMF"
+    ],
+    "kind": "natural"
+  },
+  {
+    "source": "sklearn",
+    "q": "Хочу нелинейный метод главных компонент с ядром в sklearn",
+    "anchors": [
+      "sklearn.decomposition.KernelPCA"
+    ],
+    "kind": "natural"
+  },
+  {
+    "source": "sklearn",
+    "q": "Как запустить спектралную кластеризацию в sklearn?",
+    "anchors": [
+      "sklearn.cluster.SpectralClustering"
+    ],
+    "kind": "typo"
+  },
+  {
+    "source": "sklearn",
+    "q": "Что означает threshold в sklearn.cluster.Birch?",
+    "anchors": [
+      "sklearn.cluster.Birch"
+    ],
+    "kind": "code"
+  },
+  {
+    "source": "sklearn",
+    "q": "Где в sklearn найти кластеризацию на основе упорядочивания точек по плотности?",
+    "anchors": [
+      "sklearn.cluster.OPTICS"
+    ],
+    "kind": "natural"
+  },
+  {
+    "source": "torch",
+    "q": "Какой слой PyTorch применяет одномерную свёртку к последовательности?",
+    "anchors": [
+      "torch.nn.Conv1d"
+    ],
+    "kind": "natural"
+  },
+  {
+    "source": "torch",
+    "q": "Хочу обрабатывать объёмные данные трёхмерной свёрткой в PyTorch",
+    "anchors": [
+      "torch.nn.Conv3d"
+    ],
+    "kind": "natural"
+  },
+  {
+    "source": "torch",
+    "q": "Как использовать running_mean в torch.nn.BatchNorm1d?",
+    "anchors": [
+      "torch.nn.BatchNorm1d"
+    ],
+    "kind": "code"
+  },
+  {
+    "source": "torch",
+    "q": "Где в PyTorch модуль двоичной кросс-энтропии для готовых вероятностей после сигмоиды?",
+    "anchors": [
+      "torch.nn.BCELoss"
+    ],
+    "kind": "constraints"
+  },
+  {
+    "source": "torch",
+    "q": "Как задать функцию потерь Хьюбера в PyTorch через класс?",
+    "anchors": [
+      "torch.nn.HuberLoss"
+    ],
+    "kind": "natural"
+  },
+  {
+    "source": "torch",
+    "q": "Как построить рекурентную сеть с управляемыми блоками GRU средствами PyTorch?",
+    "anchors": [
+      "torch.nn.GRU"
+    ],
+    "kind": "typo"
+  },
+  {
+    "source": "torch",
+    "q": "Как в PyTorch создать модуль гауссовой линейной активации?",
+    "anchors": [
+      "torch.nn.GELU"
+    ],
+    "kind": "natural"
+  },
+  {
+    "source": "torch",
+    "q": "Как вставить в модель PyTorch слой, возвращающий вход без изменений?",
+    "anchors": [
+      "torch.nn.Identity"
+    ],
+    "kind": "natural"
+  },
+  {
+    "source": "torch",
+    "q": "Как при обучении сети PyTorch случайно обнулять целиком каналы двумерной карты признаков?",
+    "anchors": [
+      "torch.nn.Dropout2d"
+    ],
+    "kind": "constraints"
+  },
+  {
+    "source": "torch",
+    "q": "Как в PyTorch получить максимумы по областям картинки для заранее заданного размера выхода?",
+    "anchors": [
+      "torch.nn.AdaptiveMaxPool2d"
+    ],
+    "kind": "natural"
+  },
+  {
+    "source": "torch",
+    "q": "Нужен модуль потерь для распознавания речи без покадровой разметки в PyTorch",
+    "anchors": [
+      "torch.nn.CTCLoss"
+    ],
+    "kind": "natural"
+  },
+  {
+    "source": "torch",
+    "q": "Как в PyTorch применить билинейное преобразование к двум входам?",
+    "anchors": [
+      "torch.nn.Bilinear"
+    ],
+    "kind": "natural"
+  },
+  {
+    "source": "torch",
+    "q": "Каким слоем в PyTorch перемешивать каналы между групами?",
+    "anchors": [
+      "torch.nn.ChannelShuffle"
+    ],
+    "kind": "typo"
+  },
+  {
+    "source": "torch",
+    "q": "Какая нормализация в PyTorch считает статистики по каждому изображению и каналу отдельно?",
+    "anchors": [
+      "torch.nn.InstanceNorm2d"
+    ],
+    "kind": "natural"
+  },
+  {
+    "source": "torch",
+    "q": "Как влияет margin в torch.nn.CosineEmbeddingLoss?",
+    "anchors": [
+      "torch.nn.CosineEmbeddingLoss"
+    ],
+    "kind": "code"
+  },
+  {
+    "source": "scipy",
+    "q": "Как сделать преобразование Бокса и Кокса в scipy?",
+    "anchors": [
+      "scipy.stats.boxcox"
+    ],
+    "kind": "natural"
+  },
+  {
+    "source": "scipy",
+    "q": "Как в scipy объединить уровни значимости независимых тестов?",
+    "anchors": [
+      "scipy.stats.combine_pvalues"
+    ],
+    "kind": "natural"
+  },
+  {
+    "source": "scipy",
+    "q": "Чем в scipy проверить равенство дисперсий критерием Бартлетта?",
+    "anchors": [
+      "scipy.stats.bartlett"
+    ],
+    "kind": "natural"
+  },
+  {
+    "source": "scipy",
+    "q": "Как в scipy корректно усреднить углы на окружнсти?",
+    "anchors": [
+      "scipy.stats.circmean"
+    ],
+    "kind": "typo"
+  },
+  {
+    "source": "scipy",
+    "q": "Как в scipy проверить согласие частот с ожидаемыми по критерию хи-квадрат?",
+    "anchors": [
+      "scipy.stats.chisquare"
+    ],
+    "kind": "natural"
+  },
+  {
+    "source": "scipy",
+    "q": "Для чего нужен loc в scipy.stats.binom?",
+    "anchors": [
+      "scipy.stats.binom"
+    ],
+    "kind": "code"
+  },
+  {
+    "source": "scipy",
+    "q": "Как в scipy разбить наблюдения на интервалы и получить медиану значений в каждом?",
+    "anchors": [
+      "scipy.stats.binned_statistic"
+    ],
+    "kind": "constraints"
+  },
+  {
+    "source": "scipy",
+    "q": "Как вычислить энтропию Шеннона для дискретного распределения в scipy?",
+    "anchors": [
+      "scipy.stats.entropy"
+    ],
+    "kind": "natural"
+  },
+  {
+    "source": "scipy",
+    "q": "Как в scipy выполнить непараметрический тест Бруннера и Мунцеля?",
+    "anchors": [
+      "scipy.stats.brunnermunzel"
+    ],
+    "kind": "natural"
+  },
+  {
+    "source": "scipy",
+    "q": "Какая функция scipy проверяет распределение критерием Андерсона и Дарлинга?",
+    "anchors": [
+      "scipy.stats.anderson"
+    ],
+    "kind": "natural"
+  },
+  {
+    "source": "torchvision",
+    "q": "Как в torchvision вырезать центральную часть изображения по заданному размеру?",
+    "anchors": [
+      "torchvision.transforms.CenterCrop"
+    ],
+    "kind": "natural"
+  },
+  {
+    "source": "torchvision",
+    "q": "Как получить сразу четыре угловых фрагмента и центр картинки в torchvision?",
+    "anchors": [
+      "torchvision.transforms.FiveCrop"
+    ],
+    "kind": "natural"
+  },
+  {
+    "source": "torchvision",
+    "q": "Как в torchvision сделать гаусово размытие изображения?",
+    "anchors": [
+      "torchvision.transforms.GaussianBlur"
+    ],
+    "kind": "typo"
+  },
+  {
+    "source": "torchvision",
+    "q": "Хочу с одной вероятностью применять целую цепочку преобразований torchvision",
+    "anchors": [
+      "torchvision.transforms.RandomApply"
+    ],
+    "kind": "constraints"
+  },
+  {
+    "source": "torchvision",
+    "q": "Как в torchvision преобразовать цветное изображение в оттенки серого?",
+    "anchors": [
+      "torchvision.transforms.Grayscale"
+    ],
+    "kind": "natural"
+  },
+  {
+    "source": "xgboost",
+    "q": "В XGBoost нужно нарисовать график важности признаков",
+    "anchors": [
+      "xgboost.plot_importance"
+    ],
+    "kind": "natural"
+  },
+  {
+    "source": "xgboost",
+    "q": "Какой класс XGBoost обучает случайный лес для задачи регрессии?",
+    "anchors": [
+      "xgboost.XGBRFRegressor"
+    ],
+    "kind": "natural"
+  },
+  {
+    "source": "xgboost",
+    "q": "Как в XGBoost временно изменить глобальные настройки и восстановить их после выхода из блока?",
+    "anchors": [
+      "xgboost.config_context"
+    ],
+    "kind": "constraints"
+  },
+  {
+    "source": "xgboost",
+    "q": "Как выбрать дерево в xgboost.to_graphviz()?",
+    "anchors": [
+      "xgboost.to_graphviz"
+    ],
+    "kind": "code"
+  },
+  {
+    "source": "lightgbm",
+    "q": "Как в LightGBM показать кривую изменения метрики по итерациям?",
+    "anchors": [
+      "lightgbm.plot_metric"
+    ],
+    "kind": "natural"
+  },
+  {
+    "source": "lightgbm",
+    "q": "Как из обученного LightGBM нарисовать одно дерево?",
+    "anchors": [
+      "lightgbm.plot_tree"
+    ],
+    "kind": "natural"
+  },
+  {
+    "source": "lightgbm",
+    "q": "Мне нужен колбэк LightGBM для записи результатов в словарь",
+    "anchors": [
+      "lightgbm.record_evaluation"
+    ],
+    "kind": "natural"
+  },
+  {
+    "source": "lightgbm",
+    "q": "Чем менять скорость обученя после каждой итерации в LightGBM?",
+    "anchors": [
+      "lightgbm.reset_parameter"
+    ],
+    "kind": "typo"
+  },
+  {
+    "source": "optuna",
+    "q": "Как в Optuna получить имена всех исследований в хранилище?",
+    "anchors": [
+      "optuna.get_all_study_names"
+    ],
+    "kind": "natural"
+  },
+  {
+    "source": "optuna",
+    "q": "Как перенести копию исследования Optuna в другое хранилище?",
+    "anchors": [
+      "optuna.copy_study"
+    ],
+    "kind": "natural"
+  },
+  {
+    "source": "optuna",
+    "q": "Какое исключение в Optuna нужно выбросить для отсечения неудачной попытки?",
+    "anchors": [
+      "optuna.TrialPruned"
+    ],
+    "kind": "natural"
+  },
+  {
+    "source": "optuna",
+    "q": "Какие параметры принимает optuna.delete_study?",
+    "anchors": [
+      "optuna.delete_study"
+    ],
+    "kind": "code"
+  },
+  {
+    "source": "imblearn",
+    "q": "Как в imblearn синтезировать редкий класс, если часть столбцов числовые, а часть категориальные?",
+    "anchors": [
+      "imblearn.over_sampling.SMOTENC"
+    ],
+    "kind": "constraints"
+  },
+  {
+    "source": "imblearn",
+    "q": "Нужен вариант SMOTE для целиком категориальных данных в imblearn",
+    "anchors": [
+      "imblearn.over_sampling.SMOTEN"
+    ],
+    "kind": "natural"
+  },
+  {
+    "source": "imblearn",
+    "q": "Как в imblearn удалить пары Томека у границы класов?",
+    "anchors": [
+      "imblearn.under_sampling.TomekLinks"
+    ],
+    "kind": "typo"
+  },
+  {
+    "source": "imblearn",
+    "q": "Чем в imblearn уменьшить большой класс с помощью центров кластеров?",
+    "anchors": [
+      "imblearn.under_sampling.ClusterCentroids"
+    ],
+    "kind": "natural"
+  },
+  {
+    "source": "shap",
+    "q": "Какой объяснитель SHAP предназначен специально для глубоких нейросетей?",
+    "anchors": [
+      "shap.DeepExplainer"
+    ],
+    "kind": "natural"
+  },
+  {
+    "source": "shap",
+    "q": "Хочу объяснить предсказания линейной модели через SHAP",
+    "anchors": [
+      "shap.LinearExplainer"
+    ],
+    "kind": "natural"
+  },
+  {
+    "source": "shap",
+    "q": "Какой класс SHAP оценивает вклад признаков с помощью перестановок?",
+    "anchors": [
+      "shap.PermutationExplainer"
+    ],
+    "kind": "natural"
+  },
+  {
+    "source": "shap",
+    "q": "Чем в SHAP точно вычислить значения полным перебором для небольшого числа признаков?",
+    "anchors": [
+      "shap.ExactExplainer"
+    ],
+    "kind": "natural"
+  },
+  {
+    "source": "statsmodels",
+    "q": "Как из statsmodels получить набор данных по имени из пакета R?",
+    "anchors": [
+      "statsmodels.datasets.get_rdataset"
+    ],
+    "kind": "natural"
+  },
+  {
+    "source": "statsmodels",
+    "q": "Как узнать путь к кэшу наборов данных statsmodels?",
+    "anchors": [
+      "statsmodels.datasets.get_data_home"
+    ],
+    "kind": "natural"
+  },
+  {
+    "source": "statsmodels",
+    "q": "Где описана очистка кэша наборов данных в statsmodels?",
+    "anchors": [
+      "statsmodels.datasets.clear_data_home"
+    ],
+    "kind": "natural"
+  },
+  {
+    "source": "statsmodels",
+    "q": "Что загружает statsmodels.datasets.webuse?",
+    "anchors": [
+      "statsmodels.datasets.webuse"
+    ],
+    "kind": "code"
+  },
+  {
+    "source": "matplotlib",
+    "q": "Как в pyplot закрасить вертикальную полосу между двумя координатами?",
+    "anchors": [
+      "matplotlib.pyplot.axvspan"
+    ],
+    "kind": "natural"
+  },
+  {
+    "source": "matplotlib",
+    "q": "Как добавить цветовую шклу к рисунку в matplotlib?",
+    "anchors": [
+      "matplotlib.pyplot.colorbar"
+    ],
+    "kind": "typo"
+  },
+  {
+    "source": "matplotlib",
+    "q": "Как вывести значения над столбцами диаграммы через pyplot?",
+    "anchors": [
+      "matplotlib.pyplot.bar_label"
+    ],
+    "kind": "natural"
+  },
+  {
+    "source": "matplotlib",
+    "q": "Как в matplotlib построить линии уровня с заливкой пространства между ними?",
+    "anchors": [
+      "matplotlib.pyplot.contourf"
+    ],
+    "kind": "constraints"
+  },
+  {
+    "source": "seaborn",
+    "q": "Как показать точки по категориям в seaborn так, чтобы маркеры не перекрывались?",
+    "anchors": [
+      "seaborn.swarmplot"
+    ],
+    "kind": "constraints"
+  },
+  {
+    "source": "seaborn",
+    "q": "Нанести линию регрессии на график рассеяния в seaborn",
+    "anchors": [
+      "seaborn.regplot"
+    ],
+    "kind": "natural"
+  },
+  {
+    "source": "seaborn",
+    "q": "Как получить один из демонстрационных датасетов seaborn?",
+    "anchors": [
+      "seaborn.load_dataset"
+    ],
+    "kind": "natural"
+  },
+  {
+    "source": "seaborn",
+    "q": "Как разместить легенду seaborn в другом месте после построения?",
+    "anchors": [
+      "seaborn.move_legend"
+    ],
+    "kind": "natural"
+  },
+  {
+    "source": "plotly",
+    "q": "Как быстро сделать трёхмерную точечную диаграмму через plotly express?",
+    "anchors": [
+      "plotly.express.scatter_3d"
+    ],
+    "kind": "natural"
+  },
+  {
+    "source": "plotly",
+    "q": "Нужен интерактивный график параллельных координат в Plotly Express",
+    "anchors": [
+      "plotly.express.parallel_coordinates"
+    ],
+    "kind": "natural"
+  },
+  {
+    "source": "plotly",
+    "q": "Как в plotly.express.imshow настроить палитру?",
+    "anchors": [
+      "plotly.express.imshow"
+    ],
+    "kind": "code"
+  },
+  {
+    "source": "plotly",
+    "q": "Как построить график воронки продаж через плотли експресс?",
+    "anchors": [
+      "plotly.express.funnel"
+    ],
+    "kind": "typo"
+  },
+  {
+    "source": "polars",
+    "q": "Как объединить несколько таблиц в Polars одной функцией?",
+    "anchors": [
+      "polars.concat"
+    ],
+    "kind": "natural"
+  },
+  {
+    "source": "polars",
+    "q": "Как в Polars запустить сразу несколько ленивых планов вычисления и получить список результатов?",
+    "anchors": [
+      "polars.collect_all"
+    ],
+    "kind": "constraints"
+  },
+  {
+    "source": "polars",
+    "q": "Как посмотреть сведения о сборке установленного Polars?",
+    "anchors": [
+      "polars.build_info"
+    ],
+    "kind": "natural"
+  },
+  {
+    "source": "pyarrow",
+    "q": "Как из списка Python сделать одномерный массив Arrow через PyArrow?",
+    "anchors": [
+      "pyarrow.array"
+    ],
+    "kind": "natural"
+  },
+  {
+    "source": "pyarrow",
+    "q": "Чем в PyArrow читать буфер в памяти как файл?",
+    "anchors": [
+      "pyarrow.BufferReader"
+    ],
+    "kind": "natural"
+  },
+  {
+    "source": "pyarrow",
+    "q": "Как в PyArrow писать данные в расширяемый буфер памяти?",
+    "anchors": [
+      "pyarrow.BufferOutputStream"
+    ],
+    "kind": "natural"
+  },
+  {
+    "source": "joblib",
+    "q": "Где в joblib задать общие настройки параллелизма для вложенных вызовов через контекстный менеджер?",
+    "anchors": [
+      "joblib.parallel_config"
+    ],
+    "kind": "constraints"
+  },
+  {
+    "source": "joblib",
+    "q": "Как в joblib получить стабильный хеш Python-объекта для кэширования?",
+    "anchors": [
+      "joblib.hash"
+    ],
+    "kind": "natural"
+  },
+  {
+    "source": "joblib",
+    "q": "Как подключить собственный механизм параллельного исполнения в joblib?",
+    "anchors": [
+      "joblib.register_parallel_backend"
+    ],
+    "kind": "natural"
+  },
+  {
+    "source": "networkx",
+    "q": "Как в NetworkX для простого графа перебрать соседей вершины?",
+    "anchors": [
+      "networkx.Graph.neighbors"
+    ],
+    "kind": "natural"
+  },
+  {
+    "source": "networkx",
+    "q": "Как в NetworkX добавить сразу несколько взвешенных рёбер из списка троек?",
+    "anchors": [
+      "networkx.Graph.add_weighted_edges_from"
+    ],
+    "kind": "natural"
+  },
+  {
+    "source": "networkx",
+    "q": "Что вернёт networkx.Graph.number_of_edges() без аргументов?",
+    "anchors": [
+      "networkx.Graph.number_of_edges"
+    ],
+    "kind": "code"
+  },
+  {
+    "source": "nltk",
+    "q": "Как в NLTK найти устойчивые сочетания из двух слов?",
+    "anchors": [
+      "nltk.collocations.BigramCollocationFinder"
+    ],
+    "kind": "natural"
+  },
+  {
+    "source": "nltk",
+    "q": "Чем искать в NLTK устойчвые сочетания из трёх слов?",
+    "anchors": [
+      "nltk.collocations.TrigramCollocationFinder"
+    ],
+    "kind": "typo"
+  },
+  {
+    "source": "nltk",
+    "q": "Как с помощью NLTK выделить именованные сущности в размеченном предложении?",
+    "anchors": [
+      "nltk.chunk.ne_chunk"
+    ],
+    "kind": "natural"
+  },
+  {
+    "source": "gensim",
+    "q": "Какой класс в gensim моделирует распределение тем по авторам документов?",
+    "anchors": [
+      "gensim.models.atmodel.AuthorTopicModel"
+    ],
+    "kind": "natural"
+  },
+  {
+    "source": "gensim",
+    "q": "Как в gensim представить документ с тегами для обучения Doc2Vec?",
+    "anchors": [
+      "gensim.models.doc2vec.TaggedDocument"
+    ],
+    "kind": "natural"
+  },
+  {
+    "source": "skimage",
+    "q": "Как в skimage применить фильтр Габора к изображению?",
+    "anchors": [
+      "skimage.filters.gabor"
+    ],
+    "kind": "natural"
+  },
+  {
+    "source": "skimage",
+    "q": "Чем в skimage выполнить медианную фильтрацию для удаления импульсного шума?",
+    "anchors": [
+      "skimage.filters.median"
+    ],
+    "kind": "natural"
+  }
+]
