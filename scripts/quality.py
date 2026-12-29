@@ -253,6 +253,48 @@ document.getElementById('qwen-filter').onchange=event=>{{
 </script>"""
 
 
+def documentation_results():
+    ranking = load("final-ranking")
+    audit = load("documentation-answers")
+    modes = load("release-modes")
+    if any(ranking[k] != audit[k] or modes[k] != audit[k] for k in ("code", "sha256", "prompts", "corpus")):
+        raise ValueError("Incompatible documentation experiments")
+    summary = audit["summary"]
+    n = summary["questions"]
+    if len(ranking["rows"]) != n or len(modes["rows"]) != n:
+        raise ValueError("Question count changed")
+    rows = []
+    for key, name in (
+        ("lexical", "Документация · по словам"),
+        ("docs_fast", "Документация · быстрый с E5"),
+        ("all_fast", "Всё · быстрый без Qwen"),
+        ("all_hints", "Всё · быстрый с подсказками Qwen"),
+        ("docs_hints", "Документация · быстрый с подсказками Qwen"),
+        ("all_auto", "Всё · автовыбор с Qwen"),
+        ("docs_auto", "Документация · автовыбор с Qwen"),
+        ("baseline", "Документация · глубокий с Qwen"),
+        ("learned", "Документация · глубокий с Qwen и CatBoost"),
+    ):
+        m = (modes if key in modes["metrics"] else ranking)["metrics"][key]
+        recall = f"{100 * m['top5'] / n:.1f}".replace(".", ",")
+        rows.append(f"<tr><td>{name}</td><td>{m['top1']}</td><td>{m['top5']}</td><td>{recall}%</td></tr>")
+    return f"""
+<h2>Поиск по документации Python и библиотек</h2>
+<p>На {n} вопросах сравнили режимы поиска. Для каждого вопроса заранее выбрали нужный раздел.
+Набор использовался при разборе ошибок. В столбцах показано, сколько раз раздел был первым или вошёл в пятёрку.
+Глубокий поиск учитывал исходный вопрос и перевод Qwen, когда он был доступен.</p>
+<div class="scroll"><table><thead><tr><th>Режим</th><th>Первое место</th><th>В пятёрке</th>
+<th>Recall@5</th></tr></thead><tbody>{"".join(rows)}</tbody></table></div>
+<p>Отдельно проверили ответы Qwen3-4B с обычной сортировкой и сохранёнными подсказками для поиска.
+По {n} запросам получили {summary["generated"]} объяснений.
+Выдач только с цитатами — {summary["quotes_only"]}, без ответа — {summary["empty"]}.</p>
+<p>В {summary["target_cited"]} объяснениях была ссылка на выбранный раздел. На дополнительных вопросах
+без ответа сервис воздержался в {summary["negative_empty"]} случаях из {summary["negatives"]}.</p>
+<p class="warn">Совпадение ссылки не гарантирует правильность объяснения.
+Сверяйте выбранный метод, направление операции и параметры с документацией.</p>
+"""
+
+
 def render():
     retrieval, old, new, held = (
         load(name) for name in ("fusion", "qwen-baseline", "qwen-hybrid", "holdout-hybrid")
@@ -279,7 +321,8 @@ def render():
         + f"""
 <header>TECHRAG &nbsp; / &nbsp; ЛОКАЛЬНЫЕ ЭКСПЕРИМЕНТЫ</header>
 <h1>Как TechRAG ищет и отвечает</h1>
-<a href="#qwen">Сравнение ответов Qwen3 с разными режимами поиска ↓</a>
+<a href="#qwen">Сравнение ответов Qwen3 по статьям ↓</a>
+{documentation_results()}
 {semantic_results(full["index"])}
 {qwen_results()}
 <h2>Сравнение методов поиска</h2>

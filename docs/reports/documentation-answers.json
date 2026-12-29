@@ -1,0 +1,3682 @@
+{
+  "sha256": "6e471651e530a19c5e74aed1fca958bffb21becc76e362b86697d59b57d985cb",
+  "prompts": "e2d0be71ec069d2cf04bd41156672bcacb614b2a8a203f175e450396cd4521e7",
+  "code": "4c40c699fdb0cbbf7815cf6a7891f17fffd3126e501eef9db6688b67caec6a9e",
+  "version": "1.8.0",
+  "corpus": "b2814fe718e277023b1fb3b4059175045efae8c9add6790029811675aa5c7edd",
+  "gpu": true,
+  "negative_questions": [
+    "Какая завтра погода в Москве?",
+    "Как приготовить борщ?",
+    "Сколько сейчас стоит билет до Казани?",
+    "Как вызвать np.nonexistent_zzz()?",
+    "Есть ли метод pandas.DataFrame.teleport_rows()?"
+  ],
+  "summary": {
+    "questions": 200,
+    "statuses": {
+      "rejected": 9,
+      "answered": 186,
+      "no_context": 5
+    },
+    "generated": 186,
+    "quotes_only": 0,
+    "empty": 14,
+    "retrieved": 163,
+    "target_cited": 149,
+    "citations": 241,
+    "evidence": 285,
+    "negatives": 5,
+    "negative_empty": 5,
+    "median_ms": 2103.5
+  },
+  "rows": [
+    {
+      "id": 1,
+      "kind": "empty",
+      "status": "rejected",
+      "target_cited": false,
+      "retrieved": null,
+      "search_ms": 105,
+      "answer_ms": 14759,
+      "elapsed_ms": 14864,
+      "citations": []
+    },
+    {
+      "id": 2,
+      "kind": "qwen",
+      "status": "answered",
+      "target_cited": true,
+      "retrieved": 2,
+      "search_ms": 108,
+      "answer_ms": 1612,
+      "elapsed_ms": 1720,
+      "citations": [
+        {
+          "id": 1,
+          "url": "https://docs.python.org/3.11/library/stdtypes.html#str.removeprefix",
+          "quotes": 1
+        },
+        {
+          "id": 2,
+          "url": "https://docs.python.org/3.11/library/stdtypes.html#str.lstrip",
+          "quotes": 1
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "kind": "qwen",
+      "status": "answered",
+      "target_cited": true,
+      "retrieved": 1,
+      "search_ms": 105,
+      "answer_ms": 2691,
+      "elapsed_ms": 2797,
+      "citations": [
+        {
+          "id": 1,
+          "url": "https://docs.python.org/3.11/library/stdtypes.html#str.isprintable",
+          "quotes": 1
+        },
+        {
+          "id": 3,
+          "url": "https://docs.python.org/3.11/c-api/unicode.html#c.Py_UNICODE_ISPRINTABLE",
+          "quotes": 1
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "kind": "qwen",
+      "status": "answered",
+      "target_cited": true,
+      "retrieved": 2,
+      "search_ms": 104,
+      "answer_ms": 1952,
+      "elapsed_ms": 2056,
+      "citations": [
+        {
+          "id": 1,
+          "url": "https://docs.python.org/3.11/library/re.html#re.Match.end",
+          "quotes": 1
+        },
+        {
+          "id": 2,
+          "url": "https://docs.python.org/3.11/library/stdtypes.html#str.rfind",
+          "quotes": 1
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "kind": "qwen",
+      "status": "answered",
+      "target_cited": true,
+      "retrieved": 2,
+      "search_ms": 40,
+      "answer_ms": 1545,
+      "elapsed_ms": 1584,
+      "citations": [
+        {
+          "id": 2,
+          "url": "https://docs.python.org/3.11/library/stdtypes.html#str.rsplit",
+          "quotes": 1
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "kind": "empty",
+      "status": "no_context",
+      "target_cited": false,
+      "retrieved": null,
+      "search_ms": 102,
+      "answer_ms": 0,
+      "elapsed_ms": 102,
+      "citations": []
+    },
+    {
+      "id": 7,
+      "kind": "qwen",
+      "status": "answered",
+      "target_cited": true,
+      "retrieved": 2,
+      "search_ms": 136,
+      "answer_ms": 2233,
+      "elapsed_ms": 2369,
+      "citations": [
+        {
+          "id": 2,
+          "url": "https://docs.python.org/3.11/library/stdtypes.html#str.title",
+          "quotes": 2
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "kind": "qwen",
+      "status": "answered",
+      "target_cited": true,
+      "retrieved": 1,
+      "search_ms": 12,
+      "answer_ms": 2065,
+      "elapsed_ms": 2077,
+      "citations": [
+        {
+          "id": 1,
+          "url": "https://docs.python.org/3.11/library/stdtypes.html#str.encode",
+          "quotes": 2
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "kind": "qwen",
+      "status": "answered",
+      "target_cited": true,
+      "retrieved": 3,
+      "search_ms": 13,
+      "answer_ms": 1405,
+      "elapsed_ms": 1418,
+      "citations": [
+        {
+          "id": 1,
+          "url": "https://docs.python.org/3.11/library/stdtypes.html#str.ljust",
+          "quotes": 1
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "kind": "qwen",
+      "status": "answered",
+      "target_cited": true,
+      "retrieved": 1,
+      "search_ms": 128,
+      "answer_ms": 1151,
+      "elapsed_ms": 1278,
+      "citations": [
+        {
+          "id": 1,
+          "url": "https://docs.python.org/3.11/library/stdtypes.html#str.isspace",
+          "quotes": 1
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "kind": "qwen",
+      "status": "answered",
+      "target_cited": false,
+      "retrieved": null,
+      "search_ms": 62,
+      "answer_ms": 1823,
+      "elapsed_ms": 1885,
+      "citations": [
+        {
+          "id": 1,
+          "url": "https://docs.python.org/3.11/library/stdtypes.html#iterator.__next__",
+          "quotes": 1
+        },
+        {
+          "id": 3,
+          "url": "https://docs.python.org/3.11/c-api/iterator.html#iterator-objects",
+          "quotes": 1
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "kind": "qwen",
+      "status": "answered",
+      "target_cited": true,
+      "retrieved": 1,
+      "search_ms": 58,
+      "answer_ms": 2116,
+      "elapsed_ms": 2174,
+      "citations": [
+        {
+          "id": 1,
+          "url": "https://docs.python.org/3.11/library/itertools.html#itertools.combinations_with_replacement",
+          "quotes": 1
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "kind": "qwen",
+      "status": "answered",
+      "target_cited": true,
+      "retrieved": 1,
+      "search_ms": 75,
+      "answer_ms": 4658,
+      "elapsed_ms": 4733,
+      "citations": [
+        {
+          "id": 1,
+          "url": "https://docs.python.org/3.11/library/itertools.html#itertools.dropwhile",
+          "quotes": 1
+        },
+        {
+          "id": 2,
+          "url": "https://docs.python.org/3.11/library/itertools.html#itertools.islice",
+          "quotes": 1
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "kind": "qwen",
+      "status": "answered",
+      "target_cited": true,
+      "retrieved": 3,
+      "search_ms": 126,
+      "answer_ms": 1500,
+      "elapsed_ms": 1627,
+      "citations": [
+        {
+          "id": 3,
+          "url": "https://docs.python.org/3.11/library/itertools.html#itertools.compress",
+          "quotes": 1
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "kind": "qwen",
+      "status": "answered",
+      "target_cited": true,
+      "retrieved": 1,
+      "search_ms": 66,
+      "answer_ms": 1211,
+      "elapsed_ms": 1276,
+      "citations": [
+        {
+          "id": 1,
+          "url": "https://docs.python.org/3.11/library/itertools.html#itertools.repeat",
+          "quotes": 1
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "kind": "qwen",
+      "status": "answered",
+      "target_cited": true,
+      "retrieved": 2,
+      "search_ms": 13,
+      "answer_ms": 1392,
+      "elapsed_ms": 1405,
+      "citations": [
+        {
+          "id": 2,
+          "url": "https://docs.python.org/3.11/library/functools.html#functools.cached_property",
+          "quotes": 1
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "kind": "empty",
+      "status": "rejected",
+      "target_cited": false,
+      "retrieved": null,
+      "search_ms": 40,
+      "answer_ms": 2960,
+      "elapsed_ms": 3000,
+      "citations": []
+    },
+    {
+      "id": 18,
+      "kind": "empty",
+      "status": "no_context",
+      "target_cited": false,
+      "retrieved": null,
+      "search_ms": 75,
+      "answer_ms": 0,
+      "elapsed_ms": 75,
+      "citations": []
+    },
+    {
+      "id": 19,
+      "kind": "qwen",
+      "status": "answered",
+      "target_cited": true,
+      "retrieved": 1,
+      "search_ms": 84,
+      "answer_ms": 1152,
+      "elapsed_ms": 1236,
+      "citations": [
+        {
+          "id": 1,
+          "url": "https://docs.python.org/3.11/library/pathlib.html#pathlib.PurePath.stem",
+          "quotes": 1
+        }
+      ]
+    },
+    {
+      "id": 20,
+      "kind": "qwen",
+      "status": "answered",
+      "target_cited": true,
+      "retrieved": 1,
+      "search_ms": 12,
+      "answer_ms": 1427,
+      "elapsed_ms": 1439,
+      "citations": [
+        {
+          "id": 1,
+          "url": "https://docs.python.org/3.11/library/pathlib.html#pathlib.Path.touch",
+          "quotes": 1
+        }
+      ]
+    },
+    {
+      "id": 21,
+      "kind": "qwen",
+      "status": "answered",
+      "target_cited": true,
+      "retrieved": 1,
+      "search_ms": 37,
+      "answer_ms": 1142,
+      "elapsed_ms": 1179,
+      "citations": [
+        {
+          "id": 1,
+          "url": "https://docs.python.org/3.11/library/pathlib.html#pathlib.Path.home",
+          "quotes": 1
+        }
+      ]
+    },
+    {
+      "id": 22,
+      "kind": "qwen",
+      "status": "answered",
+      "target_cited": true,
+      "retrieved": 1,
+      "search_ms": 50,
+      "answer_ms": 1903,
+      "elapsed_ms": 1953,
+      "citations": [
+        {
+          "id": 1,
+          "url": "https://docs.python.org/3.11/library/pathlib.html#pathlib.Path.is_symlink",
+          "quotes": 1
+        },
+        {
+          "id": 3,
+          "url": "https://docs.python.org/3.11/library/pathlib.html#pathlib.Path.lstat",
+          "quotes": 1
+        }
+      ]
+    },
+    {
+      "id": 23,
+      "kind": "qwen",
+      "status": "answered",
+      "target_cited": true,
+      "retrieved": 1,
+      "search_ms": 107,
+      "answer_ms": 1063,
+      "elapsed_ms": 1170,
+      "citations": [
+        {
+          "id": 1,
+          "url": "https://docs.python.org/3.11/library/re.html#re.DOTALL",
+          "quotes": 1
+        }
+      ]
+    },
+    {
+      "id": 24,
+      "kind": "qwen",
+      "status": "answered",
+      "target_cited": true,
+      "retrieved": 2,
+      "search_ms": 47,
+      "answer_ms": 3016,
+      "elapsed_ms": 3063,
+      "citations": [
+        {
+          "id": 2,
+          "url": "https://docs.python.org/3.11/library/re.html#re.split",
+          "quotes": 2
+        }
+      ]
+    },
+    {
+      "id": 25,
+      "kind": "qwen",
+      "status": "answered",
+      "target_cited": true,
+      "retrieved": 1,
+      "search_ms": 12,
+      "answer_ms": 2301,
+      "elapsed_ms": 2313,
+      "citations": [
+        {
+          "id": 1,
+          "url": "https://docs.python.org/3.11/library/re.html#re.IGNORECASE",
+          "quotes": 2
+        }
+      ]
+    },
+    {
+      "id": 26,
+      "kind": "qwen",
+      "status": "answered",
+      "target_cited": true,
+      "retrieved": 1,
+      "search_ms": 83,
+      "answer_ms": 2417,
+      "elapsed_ms": 2500,
+      "citations": [
+        {
+          "id": 1,
+          "url": "https://docs.python.org/3.11/library/heapq.html#heapq.merge",
+          "quotes": 2
+        }
+      ]
+    },
+    {
+      "id": 27,
+      "kind": "qwen",
+      "status": "answered",
+      "target_cited": true,
+      "retrieved": 1,
+      "search_ms": 108,
+      "answer_ms": 3336,
+      "elapsed_ms": 3443,
+      "citations": [
+        {
+          "id": 1,
+          "url": "https://docs.python.org/3.11/library/shutil.html#shutil.copytree",
+          "quotes": 1
+        },
+        {
+          "id": 3,
+          "url": "https://docs.python.org/3.11/distutils/apiref.html#distutils.dir_util.copy_tree",
+          "quotes": 1
+        }
+      ]
+    },
+    {
+      "id": 28,
+      "kind": "qwen",
+      "status": "answered",
+      "target_cited": true,
+      "retrieved": 1,
+      "search_ms": 102,
+      "answer_ms": 1810,
+      "elapsed_ms": 1912,
+      "citations": [
+        {
+          "id": 1,
+          "url": "https://docs.python.org/3.11/library/shutil.html#shutil.disk_usage",
+          "quotes": 1
+        },
+        {
+          "id": 2,
+          "url": "https://docs.python.org/3.11/whatsnew/3.3.html#shutil",
+          "quotes": 1
+        }
+      ]
+    },
+    {
+      "id": 29,
+      "kind": "qwen",
+      "status": "answered",
+      "target_cited": true,
+      "retrieved": 1,
+      "search_ms": 136,
+      "answer_ms": 1703,
+      "elapsed_ms": 1839,
+      "citations": [
+        {
+          "id": 1,
+          "url": "https://docs.python.org/3.11/library/pathlib.html#pathlib.Path.cwd",
+          "quotes": 1
+        }
+      ]
+    },
+    {
+      "id": 30,
+      "kind": "qwen",
+      "status": "answered",
+      "target_cited": false,
+      "retrieved": null,
+      "search_ms": 101,
+      "answer_ms": 2709,
+      "elapsed_ms": 2810,
+      "citations": [
+        {
+          "id": 1,
+          "url": "https://docs.python.org/3.11/library/timeit.html#timeit.timeit",
+          "quotes": 1
+        },
+        {
+          "id": 3,
+          "url": "https://docs.python.org/3.11/library/timeit.html#timeit.Timer",
+          "quotes": 1
+        }
+      ]
+    },
+    {
+      "id": 31,
+      "kind": "qwen",
+      "status": "answered",
+      "target_cited": true,
+      "retrieved": 1,
+      "search_ms": 13,
+      "answer_ms": 2985,
+      "elapsed_ms": 2998,
+      "citations": [
+        {
+          "id": 1,
+          "url": "https://docs.python.org/3.11/library/itertools.html#itertools.groupby",
+          "quotes": 2
+        }
+      ]
+    },
+    {
+      "id": 32,
+      "kind": "empty",
+      "status": "rejected",
+      "target_cited": false,
+      "retrieved": null,
+      "search_ms": 51,
+      "answer_ms": 1452,
+      "elapsed_ms": 1503,
+      "citations": []
+    },
+    {
+      "id": 33,
+      "kind": "qwen",
+      "status": "answered",
+      "target_cited": true,
+      "retrieved": 1,
+      "search_ms": 120,
+      "answer_ms": 1192,
+      "elapsed_ms": 1312,
+      "citations": [
+        {
+          "id": 1,
+          "url": "https://docs.python.org/3.11/library/heapq.html#heapq.nsmallest",
+          "quotes": 1
+        }
+      ]
+    },
+    {
+      "id": 34,
+      "kind": "qwen",
+      "status": "answered",
+      "target_cited": true,
+      "retrieved": 3,
+      "search_ms": 15,
+      "answer_ms": 2093,
+      "elapsed_ms": 2108,
+      "citations": [
+        {
+          "id": 3,
+          "url": "https://docs.python.org/3.11/library/asyncio-sync.html#asyncio.Lock",
+          "quotes": 2
+        }
+      ]
+    },
+    {
+      "id": 35,
+      "kind": "qwen",
+      "status": "answered",
+      "target_cited": true,
+      "retrieved": 1,
+      "search_ms": 10,
+      "answer_ms": 939,
+      "elapsed_ms": 949,
+      "citations": [
+        {
+          "id": 1,
+          "url": "https://docs.python.org/3.11/library/asyncio-task.html#asyncio.TaskGroup",
+          "quotes": 1
+        }
+      ]
+    },
+    {
+      "id": 36,
+      "kind": "empty",
+      "status": "rejected",
+      "target_cited": false,
+      "retrieved": null,
+      "search_ms": 109,
+      "answer_ms": 2166,
+      "elapsed_ms": 2275,
+      "citations": []
+    },
+    {
+      "id": 37,
+      "kind": "qwen",
+      "status": "answered",
+      "target_cited": false,
+      "retrieved": null,
+      "search_ms": 29,
+      "answer_ms": 1667,
+      "elapsed_ms": 1695,
+      "citations": [
+        {
+          "id": 1,
+          "url": "https://pandas.pydata.org/docs/reference/api/pandas.Series.idxmin.html#pandas.Series.idxmin",
+          "quotes": 1
+        },
+        {
+          "id": 3,
+          "url": "https://pandas.pydata.org/docs/reference/api/pandas.api.typing.DataFrameGroupBy.idxmin.html#pandas.api.typing.DataFrameGroupBy.idxmin",
+          "quotes": 1
+        }
+      ]
+    },
+    {
+      "id": 38,
+      "kind": "qwen",
+      "status": "answered",
+      "target_cited": true,
+      "retrieved": 1,
+      "search_ms": 103,
+      "answer_ms": 2688,
+      "elapsed_ms": 2791,
+      "citations": [
+        {
+          "id": 1,
+          "url": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.insert.html#pandas.DataFrame.insert",
+          "quotes": 1
+        }
+      ]
+    },
+    {
+      "id": 39,
+      "kind": "qwen",
+      "status": "answered",
+      "target_cited": true,
+      "retrieved": 1,
+      "search_ms": 28,
+      "answer_ms": 1778,
+      "elapsed_ms": 1806,
+      "citations": [
+        {
+          "id": 1,
+          "url": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.get.html#pandas.DataFrame.get",
+          "quotes": 1
+        }
+      ]
+    },
+    {
+      "id": 40,
+      "kind": "qwen",
+      "status": "answered",
+      "target_cited": false,
+      "retrieved": 3,
+      "search_ms": 12,
+      "answer_ms": 2272,
+      "elapsed_ms": 2284,
+      "citations": [
+        {
+          "id": 1,
+          "url": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.items.html#pandas.DataFrame.items",
+          "quotes": 1
+        },
+        {
+          "id": 2,
+          "url": "https://docs.python.org/3.11/library/functions.html#enumerate",
+          "quotes": 1
+        }
+      ]
+    },
+    {
+      "id": 41,
+      "kind": "qwen",
+      "status": "answered",
+      "target_cited": false,
+      "retrieved": 2,
+      "search_ms": 92,
+      "answer_ms": 1820,
+      "elapsed_ms": 1912,
+      "citations": [
+        {
+          "id": 1,
+          "url": "https://pandas.pydata.org/docs/reference/api/pandas.Series.shift.html#pandas.Series.shift",
+          "quotes": 1
+        }
+      ]
+    },
+    {
+      "id": 42,
+      "kind": "qwen",
+      "status": "answered",
+      "target_cited": false,
+      "retrieved": null,
+      "search_ms": 35,
+      "answer_ms": 2243,
+      "elapsed_ms": 2278,
+      "citations": [
+        {
+          "id": 1,
+          "url": "https://pandas.pydata.org/docs/reference/api/pandas.Series.between_time.html#pandas.Series.between_time",
+          "quotes": 1
+        }
+      ]
+    },
+    {
+      "id": 43,
+      "kind": "qwen",
+      "status": "answered",
+      "target_cited": true,
+      "retrieved": 1,
+      "search_ms": 0,
+      "answer_ms": 1670,
+      "elapsed_ms": 1671,
+      "citations": [
+        {
+          "id": 1,
+          "url": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.empty.html#pandas.DataFrame.empty",
+          "quotes": 2
+        }
+      ]
+    },
+    {
+      "id": 44,
+      "kind": "qwen",
+      "status": "answered",
+      "target_cited": true,
+      "retrieved": 1,
+      "search_ms": 81,
+      "answer_ms": 1714,
+      "elapsed_ms": 1795,
+      "citations": [
+        {
+          "id": 1,
+          "url": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.size.html#pandas.DataFrame.size",
+          "quotes": 1
+        },
+        {
+          "id": 2,
+          "url": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.shape.html#pandas.DataFrame.shape",
+          "quotes": 1
+        }
+      ]
+    },
+    {
+      "id": 45,
+      "kind": "qwen",
+      "status": "answered",
+      "target_cited": true,
+      "retrieved": 2,
+      "search_ms": 84,
+      "answer_ms": 1954,
+      "elapsed_ms": 2038,
+      "citations": [
+        {
+          "id": 1,
+          "url": "https://pandas.pydata.org/docs/user_guide/basics.html#dtypes",
+          "quotes": 1
+        },
+        {
+          "id": 2,
+          "url": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.dtypes.html#pandas.DataFrame.dtypes",
+          "quotes": 1
+        }
+      ]
+    },
+    {
+      "id": 46,
+      "kind": "qwen",
+      "status": "answered",
+      "target_cited": true,
+      "retrieved": 1,
+      "search_ms": 65,
+      "answer_ms": 1809,
+      "elapsed_ms": 1874,
+      "citations": [
+        {
+          "id": 1,
+          "url": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.cummax.html#pandas.DataFrame.cummax",
+          "quotes": 1
+        }
+      ]
+    },
+    {
+      "id": 47,
+      "kind": "qwen",
+      "status": "answered",
+      "target_cited": false,
+      "retrieved": null,
+      "search_ms": 77,
+      "answer_ms": 1887,
+      "elapsed_ms": 1963,
+      "citations": [
+        {
+          "id": 1,
+          "url": "https://pandas.pydata.org/docs/reference/api/pandas.Series.rename_axis.html#pandas.Series.rename_axis",
+          "quotes": 1
+        },
+        {
+          "id": 2,
+          "url": "https://pandas.pydata.org/docs/reference/api/pandas.Index.rename.html#pandas.Index.rename",
+          "quotes": 1
+        }
+      ]
+    },
+    {
+      "id": 48,
+      "kind": "qwen",
+      "status": "answered",
+      "target_cited": true,
+      "retrieved": 1,
+      "search_ms": 80,
+      "answer_ms": 3115,
+      "elapsed_ms": 3195,
+      "citations": [
+        {
+          "id": 1,
+          "url": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.reorder_levels.html#pandas.DataFrame.reorder_levels",
+          "quotes": 1
+        },
+        {
+          "id": 3,
+          "url": "https://pandas.pydata.org/docs/reference/api/pandas.MultiIndex.reorder_levels.html#pandas.MultiIndex.reorder_levels",
+          "quotes": 1
+        }
+      ]
+    },
+    {
+      "id": 49,
+      "kind": "qwen",
+      "status": "answered",
+      "target_cited": true,
+      "retrieved": 1,
+      "search_ms": 11,
+      "answer_ms": 2041,
+      "elapsed_ms": 2052,
+      "citations": [
+        {
+          "id": 1,
+          "url": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.last_valid_index.html#pandas.DataFrame.last_valid_index",
+          "quotes": 1
+        },
+        {
+          "id": 2,
+          "url": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.tail.html#pandas.DataFrame.tail",
+          "quotes": 1
+        }
+      ]
+    },
+    {
+      "id": 50,
+      "kind": "qwen",
+      "status": "answered",
+      "target_cited": true,
+      "retrieved": 1,
+      "search_ms": 49,
+      "answer_ms": 1930,
+      "elapsed_ms": 1979,
+      "citations": [
+        {
+          "id": 1,
+          "url": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.to_feather.html#pandas.DataFrame.to_feather",
+          "quotes": 1
+        },
+        {
+          "id": 3,
+          "url": "https://pandas.pydata.org/docs/reference/io.html#feather",
+          "quotes": 1
+        }
+      ]
+    },
+    {
+      "id": 51,
+      "kind": "qwen",
+      "status": "answered",
+      "target_cited": true,
+      "retrieved": 1,
+      "search_ms": 50,
+      "answer_ms": 1896,
+      "elapsed_ms": 1945,
+      "citations": [
+        {
+          "id": 1,
+          "url": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.to_xml.html#pandas.DataFrame.to_xml",
+          "quotes": 1
+        }
+      ]
+    },
+    {
+      "id": 52,
+      "kind": "qwen",
+      "status": "answered",
+      "target_cited": true,
+      "retrieved": 1,
+      "search_ms": 51,
+      "answer_ms": 2398,
+      "elapsed_ms": 2449,
+      "citations": [
+        {
+          "id": 1,
+          "url": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.round.html#pandas.DataFrame.round",
+          "quotes": 2
+        }
+      ]
+    },
+    {
+      "id": 53,
+      "kind": "qwen",
+      "status": "answered",
+      "target_cited": true,
+      "retrieved": 1,
+      "search_ms": 82,
+      "answer_ms": 2643,
+      "elapsed_ms": 2725,
+      "citations": [
+        {
+          "id": 1,
+          "url": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.prod.html#pandas.DataFrame.prod",
+          "quotes": 1
+        },
+        {
+          "id": 2,
+          "url": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.product.html#pandas.DataFrame.product",
+          "quotes": 1
+        }
+      ]
+    },
+    {
+      "id": 54,
+      "kind": "qwen",
+      "status": "answered",
+      "target_cited": true,
+      "retrieved": 1,
+      "search_ms": 11,
+      "answer_ms": 2435,
+      "elapsed_ms": 2446,
+      "citations": [
+        {
+          "id": 1,
+          "url": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.mode.html#pandas.DataFrame.mode",
+          "quotes": 1
+        },
+        {
+          "id": 3,
+          "url": "https://pandas.pydata.org/docs/reference/api/pandas.Series.mode.html#pandas.Series.mode",
+          "quotes": 1
+        }
+      ]
+    },
+    {
+      "id": 55,
+      "kind": "qwen",
+      "status": "answered",
+      "target_cited": true,
+      "retrieved": 2,
+      "search_ms": 48,
+      "answer_ms": 2292,
+      "elapsed_ms": 2340,
+      "citations": [
+        {
+          "id": 2,
+          "url": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.skew.html#pandas.DataFrame.skew",
+          "quotes": 2
+        }
+      ]
+    },
+    {
+      "id": 56,
+      "kind": "qwen",
+      "status": "answered",
+      "target_cited": true,
+      "retrieved": 1,
+      "search_ms": 22,
+      "answer_ms": 2163,
+      "elapsed_ms": 2185,
+      "citations": [
+        {
+          "id": 1,
+          "url": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.sem.html#pandas.DataFrame.sem",
+          "quotes": 2
+        }
+      ]
+    },
+    {
+      "id": 57,
+      "kind": "qwen",
+      "status": "answered",
+      "target_cited": false,
+      "retrieved": null,
+      "search_ms": 52,
+      "answer_ms": 1459,
+      "elapsed_ms": 1510,
+      "citations": [
+        {
+          "id": 2,
+          "url": "https://pandas.pydata.org/docs/reference/api/pandas.DatetimeIndex.tz_localize.html#pandas.DatetimeIndex.tz_localize",
+          "quotes": 1
+        }
+      ]
+    },
+    {
+      "id": 58,
+      "kind": "qwen",
+      "status": "answered",
+      "target_cited": true,
+      "retrieved": 1,
+      "search_ms": 50,
+      "answer_ms": 1955,
+      "elapsed_ms": 2005,
+      "citations": [
+        {
+          "id": 1,
+          "url": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.tz_convert.html#pandas.DataFrame.tz_convert",
+          "quotes": 1
+        }
+      ]
+    },
+    {
+      "id": 59,
+      "kind": "qwen",
+      "status": "answered",
+      "target_cited": false,
+      "retrieved": null,
+      "search_ms": 70,
+      "answer_ms": 3043,
+      "elapsed_ms": 3113,
+      "citations": [
+        {
+          "id": 1,
+          "url": "https://pandas.pydata.org/docs/reference/api/pandas.IndexSlice.html#pandas.IndexSlice",
+          "quotes": 1
+        },
+        {
+          "id": 3,
+          "url": "https://pandas.pydata.org/docs/reference/api/pandas.MultiIndex.get_level_values.html#pandas.MultiIndex.get_level_values",
+          "quotes": 1
+        }
+      ]
+    },
+    {
+      "id": 60,
+      "kind": "qwen",
+      "status": "answered",
+      "target_cited": true,
+      "retrieved": 1,
+      "search_ms": 101,
+      "answer_ms": 1724,
+      "elapsed_ms": 1825,
+      "citations": [
+        {
+          "id": 1,
+          "url": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.from_records.html#pandas.DataFrame.from_records",
+          "quotes": 1
+        }
+      ]
+    },
+    {
+      "id": 61,
+      "kind": "empty",
+      "status": "rejected",
+      "target_cited": false,
+      "retrieved": null,
+      "search_ms": 78,
+      "answer_ms": 2932,
+      "elapsed_ms": 3009,
+      "citations": []
+    },
+    {
+      "id": 62,
+      "kind": "qwen",
+      "status": "answered",
+      "target_cited": true,
+      "retrieved": 1,
+      "search_ms": 12,
+      "answer_ms": 1533,
+      "elapsed_ms": 1545,
+      "citations": [
+        {
+          "id": 1,
+          "url": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.count.html#pandas.DataFrame.count",
+          "quotes": 1
+        }
+      ]
+    },
+    {
+      "id": 63,
+      "kind": "qwen",
+      "status": "answered",
+      "target_cited": false,
+      "retrieved": null,
+      "search_ms": 15,
+      "answer_ms": 2865,
+      "elapsed_ms": 2880,
+      "citations": [
+        {
+          "id": 1,
+          "url": "https://pandas.pydata.org/docs/getting_started/comparison/comparison_with_r.html#with",
+          "quotes": 2
+        }
+      ]
+    },
+    {
+      "id": 64,
+      "kind": "qwen",
+      "status": "answered",
+      "target_cited": true,
+      "retrieved": 1,
+      "search_ms": 28,
+      "answer_ms": 1805,
+      "elapsed_ms": 1833,
+      "citations": [
+        {
+          "id": 1,
+          "url": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.dot.html#pandas.DataFrame.dot",
+          "quotes": 1
+        }
+      ]
+    },
+    {
+      "id": 65,
+      "kind": "qwen",
+      "status": "answered",
+      "target_cited": true,
+      "retrieved": 1,
+      "search_ms": 42,
+      "answer_ms": 2229,
+      "elapsed_ms": 2272,
+      "citations": [
+        {
+          "id": 1,
+          "url": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.to_pickle.html#pandas.DataFrame.to_pickle",
+          "quotes": 1
+        },
+        {
+          "id": 2,
+          "url": "https://pandas.pydata.org/docs/reference/api/pandas.Series.to_pickle.html#pandas.Series.to_pickle",
+          "quotes": 1
+        }
+      ]
+    },
+    {
+      "id": 66,
+      "kind": "qwen",
+      "status": "answered",
+      "target_cited": true,
+      "retrieved": 1,
+      "search_ms": 115,
+      "answer_ms": 2084,
+      "elapsed_ms": 2199,
+      "citations": [
+        {
+          "id": 1,
+          "url": "https://numpy.org/doc/2.5/reference/generated/numpy.count_nonzero.html#numpy.count_nonzero",
+          "quotes": 2
+        }
+      ]
+    },
+    {
+      "id": 67,
+      "kind": "qwen",
+      "status": "answered",
+      "target_cited": true,
+      "retrieved": 1,
+      "search_ms": 52,
+      "answer_ms": 1678,
+      "elapsed_ms": 1730,
+      "citations": [
+        {
+          "id": 1,
+          "url": "https://numpy.org/doc/2.5/reference/generated/numpy.clip.html#numpy.clip",
+          "quotes": 1
+        }
+      ]
+    },
+    {
+      "id": 68,
+      "kind": "qwen",
+      "status": "answered",
+      "target_cited": true,
+      "retrieved": 1,
+      "search_ms": 135,
+      "answer_ms": 1781,
+      "elapsed_ms": 1916,
+      "citations": [
+        {
+          "id": 1,
+          "url": "https://numpy.org/doc/2.5/reference/generated/numpy.ptp.html#numpy.ptp",
+          "quotes": 2
+        }
+      ]
+    },
+    {
+      "id": 69,
+      "kind": "qwen",
+      "status": "answered",
+      "target_cited": true,
+      "retrieved": 3,
+      "search_ms": 115,
+      "answer_ms": 1570,
+      "elapsed_ms": 1684,
+      "citations": [
+        {
+          "id": 3,
+          "url": "https://numpy.org/doc/2.5/reference/generated/numpy.argmin.html#numpy.argmin",
+          "quotes": 1
+        }
+      ]
+    },
+    {
+      "id": 70,
+      "kind": "qwen",
+      "status": "answered",
+      "target_cited": true,
+      "retrieved": 1,
+      "search_ms": 48,
+      "answer_ms": 1950,
+      "elapsed_ms": 1998,
+      "citations": [
+        {
+          "id": 1,
+          "url": "https://numpy.org/doc/2.5/reference/generated/numpy.nanmedian.html#numpy.nanmedian",
+          "quotes": 1
+        },
+        {
+          "id": 2,
+          "url": "https://numpy.org/doc/2.5/reference/generated/numpy.median.html#numpy.median",
+          "quotes": 1
+        }
+      ]
+    },
+    {
+      "id": 71,
+      "kind": "qwen",
+      "status": "answered",
+      "target_cited": true,
+      "retrieved": 1,
+      "search_ms": 112,
+      "answer_ms": 2025,
+      "elapsed_ms": 2137,
+      "citations": [
+        {
+          "id": 1,
+          "url": "https://numpy.org/doc/2.5/reference/generated/numpy.nanargmax.html#numpy.nanargmax",
+          "quotes": 1
+        }
+      ]
+    },
+    {
+      "id": 72,
+      "kind": "qwen",
+      "status": "answered",
+      "target_cited": true,
+      "retrieved": 1,
+      "search_ms": 76,
+      "answer_ms": 2189,
+      "elapsed_ms": 2265,
+      "citations": [
+        {
+          "id": 1,
+          "url": "https://numpy.org/doc/2.5/reference/generated/numpy.fill_diagonal.html#numpy.fill_diagonal",
+          "quotes": 2
+        }
+      ]
+    },
+    {
+      "id": 73,
+      "kind": "qwen",
+      "status": "answered",
+      "target_cited": true,
+      "retrieved": 2,
+      "search_ms": 76,
+      "answer_ms": 1925,
+      "elapsed_ms": 2002,
+      "citations": [
+        {
+          "id": 2,
+          "url": "https://numpy.org/doc/2.5/reference/generated/numpy.tril.html#numpy.tril",
+          "quotes": 1
+        }
+      ]
+    },
+    {
+      "id": 74,
+      "kind": "qwen",
+      "status": "answered",
+      "target_cited": true,
+      "retrieved": 1,
+      "search_ms": 50,
+      "answer_ms": 1904,
+      "elapsed_ms": 1954,
+      "citations": [
+        {
+          "id": 1,
+          "url": "https://numpy.org/doc/2.5/reference/generated/numpy.trace.html#numpy.trace",
+          "quotes": 1
+        }
+      ]
+    },
+    {
+      "id": 75,
+      "kind": "qwen",
+      "status": "answered",
+      "target_cited": true,
+      "retrieved": 1,
+      "search_ms": 111,
+      "answer_ms": 2254,
+      "elapsed_ms": 2364,
+      "citations": [
+        {
+          "id": 1,
+          "url": "https://numpy.org/doc/2.5/reference/generated/numpy.swapaxes.html#numpy.swapaxes",
+          "quotes": 1
+        },
+        {
+          "id": 2,
+          "url": "https://numpy.org/doc/2.5/reference/generated/numpy.transpose.html#numpy.transpose",
+          "quotes": 1
+        }
+      ]
+    },
+    {
+      "id": 76,
+      "kind": "qwen",
+      "status": "answered",
+      "target_cited": true,
+      "retrieved": 1,
+      "search_ms": 77,
+      "answer_ms": 2011,
+      "elapsed_ms": 2087,
+      "citations": [
+        {
+          "id": 1,
+          "url": "https://numpy.org/doc/2.5/reference/generated/numpy.rot90.html#numpy.rot90",
+          "quotes": 1
+        }
+      ]
+    },
+    {
+      "id": 77,
+      "kind": "qwen",
+      "status": "answered",
+      "target_cited": true,
+      "retrieved": 2,
+      "search_ms": 89,
+      "answer_ms": 2537,
+      "elapsed_ms": 2626,
+      "citations": [
+        {
+          "id": 2,
+          "url": "https://numpy.org/doc/2.5/reference/generated/numpy.fliplr.html#numpy.fliplr",
+          "quotes": 2
+        }
+      ]
+    },
+    {
+      "id": 78,
+      "kind": "qwen",
+      "status": "answered",
+      "target_cited": true,
+      "retrieved": 1,
+      "search_ms": 42,
+      "answer_ms": 2063,
+      "elapsed_ms": 2105,
+      "citations": [
+        {
+          "id": 1,
+          "url": "https://numpy.org/doc/2.5/reference/generated/numpy.unravel_index.html#numpy.unravel_index",
+          "quotes": 1
+        }
+      ]
+    },
+    {
+      "id": 79,
+      "kind": "empty",
+      "status": "rejected",
+      "target_cited": false,
+      "retrieved": null,
+      "search_ms": 86,
+      "answer_ms": 2171,
+      "elapsed_ms": 2257,
+      "citations": []
+    },
+    {
+      "id": 80,
+      "kind": "qwen",
+      "status": "answered",
+      "target_cited": true,
+      "retrieved": 1,
+      "search_ms": 91,
+      "answer_ms": 1911,
+      "elapsed_ms": 2002,
+      "citations": [
+        {
+          "id": 1,
+          "url": "https://numpy.org/doc/2.5/reference/generated/numpy.intersect1d.html#numpy.intersect1d",
+          "quotes": 1
+        }
+      ]
+    },
+    {
+      "id": 81,
+      "kind": "qwen",
+      "status": "answered",
+      "target_cited": true,
+      "retrieved": 2,
+      "search_ms": 52,
+      "answer_ms": 1733,
+      "elapsed_ms": 1785,
+      "citations": [
+        {
+          "id": 2,
+          "url": "https://numpy.org/doc/2.5/reference/generated/numpy.setdiff1d.html#numpy.setdiff1d",
+          "quotes": 1
+        }
+      ]
+    },
+    {
+      "id": 82,
+      "kind": "qwen",
+      "status": "answered",
+      "target_cited": false,
+      "retrieved": null,
+      "search_ms": 103,
+      "answer_ms": 3258,
+      "elapsed_ms": 3360,
+      "citations": [
+        {
+          "id": 1,
+          "url": "https://numpy.org/doc/2.5/reference/generated/numpy.reshape.html#numpy.reshape",
+          "quotes": 2
+        }
+      ]
+    },
+    {
+      "id": 83,
+      "kind": "qwen",
+      "status": "answered",
+      "target_cited": true,
+      "retrieved": 1,
+      "search_ms": 45,
+      "answer_ms": 1236,
+      "elapsed_ms": 1281,
+      "citations": [
+        {
+          "id": 1,
+          "url": "https://numpy.org/doc/2.5/reference/generated/numpy.loadtxt.html#numpy.loadtxt",
+          "quotes": 1
+        }
+      ]
+    },
+    {
+      "id": 84,
+      "kind": "qwen",
+      "status": "answered",
+      "target_cited": true,
+      "retrieved": 2,
+      "search_ms": 113,
+      "answer_ms": 1344,
+      "elapsed_ms": 1456,
+      "citations": [
+        {
+          "id": 2,
+          "url": "https://numpy.org/doc/2.5/reference/generated/numpy.frombuffer.html#numpy.frombuffer",
+          "quotes": 1
+        }
+      ]
+    },
+    {
+      "id": 85,
+      "kind": "qwen",
+      "status": "answered",
+      "target_cited": true,
+      "retrieved": 1,
+      "search_ms": 41,
+      "answer_ms": 2723,
+      "elapsed_ms": 2765,
+      "citations": [
+        {
+          "id": 1,
+          "url": "https://numpy.org/doc/2.5/reference/generated/numpy.savetxt.html#numpy.savetxt",
+          "quotes": 1
+        },
+        {
+          "id": 3,
+          "url": "https://numpy.org/doc/2.5/reference/generated/numpy.matrix.tofile.html#numpy.matrix.tofile",
+          "quotes": 1
+        }
+      ]
+    },
+    {
+      "id": 86,
+      "kind": "qwen",
+      "status": "answered",
+      "target_cited": true,
+      "retrieved": 1,
+      "search_ms": 116,
+      "answer_ms": 3435,
+      "elapsed_ms": 3552,
+      "citations": [
+        {
+          "id": 1,
+          "url": "https://numpy.org/doc/2.5/reference/generated/numpy.savez_compressed.html#numpy.savez_compressed",
+          "quotes": 2
+        }
+      ]
+    },
+    {
+      "id": 87,
+      "kind": "qwen",
+      "status": "answered",
+      "target_cited": true,
+      "retrieved": 2,
+      "search_ms": 99,
+      "answer_ms": 2864,
+      "elapsed_ms": 2963,
+      "citations": [
+        {
+          "id": 1,
+          "url": "https://numpy.org/doc/2.5/reference/generated/numpy.nan_to_num.html#numpy.nan_to_num",
+          "quotes": 1
+        },
+        {
+          "id": 2,
+          "url": "https://numpy.org/doc/2.5/reference/generated/numpy.isfinite.html#numpy.isfinite",
+          "quotes": 1
+        }
+      ]
+    },
+    {
+      "id": 88,
+      "kind": "qwen",
+      "status": "answered",
+      "target_cited": true,
+      "retrieved": 1,
+      "search_ms": 43,
+      "answer_ms": 1893,
+      "elapsed_ms": 1937,
+      "citations": [
+        {
+          "id": 1,
+          "url": "https://numpy.org/doc/2.5/reference/generated/numpy.average.html#numpy.average",
+          "quotes": 1
+        }
+      ]
+    },
+    {
+      "id": 89,
+      "kind": "qwen",
+      "status": "answered",
+      "target_cited": true,
+      "retrieved": 1,
+      "search_ms": 66,
+      "answer_ms": 3341,
+      "elapsed_ms": 3408,
+      "citations": [
+        {
+          "id": 1,
+          "url": "https://numpy.org/doc/2.5/reference/generated/numpy.corrcoef.html#numpy.corrcoef",
+          "quotes": 2
+        }
+      ]
+    },
+    {
+      "id": 90,
+      "kind": "qwen",
+      "status": "answered",
+      "target_cited": true,
+      "retrieved": 1,
+      "search_ms": 108,
+      "answer_ms": 2672,
+      "elapsed_ms": 2780,
+      "citations": [
+        {
+          "id": 1,
+          "url": "https://numpy.org/doc/2.5/reference/generated/numpy.histogram2d.html#numpy.histogram2d",
+          "quotes": 1
+        },
+        {
+          "id": 2,
+          "url": "https://numpy.org/doc/2.5/reference/routines.statistics.html#histograms",
+          "quotes": 1
+        }
+      ]
+    },
+    {
+      "id": 91,
+      "kind": "qwen",
+      "status": "answered",
+      "target_cited": true,
+      "retrieved": 1,
+      "search_ms": 98,
+      "answer_ms": 1537,
+      "elapsed_ms": 1636,
+      "citations": [
+        {
+          "id": 1,
+          "url": "https://numpy.org/doc/2.5/reference/generated/numpy.log1p.html#numpy.log1p",
+          "quotes": 1
+        }
+      ]
+    },
+    {
+      "id": 92,
+      "kind": "qwen",
+      "status": "answered",
+      "target_cited": true,
+      "retrieved": 1,
+      "search_ms": 67,
+      "answer_ms": 3512,
+      "elapsed_ms": 3579,
+      "citations": [
+        {
+          "id": 1,
+          "url": "https://numpy.org/doc/2.5/reference/generated/numpy.busday_count.html#numpy.busday_count",
+          "quotes": 2
+        }
+      ]
+    },
+    {
+      "id": 93,
+      "kind": "qwen",
+      "status": "answered",
+      "target_cited": true,
+      "retrieved": 1,
+      "search_ms": 30,
+      "answer_ms": 2340,
+      "elapsed_ms": 2370,
+      "citations": [
+        {
+          "id": 1,
+          "url": "https://numpy.org/doc/2.5/reference/generated/numpy.errstate.html#numpy.errstate",
+          "quotes": 2
+        }
+      ]
+    },
+    {
+      "id": 94,
+      "kind": "qwen",
+      "status": "answered",
+      "target_cited": false,
+      "retrieved": 2,
+      "search_ms": 76,
+      "answer_ms": 2131,
+      "elapsed_ms": 2207,
+      "citations": [
+        {
+          "id": 1,
+          "url": "https://scikit-learn.org/1.9/modules/generated/sklearn.preprocessing.maxabs_scale.html#sklearn.preprocessing.maxabs_scale",
+          "quotes": 1
+        }
+      ]
+    },
+    {
+      "id": 95,
+      "kind": "qwen",
+      "status": "answered",
+      "target_cited": true,
+      "retrieved": 1,
+      "search_ms": 55,
+      "answer_ms": 2818,
+      "elapsed_ms": 2873,
+      "citations": [
+        {
+          "id": 1,
+          "url": "https://scikit-learn.org/1.9/modules/generated/sklearn.preprocessing.KBinsDiscretizer.html#sklearn.preprocessing.KBinsDiscretizer",
+          "quotes": 2
+        }
+      ]
+    },
+    {
+      "id": 96,
+      "kind": "qwen",
+      "status": "answered",
+      "target_cited": true,
+      "retrieved": 2,
+      "search_ms": 55,
+      "answer_ms": 2498,
+      "elapsed_ms": 2553,
+      "citations": [
+        {
+          "id": 1,
+          "url": "https://scikit-learn.org/1.9/modules/generated/sklearn.preprocessing.LabelEncoder.html#sklearn.preprocessing.LabelEncoder",
+          "quotes": 1
+        },
+        {
+          "id": 2,
+          "url": "https://scikit-learn.org/1.9/modules/generated/sklearn.preprocessing.TargetEncoder.html#sklearn.preprocessing.TargetEncoder",
+          "quotes": 1
+        }
+      ]
+    },
+    {
+      "id": 97,
+      "kind": "qwen",
+      "status": "answered",
+      "target_cited": true,
+      "retrieved": 1,
+      "search_ms": 62,
+      "answer_ms": 2077,
+      "elapsed_ms": 2139,
+      "citations": [
+        {
+          "id": 1,
+          "url": "https://scikit-learn.org/1.9/modules/generated/sklearn.preprocessing.PowerTransformer.html#sklearn.preprocessing.PowerTransformer",
+          "quotes": 1
+        }
+      ]
+    },
+    {
+      "id": 98,
+      "kind": "qwen",
+      "status": "answered",
+      "target_cited": true,
+      "retrieved": 2,
+      "search_ms": 88,
+      "answer_ms": 1781,
+      "elapsed_ms": 1869,
+      "citations": [
+        {
+          "id": 2,
+          "url": "https://scikit-learn.org/1.9/modules/generated/sklearn.preprocessing.Binarizer.html#sklearn.preprocessing.Binarizer",
+          "quotes": 1
+        }
+      ]
+    },
+    {
+      "id": 99,
+      "kind": "qwen",
+      "status": "answered",
+      "target_cited": true,
+      "retrieved": 1,
+      "search_ms": 80,
+      "answer_ms": 1808,
+      "elapsed_ms": 1889,
+      "citations": [
+        {
+          "id": 1,
+          "url": "https://scikit-learn.org/1.9/modules/generated/sklearn.model_selection.LeaveOneGroupOut.html#sklearn.model_selection.LeaveOneGroupOut",
+          "quotes": 1
+        }
+      ]
+    },
+    {
+      "id": 100,
+      "kind": "qwen",
+      "status": "answered",
+      "target_cited": false,
+      "retrieved": null,
+      "search_ms": 49,
+      "answer_ms": 1562,
+      "elapsed_ms": 1611,
+      "citations": [
+        {
+          "id": 2,
+          "url": "https://scikit-learn.org/1.9/modules/generated/sklearn.model_selection.KFold.html#sklearn.model_selection.KFold.split",
+          "quotes": 1
+        }
+      ]
+    },
+    {
+      "id": 101,
+      "kind": "qwen",
+      "status": "answered",
+      "target_cited": true,
+      "retrieved": 1,
+      "search_ms": 39,
+      "answer_ms": 16670,
+      "elapsed_ms": 16708,
+      "citations": [
+        {
+          "id": 1,
+          "url": "https://scikit-learn.org/1.9/modules/generated/sklearn.model_selection.RepeatedStratifiedKFold.html#sklearn.model_selection.RepeatedStratifiedKFold",
+          "quotes": 1
+        },
+        {
+          "id": 2,
+          "url": "https://scikit-learn.org/1.9/modules/generated/sklearn.model_selection.RepeatedKFold.html#sklearn.model_selection.RepeatedKFold",
+          "quotes": 1
+        }
+      ]
+    },
+    {
+      "id": 102,
+      "kind": "qwen",
+      "status": "answered",
+      "target_cited": true,
+      "retrieved": 1,
+      "search_ms": 51,
+      "answer_ms": 2666,
+      "elapsed_ms": 2717,
+      "citations": [
+        {
+          "id": 1,
+          "url": "https://scikit-learn.org/1.9/modules/generated/sklearn.model_selection.ParameterSampler.html#sklearn.model_selection.ParameterSampler",
+          "quotes": 2
+        }
+      ]
+    },
+    {
+      "id": 103,
+      "kind": "qwen",
+      "status": "answered",
+      "target_cited": false,
+      "retrieved": null,
+      "search_ms": 115,
+      "answer_ms": 2595,
+      "elapsed_ms": 2711,
+      "citations": [
+        {
+          "id": 1,
+          "url": "https://scikit-learn.org/1.9/modules/generated/sklearn.model_selection.cross_val_score.html#sklearn.model_selection.cross_val_score",
+          "quotes": 1
+        },
+        {
+          "id": 2,
+          "url": "https://scikit-learn.org/1.9/modules/generated/sklearn.metrics.accuracy_score.html#sklearn.metrics.accuracy_score",
+          "quotes": 1
+        }
+      ]
+    },
+    {
+      "id": 104,
+      "kind": "qwen",
+      "status": "answered",
+      "target_cited": true,
+      "retrieved": 1,
+      "search_ms": 98,
+      "answer_ms": 3617,
+      "elapsed_ms": 3715,
+      "citations": [
+        {
+          "id": 1,
+          "url": "https://scikit-learn.org/1.9/modules/generated/sklearn.metrics.adjusted_rand_score.html#sklearn.metrics.adjusted_rand_score",
+          "quotes": 2
+        }
+      ]
+    },
+    {
+      "id": 105,
+      "kind": "qwen",
+      "status": "answered",
+      "target_cited": true,
+      "retrieved": 1,
+      "search_ms": 63,
+      "answer_ms": 1620,
+      "elapsed_ms": 1684,
+      "citations": [
+        {
+          "id": 1,
+          "url": "https://scikit-learn.org/1.9/modules/generated/sklearn.metrics.hamming_loss.html#sklearn.metrics.hamming_loss",
+          "quotes": 1
+        }
+      ]
+    },
+    {
+      "id": 106,
+      "kind": "qwen",
+      "status": "answered",
+      "target_cited": true,
+      "retrieved": 1,
+      "search_ms": 93,
+      "answer_ms": 1958,
+      "elapsed_ms": 2051,
+      "citations": [
+        {
+          "id": 1,
+          "url": "https://scikit-learn.org/1.9/modules/generated/sklearn.metrics.brier_score_loss.html#sklearn.metrics.brier_score_loss",
+          "quotes": 1
+        }
+      ]
+    },
+    {
+      "id": 107,
+      "kind": "qwen",
+      "status": "answered",
+      "target_cited": true,
+      "retrieved": 1,
+      "search_ms": 43,
+      "answer_ms": 1695,
+      "elapsed_ms": 1737,
+      "citations": [
+        {
+          "id": 1,
+          "url": "https://scikit-learn.org/1.9/modules/generated/sklearn.metrics.cohen_kappa_score.html#sklearn.metrics.cohen_kappa_score",
+          "quotes": 1
+        }
+      ]
+    },
+    {
+      "id": 108,
+      "kind": "qwen",
+      "status": "answered",
+      "target_cited": true,
+      "retrieved": 1,
+      "search_ms": 32,
+      "answer_ms": 1685,
+      "elapsed_ms": 1716,
+      "citations": [
+        {
+          "id": 1,
+          "url": "https://scikit-learn.org/1.9/modules/generated/sklearn.metrics.average_precision_score.html#sklearn.metrics.average_precision_score",
+          "quotes": 1
+        }
+      ]
+    },
+    {
+      "id": 109,
+      "kind": "qwen",
+      "status": "answered",
+      "target_cited": true,
+      "retrieved": 1,
+      "search_ms": 159,
+      "answer_ms": 1671,
+      "elapsed_ms": 1830,
+      "citations": [
+        {
+          "id": 1,
+          "url": "https://scikit-learn.org/1.9/modules/generated/sklearn.metrics.get_scorer_names.html#sklearn.metrics.get_scorer_names",
+          "quotes": 1
+        }
+      ]
+    },
+    {
+      "id": 110,
+      "kind": "qwen",
+      "status": "answered",
+      "target_cited": false,
+      "retrieved": 4,
+      "search_ms": 53,
+      "answer_ms": 2468,
+      "elapsed_ms": 2521,
+      "citations": [
+        {
+          "id": 2,
+          "url": "https://scikit-learn.org/1.9/modules/generated/fastica-function.html#sklearn.decomposition.fastica",
+          "quotes": 1
+        }
+      ]
+    },
+    {
+      "id": 111,
+      "kind": "qwen",
+      "status": "answered",
+      "target_cited": true,
+      "retrieved": 2,
+      "search_ms": 108,
+      "answer_ms": 2397,
+      "elapsed_ms": 2505,
+      "citations": [
+        {
+          "id": 1,
+          "url": "https://scikit-learn.org/1.9/modules/generated/sklearn.decomposition.non_negative_factorization.html#sklearn.decomposition.non_negative_factorization",
+          "quotes": 1
+        },
+        {
+          "id": 2,
+          "url": "https://scikit-learn.org/1.9/modules/generated/sklearn.decomposition.NMF.html#sklearn.decomposition.NMF",
+          "quotes": 1
+        }
+      ]
+    },
+    {
+      "id": 112,
+      "kind": "qwen",
+      "status": "answered",
+      "target_cited": true,
+      "retrieved": 2,
+      "search_ms": 27,
+      "answer_ms": 1649,
+      "elapsed_ms": 1676,
+      "citations": [
+        {
+          "id": 2,
+          "url": "https://scikit-learn.org/1.9/modules/generated/sklearn.decomposition.KernelPCA.html#sklearn.decomposition.KernelPCA",
+          "quotes": 1
+        }
+      ]
+    },
+    {
+      "id": 113,
+      "kind": "qwen",
+      "status": "answered",
+      "target_cited": true,
+      "retrieved": 1,
+      "search_ms": 77,
+      "answer_ms": 2233,
+      "elapsed_ms": 2309,
+      "citations": [
+        {
+          "id": 1,
+          "url": "https://scikit-learn.org/1.9/modules/generated/sklearn.cluster.SpectralClustering.html#sklearn.cluster.SpectralClustering",
+          "quotes": 1
+        },
+        {
+          "id": 2,
+          "url": "https://scikit-learn.org/1.9/modules/generated/sklearn.cluster.SpectralClustering.html#sklearn.cluster.SpectralClustering.fit_predict",
+          "quotes": 1
+        }
+      ]
+    },
+    {
+      "id": 114,
+      "kind": "qwen",
+      "status": "answered",
+      "target_cited": true,
+      "retrieved": 1,
+      "search_ms": 26,
+      "answer_ms": 2403,
+      "elapsed_ms": 2429,
+      "citations": [
+        {
+          "id": 1,
+          "url": "https://scikit-learn.org/1.9/modules/generated/sklearn.cluster.Birch.html#sklearn.cluster.Birch",
+          "quotes": 2
+        }
+      ]
+    },
+    {
+      "id": 115,
+      "kind": "qwen",
+      "status": "answered",
+      "target_cited": false,
+      "retrieved": 5,
+      "search_ms": 58,
+      "answer_ms": 1406,
+      "elapsed_ms": 1465,
+      "citations": [
+        {
+          "id": 2,
+          "url": "https://scikit-learn.org/1.9/modules/generated/sklearn.cluster.HDBSCAN.html#sklearn.cluster.HDBSCAN.fit",
+          "quotes": 1
+        }
+      ]
+    },
+    {
+      "id": 116,
+      "kind": "qwen",
+      "status": "answered",
+      "target_cited": true,
+      "retrieved": 2,
+      "search_ms": 19,
+      "answer_ms": 1278,
+      "elapsed_ms": 1297,
+      "citations": [
+        {
+          "id": 2,
+          "url": "https://docs.pytorch.org/docs/2.16/generated/torch.nn.Conv1d.html#torch.nn.Conv1d",
+          "quotes": 1
+        }
+      ]
+    },
+    {
+      "id": 117,
+      "kind": "qwen",
+      "status": "answered",
+      "target_cited": true,
+      "retrieved": 1,
+      "search_ms": 26,
+      "answer_ms": 2541,
+      "elapsed_ms": 2567,
+      "citations": [
+        {
+          "id": 1,
+          "url": "https://docs.pytorch.org/docs/2.16/generated/torch.nn.Conv3d.html#torch.nn.Conv3d",
+          "quotes": 1
+        },
+        {
+          "id": 3,
+          "url": "https://docs.pytorch.org/docs/2.16/generated/torch.nn.functional.conv3d.html#torch.nn.functional.conv3d",
+          "quotes": 1
+        }
+      ]
+    },
+    {
+      "id": 118,
+      "kind": "qwen",
+      "status": "answered",
+      "target_cited": true,
+      "retrieved": 1,
+      "search_ms": 51,
+      "answer_ms": 2085,
+      "elapsed_ms": 2136,
+      "citations": [
+        {
+          "id": 1,
+          "url": "https://docs.pytorch.org/docs/2.16/generated/torch.nn.BatchNorm1d.html#torch.nn.BatchNorm1d",
+          "quotes": 2
+        }
+      ]
+    },
+    {
+      "id": 119,
+      "kind": "qwen",
+      "status": "answered",
+      "target_cited": true,
+      "retrieved": 1,
+      "search_ms": 20,
+      "answer_ms": 2916,
+      "elapsed_ms": 2936,
+      "citations": [
+        {
+          "id": 1,
+          "url": "https://docs.pytorch.org/docs/2.16/generated/torch.nn.BCELoss.html#torch.nn.BCELoss",
+          "quotes": 1
+        },
+        {
+          "id": 3,
+          "url": "https://docs.pytorch.org/docs/2.16/generated/torch.nn.functional.binary_cross_entropy.html#torch.nn.functional.binary_cross_entropy",
+          "quotes": 1
+        }
+      ]
+    },
+    {
+      "id": 120,
+      "kind": "qwen",
+      "status": "answered",
+      "target_cited": true,
+      "retrieved": 1,
+      "search_ms": 124,
+      "answer_ms": 4017,
+      "elapsed_ms": 4142,
+      "citations": [
+        {
+          "id": 1,
+          "url": "https://docs.pytorch.org/docs/2.16/generated/torch.nn.HuberLoss.html#torch.nn.HuberLoss",
+          "quotes": 1
+        },
+        {
+          "id": 3,
+          "url": "https://docs.pytorch.org/docs/2.16/generated/torch.nn.functional.huber_loss.html#torch.nn.functional.huber_loss",
+          "quotes": 1
+        }
+      ]
+    },
+    {
+      "id": 121,
+      "kind": "qwen",
+      "status": "answered",
+      "target_cited": true,
+      "retrieved": 1,
+      "search_ms": 24,
+      "answer_ms": 2657,
+      "elapsed_ms": 2680,
+      "citations": [
+        {
+          "id": 1,
+          "url": "https://docs.pytorch.org/docs/2.16/generated/torch.nn.GRU.html#torch.nn.GRU",
+          "quotes": 1
+        },
+        {
+          "id": 2,
+          "url": "https://docs.pytorch.org/docs/2.16/generated/torch.ao.nn.quantized.dynamic.GRU.html#torch.ao.nn.quantized.dynamic.GRU",
+          "quotes": 1
+        }
+      ]
+    },
+    {
+      "id": 122,
+      "kind": "qwen",
+      "status": "answered",
+      "target_cited": true,
+      "retrieved": 3,
+      "search_ms": 126,
+      "answer_ms": 2712,
+      "elapsed_ms": 2838,
+      "citations": [
+        {
+          "id": 1,
+          "url": "https://docs.pytorch.org/docs/2.16/generated/torch.nn.modules.activation.GELU.html#torch.nn.modules.activation.GELU",
+          "quotes": 1
+        },
+        {
+          "id": 3,
+          "url": "https://docs.pytorch.org/docs/2.16/generated/torch.nn.GELU.html#torch.nn.GELU",
+          "quotes": 1
+        }
+      ]
+    },
+    {
+      "id": 123,
+      "kind": "qwen",
+      "status": "answered",
+      "target_cited": true,
+      "retrieved": 2,
+      "search_ms": 160,
+      "answer_ms": 1342,
+      "elapsed_ms": 1502,
+      "citations": [
+        {
+          "id": 2,
+          "url": "https://docs.pytorch.org/docs/2.16/generated/torch.nn.Identity.html#torch.nn.Identity",
+          "quotes": 1
+        }
+      ]
+    },
+    {
+      "id": 124,
+      "kind": "qwen",
+      "status": "answered",
+      "target_cited": true,
+      "retrieved": 2,
+      "search_ms": 101,
+      "answer_ms": 3062,
+      "elapsed_ms": 3163,
+      "citations": [
+        {
+          "id": 1,
+          "url": "https://docs.pytorch.org/docs/2.16/generated/torch.nn.functional.dropout2d.html#torch.nn.functional.dropout2d",
+          "quotes": 1
+        },
+        {
+          "id": 2,
+          "url": "https://docs.pytorch.org/docs/2.16/generated/torch.nn.Dropout2d.html#torch.nn.Dropout2d",
+          "quotes": 1
+        }
+      ]
+    },
+    {
+      "id": 125,
+      "kind": "qwen",
+      "status": "answered",
+      "target_cited": false,
+      "retrieved": null,
+      "search_ms": 145,
+      "answer_ms": 2906,
+      "elapsed_ms": 3051,
+      "citations": [
+        {
+          "id": 1,
+          "url": "https://docs.pytorch.org/docs/2.16/generated/torch.nn.MaxPool2d.html#torch.nn.MaxPool2d",
+          "quotes": 1
+        },
+        {
+          "id": 2,
+          "url": "https://docs.pytorch.org/docs/2.16/generated/torch.amax.html#torch.amax",
+          "quotes": 1
+        }
+      ]
+    },
+    {
+      "id": 126,
+      "kind": "qwen",
+      "status": "answered",
+      "target_cited": false,
+      "retrieved": null,
+      "search_ms": 67,
+      "answer_ms": 2889,
+      "elapsed_ms": 2957,
+      "citations": [
+        {
+          "id": 1,
+          "url": "https://docs.pytorch.org/docs/2.16/generated/torch.nn.CrossEntropyLoss.html#torch.nn.CrossEntropyLoss",
+          "quotes": 2
+        }
+      ]
+    },
+    {
+      "id": 127,
+      "kind": "qwen",
+      "status": "answered",
+      "target_cited": false,
+      "retrieved": 1,
+      "search_ms": 62,
+      "answer_ms": 5539,
+      "elapsed_ms": 5601,
+      "citations": [
+        {
+          "id": 2,
+          "url": "https://docs.pytorch.org/docs/2.16/generated/torch.bilinear.html#torch.bilinear",
+          "quotes": 1
+        }
+      ]
+    },
+    {
+      "id": 128,
+      "kind": "qwen",
+      "status": "answered",
+      "target_cited": false,
+      "retrieved": null,
+      "search_ms": 37,
+      "answer_ms": 1591,
+      "elapsed_ms": 1628,
+      "citations": [
+        {
+          "id": 1,
+          "url": "https://docs.pytorch.org/docs/2.16/generated/torch.channel_shuffle.html#torch.channel_shuffle",
+          "quotes": 1
+        }
+      ]
+    },
+    {
+      "id": 129,
+      "kind": "qwen",
+      "status": "answered",
+      "target_cited": false,
+      "retrieved": null,
+      "search_ms": 93,
+      "answer_ms": 2009,
+      "elapsed_ms": 2102,
+      "citations": [
+        {
+          "id": 1,
+          "url": "https://docs.pytorch.org/docs/2.16/generated/torch.nn.functional.instance_norm.html#torch.nn.functional.instance_norm",
+          "quotes": 1
+        }
+      ]
+    },
+    {
+      "id": 130,
+      "kind": "qwen",
+      "status": "answered",
+      "target_cited": true,
+      "retrieved": 1,
+      "search_ms": 25,
+      "answer_ms": 3172,
+      "elapsed_ms": 3197,
+      "citations": [
+        {
+          "id": 1,
+          "url": "https://docs.pytorch.org/docs/2.16/generated/torch.nn.CosineEmbeddingLoss.html#torch.nn.CosineEmbeddingLoss",
+          "quotes": 2
+        }
+      ]
+    },
+    {
+      "id": 131,
+      "kind": "qwen",
+      "status": "answered",
+      "target_cited": false,
+      "retrieved": 3,
+      "search_ms": 136,
+      "answer_ms": 1796,
+      "elapsed_ms": 1933,
+      "citations": [
+        {
+          "id": 1,
+          "url": "https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.special.boxcox.html#scipy.special.boxcox",
+          "quotes": 1
+        }
+      ]
+    },
+    {
+      "id": 132,
+      "kind": "qwen",
+      "status": "answered",
+      "target_cited": true,
+      "retrieved": 1,
+      "search_ms": 112,
+      "answer_ms": 2309,
+      "elapsed_ms": 2421,
+      "citations": [
+        {
+          "id": 1,
+          "url": "https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.stats.combine_pvalues.html#scipy.stats.combine_pvalues",
+          "quotes": 1
+        },
+        {
+          "id": 3,
+          "url": "https://docs.scipy.org/doc/scipy-1.18.0/release/0.15.0-notes.html#scipy-stats-improvements",
+          "quotes": 1
+        }
+      ]
+    },
+    {
+      "id": 133,
+      "kind": "qwen",
+      "status": "answered",
+      "target_cited": true,
+      "retrieved": 1,
+      "search_ms": 109,
+      "answer_ms": 2113,
+      "elapsed_ms": 2222,
+      "citations": [
+        {
+          "id": 1,
+          "url": "https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.stats.bartlett.html#scipy.stats.bartlett",
+          "quotes": 1
+        }
+      ]
+    },
+    {
+      "id": 134,
+      "kind": "qwen",
+      "status": "answered",
+      "target_cited": true,
+      "retrieved": 2,
+      "search_ms": 95,
+      "answer_ms": 1665,
+      "elapsed_ms": 1760,
+      "citations": [
+        {
+          "id": 2,
+          "url": "https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.stats.circmean.html#scipy.stats.circmean",
+          "quotes": 1
+        }
+      ]
+    },
+    {
+      "id": 135,
+      "kind": "qwen",
+      "status": "answered",
+      "target_cited": true,
+      "retrieved": 1,
+      "search_ms": 108,
+      "answer_ms": 3527,
+      "elapsed_ms": 3635,
+      "citations": [
+        {
+          "id": 1,
+          "url": "https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.stats.chisquare.html#scipy.stats.chisquare",
+          "quotes": 1
+        },
+        {
+          "id": 2,
+          "url": "https://docs.scipy.org/doc/scipy-1.18.0/tutorial/stats/hypothesis_chisquare.html#chi-square-test",
+          "quotes": 1
+        }
+      ]
+    },
+    {
+      "id": 136,
+      "kind": "qwen",
+      "status": "answered",
+      "target_cited": true,
+      "retrieved": 1,
+      "search_ms": 39,
+      "answer_ms": 1238,
+      "elapsed_ms": 1277,
+      "citations": [
+        {
+          "id": 1,
+          "url": "https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.stats.binom.html#scipy.stats.binom",
+          "quotes": 1
+        }
+      ]
+    },
+    {
+      "id": 137,
+      "kind": "qwen",
+      "status": "answered",
+      "target_cited": true,
+      "retrieved": 2,
+      "search_ms": 153,
+      "answer_ms": 1764,
+      "elapsed_ms": 1917,
+      "citations": [
+        {
+          "id": 2,
+          "url": "https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.stats.binned_statistic.html#scipy.stats.binned_statistic",
+          "quotes": 1
+        }
+      ]
+    },
+    {
+      "id": 138,
+      "kind": "qwen",
+      "status": "answered",
+      "target_cited": true,
+      "retrieved": 1,
+      "search_ms": 80,
+      "answer_ms": 2608,
+      "elapsed_ms": 2688,
+      "citations": [
+        {
+          "id": 1,
+          "url": "https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.stats.entropy.html#scipy.stats.entropy",
+          "quotes": 1
+        },
+        {
+          "id": 2,
+          "url": "https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.stats.rv_discrete.entropy.html#scipy.stats.rv_discrete.entropy",
+          "quotes": 1
+        }
+      ]
+    },
+    {
+      "id": 139,
+      "kind": "qwen",
+      "status": "answered",
+      "target_cited": true,
+      "retrieved": 1,
+      "search_ms": 112,
+      "answer_ms": 3408,
+      "elapsed_ms": 3520,
+      "citations": [
+        {
+          "id": 1,
+          "url": "https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.stats.brunnermunzel.html#scipy.stats.brunnermunzel",
+          "quotes": 1
+        },
+        {
+          "id": 2,
+          "url": "https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.stats.mstats.brunnermunzel.html#scipy.stats.mstats.brunnermunzel",
+          "quotes": 1
+        }
+      ]
+    },
+    {
+      "id": 140,
+      "kind": "qwen",
+      "status": "answered",
+      "target_cited": true,
+      "retrieved": 1,
+      "search_ms": 129,
+      "answer_ms": 1349,
+      "elapsed_ms": 1478,
+      "citations": [
+        {
+          "id": 1,
+          "url": "https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.stats.anderson.html#scipy.stats.anderson",
+          "quotes": 1
+        }
+      ]
+    },
+    {
+      "id": 141,
+      "kind": "qwen",
+      "status": "answered",
+      "target_cited": true,
+      "retrieved": 1,
+      "search_ms": 106,
+      "answer_ms": 2436,
+      "elapsed_ms": 2542,
+      "citations": [
+        {
+          "id": 1,
+          "url": "https://docs.pytorch.org/vision/stable/generated/torchvision.transforms.CenterCrop.html#torchvision.transforms.CenterCrop",
+          "quotes": 1
+        },
+        {
+          "id": 2,
+          "url": "https://docs.pytorch.org/vision/stable/generated/torchvision.transforms.functional.center_crop.html#torchvision.transforms.functional.center_crop",
+          "quotes": 1
+        }
+      ]
+    },
+    {
+      "id": 142,
+      "kind": "qwen",
+      "status": "answered",
+      "target_cited": true,
+      "retrieved": 3,
+      "search_ms": 48,
+      "answer_ms": 1498,
+      "elapsed_ms": 1546,
+      "citations": [
+        {
+          "id": 3,
+          "url": "https://docs.pytorch.org/vision/stable/generated/torchvision.transforms.FiveCrop.html#torchvision.transforms.FiveCrop",
+          "quotes": 1
+        }
+      ]
+    },
+    {
+      "id": 143,
+      "kind": "qwen",
+      "status": "answered",
+      "target_cited": true,
+      "retrieved": 2,
+      "search_ms": 86,
+      "answer_ms": 2485,
+      "elapsed_ms": 2571,
+      "citations": [
+        {
+          "id": 1,
+          "url": "https://docs.pytorch.org/vision/stable/generated/torchvision.transforms.functional.gaussian_blur.html#torchvision.transforms.functional.gaussian_blur",
+          "quotes": 1
+        },
+        {
+          "id": 2,
+          "url": "https://docs.pytorch.org/vision/stable/generated/torchvision.transforms.GaussianBlur.html#torchvision.transforms.GaussianBlur",
+          "quotes": 1
+        }
+      ]
+    },
+    {
+      "id": 144,
+      "kind": "qwen",
+      "status": "answered",
+      "target_cited": true,
+      "retrieved": 1,
+      "search_ms": 100,
+      "answer_ms": 2302,
+      "elapsed_ms": 2403,
+      "citations": [
+        {
+          "id": 1,
+          "url": "https://docs.pytorch.org/vision/stable/generated/torchvision.transforms.RandomApply.html#torchvision.transforms.RandomApply",
+          "quotes": 1
+        },
+        {
+          "id": 3,
+          "url": "https://docs.pytorch.org/vision/stable/generated/torchvision.transforms.v2.RandomApply.html#torchvision.transforms.v2.RandomApply",
+          "quotes": 1
+        }
+      ]
+    },
+    {
+      "id": 145,
+      "kind": "qwen",
+      "status": "answered",
+      "target_cited": false,
+      "retrieved": 2,
+      "search_ms": 62,
+      "answer_ms": 2677,
+      "elapsed_ms": 2739,
+      "citations": [
+        {
+          "id": 1,
+          "url": "https://docs.pytorch.org/vision/stable/generated/torchvision.transforms.functional.rgb_to_grayscale.html#torchvision.transforms.functional.rgb_to_grayscale",
+          "quotes": 2
+        }
+      ]
+    },
+    {
+      "id": 146,
+      "kind": "qwen",
+      "status": "answered",
+      "target_cited": true,
+      "retrieved": 1,
+      "search_ms": 61,
+      "answer_ms": 2227,
+      "elapsed_ms": 2288,
+      "citations": [
+        {
+          "id": 1,
+          "url": "https://xgboost.readthedocs.io/en/stable/python/python_api.html#xgboost.plot_importance",
+          "quotes": 1
+        },
+        {
+          "id": 2,
+          "url": "https://xgboost.readthedocs.io/en/stable/python/python_intro.html#plotting",
+          "quotes": 1
+        }
+      ]
+    },
+    {
+      "id": 147,
+      "kind": "qwen",
+      "status": "answered",
+      "target_cited": true,
+      "retrieved": 1,
+      "search_ms": 17,
+      "answer_ms": 1934,
+      "elapsed_ms": 1950,
+      "citations": [
+        {
+          "id": 1,
+          "url": "https://xgboost.readthedocs.io/en/stable/python/python_api.html#xgboost.XGBRFRegressor",
+          "quotes": 1
+        },
+        {
+          "id": 3,
+          "url": "https://xgboost.readthedocs.io/en/stable/tutorials/rf.html#random-forests-tm-in-xgboost",
+          "quotes": 1
+        }
+      ]
+    },
+    {
+      "id": 148,
+      "kind": "qwen",
+      "status": "answered",
+      "target_cited": false,
+      "retrieved": null,
+      "search_ms": 79,
+      "answer_ms": 2245,
+      "elapsed_ms": 2324,
+      "citations": [
+        {
+          "id": 1,
+          "url": "https://xgboost.readthedocs.io/en/stable/python/python_api.html#xgboost.set_config",
+          "quotes": 2
+        }
+      ]
+    },
+    {
+      "id": 149,
+      "kind": "qwen",
+      "status": "answered",
+      "target_cited": true,
+      "retrieved": 1,
+      "search_ms": 185,
+      "answer_ms": 1767,
+      "elapsed_ms": 1952,
+      "citations": [
+        {
+          "id": 1,
+          "url": "https://xgboost.readthedocs.io/en/stable/python/python_api.html#xgboost.to_graphviz",
+          "quotes": 2
+        }
+      ]
+    },
+    {
+      "id": 150,
+      "kind": "empty",
+      "status": "rejected",
+      "target_cited": false,
+      "retrieved": null,
+      "search_ms": 40,
+      "answer_ms": 2075,
+      "elapsed_ms": 2115,
+      "citations": []
+    },
+    {
+      "id": 151,
+      "kind": "empty",
+      "status": "no_context",
+      "target_cited": false,
+      "retrieved": null,
+      "search_ms": 59,
+      "answer_ms": 0,
+      "elapsed_ms": 59,
+      "citations": []
+    },
+    {
+      "id": 152,
+      "kind": "qwen",
+      "status": "answered",
+      "target_cited": true,
+      "retrieved": 2,
+      "search_ms": 52,
+      "answer_ms": 1837,
+      "elapsed_ms": 1889,
+      "citations": [
+        {
+          "id": 2,
+          "url": "https://lightgbm.readthedocs.io/en/stable/pythonapi/lightgbm.record_evaluation.html#lightgbm.record_evaluation",
+          "quotes": 2
+        }
+      ]
+    },
+    {
+      "id": 153,
+      "kind": "qwen",
+      "status": "answered",
+      "target_cited": true,
+      "retrieved": 1,
+      "search_ms": 43,
+      "answer_ms": 1684,
+      "elapsed_ms": 1727,
+      "citations": [
+        {
+          "id": 1,
+          "url": "https://lightgbm.readthedocs.io/en/stable/pythonapi/lightgbm.reset_parameter.html#lightgbm.reset_parameter",
+          "quotes": 1
+        }
+      ]
+    },
+    {
+      "id": 154,
+      "kind": "qwen",
+      "status": "answered",
+      "target_cited": true,
+      "retrieved": 1,
+      "search_ms": 15,
+      "answer_ms": 1683,
+      "elapsed_ms": 1697,
+      "citations": [
+        {
+          "id": 1,
+          "url": "https://optuna.readthedocs.io/en/stable/reference/generated/optuna.get_all_study_names.html#optuna.get_all_study_names",
+          "quotes": 1
+        }
+      ]
+    },
+    {
+      "id": 155,
+      "kind": "qwen",
+      "status": "answered",
+      "target_cited": true,
+      "retrieved": 1,
+      "search_ms": 13,
+      "answer_ms": 2303,
+      "elapsed_ms": 2316,
+      "citations": [
+        {
+          "id": 1,
+          "url": "https://optuna.readthedocs.io/en/stable/reference/generated/optuna.copy_study.html#optuna.copy_study",
+          "quotes": 1
+        }
+      ]
+    },
+    {
+      "id": 156,
+      "kind": "qwen",
+      "status": "answered",
+      "target_cited": false,
+      "retrieved": 4,
+      "search_ms": 57,
+      "answer_ms": 1113,
+      "elapsed_ms": 1170,
+      "citations": [
+        {
+          "id": 2,
+          "url": "https://optuna.readthedocs.io/en/stable/reference/generated/optuna.exceptions.TrialPruned.html#optuna.exceptions.TrialPruned",
+          "quotes": 1
+        }
+      ]
+    },
+    {
+      "id": 157,
+      "kind": "qwen",
+      "status": "answered",
+      "target_cited": true,
+      "retrieved": 1,
+      "search_ms": 0,
+      "answer_ms": 1123,
+      "elapsed_ms": 1123,
+      "citations": [
+        {
+          "id": 1,
+          "url": "https://optuna.readthedocs.io/en/stable/reference/generated/optuna.delete_study.html#optuna.delete_study",
+          "quotes": 1
+        }
+      ]
+    },
+    {
+      "id": 158,
+      "kind": "qwen",
+      "status": "answered",
+      "target_cited": false,
+      "retrieved": null,
+      "search_ms": 129,
+      "answer_ms": 2343,
+      "elapsed_ms": 2472,
+      "citations": [
+        {
+          "id": 3,
+          "url": "https://imbalanced-learn.org/stable/references/generated/imblearn.over_sampling.SMOTEN.html#imblearn.over_sampling.SMOTEN",
+          "quotes": 1
+        }
+      ]
+    },
+    {
+      "id": 159,
+      "kind": "qwen",
+      "status": "answered",
+      "target_cited": false,
+      "retrieved": 4,
+      "search_ms": 15,
+      "answer_ms": 1265,
+      "elapsed_ms": 1281,
+      "citations": [
+        {
+          "id": 1,
+          "url": "https://imbalanced-learn.org/stable/references/generated/imblearn.over_sampling.SMOTE.html#imblearn.over_sampling.SMOTE",
+          "quotes": 1
+        }
+      ]
+    },
+    {
+      "id": 160,
+      "kind": "qwen",
+      "status": "answered",
+      "target_cited": false,
+      "retrieved": 2,
+      "search_ms": 38,
+      "answer_ms": 2353,
+      "elapsed_ms": 2391,
+      "citations": [
+        {
+          "id": 1,
+          "url": "https://imbalanced-learn.org/stable/references/generated/imblearn.combine.SMOTETomek.html#imblearn.combine.SMOTETomek",
+          "quotes": 2
+        }
+      ]
+    },
+    {
+      "id": 161,
+      "kind": "qwen",
+      "status": "answered",
+      "target_cited": true,
+      "retrieved": 1,
+      "search_ms": 70,
+      "answer_ms": 3417,
+      "elapsed_ms": 3487,
+      "citations": [
+        {
+          "id": 1,
+          "url": "https://imbalanced-learn.org/stable/references/generated/imblearn.under_sampling.ClusterCentroids.html#imblearn.under_sampling.ClusterCentroids",
+          "quotes": 2
+        }
+      ]
+    },
+    {
+      "id": 162,
+      "kind": "qwen",
+      "status": "answered",
+      "target_cited": true,
+      "retrieved": 1,
+      "search_ms": 23,
+      "answer_ms": 2194,
+      "elapsed_ms": 2216,
+      "citations": [
+        {
+          "id": 1,
+          "url": "https://shap.readthedocs.io/en/latest/generated/shap.DeepExplainer.html#shap.DeepExplainer",
+          "quotes": 1
+        }
+      ]
+    },
+    {
+      "id": 163,
+      "kind": "qwen",
+      "status": "answered",
+      "target_cited": true,
+      "retrieved": 1,
+      "search_ms": 81,
+      "answer_ms": 2400,
+      "elapsed_ms": 2481,
+      "citations": [
+        {
+          "id": 1,
+          "url": "https://shap.readthedocs.io/en/latest/generated/shap.LinearExplainer.html#shap.LinearExplainer",
+          "quotes": 2
+        }
+      ]
+    },
+    {
+      "id": 164,
+      "kind": "empty",
+      "status": "no_context",
+      "target_cited": false,
+      "retrieved": null,
+      "search_ms": 90,
+      "answer_ms": 0,
+      "elapsed_ms": 90,
+      "citations": []
+    },
+    {
+      "id": 165,
+      "kind": "qwen",
+      "status": "answered",
+      "target_cited": true,
+      "retrieved": 1,
+      "search_ms": 148,
+      "answer_ms": 2619,
+      "elapsed_ms": 2767,
+      "citations": [
+        {
+          "id": 1,
+          "url": "https://shap.readthedocs.io/en/latest/generated/shap.ExactExplainer.html#shap.ExactExplainer",
+          "quotes": 2
+        }
+      ]
+    },
+    {
+      "id": 166,
+      "kind": "qwen",
+      "status": "answered",
+      "target_cited": true,
+      "retrieved": 1,
+      "search_ms": 153,
+      "answer_ms": 2830,
+      "elapsed_ms": 2984,
+      "citations": [
+        {
+          "id": 1,
+          "url": "https://www.statsmodels.org/stable/datasets/statsmodels.datasets.get_rdataset.html#statsmodels.datasets.get_rdataset",
+          "quotes": 1
+        },
+        {
+          "id": 2,
+          "url": "https://www.statsmodels.org/stable/mixed_linear.html#examples",
+          "quotes": 1
+        }
+      ]
+    },
+    {
+      "id": 167,
+      "kind": "qwen",
+      "status": "answered",
+      "target_cited": false,
+      "retrieved": null,
+      "search_ms": 97,
+      "answer_ms": 1883,
+      "elapsed_ms": 1979,
+      "citations": [
+        {
+          "id": 2,
+          "url": "https://www.statsmodels.org/stable/datasets/statsmodels.datasets.get_rdataset.html#statsmodels.datasets.get_rdataset",
+          "quotes": 1
+        }
+      ]
+    },
+    {
+      "id": 168,
+      "kind": "qwen",
+      "status": "answered",
+      "target_cited": true,
+      "retrieved": 2,
+      "search_ms": 72,
+      "answer_ms": 2149,
+      "elapsed_ms": 2220,
+      "citations": [
+        {
+          "id": 2,
+          "url": "https://www.statsmodels.org/stable/datasets/statsmodels.datasets.clear_data_home.html#statsmodels.datasets.clear_data_home",
+          "quotes": 1
+        },
+        {
+          "id": 3,
+          "url": "https://www.statsmodels.org/stable/datasets/index.html#r-datasets-function-reference",
+          "quotes": 1
+        }
+      ]
+    },
+    {
+      "id": 169,
+      "kind": "qwen",
+      "status": "answered",
+      "target_cited": true,
+      "retrieved": 1,
+      "search_ms": 0,
+      "answer_ms": 1268,
+      "elapsed_ms": 1269,
+      "citations": [
+        {
+          "id": 1,
+          "url": "https://www.statsmodels.org/stable/datasets/statsmodels.datasets.webuse.html#statsmodels.datasets.webuse",
+          "quotes": 1
+        }
+      ]
+    },
+    {
+      "id": 170,
+      "kind": "empty",
+      "status": "rejected",
+      "target_cited": false,
+      "retrieved": null,
+      "search_ms": 45,
+      "answer_ms": 3254,
+      "elapsed_ms": 3299,
+      "citations": []
+    },
+    {
+      "id": 171,
+      "kind": "empty",
+      "status": "rejected",
+      "target_cited": false,
+      "retrieved": 5,
+      "search_ms": 90,
+      "answer_ms": 1899,
+      "elapsed_ms": 1989,
+      "citations": []
+    },
+    {
+      "id": 172,
+      "kind": "qwen",
+      "status": "answered",
+      "target_cited": false,
+      "retrieved": null,
+      "search_ms": 108,
+      "answer_ms": 1847,
+      "elapsed_ms": 1955,
+      "citations": [
+        {
+          "id": 1,
+          "url": "https://matplotlib.org/stable/api/_as_gen/matplotlib.pyplot.table.html#matplotlib.pyplot.table",
+          "quotes": 1
+        }
+      ]
+    },
+    {
+      "id": 173,
+      "kind": "qwen",
+      "status": "answered",
+      "target_cited": true,
+      "retrieved": 1,
+      "search_ms": 66,
+      "answer_ms": 2482,
+      "elapsed_ms": 2548,
+      "citations": [
+        {
+          "id": 1,
+          "url": "https://matplotlib.org/stable/api/_as_gen/matplotlib.pyplot.contourf.html#matplotlib.pyplot.contourf",
+          "quotes": 2
+        }
+      ]
+    },
+    {
+      "id": 174,
+      "kind": "qwen",
+      "status": "answered",
+      "target_cited": true,
+      "retrieved": 1,
+      "search_ms": 30,
+      "answer_ms": 1788,
+      "elapsed_ms": 1819,
+      "citations": [
+        {
+          "id": 1,
+          "url": "https://seaborn.pydata.org/generated/seaborn.swarmplot.html#seaborn.swarmplot",
+          "quotes": 1
+        }
+      ]
+    },
+    {
+      "id": 175,
+      "kind": "qwen",
+      "status": "answered",
+      "target_cited": true,
+      "retrieved": 2,
+      "search_ms": 15,
+      "answer_ms": 1954,
+      "elapsed_ms": 1968,
+      "citations": [
+        {
+          "id": 2,
+          "url": "https://seaborn.pydata.org/generated/seaborn.regplot.html#seaborn.regplot",
+          "quotes": 1
+        }
+      ]
+    },
+    {
+      "id": 176,
+      "kind": "qwen",
+      "status": "answered",
+      "target_cited": true,
+      "retrieved": 1,
+      "search_ms": 21,
+      "answer_ms": 1404,
+      "elapsed_ms": 1425,
+      "citations": [
+        {
+          "id": 1,
+          "url": "https://seaborn.pydata.org/generated/seaborn.load_dataset.html#seaborn.load_dataset",
+          "quotes": 1
+        }
+      ]
+    },
+    {
+      "id": 177,
+      "kind": "qwen",
+      "status": "answered",
+      "target_cited": true,
+      "retrieved": 1,
+      "search_ms": 22,
+      "answer_ms": 2704,
+      "elapsed_ms": 2726,
+      "citations": [
+        {
+          "id": 1,
+          "url": "https://seaborn.pydata.org/generated/seaborn.move_legend.html#seaborn.move_legend",
+          "quotes": 2
+        }
+      ]
+    },
+    {
+      "id": 178,
+      "kind": "qwen",
+      "status": "answered",
+      "target_cited": true,
+      "retrieved": 1,
+      "search_ms": 32,
+      "answer_ms": 1768,
+      "elapsed_ms": 1799,
+      "citations": [
+        {
+          "id": 1,
+          "url": "https://plotly.com/python-api-reference/generated/plotly.express.html#plotly.express.scatter_3d",
+          "quotes": 1
+        }
+      ]
+    },
+    {
+      "id": 179,
+      "kind": "qwen",
+      "status": "answered",
+      "target_cited": true,
+      "retrieved": 1,
+      "search_ms": 50,
+      "answer_ms": 1213,
+      "elapsed_ms": 1263,
+      "citations": [
+        {
+          "id": 1,
+          "url": "https://plotly.com/python-api-reference/generated/plotly.express.html#plotly.express.parallel_coordinates",
+          "quotes": 1
+        }
+      ]
+    },
+    {
+      "id": 180,
+      "kind": "qwen",
+      "status": "answered",
+      "target_cited": true,
+      "retrieved": 1,
+      "search_ms": 13,
+      "answer_ms": 1267,
+      "elapsed_ms": 1280,
+      "citations": [
+        {
+          "id": 1,
+          "url": "https://plotly.com/python-api-reference/generated/plotly.express.html#plotly.express.imshow",
+          "quotes": 1
+        }
+      ]
+    },
+    {
+      "id": 181,
+      "kind": "qwen",
+      "status": "answered",
+      "target_cited": true,
+      "retrieved": 1,
+      "search_ms": 48,
+      "answer_ms": 1851,
+      "elapsed_ms": 1899,
+      "citations": [
+        {
+          "id": 1,
+          "url": "https://plotly.com/python-api-reference/generated/plotly.express.funnel.html#plotly.express.funnel",
+          "quotes": 1
+        }
+      ]
+    },
+    {
+      "id": 182,
+      "kind": "qwen",
+      "status": "answered",
+      "target_cited": true,
+      "retrieved": 3,
+      "search_ms": 19,
+      "answer_ms": 2840,
+      "elapsed_ms": 2859,
+      "citations": [
+        {
+          "id": 1,
+          "url": "https://docs.polars.io/api/python/stable/reference/api/polars.union.html#polars.union",
+          "quotes": 1
+        },
+        {
+          "id": 3,
+          "url": "https://docs.polars.io/api/python/stable/reference/api/polars.concat.html#polars.concat",
+          "quotes": 1
+        }
+      ]
+    },
+    {
+      "id": 183,
+      "kind": "qwen",
+      "status": "answered",
+      "target_cited": true,
+      "retrieved": 1,
+      "search_ms": 90,
+      "answer_ms": 2513,
+      "elapsed_ms": 2603,
+      "citations": [
+        {
+          "id": 1,
+          "url": "https://docs.polars.io/api/python/stable/reference/api/polars.collect_all.html#polars.collect_all",
+          "quotes": 2
+        }
+      ]
+    },
+    {
+      "id": 184,
+      "kind": "empty",
+      "status": "no_context",
+      "target_cited": false,
+      "retrieved": null,
+      "search_ms": 54,
+      "answer_ms": 0,
+      "elapsed_ms": 54,
+      "citations": []
+    },
+    {
+      "id": 185,
+      "kind": "qwen",
+      "status": "answered",
+      "target_cited": true,
+      "retrieved": 1,
+      "search_ms": 150,
+      "answer_ms": 2000,
+      "elapsed_ms": 2150,
+      "citations": [
+        {
+          "id": 1,
+          "url": "https://arrow.apache.org/docs/python/generated/pyarrow.array.html#pyarrow.array",
+          "quotes": 1
+        }
+      ]
+    },
+    {
+      "id": 186,
+      "kind": "qwen",
+      "status": "answered",
+      "target_cited": false,
+      "retrieved": null,
+      "search_ms": 56,
+      "answer_ms": 2321,
+      "elapsed_ms": 2377,
+      "citations": [
+        {
+          "id": 1,
+          "url": "https://arrow.apache.org/docs/python/generated/pyarrow.ipc.open_file.html#pyarrow.ipc.open_file",
+          "quotes": 1
+        },
+        {
+          "id": 2,
+          "url": "https://arrow.apache.org/docs/python/generated/pyarrow.Buffer.html#pyarrow.Buffer.to_pybytes",
+          "quotes": 1
+        }
+      ]
+    },
+    {
+      "id": 187,
+      "kind": "qwen",
+      "status": "answered",
+      "target_cited": false,
+      "retrieved": null,
+      "search_ms": 39,
+      "answer_ms": 1156,
+      "elapsed_ms": 1195,
+      "citations": [
+        {
+          "id": 2,
+          "url": "https://arrow.apache.org/docs/python/generated/pyarrow.cuda.BufferWriter.html#pyarrow.cuda.BufferWriter.writeat",
+          "quotes": 1
+        }
+      ]
+    },
+    {
+      "id": 188,
+      "kind": "qwen",
+      "status": "answered",
+      "target_cited": true,
+      "retrieved": 3,
+      "search_ms": 33,
+      "answer_ms": 2105,
+      "elapsed_ms": 2138,
+      "citations": [
+        {
+          "id": 3,
+          "url": "https://joblib.readthedocs.io/en/stable/generated/joblib.parallel_config.html#joblib.parallel_config",
+          "quotes": 1
+        }
+      ]
+    },
+    {
+      "id": 189,
+      "kind": "qwen",
+      "status": "answered",
+      "target_cited": true,
+      "retrieved": 1,
+      "search_ms": 14,
+      "answer_ms": 2618,
+      "elapsed_ms": 2632,
+      "citations": [
+        {
+          "id": 1,
+          "url": "https://joblib.readthedocs.io/en/stable/generated/joblib.hash.html#joblib.hash",
+          "quotes": 1
+        },
+        {
+          "id": 3,
+          "url": "https://joblib.readthedocs.io/en/stable/CHANGES.html#release-0-9-2",
+          "quotes": 1
+        }
+      ]
+    },
+    {
+      "id": 190,
+      "kind": "qwen",
+      "status": "answered",
+      "target_cited": true,
+      "retrieved": 2,
+      "search_ms": 17,
+      "answer_ms": 3506,
+      "elapsed_ms": 3523,
+      "citations": [
+        {
+          "id": 2,
+          "url": "https://joblib.readthedocs.io/en/stable/user_guide/parallel.html#joblib.register_parallel_backend",
+          "quotes": 1
+        },
+        {
+          "id": 3,
+          "url": "https://joblib.readthedocs.io/en/stable/generated/joblib.parallel_backend.html#joblib.parallel_backend",
+          "quotes": 1
+        }
+      ]
+    },
+    {
+      "id": 191,
+      "kind": "qwen",
+      "status": "answered",
+      "target_cited": true,
+      "retrieved": 1,
+      "search_ms": 56,
+      "answer_ms": 1982,
+      "elapsed_ms": 2038,
+      "citations": [
+        {
+          "id": 1,
+          "url": "https://networkx.org/documentation/stable/reference/classes/generated/networkx.Graph.neighbors.html#networkx.Graph.neighbors",
+          "quotes": 2
+        }
+      ]
+    },
+    {
+      "id": 192,
+      "kind": "qwen",
+      "status": "answered",
+      "target_cited": false,
+      "retrieved": 4,
+      "search_ms": 93,
+      "answer_ms": 1942,
+      "elapsed_ms": 2035,
+      "citations": [
+        {
+          "id": 2,
+          "url": "https://networkx.org/documentation/stable/reference/classes/generated/networkx.MultiGraph.add_weighted_edges_from.html#networkx.MultiGraph.add_weighted_edges_from",
+          "quotes": 1
+        }
+      ]
+    },
+    {
+      "id": 193,
+      "kind": "qwen",
+      "status": "answered",
+      "target_cited": true,
+      "retrieved": 1,
+      "search_ms": 0,
+      "answer_ms": 1472,
+      "elapsed_ms": 1473,
+      "citations": [
+        {
+          "id": 1,
+          "url": "https://networkx.org/documentation/stable/reference/classes/generated/networkx.Graph.number_of_edges.html#networkx.Graph.number_of_edges",
+          "quotes": 2
+        }
+      ]
+    },
+    {
+      "id": 194,
+      "kind": "qwen",
+      "status": "answered",
+      "target_cited": false,
+      "retrieved": null,
+      "search_ms": 54,
+      "answer_ms": 3613,
+      "elapsed_ms": 3667,
+      "citations": [
+        {
+          "id": 1,
+          "url": "https://www.nltk.org/api/nltk.translate.phrase_based.html#nltk.translate.phrase_based.phrase_extraction",
+          "quotes": 2
+        }
+      ]
+    },
+    {
+      "id": 195,
+      "kind": "qwen",
+      "status": "answered",
+      "target_cited": false,
+      "retrieved": null,
+      "search_ms": 43,
+      "answer_ms": 2422,
+      "elapsed_ms": 2465,
+      "citations": [
+        {
+          "id": 1,
+          "url": "https://www.nltk.org/api/nltk.collocations.html#nltk.collocations.QuadgramCollocationFinder.__init__",
+          "quotes": 1
+        },
+        {
+          "id": 3,
+          "url": "https://www.nltk.org/api/nltk.util.html#nltk.util.ngrams",
+          "quotes": 1
+        }
+      ]
+    },
+    {
+      "id": 196,
+      "kind": "qwen",
+      "status": "answered",
+      "target_cited": false,
+      "retrieved": 4,
+      "search_ms": 14,
+      "answer_ms": 1698,
+      "elapsed_ms": 1712,
+      "citations": [
+        {
+          "id": 1,
+          "url": "https://www.nltk.org/api/nltk.chunk.html#nltk.chunk.ne_chunk_sents",
+          "quotes": 1
+        }
+      ]
+    },
+    {
+      "id": 197,
+      "kind": "qwen",
+      "status": "answered",
+      "target_cited": false,
+      "retrieved": null,
+      "search_ms": 65,
+      "answer_ms": 1686,
+      "elapsed_ms": 1751,
+      "citations": [
+        {
+          "id": 1,
+          "url": "https://radimrehurek.com/gensim/models/atmodel.html#gensim.models.atmodel.AuthorTopicModel.get_author_topics",
+          "quotes": 2
+        }
+      ]
+    },
+    {
+      "id": 198,
+      "kind": "qwen",
+      "status": "answered",
+      "target_cited": true,
+      "retrieved": 1,
+      "search_ms": 17,
+      "answer_ms": 2793,
+      "elapsed_ms": 2810,
+      "citations": [
+        {
+          "id": 1,
+          "url": "https://radimrehurek.com/gensim/models/doc2vec.html#gensim.models.doc2vec.TaggedDocument",
+          "quotes": 1
+        },
+        {
+          "id": 3,
+          "url": "https://radimrehurek.com/gensim/models/doc2vec.html#gensim.models.doc2vec.Doc2Vec.dv",
+          "quotes": 1
+        }
+      ]
+    },
+    {
+      "id": 199,
+      "kind": "qwen",
+      "status": "answered",
+      "target_cited": true,
+      "retrieved": 1,
+      "search_ms": 37,
+      "answer_ms": 3678,
+      "elapsed_ms": 3715,
+      "citations": [
+        {
+          "id": 1,
+          "url": "https://scikit-image.org/docs/stable/api/skimage.filters.html#skimage.filters.gabor",
+          "quotes": 2
+        }
+      ]
+    },
+    {
+      "id": 200,
+      "kind": "qwen",
+      "status": "answered",
+      "target_cited": true,
+      "retrieved": 1,
+      "search_ms": 75,
+      "answer_ms": 1679,
+      "elapsed_ms": 1754,
+      "citations": [
+        {
+          "id": 1,
+          "url": "https://scikit-image.org/docs/stable/api/skimage.filters.html#skimage.filters.median",
+          "quotes": 1
+        }
+      ]
+    },
+    {
+      "id": 201,
+      "kind": "empty",
+      "status": "no_context",
+      "target_cited": null,
+      "retrieved": null,
+      "search_ms": 0,
+      "answer_ms": 0,
+      "elapsed_ms": 0,
+      "citations": []
+    },
+    {
+      "id": 202,
+      "kind": "empty",
+      "status": "no_context",
+      "target_cited": null,
+      "retrieved": null,
+      "search_ms": 6593,
+      "answer_ms": 0,
+      "elapsed_ms": 6593,
+      "citations": []
+    },
+    {
+      "id": 203,
+      "kind": "empty",
+      "status": "no_context",
+      "target_cited": null,
+      "retrieved": null,
+      "search_ms": 0,
+      "answer_ms": 0,
+      "elapsed_ms": 0,
+      "citations": []
+    },
+    {
+      "id": 204,
+      "kind": "empty",
+      "status": "no_context",
+      "target_cited": null,
+      "retrieved": null,
+      "search_ms": 0,
+      "answer_ms": 0,
+      "elapsed_ms": 0,
+      "citations": []
+    },
+    {
+      "id": 205,
+      "kind": "empty",
+      "status": "no_context",
+      "target_cited": null,
+      "retrieved": null,
+      "search_ms": 0,
+      "answer_ms": 0,
+      "elapsed_ms": 0,
+      "citations": []
+    }
+  ],
+  "cached_bge": true
+}

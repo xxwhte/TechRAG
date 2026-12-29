@@ -1,7 +1,7 @@
 {
   "sha256": "6e471651e530a19c5e74aed1fca958bffb21becc76e362b86697d59b57d985cb",
   "prompts": "e2d0be71ec069d2cf04bd41156672bcacb614b2a8a203f175e450396cd4521e7",
-  "code": "03079eb65001941233f34c447408d21036957168fc230973da52d5072a60918a",
+  "code": "4c40c699fdb0cbbf7815cf6a7891f17fffd3126e501eef9db6688b67caec6a9e",
   "model": "380cd72979326c18c3a95b80f8a22dbf2108a63bd6ce9a2999f29cb1ae9d4abf",
   "corpus": "b2814fe718e277023b1fb3b4059175045efae8c9add6790029811675aa5c7edd",
   "gpu": true,
@@ -10,15 +10,15 @@
     "baseline": {
       "top1": 115,
       "top5": 163,
-      "mrr5": 0.67617,
-      "sources": 155,
+      "mrr5": 0.67742,
+      "sources": 156,
       "abstained": 5
     },
     "learned": {
       "top1": 122,
       "top5": 161,
       "mrr5": 0.68658,
-      "sources": 150,
+      "sources": 151,
       "abstained": 5
     }
   },
@@ -136,8 +136,8 @@
         "confidence": "medium"
       },
       "baseline": {
-        "result": 3,
-        "source": 3,
+        "result": 2,
+        "source": 2,
         "confidence": "medium"
       }
     },
@@ -188,12 +188,12 @@
       "applied": true,
       "learned": {
         "result": 4,
-        "source": null,
+        "source": 1,
         "confidence": "medium"
       },
       "baseline": {
-        "result": 4,
-        "source": null,
+        "result": 3,
+        "source": 1,
         "confidence": "medium"
       }
     },

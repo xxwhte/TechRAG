@@ -46,7 +46,7 @@ def summarize(cases, rows):
     return dict(metrics=metrics, paired=intervals, applied=sum(r["applied"] for r in rows))
 
 
-def evaluate(replay=False):
+def evaluate(replay=False, cache_scores=False):
     cases = questions()
     generated = hints(REPORT.with_name("final-questions.json")) if replay else hints()
     if len(cases) != len(generated):
@@ -73,9 +73,10 @@ def evaluate(replay=False):
             inputs=hashlib.sha256(json.dumps(generated, ensure_ascii=False).encode()).hexdigest(),
         )
         rows = []
+        scores = []
         if path.exists():
             old = json.loads(path.read_text(encoding="utf-8"))
-            if all(old[k] == v for k, v in config.items()) and "metrics" not in old:
+            if not cache_scores and all(old[k] == v for k, v in config.items()) and "metrics" not in old:
                 rows = old["rows"]
         for i, (case, proposal) in enumerate(zip(cases, generated, strict=True), 1):
             if i <= len(rows):
@@ -99,6 +100,9 @@ def evaluate(replay=False):
 
                 def capture(*args):
                     captured.append(candidates(*args))
+                    if cache_scores:
+                        result = captured[-1]
+                        scores.append(None if result is None else [list(result[0]), *result[1:]])
                     return captured[-1]
 
                 for mode in ("learned", "baseline"):
@@ -123,9 +127,17 @@ def evaluate(replay=False):
         summary = summarize(cases, rows)
         print(summary)
         save(path, dict(**config, **summary, rows=rows))
+        if cache_scores:
+            if len(scores) != len(cases):
+                raise ValueError("Incomplete BGE scores")
+            save(CACHE / "bge-scores.json", dict(**config, scores=scores))
 
 
 if __name__ == "__main__":
     cli = argparse.ArgumentParser(description=__doc__)
     cli.add_argument("--replay", action="store_true", help="Use the published Qwen hints")
-    evaluate(cli.parse_args().replay)
+    cli.add_argument(
+        "--cache-scores", action="store_true", help="Save BGE scores locally for a separate generation pass"
+    )
+    args = cli.parse_args()
+    evaluate(args.replay, args.cache_scores)
