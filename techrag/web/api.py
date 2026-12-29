@@ -23,11 +23,12 @@ from techrag.search.combined import matching_example, merge
 from techrag.search.definitions import article_topic, definition_query, definition_quotes, definitions
 from techrag.search.manual_bge import LIMIT, ManualBGE, answer_context
 from techrag.search.manual_vectors import ManualVectors
-from techrag.search.query import QueryTools, can_expand, relevance, suggestions
-from techrag.search.reference import ReferenceRetriever, reference_quotes
+from techrag.search.query import QueryTools, can_expand, needs_current_data, relevance, suggestions
+from techrag.search.reference import ALIASES, ReferenceRetriever, alignment_context, reference_quotes
 from techrag.search.retrieval import CACHE, Mode, Retriever
-from techrag.search.russian import stem
+from techrag.search.russian import analyze, stem
 from techrag.search.translation import translate
+from techrag.search.vocabulary import concepts
 from techrag.storage import DB, build_index
 
 UI = Path(__file__).parent
@@ -363,7 +364,7 @@ def create_app(
             raise HTTPException(422, "Число кандидатов должно покрывать выдачу и требует переранжирования")
         return {"pool_size": size}
 
-    def retrieve(q, k, scope, allowed, mode, kwargs, *, answering, expand, deep_docs, catboost):
+    def retrieve(q, k, scope, allowed, mode, kwargs, *, answering, expand, deep_docs, catboost, auto_docs):
         original = q
         if deep_docs:
             if scope == "articles" or "docs" not in app.state.collections:
@@ -381,6 +382,22 @@ def create_app(
             return allowed.intersection(app.state.collections[name])
 
         article_urls, doc_urls = permitted("articles"), permitted("docs")
+        auto = auto_docs and not deep_docs
+        if auto and app.state.manual_bge and app.state.manual_bge.gpu and (doc_urls is None or doc_urls):
+            # Keep explicit calls and article-only questions on the fast path.
+            has_library = bool(set(analyze(q).split()) & ALIASES.keys())
+            deep_docs = bool(
+                (
+                    scope == "docs"
+                    or reference
+                    or has_library
+                    or (doc_urls and not article_urls)
+                    or len(concepts(q)) >= 2
+                )
+                and can_expand(q, app.state.docs)
+                and not definition_query(q)
+                and app.state.docs.resolve(q, doc_urls)[2] not in {"identifier", "module"}
+            )
         articles, docs = [], []
         names = None
         english = None
@@ -392,14 +409,16 @@ def create_app(
             and not definition_query(original)
             and inference.acquire(blocking=False)
         ):
+            deadline = time.monotonic() + 20
             try:
                 try:
-                    names = suggestions(app.state.model, original)
+                    names = suggestions(app.state.model, original, deadline=deadline)
                 except (httpx.HTTPError, ValueError, TypeError, KeyError):
                     logging.getLogger("uvicorn.error").warning("Не удалось уточнить запрос")
-                if deep_docs:
+                remaining = deadline - time.monotonic()
+                if deep_docs and remaining > 0:
                     try:
-                        english = translate(app.state.model, original)
+                        english = translate(app.state.model, original, timeout=remaining)
                     except (httpx.HTTPError, ValueError, TypeError, KeyError):
                         logging.getLogger("uvicorn.error").warning("Поиск без перевода запроса")
             finally:
@@ -427,9 +446,11 @@ def create_app(
                         logging.getLogger("uvicorn.error").exception(
                             "Ошибка глубокого поиска по документации"
                         )
-                        raise HTTPException(
-                            503, "Глубокий поиск недоступен. Выберите быстрый поиск."
-                        ) from exc
+                        if not auto:
+                            raise HTTPException(
+                                503, "Глубокий поиск недоступен. Выберите быстрый поиск."
+                            ) from exc
+                        refined = docs
                     if refined is not docs:
                         doc_mode = "docs_bge"
                     docs = refined
@@ -473,6 +494,7 @@ def create_app(
         full: bool = False,
         expand: bool = False,
         deep_docs: bool = False,
+        auto_docs: bool = False,
         catboost: bool = False,
         candidates: int | None = Query(None, ge=1, le=60),
         allowed=Depends(selection),
@@ -487,6 +509,7 @@ def create_app(
             mode,
             pool(mode, candidates, k),
             answering=False,
+            auto_docs=auto_docs,
             expand=expand,
             deep_docs=deep_docs,
             catboost=catboost,
@@ -504,6 +527,7 @@ def create_app(
         generate_answer: bool = True,
         expand: bool = False,
         deep_docs: bool = False,
+        auto_docs: bool = False,
         catboost: bool = False,
         stream: bool = False,
         result_count: int = Query(0, ge=0, le=20),
@@ -514,6 +538,7 @@ def create_app(
         scope, urls = allowed
         mode = resolve(mode, scope)
         kwargs = pool(mode, candidates, result_count)
+        live = needs_current_data(q)
         hits = (
             retrieve(
                 q,
@@ -523,18 +548,21 @@ def create_app(
                 mode,
                 kwargs,
                 answering=True,
+                auto_docs=auto_docs,
                 expand=expand,
                 deep_docs=deep_docs,
                 catboost=catboost,
             )
-            if tokens(q)
+            if tokens(q) and not live
             else []
         )
         primary = hits[0]["collection"] if hits else "docs" if reference or scope == "docs" else "articles"
         corrected = hits[0].get("corrected_query") if hits else None
-        q = corrected or q
         evidence = [hit for hit in hits if hit["collection"] == primary]
-        confidence, reason = relevance(q, evidence, tokens(q, True))
+        search_query = corrected or q
+        confidence, reason = relevance(search_query, evidence, tokens(search_query, True))
+        if live:
+            reason = "Для ответа нужны актуальные данные"
         if confidence == "low":
             evidence = []
         elif (
@@ -542,7 +570,7 @@ def create_app(
             and evidence[0].get("mode") == "docs_bge"
             and evidence[0].get("match") not in {"identifier", "module", "definition"}
         ):
-            evidence = answer_context(evidence)
+            evidence = alignment_context(q, evidence) or answer_context(evidence)
         elif primary == "docs" and evidence[0].get("match") in {
             "terms",
             "identifier",
@@ -582,7 +610,9 @@ def create_app(
             )
             if confidence == "low":
                 data["answer"] = (
-                    "Надёжного ответа в выбранных материалах нет. Уточните технологию или название функции."
+                    "В локальной коллекции нет актуальных данных для такого ответа. В режиме «Фрагменты» можно посмотреть архивные материалы."
+                    if live
+                    else "Надёжного ответа в выбранных материалах нет. Уточните технологию или название функции."
                 )
             if clarify:
                 data["clarifications"] = [

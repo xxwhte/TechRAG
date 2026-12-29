@@ -1,6 +1,7 @@
 """Local query expansion. Model suggestions are names to look up, never evidence."""
 
 import re
+import time
 from collections import defaultdict
 
 from techrag.generation import model_choice
@@ -50,7 +51,7 @@ numpy.reshape
 re.findall"""
 
 
-def propose(client, query, prompt):
+def propose(client, query, prompt, *, timeout=60):
     choice = model_choice(
         client,
         {
@@ -60,6 +61,7 @@ def propose(client, query, prompt):
             "seed": 42,
             "chat_template_kwargs": {"enable_thinking": False},
         },
+        timeout=timeout,
     )
     if choice.get("finish_reason") != "stop":
         raise ValueError("Incomplete suggestions")
@@ -86,13 +88,18 @@ def combine_names(first, second):
     return tuple(names)
 
 
-def suggestions(client, query):
+def suggestions(client, query, *, deadline=None):
     responses = []
     for prompt in (PROMPT, SECOND_PROMPT):
+        remaining = 60 if deadline is None else deadline - time.monotonic()
+        if remaining <= 0:
+            break
         try:
-            responses.append(propose(client, query, prompt))
+            responses.append(propose(client, query, prompt, timeout=remaining))
         except ValueError:
             responses.append(None)
+    if len(responses) < 2:
+        return (responses[0] if responses else None) or ()
     if responses == [None, None]:
         raise ValueError("Invalid API suggestions")
     return combine_names(*responses)
@@ -136,6 +143,23 @@ class Spelling:
             candidates.update(self.index.get(short, ()))
         matches = [name for name in candidates if nearby(word, name)]
         return matches[0] if len(matches) == 1 else word
+
+
+def needs_current_data(query):
+    """A dated collection cannot establish live conditions, prices or availability."""
+    text = query.casefold().replace("ё", "е")
+    if re.search(
+        r"\b(?:api|python|питон\w*|код\w*|скрипт\w*|запрос\w*|парс\w*|модел\w*|датасет\w*|баз[аеыу]|алгоритм\w*|программ\w*|нейросет\w*)\b",
+        text,
+    ):
+        return False
+    current = re.search(r"\b(?:сейчас|сегодня\w*|завтра\w*|текущ\w*|актуальн\w*|на данный момент)\b", text)
+    if not current and re.search(r"\b(?:19|20)\d{2}\b|\b(?:стоил\w*|был\w*)\b", text):
+        return False
+    if re.search(r"\b(?:погод\w*|прогноз\w* погоды|курс (?:доллара|евро|валют\w*))\b", text):
+        return bool(current or re.search(r"\b(?:како\w*|прогноз\w*|узна\w*)\b", text))
+    price = re.search(r"\b(?:сто[ия]т|стоимость\w*|цен[ауы]|почем|расписани\w*|наличи\w*)\b", text)
+    return bool(price and (current or re.search(r"\b(?:билет\w*|рейс\w*|поезд\w*)\b", text)))
 
 
 def can_expand(query, docs=None):
@@ -201,18 +225,16 @@ class QueryTools:
                 return token
             if not name.isascii() or query[match.end() :].startswith("."):
                 replacement = self.spelling.correct(name)
-                # Avoid rewriting Russian prefixes and inflections, or replacing one
-                # short valid word with another on a single substitution.
-                if not name.isascii() and (
-                    name[0] != replacement[0]
-                    or name[-1] != replacement[-1]
-                    or (
-                        len(name) == len(replacement)
-                        and len(name) < 8
-                        and sorted(name) != sorted(replacement)
-                    )
-                ):
-                    return token
+                # Edit distance alone conflates valid words (измерить / изменить).
+                # Accept only adjacent transpositions or doubled letters in Russian.
+                if not name.isascii() and replacement != name:
+                    doubled = re.sub(r"(.)\1+", r"\1", name) == re.sub(r"(.)\1+", r"\1", replacement)
+                    if (
+                        name[0] != replacement[0]
+                        or name[-1] != replacement[-1]
+                        or (sorted(name) != sorted(replacement) and not doubled)
+                    ):
+                        return token
                 if replacement != name:
                     return replacement
             if name.isascii():
