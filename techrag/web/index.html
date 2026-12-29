@@ -38,7 +38,7 @@
     <div class="prompt"><span aria-hidden="true">&gt;</span><textarea id="question" aria-label="Вопрос" maxlength="300" required placeholder="Задайте вопрос о технологиях…"></textarea></div>
     <div class="actions">
       <div class="controls" id="simple">
-        <select id="speed" aria-label="Режим поиска"><option value="fast">Быстрый поиск</option><option value="deep">Глубокий поиск</option></select>
+        <select id="speed" aria-label="Режим поиска"><option value="auto" hidden>Автовыбор</option><option value="fast" selected>Быстрый поиск</option><option value="deep">Глубокий поиск</option></select>
         <label id="aiLabel" hidden><input type="checkbox" id="ai"> Сформировать ответ с помощью ИИ</label>
       </div>
       <label class="expertSwitch"><input type="checkbox" id="expert"> Экспертный режим</label>
@@ -47,6 +47,8 @@
     </div>
     <label id="expandLabel" hidden><input type="checkbox" id="expand"> Уточнять запрос к документации через Qwen</label>
     <div id="advanced" hidden>
+      <label id="deepDocsLabel" hidden><input type="checkbox" id="deepDocs"> Дополнительно искать в документации через BGE-M3</label>
+      <label id="catboostLabel" hidden><input type="checkbox" id="catboost"> Сортировать результаты документации через CatBoost (эксперимент)</label>
       <div class="controls">
         <label>Метод
           <select id="mode" aria-label="Метод поиска" aria-describedby="methodHint">
@@ -117,4 +119,4 @@
   <div class="row"><h2 id="historyTitle">Последние вопросы</h2><button class="action" aria-label="Закрыть" id="close">Закрыть</button></div>
   <p>До 12 последних вопросов хранятся в этом браузере.</p><div id="recent"></div><button class="action" id="clear">Очистить историю</button>
 </dialog>
-<script src="/static/app.js?v=171q" defer></script></body></html>
+<script src="/static/app.js?v=180-auto" defer></script></body></html>

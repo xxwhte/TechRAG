@@ -1,0 +1,3648 @@
+{
+  "sha256": "8b075fb2c42bcea44eb88d21cc5941a474ea259cb8f7a69cd28175d62a2916f5",
+  "summary": {
+    "n": 200,
+    "recall@1": 0.475,
+    "recall@5": 0.76,
+    "recall@10": 0.785,
+    "mrr@5": 0.602833,
+    "mrr@10": 0.605819,
+    "ndcg@5": 0.643171,
+    "hits_at_20": 160,
+    "empty": 7,
+    "confidence": {
+      "all": {
+        "medium": 169,
+        "high": 23,
+        "low": 8
+      },
+      "misses": {
+        "medium": 34,
+        "high": 6,
+        "low": 8
+      }
+    }
+  },
+  "cases": [
+    {
+      "id": 1,
+      "rank": 1,
+      "names": [
+        "str.swapcase"
+      ],
+      "corrected": null,
+      "expanded": true,
+      "lexical_match": null,
+      "confidence": "medium",
+      "top5": [
+        "https://docs.python.org/3.11/library/stdtypes.html#str.swapcase",
+        "https://docs.python.org/3.11/c-api/init_config.html#c.PyConfig_SetString",
+        "https://docs.python.org/3.11/c-api/veryhigh.html#c.PyRun_StringFlags",
+        "https://docs.python.org/3.11/library/compileall.html#compileall.compile_path",
+        "https://docs.python.org/3.11/c-api/init_config.html#c.PyWideStringList_Insert"
+      ]
+    },
+    {
+      "id": 2,
+      "rank": 1,
+      "names": [
+        "numpy.pad",
+        "zfill"
+      ],
+      "corrected": "Хочу дополнить номер нулями слова до восьми символов в Python",
+      "expanded": true,
+      "lexical_match": null,
+      "confidence": "medium",
+      "top5": [
+        "https://docs.python.org/3.11/library/stdtypes.html#str.zfill",
+        "https://docs.python.org/3.11/library/stdtypes.html#bytes.zfill",
+        "https://docs.python.org/3.11/c-api/conversion.html#c.PyOS_strtoul",
+        "https://docs.python.org/3.11/library/locale.html#locale.MON_8",
+        "https://docs.python.org/3.11/library/sysconfig.html#nt"
+      ]
+    },
+    {
+      "id": 3,
+      "rank": null,
+      "names": [
+        "pandas.core.strings.StringMethods.split",
+        "pandas.core.series.Series.str.split",
+        "pandas.core.frame.DataFrame.apply"
+      ],
+      "corrected": null,
+      "expanded": true,
+      "lexical_match": "terms",
+      "confidence": "medium",
+      "top5": [
+        "https://docs.python.org/3.11/library/stdtypes.html#str.split",
+        "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.head.html#pandas.DataFrame.head",
+        "https://pandas.pydata.org/docs/reference/api/pandas.Series.str.split.html#pandas.Series.str.split",
+        "https://pandas.pydata.org/docs/reference/api/pandas.Series.apply.html#pandas.Series.apply",
+        "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.apply.html#pandas.DataFrame.apply"
+      ]
+    },
+    {
+      "id": 4,
+      "rank": null,
+      "names": [
+        "pandas.core.strings.Strings.isdigit",
+        "re.fullmatch",
+        "pandas.Series.astype",
+        "pandas.DataFrame.apply"
+      ],
+      "corrected": null,
+      "expanded": true,
+      "lexical_match": null,
+      "confidence": "medium",
+      "top5": [
+        "https://pandas.pydata.org/docs/reference/api/pandas.Series.str.isdigit.html#pandas.Series.str.isdigit",
+        "https://docs.python.org/3.11/library/re.html#re.fullmatch",
+        "https://pandas.pydata.org/docs/reference/api/pandas.Series.astype.html#pandas.Series.astype",
+        "https://docs.python.org/3.11/library/stdtypes.html#str.isnumeric",
+        "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.apply.html#pandas.DataFrame.apply"
+      ]
+    },
+    {
+      "id": 5,
+      "rank": 8,
+      "names": [
+        "pandas.Series.str.strip_prefix",
+        "str.lstrip"
+      ],
+      "corrected": null,
+      "expanded": true,
+      "lexical_match": null,
+      "confidence": "medium",
+      "top5": [
+        "https://docs.python.org/3.11/library/stdtypes.html#str.lstrip",
+        "https://docs.python.org/3.11/library/sysconfig.html#nt",
+        "https://docs.python.org/3.11/library/fileinput.html#fileinput.close",
+        "https://docs.python.org/3.11/library/os.html#os.removexattr",
+        "https://docs.python.org/3.11/library/pathlib.html#pathlib.Path.rmdir"
+      ]
+    },
+    {
+      "id": 6,
+      "rank": null,
+      "names": [
+        "pandas.core.strings.StringMethods.str_count",
+        "re.finditer",
+        "pandas.core.strings.StringMethods.str_find",
+        "pandas.core.strings.StringMethods.str_index"
+      ],
+      "corrected": null,
+      "expanded": true,
+      "lexical_match": null,
+      "confidence": "medium",
+      "top5": [
+        "https://docs.python.org/3.11/library/re.html#re.finditer",
+        "https://docs.python.org/3.11/c-api/tuple.html#c.PyStructSequence_InitType2",
+        "https://docs.python.org/3.11/library/turtle.html#turtle.get_poly",
+        "https://docs.python.org/3.11/library/dataclasses.html#dataclasses.dataclass",
+        "https://docs.python.org/3.11/library/sys.html#sys.gettrace"
+      ]
+    },
+    {
+      "id": 7,
+      "rank": 2,
+      "names": [
+        "pandas.core.strings.StringMethods.strsplit",
+        "splitlines",
+        "pandas.core.frame.DataFrame.values",
+        "pandas.core.frame.DataFrame.to_list"
+      ],
+      "corrected": null,
+      "expanded": true,
+      "lexical_match": "terms",
+      "confidence": "medium",
+      "top5": [
+        "https://docs.python.org/3.11/library/stdtypes.html#set",
+        "https://docs.python.org/3.11/library/stdtypes.html#str.splitlines",
+        "https://pandas.pydata.org/docs/reference/api/pandas.Index.values.html#pandas.Index.values",
+        "https://pandas.pydata.org/docs/reference/api/pandas.Index.to_list.html#pandas.Index.to_list",
+        "https://docs.python.org/3.11/library/stdtypes.html#bytes.splitlines"
+      ]
+    },
+    {
+      "id": 8,
+      "rank": 1,
+      "names": [
+        "collections.deque.popleft"
+      ],
+      "corrected": null,
+      "expanded": true,
+      "lexical_match": null,
+      "confidence": "medium",
+      "top5": [
+        "https://docs.python.org/3.11/library/collections.html#collections.deque.popleft",
+        "https://docs.python.org/3.11/library/os.html#os.dup2",
+        "https://docs.python.org/3.11/library/fileinput.html#fileinput.close",
+        "https://docs.python.org/3.11/library/asyncio-eventloop.html#asyncio.loop.subprocess_exec",
+        "https://docs.python.org/3.11/c-api/exceptions.html#c.PyUnicodeEncodeError_GetStart"
+      ]
+    },
+    {
+      "id": 9,
+      "rank": 1,
+      "names": [
+        "dict.__setdefault",
+        "dict.setdefault"
+      ],
+      "corrected": null,
+      "expanded": true,
+      "lexical_match": null,
+      "confidence": "medium",
+      "top5": [
+        "https://docs.python.org/3.11/library/stdtypes.html#dict.setdefault",
+        "https://docs.python.org/3.11/library/ast.html#ast.get_docstring",
+        "https://docs.python.org/3.11/library/token.html#token.LBRACE",
+        "https://numpy.org/doc/2.5/reference/generated/numpy.ndarray.__pos__.html#numpy.ndarray.__pos__",
+        "https://docs.python.org/3.11/library/token.html#token.NOTEQUAL"
+      ]
+    },
+    {
+      "id": 10,
+      "rank": 1,
+      "names": [
+        "numpy.intersect1d",
+        "set.intersection"
+      ],
+      "corrected": null,
+      "expanded": true,
+      "lexical_match": null,
+      "confidence": "medium",
+      "top5": [
+        "https://docs.python.org/3.11/library/stdtypes.html#frozenset.intersection",
+        "https://docs.python.org/3.11/library/itertools.html#itertools.pairwise",
+        "https://docs.python.org/3.11/c-api/sequence.html#c.PySequence_GetSlice",
+        "https://docs.python.org/3.11/c-api/sequence.html#c.PySequence_InPlaceRepeat",
+        "https://docs.python.org/3.11/c-api/sequence.html#c.PySequence_SetSlice"
+      ]
+    },
+    {
+      "id": 11,
+      "rank": 1,
+      "names": [
+        "pandas.core.groupby.SeriesGroupBy.transform",
+        "symmetric_difference",
+        "pandas.DataFrame.symmetric_difference",
+        "pandas.core.indexes.base.IndexMethods.symmetric_difference"
+      ],
+      "corrected": null,
+      "expanded": true,
+      "lexical_match": null,
+      "confidence": "medium",
+      "top5": [
+        "https://docs.python.org/3.11/library/stdtypes.html#frozenset.symmetric_difference",
+        "https://docs.python.org/3.11/library/itertools.html#itertools.pairwise",
+        "https://docs.python.org/3.11/library/stdtypes.html#frozenset.issubset",
+        "https://docs.python.org/3.11/library/operator.html#operator.and_",
+        "https://docs.python.org/3.11/library/enum.html#enum.EnumType.__contains__"
+      ]
+    },
+    {
+      "id": 12,
+      "rank": 2,
+      "names": [
+        "collections.deque.appendleft",
+        "collections.deque",
+        "collections.deque.append",
+        "collections.deque.extendleft"
+      ],
+      "corrected": null,
+      "expanded": true,
+      "lexical_match": null,
+      "confidence": "medium",
+      "top5": [
+        "https://docs.python.org/3.11/library/collections.html#collections.deque.appendleft",
+        "https://docs.python.org/3.11/library/collections.html#collections.deque",
+        "https://docs.python.org/3.11/library/collections.html#collections.deque.append",
+        "https://numpy.org/doc/2.5/reference/generated/numpy.add.html#numpy.add",
+        "https://docs.python.org/3.11/library/collections.html#collections.deque.extendleft"
+      ]
+    },
+    {
+      "id": 13,
+      "rank": 1,
+      "names": [
+        "collections.defaultdict",
+        "UserDict"
+      ],
+      "corrected": null,
+      "expanded": true,
+      "lexical_match": null,
+      "confidence": "medium",
+      "top5": [
+        "https://docs.python.org/3.11/library/collections.html#collections.defaultdict",
+        "https://docs.python.org/3.11/library/collections.html#collections.UserDict",
+        "https://docs.python.org/3.11/library/token.html#token.COLONEQUAL",
+        "https://docs.python.org/3.11/library/token.html#token.NOTEQUAL",
+        "https://docs.python.org/3.11/library/token.html#token.SLASHEQUAL"
+      ]
+    },
+    {
+      "id": 14,
+      "rank": null,
+      "names": [
+        "pandas.Iterator.__iter__",
+        "itertools.chain.from_iterable",
+        "pandas.core.ops.Operations._iterable",
+        "pandas.core.indexes.base.Index._iterable"
+      ],
+      "corrected": null,
+      "expanded": true,
+      "lexical_match": null,
+      "confidence": "medium",
+      "top5": [
+        "https://pandas.pydata.org/docs/reference/api/pandas.Series.__iter__.html#pandas.Series.__iter__",
+        "https://docs.python.org/3.11/library/itertools.html#itertools.chain.from_iterable",
+        "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.__iter__.html#pandas.DataFrame.__iter__",
+        "https://docs.python.org/3.11/library/itertools.html#itertools.pairwise",
+        "https://docs.python.org/3.11/library/multiprocessing.html#multiprocessing.pool.Pool.imap_unordered"
+      ]
+    },
+    {
+      "id": 15,
+      "rank": 1,
+      "names": [
+        "itertools.combinations"
+      ],
+      "corrected": null,
+      "expanded": true,
+      "lexical_match": null,
+      "confidence": "medium",
+      "top5": [
+        "https://docs.python.org/3.11/library/itertools.html#itertools.combinations",
+        "https://docs.python.org/3.11/library/itertools.html#itertools.pairwise",
+        "https://docs.python.org/3.11/library/collections.html#collections.somenamedtuple._replace",
+        "https://docs.python.org/3.11/c-api/arg.html#c.PyArg_ParseTuple",
+        "https://docs.python.org/3.11/library/urllib.parse.html#urllib.parse.urlunparse"
+      ]
+    },
+    {
+      "id": 16,
+      "rank": 1,
+      "names": [
+        "itertools.product"
+      ],
+      "corrected": null,
+      "expanded": true,
+      "lexical_match": null,
+      "confidence": "medium",
+      "top5": [
+        "https://docs.python.org/3.11/library/itertools.html#itertools.product",
+        "https://docs.python.org/3.11/library/itertools.html#itertools.pairwise",
+        "https://docs.python.org/3.11/library/itertools.html#itertools.compress",
+        "https://docs.python.org/3.11/library/itertools.html#itertools.starmap",
+        "https://docs.python.org/3.11/library/itertools.html#itertools.count"
+      ]
+    },
+    {
+      "id": 17,
+      "rank": 1,
+      "names": [
+        "functools.partial"
+      ],
+      "corrected": null,
+      "expanded": true,
+      "lexical_match": null,
+      "confidence": "medium",
+      "top5": [
+        "https://docs.python.org/3.11/library/functools.html#functools.partial",
+        "https://docs.python.org/3.11/library/inspect.html#inspect.formatargvalues",
+        "https://docs.python.org/3.11/library/_thread.html#thread.start_new_thread",
+        "https://docs.python.org/3.11/library/inspect.html#inspect.getfullargspec",
+        "https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.optimize.KrylovJacobian.setup.html#setup"
+      ]
+    },
+    {
+      "id": 18,
+      "rank": 8,
+      "names": [
+        "numpy.core.fromiter",
+        "reduce",
+        "numpy.cumsum",
+        "numpy.sum"
+      ],
+      "corrected": "вернуть последовательность в одно значение с помощью функции двух аргументов",
+      "expanded": true,
+      "lexical_match": null,
+      "confidence": "medium",
+      "top5": [
+        "https://numpy.org/doc/2.5/reference/generated/numpy.fromiter.html#numpy.fromiter",
+        "https://docs.polars.io/api/python/stable/reference/expressions/api/polars.reduce.html#polars.reduce",
+        "https://numpy.org/doc/2.5/reference/generated/numpy.cumsum.html#numpy.cumsum",
+        "https://docs.python.org/3.11/library/functions.html#reversed",
+        "https://numpy.org/doc/2.5/reference/generated/numpy.sum.html#numpy.sum"
+      ]
+    },
+    {
+      "id": 19,
+      "rank": 1,
+      "names": [
+        "pathlib.Path.rename",
+        "Path.rename"
+      ],
+      "corrected": null,
+      "expanded": true,
+      "lexical_match": "identifier",
+      "confidence": "high",
+      "top5": [
+        "https://docs.python.org/3.11/library/pathlib.html#pathlib.Path.rename"
+      ]
+    },
+    {
+      "id": 20,
+      "rank": 1,
+      "names": [
+        "pathlib.Path.resolve"
+      ],
+      "corrected": null,
+      "expanded": true,
+      "lexical_match": null,
+      "confidence": "medium",
+      "top5": [
+        "https://docs.python.org/3.11/library/pathlib.html#pathlib.Path.resolve",
+        "https://docs.python.org/3.11/library/sysconfig.html#nt",
+        "https://docs.python.org/3.11/library/pathlib.html#pathlib.Path.absolute",
+        "https://docs.python.org/3.11/library/pathlib.html#pathlib.Path.readlink",
+        "https://docs.python.org/3.11/library/os.html#os.getxattr"
+      ]
+    },
+    {
+      "id": 21,
+      "rank": 3,
+      "names": [
+        "pandas.core.common.is_file",
+        "Path.is_dir",
+        "pandas.core.common.is_dir",
+        "pathlib.Path.is_file"
+      ],
+      "corrected": null,
+      "expanded": true,
+      "lexical_match": "identifier",
+      "confidence": "high",
+      "top5": [
+        "https://arrow.apache.org/docs/python/generated/pyarrow.dataset.ParquetFileFragment.html#pyarrow.dataset.ParquetFileFragment.path",
+        "https://docs.python.org/3.11/library/pathlib.html#pathlib.Path.is_dir",
+        "https://docs.python.org/3.11/library/pathlib.html#pathlib.Path.is_file",
+        "https://docs.python.org/3.11/library/zipfile.html#zipfile.Path.is_dir",
+        "https://arrow.apache.org/docs/python/generated/pyarrow.dataset.WrittenFile.html#pyarrow.dataset.WrittenFile.path"
+      ]
+    },
+    {
+      "id": 22,
+      "rank": 2,
+      "names": [
+        "os.path.join"
+      ],
+      "corrected": null,
+      "expanded": true,
+      "lexical_match": "identifier",
+      "confidence": "high",
+      "top5": [
+        "https://docs.python.org/3.11/library/os.path.html#module-os.path",
+        "https://docs.python.org/3.11/library/os.path.html#os.path.join"
+      ]
+    },
+    {
+      "id": 23,
+      "rank": 1,
+      "names": [
+        "os.walk"
+      ],
+      "corrected": null,
+      "expanded": true,
+      "lexical_match": null,
+      "confidence": "medium",
+      "top5": [
+        "https://docs.python.org/3.11/library/os.html#os.walk",
+        "https://docs.python.org/3.11/library/sysconfig.html#nt",
+        "https://docs.python.org/3.11/library/pathlib.html#pathlib.Path.iterdir",
+        "https://docs.python.org/3.11/library/os.html#os.scandir",
+        "https://docs.python.org/3.11/library/compileall.html#compileall.compile_path"
+      ]
+    },
+    {
+      "id": 24,
+      "rank": 2,
+      "names": [
+        "pathlib.Path.rename",
+        "shutil.move",
+        "pathlib.Path.move",
+        "pathlib.Path.replace"
+      ],
+      "corrected": "Как перевести файл в другую папку средствами стандартной библиотеки?",
+      "expanded": true,
+      "lexical_match": null,
+      "confidence": "medium",
+      "top5": [
+        "https://docs.python.org/3.11/library/pathlib.html#pathlib.Path.rename",
+        "https://docs.python.org/3.11/library/shutil.html#shutil.move",
+        "https://docs.python.org/3.11/library/pathlib.html#pathlib.Path",
+        "https://docs.python.org/3.11/library/os.path.html#os.path.sameopenfile",
+        "https://docs.python.org/3.11/library/pathlib.html#pathlib.Path.replace"
+      ]
+    },
+    {
+      "id": 25,
+      "rank": null,
+      "names": [
+        "contextlib.contextmanager"
+      ],
+      "corrected": null,
+      "expanded": true,
+      "lexical_match": "terms",
+      "confidence": "medium",
+      "top5": [
+        "https://docs.python.org/3.11/library/shutil.html#shutil.rmtree",
+        "https://docs.python.org/3.11/library/contextlib.html#contextlib.contextmanager"
+      ]
+    },
+    {
+      "id": 26,
+      "rank": 2,
+      "names": [
+        "numpy.ndarray.copy",
+        "copy.deepcopy",
+        "pandas.DataFrame.copy",
+        "copyreg.copy_reg"
+      ],
+      "corrected": null,
+      "expanded": true,
+      "lexical_match": null,
+      "confidence": "medium",
+      "top5": [
+        "https://numpy.org/doc/2.5/reference/generated/numpy.copy.html#numpy.copy",
+        "https://docs.python.org/3.11/library/copy.html#copy.deepcopy",
+        "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.copy.html#pandas.DataFrame.copy",
+        "https://numpy.org/doc/2.5/reference/generated/numpy.ndarray.copy.html#numpy.ndarray.copy",
+        "https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.optimize.OptimizeResult.copy.html#copy"
+      ]
+    },
+    {
+      "id": 27,
+      "rank": 2,
+      "names": [
+        "re.fullmatch"
+      ],
+      "corrected": "Проверить соответствие строки регулярному выражению целиком, не только в начало",
+      "expanded": true,
+      "lexical_match": "terms",
+      "confidence": "medium",
+      "top5": [
+        "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.head.html#pandas.DataFrame.head",
+        "https://docs.python.org/3.11/library/re.html#re.fullmatch"
+      ]
+    },
+    {
+      "id": 28,
+      "rank": 2,
+      "names": [
+        "re.compile",
+        "re.escape",
+        "regex.sre_parse.compile",
+        "re.sub"
+      ],
+      "corrected": null,
+      "expanded": true,
+      "lexical_match": null,
+      "confidence": "medium",
+      "top5": [
+        "https://docs.python.org/3.11/library/re.html#re.compile",
+        "https://docs.python.org/3.11/library/re.html#re.escape",
+        "https://docs.python.org/3.11/library/functions.html#compile",
+        "https://docs.python.org/3.11/c-api/veryhigh.html#c.PyRun_FileExFlags",
+        "https://docs.python.org/3.11/library/re.html#re.sub"
+      ]
+    },
+    {
+      "id": 29,
+      "rank": 2,
+      "names": [
+        "pandas.read_csv",
+        "csv.DictReader",
+        "pandas.DataFrame",
+        "pandas.core.frame.DataFrame"
+      ],
+      "corrected": null,
+      "expanded": true,
+      "lexical_match": "terms",
+      "confidence": "medium",
+      "top5": [
+        "https://pandas.pydata.org/docs/reference/api/pandas.read_csv.html#pandas.read_csv",
+        "https://docs.python.org/3.11/library/csv.html#csv.DictReader",
+        "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.html#pandas.DataFrame"
+      ]
+    },
+    {
+      "id": 30,
+      "rank": 2,
+      "names": [
+        "statistics.median"
+      ],
+      "corrected": null,
+      "expanded": true,
+      "lexical_match": "identifier",
+      "confidence": "high",
+      "top5": [
+        "https://docs.python.org/3.11/library/tracemalloc.html#tracemalloc.Snapshot.statistics",
+        "https://docs.python.org/3.11/library/statistics.html#statistics.median"
+      ]
+    },
+    {
+      "id": 31,
+      "rank": 1,
+      "names": [
+        "math.isclose"
+      ],
+      "corrected": null,
+      "expanded": true,
+      "lexical_match": null,
+      "confidence": "medium",
+      "top5": [
+        "https://docs.python.org/3.11/library/math.html#math.isclose",
+        "https://numpy.org/doc/2.5/reference/arrays.scalars.html#numpy.float64",
+        "https://numpy.org/doc/2.5/reference/arrays.scalars.html#numpy.float16",
+        "https://numpy.org/doc/2.5/reference/generated/numpy.float_power.html#numpy.float_power",
+        "https://docs.python.org/3.11/library/itertools.html#itertools.pairwise"
+      ]
+    },
+    {
+      "id": 32,
+      "rank": 2,
+      "names": [
+        "random.choices"
+      ],
+      "corrected": null,
+      "expanded": true,
+      "lexical_match": "terms",
+      "confidence": "medium",
+      "top5": [
+        "https://docs.python.org/3.11/library/random.html#random.choice",
+        "https://docs.python.org/3.11/library/random.html#random.choices"
+      ]
+    },
+    {
+      "id": 33,
+      "rank": 2,
+      "names": [
+        "asyncio.wait_for",
+        "asyncio.sleep"
+      ],
+      "corrected": null,
+      "expanded": true,
+      "lexical_match": "identifier",
+      "confidence": "high",
+      "top5": [
+        "https://docs.python.org/3.11/license.html#asyncio",
+        "https://docs.python.org/3.11/library/asyncio-task.html#asyncio.wait_for",
+        "https://docs.python.org/3.11/library/asyncio-task.html#asyncio.sleep"
+      ]
+    },
+    {
+      "id": 34,
+      "rank": 1,
+      "names": [
+        "asyncio.create_task"
+      ],
+      "corrected": null,
+      "expanded": true,
+      "lexical_match": null,
+      "confidence": "medium",
+      "top5": [
+        "https://docs.python.org/3.11/library/asyncio-task.html#asyncio.create_task",
+        "https://docs.python.org/3.11/library/asyncio-eventloop.html#asyncio.loop.subprocess_shell",
+        "https://docs.python.org/3.11/library/asyncio-eventloop.html#asyncio.loop.subprocess_exec",
+        "https://docs.python.org/3.11/library/asyncio-eventloop.html#asyncio.loop.create_server",
+        "https://docs.python.org/3.11/library/asyncio-eventloop.html#asyncio.loop.create_unix_server"
+      ]
+    },
+    {
+      "id": 35,
+      "rank": 1,
+      "names": [
+        "ProcessPoolExecutor.max_workers"
+      ],
+      "corrected": null,
+      "expanded": true,
+      "lexical_match": "identifier",
+      "confidence": "high",
+      "top5": [
+        "https://docs.python.org/3.11/library/concurrent.futures.html#concurrent.futures.ProcessPoolExecutor"
+      ]
+    },
+    {
+      "id": 36,
+      "rank": 1,
+      "names": [
+        "logging.basicConfig"
+      ],
+      "corrected": null,
+      "expanded": true,
+      "lexical_match": null,
+      "confidence": "medium",
+      "top5": [
+        "https://docs.python.org/3.11/library/logging.html#logging.basicConfig",
+        "https://docs.python.org/3.11/library/logging.html#logging.disable",
+        "https://docs.python.org/3.11/library/logging.handlers.html#logging.handlers.BaseRotatingHandler.rotate",
+        "https://docs.python.org/3.11/library/logging.handlers.html#logging.handlers.QueueListener.dequeue",
+        "https://radimrehurek.com/gensim/topic_coherence/text_analysis.html#gensim.topic_coherence.text_analysis.BaseAnalyzer.log_every"
+      ]
+    },
+    {
+      "id": 37,
+      "rank": null,
+      "names": [],
+      "corrected": null,
+      "expanded": true,
+      "lexical_match": "terms",
+      "confidence": "medium",
+      "top5": [
+        "https://docs.python.org/3.11/reference/compound_stmts.html#function-definitions"
+      ]
+    },
+    {
+      "id": 38,
+      "rank": 2,
+      "names": [
+        "pickle.dumps"
+      ],
+      "corrected": "Сериализовать Python объект в байты через pickle без запись в файл",
+      "expanded": true,
+      "lexical_match": "terms",
+      "confidence": "medium",
+      "top5": [
+        "https://docs.python.org/3.11/library/pathlib.html#pathlib.Path.write_text",
+        "https://docs.python.org/3.11/library/pickle.html#pickle.dumps"
+      ]
+    },
+    {
+      "id": 39,
+      "rank": null,
+      "names": [
+        "urllib.parse.urlsplit",
+        "urlsplit"
+      ],
+      "corrected": null,
+      "expanded": true,
+      "lexical_match": "identifier",
+      "confidence": "high",
+      "top5": [
+        "https://docs.python.org/3.11/library/http.client.html#http.client.HTTPResponse.url",
+        "https://docs.python.org/3.11/library/urllib.parse.html#urllib.parse.urlsplit",
+        "https://docs.python.org/3.11/library/urllib.request.html#urllib.response.addinfourl.url",
+        "https://docs.python.org/3.11/library/xmlrpc.client.html#xmlrpc.client.ProtocolError.url"
+      ]
+    },
+    {
+      "id": 40,
+      "rank": 2,
+      "names": [
+        "uuid.uuid4"
+      ],
+      "corrected": null,
+      "expanded": true,
+      "lexical_match": "identifier",
+      "confidence": "high",
+      "top5": [
+        "https://docs.python.org/3.11/library/uuid.html#uuid.UUID",
+        "https://docs.python.org/3.11/library/uuid.html#uuid.uuid4"
+      ]
+    },
+    {
+      "id": 41,
+      "rank": null,
+      "names": [
+        "pandas.core.groupby.SeriesGroupBy.transform",
+        "pandas.DataFrame.loc",
+        "pandas.DataFrame.select_dtypes"
+      ],
+      "corrected": null,
+      "expanded": true,
+      "lexical_match": "terms",
+      "confidence": "medium",
+      "top5": [
+        "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.rename.html#pandas.DataFrame.rename",
+        "https://pandas.pydata.org/docs/reference/api/pandas.Series.transform.html#pandas.Series.transform",
+        "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.loc.html#pandas.DataFrame.loc",
+        "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.select_dtypes.html#pandas.DataFrame.select_dtypes",
+        "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.transform.html#pandas.DataFrame.transform"
+      ]
+    },
+    {
+      "id": 42,
+      "rank": null,
+      "names": [
+        "pandas.core.groupby.SeriesGroupBy.transform",
+        "pandas.DataFrame.head",
+        "pandas.DataFrame.sort_values"
+      ],
+      "corrected": null,
+      "expanded": true,
+      "lexical_match": null,
+      "confidence": "medium",
+      "top5": [
+        "https://pandas.pydata.org/docs/reference/api/pandas.Series.transform.html#pandas.Series.transform",
+        "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.head.html#pandas.DataFrame.head",
+        "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.sort_values.html#pandas.DataFrame.sort_values",
+        "https://docs.polars.io/api/python/stable/reference/dataframe/api/polars.DataFrame.glimpse.html#polars.DataFrame.glimpse",
+        "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.transform.html#pandas.DataFrame.transform"
+      ]
+    },
+    {
+      "id": 43,
+      "rank": 8,
+      "names": [
+        "pandas.core.groupby.SeriesGroupBy.transform",
+        "pandas.DataFrame.sort_values",
+        "pandas.DataFrame.quantile",
+        "pandas.DataFrame.head",
+        "pandas.DataFrame.nsmallest",
+        "pandas.DataFrame.iloc"
+      ],
+      "corrected": null,
+      "expanded": true,
+      "lexical_match": null,
+      "confidence": "medium",
+      "top5": [
+        "https://pandas.pydata.org/docs/reference/api/pandas.Series.transform.html#pandas.Series.transform",
+        "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.sort_values.html#pandas.DataFrame.sort_values",
+        "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.quantile.html#pandas.DataFrame.quantile",
+        "https://pandas.pydata.org/docs/reference/api/pandas.Series.hasnans.html#pandas.Series.hasnans",
+        "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.head.html#pandas.DataFrame.head"
+      ]
+    },
+    {
+      "id": 44,
+      "rank": 2,
+      "names": [
+        "pandas.core.groupby.SeriesGroupBy.transform",
+        "pandas.DataFrame.explode",
+        "pandas.DataFrame.apply"
+      ],
+      "corrected": null,
+      "expanded": true,
+      "lexical_match": null,
+      "confidence": "medium",
+      "top5": [
+        "https://pandas.pydata.org/docs/reference/api/pandas.Series.transform.html#pandas.Series.transform",
+        "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.explode.html#pandas.DataFrame.explode",
+        "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.apply.html#pandas.DataFrame.apply",
+        "https://pandas.pydata.org/docs/reference/api/pandas.read_table.html#pandas.read_table",
+        "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.transform.html#pandas.DataFrame.transform"
+      ]
+    },
+    {
+      "id": 45,
+      "rank": 2,
+      "names": [
+        "pandas.core.groupby.SeriesGroupBy.transform",
+        "pandas.DataFrame.assign",
+        "pandas.core.groupby.SeriesGroupBy.apply"
+      ],
+      "corrected": null,
+      "expanded": true,
+      "lexical_match": null,
+      "confidence": "medium",
+      "top5": [
+        "https://pandas.pydata.org/docs/reference/api/pandas.Series.transform.html#pandas.Series.transform",
+        "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.assign.html#pandas.DataFrame.assign",
+        "https://pandas.pydata.org/docs/reference/api/pandas.Series.apply.html#pandas.Series.apply",
+        "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.radd.html#pandas.DataFrame.radd",
+        "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.transform.html#pandas.DataFrame.transform"
+      ]
+    },
+    {
+      "id": 46,
+      "rank": 2,
+      "names": [
+        "pandas.core.groupby.SeriesGroupBy.transform",
+        "pandas.DataFrame.reindex",
+        "pandas.DataFrame.loc"
+      ],
+      "corrected": null,
+      "expanded": true,
+      "lexical_match": null,
+      "confidence": "medium",
+      "top5": [
+        "https://pandas.pydata.org/docs/reference/api/pandas.Series.transform.html#pandas.Series.transform",
+        "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.reindex.html#pandas.DataFrame.reindex",
+        "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.loc.html#pandas.DataFrame.loc",
+        "https://radimrehurek.com/gensim/models/ldaseqmodel.html#gensim.models.ldaseqmodel.LdaPost.init_lda_post",
+        "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.transform.html#pandas.DataFrame.transform"
+      ]
+    },
+    {
+      "id": 47,
+      "rank": 2,
+      "names": [
+        "pandas.core.groupby.SeriesGroupBy.transform",
+        "pandas.DataFrame.where",
+        "pandas.DataFrame.mask"
+      ],
+      "corrected": null,
+      "expanded": true,
+      "lexical_match": null,
+      "confidence": "medium",
+      "top5": [
+        "https://pandas.pydata.org/docs/reference/api/pandas.Series.transform.html#pandas.Series.transform",
+        "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.where.html#pandas.DataFrame.where",
+        "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.mask.html#pandas.DataFrame.mask",
+        "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.transform.html#pandas.DataFrame.transform",
+        "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.replace.html#pandas.DataFrame.replace"
+      ]
+    },
+    {
+      "id": 48,
+      "rank": null,
+      "names": [
+        "pandas.DataFrame.fillna",
+        "pandas.core.groupby.SeriesGroupBy.transform",
+        "pandas.DataFrame.interpolate"
+      ],
+      "corrected": null,
+      "expanded": true,
+      "lexical_match": "terms",
+      "confidence": "medium",
+      "top5": [
+        "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.fillna.html#pandas.DataFrame.fillna",
+        "https://pandas.pydata.org/docs/reference/api/pandas.Series.transform.html#pandas.Series.transform",
+        "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.interpolate.html#pandas.DataFrame.interpolate",
+        "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.transform.html#pandas.DataFrame.transform"
+      ]
+    },
+    {
+      "id": 49,
+      "rank": 1,
+      "names": [
+        "pandas.DataFrame.bfill",
+        "pandas.core.algorithms.fillna",
+        "pandas.DataFrame.interpolate"
+      ],
+      "corrected": null,
+      "expanded": true,
+      "lexical_match": null,
+      "confidence": "medium",
+      "top5": [
+        "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.bfill.html#pandas.DataFrame.bfill",
+        "https://pandas.pydata.org/docs/reference/api/pandas.Index.fillna.html#pandas.Index.fillna",
+        "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.interpolate.html#pandas.DataFrame.interpolate",
+        "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.asof.html#pandas.DataFrame.asof",
+        "https://pandas.pydata.org/docs/reference/api/pandas.Series.fillna.html#pandas.Series.fillna"
+      ]
+    },
+    {
+      "id": 50,
+      "rank": 3,
+      "names": [
+        "pandas.core.resample.Resample.resample",
+        "pandas.to_datetime",
+        "pandas.DataFrame.resample",
+        "pandas.core.groupby.GroupBy.resample"
+      ],
+      "corrected": null,
+      "expanded": true,
+      "lexical_match": null,
+      "confidence": "medium",
+      "top5": [
+        "https://pandas.pydata.org/docs/reference/api/pandas.Series.resample.html#pandas.Series.resample",
+        "https://pandas.pydata.org/docs/reference/api/pandas.to_datetime.html#pandas.to_datetime",
+        "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.resample.html#pandas.DataFrame.resample",
+        "https://pandas.pydata.org/docs/reference/api/pandas.tseries.offsets.Minute.html#pandas.tseries.offsets.Minute",
+        "https://pandas.pydata.org/docs/reference/api/pandas.PeriodIndex.from_fields.html#pandas.PeriodIndex.from_fields"
+      ]
+    },
+    {
+      "id": 51,
+      "rank": 1,
+      "names": [
+        "pandas.DataFrame.shift",
+        "pandas.core.algorithms.shift",
+        "pandas.DataFrame.rolling"
+      ],
+      "corrected": null,
+      "expanded": true,
+      "lexical_match": null,
+      "confidence": "medium",
+      "top5": [
+        "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.shift.html#pandas.DataFrame.shift",
+        "https://pandas.pydata.org/docs/reference/api/pandas.Index.shift.html#pandas.Index.shift",
+        "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.rolling.html#pandas.DataFrame.rolling",
+        "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.to_string.html#pandas.DataFrame.to_string",
+        "https://pandas.pydata.org/docs/reference/api/pandas.Series.shift.html#pandas.Series.shift"
+      ]
+    },
+    {
+      "id": 52,
+      "rank": 2,
+      "names": [
+        "pandas.core.groupby.SeriesGroupBy.transform",
+        "pandas.DataFrame.diff",
+        "pandas.DataFrame.shift"
+      ],
+      "corrected": null,
+      "expanded": true,
+      "lexical_match": null,
+      "confidence": "medium",
+      "top5": [
+        "https://pandas.pydata.org/docs/reference/api/pandas.Series.transform.html#pandas.Series.transform",
+        "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.diff.html#pandas.DataFrame.diff",
+        "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.shift.html#pandas.DataFrame.shift",
+        "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.from_records.html#pandas.DataFrame.from_records",
+        "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.transform.html#pandas.DataFrame.transform"
+      ]
+    },
+    {
+      "id": 53,
+      "rank": 1,
+      "names": [
+        "pandas.DataFrame.pct_change",
+        "pandas.core.groupby.SeriesGroupBy.transform",
+        "pandas.DataFrame.div"
+      ],
+      "corrected": null,
+      "expanded": true,
+      "lexical_match": null,
+      "confidence": "medium",
+      "top5": [
+        "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.pct_change.html#pandas.DataFrame.pct_change",
+        "https://pandas.pydata.org/docs/reference/api/pandas.Series.transform.html#pandas.Series.transform",
+        "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.div.html#pandas.DataFrame.div",
+        "https://docs.python.org/3.11/library/time.html#time.perf_counter",
+        "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.transform.html#pandas.DataFrame.transform"
+      ]
+    },
+    {
+      "id": 54,
+      "rank": 2,
+      "names": [
+        "pandas.DataFrame.cumsum",
+        "pandas.core.algorithms.cumsum",
+        "pandas.DataFrame.apply"
+      ],
+      "corrected": null,
+      "expanded": true,
+      "lexical_match": "terms",
+      "confidence": "medium",
+      "top5": [
+        "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.sum.html#pandas.DataFrame.sum",
+        "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.cumsum.html#pandas.DataFrame.cumsum",
+        "https://pandas.pydata.org/docs/reference/api/pandas.Series.cumsum.html#pandas.Series.cumsum",
+        "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.apply.html#pandas.DataFrame.apply"
+      ]
+    },
+    {
+      "id": 55,
+      "rank": 2,
+      "names": [
+        "pandas.core.groupby.SeriesGroupBy.transform",
+        "pandas.DataFrame.clip",
+        "pandas.DataFrame.apply"
+      ],
+      "corrected": null,
+      "expanded": true,
+      "lexical_match": null,
+      "confidence": "medium",
+      "top5": [
+        "https://pandas.pydata.org/docs/reference/api/pandas.Series.transform.html#pandas.Series.transform",
+        "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.clip.html#pandas.DataFrame.clip",
+        "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.apply.html#pandas.DataFrame.apply",
+        "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.from_records.html#pandas.DataFrame.from_records",
+        "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.transform.html#pandas.DataFrame.transform"
+      ]
+    },
+    {
+      "id": 56,
+      "rank": 1,
+      "names": [],
+      "corrected": null,
+      "expanded": false,
+      "lexical_match": "identifier",
+      "confidence": "high",
+      "top5": [
+        "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.rank.html#pandas.DataFrame.rank"
+      ]
+    },
+    {
+      "id": 57,
+      "rank": null,
+      "names": [
+        "pandas.core.frame.DataFrame.set_index",
+        "pandas.DataFrame.set_index",
+        "pandas.core.indexes.base.Index.set_names",
+        "pandas.core.frame.DataFrame.reset_index"
+      ],
+      "corrected": "перевести уровень столбцов DataFrame в индекс строк",
+      "expanded": true,
+      "lexical_match": "terms",
+      "confidence": "medium",
+      "top5": [
+        "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.set_index.html#pandas.DataFrame.set_index",
+        "https://pandas.pydata.org/docs/reference/api/pandas.Index.set_names.html#pandas.Index.set_names",
+        "https://pandas.pydata.org/docs/reference/api/pandas.Series.reset_index.html#pandas.Series.reset_index",
+        "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.reset_index.html#pandas.DataFrame.reset_index"
+      ]
+    },
+    {
+      "id": 58,
+      "rank": 2,
+      "names": [
+        "pandas.DataFrame.unstack",
+        "pandas.DataFrame.set_index",
+        "pandas.DataFrame.reset_index"
+      ],
+      "corrected": null,
+      "expanded": true,
+      "lexical_match": "terms",
+      "confidence": "medium",
+      "top5": [
+        "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.set_index.html#pandas.DataFrame.set_index",
+        "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.unstack.html#pandas.DataFrame.unstack",
+        "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.reset_index.html#pandas.DataFrame.reset_index"
+      ]
+    },
+    {
+      "id": 59,
+      "rank": 3,
+      "names": [
+        "pandas.core.groupby.SeriesGroupBy.transform",
+        "pandas.DataFrame.iterrows",
+        "pandas.DataFrame.itertuples",
+        "pandas.DataFrame.iteritems"
+      ],
+      "corrected": null,
+      "expanded": true,
+      "lexical_match": null,
+      "confidence": "medium",
+      "top5": [
+        "https://pandas.pydata.org/docs/reference/api/pandas.Series.transform.html#pandas.Series.transform",
+        "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.iterrows.html#pandas.DataFrame.iterrows",
+        "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.itertuples.html#pandas.DataFrame.itertuples",
+        "https://numpy.org/doc/2.5/reference/generated/numpy.record.dtype.html#numpy.record.dtype",
+        "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.html#pandas.DataFrame"
+      ]
+    },
+    {
+      "id": 60,
+      "rank": 1,
+      "names": [
+        "pandas.DataFrame.replace",
+        "pandas.core.series.Series.replace",
+        "pandas.DataFrame.fillna"
+      ],
+      "corrected": null,
+      "expanded": true,
+      "lexical_match": null,
+      "confidence": "medium",
+      "top5": [
+        "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.replace.html#pandas.DataFrame.replace",
+        "https://pandas.pydata.org/docs/reference/api/pandas.Index.replace.html#pandas.Index.replace",
+        "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.fillna.html#pandas.DataFrame.fillna",
+        "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.rename.html#pandas.DataFrame.rename",
+        "https://pandas.pydata.org/docs/reference/api/pandas.Series.replace.html#pandas.Series.replace"
+      ]
+    },
+    {
+      "id": 61,
+      "rank": 2,
+      "names": [
+        "pandas.DataFrame.select_dtypes",
+        "pandas.core.dtypes.dtypes.is_numeric_dtype",
+        "pandas.DataFrame._get_numeric_data",
+        "pandas.DataFrame.filter"
+      ],
+      "corrected": null,
+      "expanded": true,
+      "lexical_match": "terms",
+      "confidence": "medium",
+      "top5": [
+        "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.drop.html#pandas.DataFrame.drop",
+        "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.select_dtypes.html#pandas.DataFrame.select_dtypes",
+        "https://pandas.pydata.org/docs/reference/api/pandas.api.types.is_numeric_dtype.html#pandas.api.types.is_numeric_dtype",
+        "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.html#pandas.DataFrame",
+        "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.filter.html#pandas.DataFrame.filter"
+      ]
+    },
+    {
+      "id": 62,
+      "rank": 1,
+      "names": [
+        "pandas.DataFrame.to_dict",
+        "pandas.DataFrame.values",
+        "pandas.DataFrame.iteritems"
+      ],
+      "corrected": "Конвертация датафрейма в список словарей pandas",
+      "expanded": true,
+      "lexical_match": null,
+      "confidence": "medium",
+      "top5": [
+        "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.to_dict.html#pandas.DataFrame.to_dict",
+        "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.values.html#pandas.DataFrame.values",
+        "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.html#pandas.DataFrame",
+        "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.to_string.html#pandas.DataFrame.to_string",
+        "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.from_records.html#pandas.DataFrame.from_records"
+      ]
+    },
+    {
+      "id": 63,
+      "rank": null,
+      "names": [
+        "pandas.DataFrame.to_numpy",
+        "pandas.DataFrame.values",
+        "numpy.ndarray.reshape"
+      ],
+      "corrected": null,
+      "expanded": true,
+      "lexical_match": null,
+      "confidence": "medium",
+      "top5": [
+        "https://numpy.org/doc/2.5/reference/generated/numpy.reshape.html#numpy.reshape",
+        "https://numpy.org/doc/2.5/reference/generated/numpy.ndarray.reshape.html#numpy.ndarray.reshape",
+        "https://numpy.org/doc/2.5/reference/generated/numpy.ma.masked_array.html#numpy.ma.masked_array",
+        "https://numpy.org/doc/2.5/reference/generated/numpy.record.dtype.html#numpy.record.dtype",
+        "https://numpy.org/doc/2.5/reference/generated/numpy.ma.shape.html#numpy.ma.shape"
+      ]
+    },
+    {
+      "id": 64,
+      "rank": 1,
+      "names": [
+        "pandas.DataFrame.to_markdown",
+        "pandas.DataFrame.as_markdown",
+        "pandas.core.tools.datetimes.to_datetime_string"
+      ],
+      "corrected": null,
+      "expanded": true,
+      "lexical_match": null,
+      "confidence": "medium",
+      "top5": [
+        "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.to_markdown.html#pandas.DataFrame.to_markdown",
+        "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.html#pandas.DataFrame",
+        "https://pandas.pydata.org/docs/reference/api/pandas.Series.to_markdown.html#pandas.Series.to_markdown",
+        "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.to_html.html#pandas.DataFrame.to_html",
+        "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.from_records.html#pandas.DataFrame.from_records"
+      ]
+    },
+    {
+      "id": 65,
+      "rank": 17,
+      "names": [
+        "pandas.DataFrame.head",
+        "pandas.core.frame.DataFrame.head",
+        "pandas.DataFrame.__str__"
+      ],
+      "corrected": null,
+      "expanded": true,
+      "lexical_match": null,
+      "confidence": "medium",
+      "top5": [
+        "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.head.html#pandas.DataFrame.head",
+        "https://pandas.pydata.org/docs/reference/api/pandas.Series.head.html#pandas.Series.head",
+        "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.html#pandas.DataFrame",
+        "https://plotly.com/python-api-reference/generated/plotly.express.ecdf.html#plotly.express.ecdf",
+        "https://plotly.com/python-api-reference/generated/plotly.express.html#plotly.express.line"
+      ]
+    },
+    {
+      "id": 66,
+      "rank": 1,
+      "names": [
+        "pandas.DataFrame.quantile",
+        "pandas.core.groupby.SeriesGroupBy.transform",
+        "pandas.DataFrame.apply"
+      ],
+      "corrected": null,
+      "expanded": true,
+      "lexical_match": null,
+      "confidence": "medium",
+      "top5": [
+        "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.quantile.html#pandas.DataFrame.quantile",
+        "https://pandas.pydata.org/docs/reference/api/pandas.Series.transform.html#pandas.Series.transform",
+        "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.apply.html#pandas.DataFrame.apply",
+        "https://www.statsmodels.org/stable/generated/statsmodels.graphics.gofplots.ProbPlot.theoretical_percentiles.html#statsmodels.graphics.gofplots.ProbPlot.theoretical_percentiles",
+        "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.transform.html#pandas.DataFrame.transform"
+      ]
+    },
+    {
+      "id": 67,
+      "rank": 1,
+      "names": [
+        "pandas.Series.map",
+        "pandas.DataFrame.map",
+        "pandas.core.series.Series.map"
+      ],
+      "corrected": null,
+      "expanded": true,
+      "lexical_match": null,
+      "confidence": "medium",
+      "top5": [
+        "https://pandas.pydata.org/docs/reference/api/pandas.Series.map.html#pandas.Series.map",
+        "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.map.html#pandas.DataFrame.map",
+        "https://pandas.pydata.org/docs/reference/api/pandas.Index.map.html#pandas.Index.map",
+        "https://pandas.pydata.org/docs/reference/api/pandas.Series.hasnans.html#pandas.Series.hasnans",
+        "https://pandas.pydata.org/docs/reference/api/pandas.Series.str.replace.html#pandas.Series.str.replace"
+      ]
+    },
+    {
+      "id": 68,
+      "rank": 2,
+      "names": [
+        "pandas.core.series.Series.isin",
+        "pandas.Series.isin",
+        "pandas.core.series.Series.apply",
+        "pandas.core.series.Series.loc"
+      ],
+      "corrected": null,
+      "expanded": true,
+      "lexical_match": null,
+      "confidence": "medium",
+      "top5": [
+        "https://pandas.pydata.org/docs/reference/api/pandas.Index.isin.html#pandas.Index.isin",
+        "https://pandas.pydata.org/docs/reference/api/pandas.Series.isin.html#pandas.Series.isin",
+        "https://pandas.pydata.org/docs/reference/api/pandas.Series.apply.html#pandas.Series.apply",
+        "https://pandas.pydata.org/docs/reference/api/pandas.Series.hasnans.html#pandas.Series.hasnans",
+        "https://pandas.pydata.org/docs/reference/api/pandas.Series.loc.html#pandas.Series.loc"
+      ]
+    },
+    {
+      "id": 69,
+      "rank": 1,
+      "names": [],
+      "corrected": null,
+      "expanded": false,
+      "lexical_match": "identifier",
+      "confidence": "high",
+      "top5": [
+        "https://pandas.pydata.org/docs/reference/api/pandas.Series.between.html#pandas.Series.between"
+      ]
+    },
+    {
+      "id": 70,
+      "rank": 1,
+      "names": [
+        "pandas.Series.str.contains",
+        "pandas.DataFrame.apply",
+        "pandas.DataFrame.mask"
+      ],
+      "corrected": null,
+      "expanded": true,
+      "lexical_match": null,
+      "confidence": "medium",
+      "top5": [
+        "https://pandas.pydata.org/docs/reference/api/pandas.Series.str.contains.html#pandas.Series.str.contains",
+        "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.apply.html#pandas.DataFrame.apply",
+        "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.mask.html#pandas.DataFrame.mask",
+        "https://pandas.pydata.org/docs/reference/api/pandas.Series.str.findall.html#pandas.Series.str.findall",
+        "https://pandas.pydata.org/docs/user_guide/basics.html#searchsorted"
+      ]
+    },
+    {
+      "id": 71,
+      "rank": 2,
+      "names": [
+        "pandas.categorical.Categorical.plot",
+        "pandas.crosstab",
+        "pandas.DataFrame.crosstab"
+      ],
+      "corrected": null,
+      "expanded": true,
+      "lexical_match": null,
+      "confidence": "medium",
+      "top5": [
+        "https://pandas.pydata.org/docs/reference/api/pandas.Series.plot.html#pandas.Series.plot",
+        "https://pandas.pydata.org/docs/reference/api/pandas.crosstab.html#pandas.crosstab",
+        "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.html#pandas.DataFrame",
+        "https://pandas.pydata.org/docs/reference/api/pandas.Series.hasnans.html#pandas.Series.hasnans",
+        "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.plot.html#pandas.DataFrame.plot"
+      ]
+    },
+    {
+      "id": 72,
+      "rank": 9,
+      "names": [
+        "pandas.core.groupby.SeriesGroupBy.quantile",
+        "numpy.quantile",
+        "pandas.DataFrame.qcut",
+        "pandas.core.groupby.SeriesGroupBy.cut"
+      ],
+      "corrected": null,
+      "expanded": true,
+      "lexical_match": null,
+      "confidence": "medium",
+      "top5": [
+        "https://pandas.pydata.org/docs/reference/api/pandas.Series.quantile.html#pandas.Series.quantile",
+        "https://numpy.org/doc/2.5/reference/generated/numpy.quantile.html#numpy.quantile",
+        "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.html#pandas.DataFrame",
+        "https://docs.python.org/3.11/library/dataclasses.html#dataclasses.dataclass",
+        "https://pandas.pydata.org/docs/reference/api/pandas.cut.html#pandas.cut"
+      ]
+    },
+    {
+      "id": 73,
+      "rank": 2,
+      "names": [
+        "pandas.core.groupby.SeriesGroupBy.transform",
+        "pandas.merge_asof",
+        "pandas.DataFrame.merge",
+        "pandas.DataFrame.join"
+      ],
+      "corrected": null,
+      "expanded": true,
+      "lexical_match": null,
+      "confidence": "medium",
+      "top5": [
+        "https://pandas.pydata.org/docs/reference/api/pandas.Series.transform.html#pandas.Series.transform",
+        "https://pandas.pydata.org/docs/reference/api/pandas.merge_asof.html#pandas.merge_asof",
+        "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.merge.html#pandas.DataFrame.merge",
+        "https://pandas.pydata.org/docs/reference/api/pandas.read_sql.html#pandas.read_sql",
+        "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.join.html#pandas.DataFrame.join"
+      ]
+    },
+    {
+      "id": 74,
+      "rank": 3,
+      "names": [
+        "pandas.read_json",
+        "pandas.json_normalize",
+        "pandas.DataFrame.explode"
+      ],
+      "corrected": null,
+      "expanded": true,
+      "lexical_match": null,
+      "confidence": "medium",
+      "top5": [
+        "https://pandas.pydata.org/docs/reference/io.html#json",
+        "https://pandas.pydata.org/docs/reference/api/pandas.read_json.html#pandas.read_json",
+        "https://pandas.pydata.org/docs/reference/api/pandas.json_normalize.html#pandas.json_normalize",
+        "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.explode.html#pandas.DataFrame.explode",
+        "https://pandas.pydata.org/docs/reference/api/pandas.read_table.html#pandas.read_table"
+      ]
+    },
+    {
+      "id": 75,
+      "rank": null,
+      "names": [],
+      "corrected": null,
+      "expanded": false,
+      "lexical_match": null,
+      "confidence": "low",
+      "top5": []
+    },
+    {
+      "id": 76,
+      "rank": null,
+      "names": [
+        "numpy.ndarray.__init__",
+        "numpy.full"
+      ],
+      "corrected": null,
+      "expanded": true,
+      "lexical_match": null,
+      "confidence": "medium",
+      "top5": [
+        "https://numpy.org/doc/2.5/reference/generated/numpy.ndarray.html#numpy.ndarray",
+        "https://numpy.org/doc/2.5/reference/generated/numpy.full.html#numpy.full",
+        "https://numpy.org/doc/2.5/reference/generated/numpy.bmat.html#numpy.bmat",
+        "https://numpy.org/doc/2.5/reference/generated/numpy.matmul.html#numpy.matmul",
+        "https://numpy.org/doc/2.5/reference/generated/numpy.matlib.ones.html#numpy.matlib.ones"
+      ]
+    },
+    {
+      "id": 77,
+      "rank": 2,
+      "names": [
+        "numpy.full"
+      ],
+      "corrected": "Как заполнить новый массив numpy одним заданным числом?",
+      "expanded": true,
+      "lexical_match": "terms",
+      "confidence": "medium",
+      "top5": [
+        "https://numpy.org/doc/2.5/reference/generated/numpy.array.html#numpy.array",
+        "https://numpy.org/doc/2.5/reference/generated/numpy.full.html#numpy.full"
+      ]
+    },
+    {
+      "id": 78,
+      "rank": 1,
+      "names": [
+        "numpy.eye"
+      ],
+      "corrected": null,
+      "expanded": true,
+      "lexical_match": null,
+      "confidence": "medium",
+      "top5": [
+        "https://numpy.org/doc/2.5/reference/generated/numpy.eye.html#numpy.eye",
+        "https://numpy.org/doc/2.5/reference/generated/numpy.ndarray.__pos__.html#numpy.ndarray.__pos__",
+        "https://numpy.org/doc/2.5/reference/generated/numpy.polynomial.polynomial.polyzero.html#numpy.polynomial.polynomial.polyzero",
+        "https://numpy.org/doc/2.5/reference/generated/numpy.polynomial.chebyshev.chebdomain.html#numpy.polynomial.chebyshev.chebdomain",
+        "https://numpy.org/doc/2.5/reference/generated/numpy.matrix.diagonal.html#numpy.matrix.diagonal"
+      ]
+    },
+    {
+      "id": 79,
+      "rank": 3,
+      "names": [
+        "numpy.ndarray.zeros_like",
+        "numpy.zeros_like"
+      ],
+      "corrected": null,
+      "expanded": true,
+      "lexical_match": "terms",
+      "confidence": "medium",
+      "top5": [
+        "https://numpy.org/doc/2.5/reference/generated/numpy.reshape.html#numpy.reshape",
+        "https://numpy.org/doc/2.5/reference/generated/numpy.zeros.html#numpy.zeros",
+        "https://numpy.org/doc/2.5/reference/generated/numpy.zeros_like.html#numpy.zeros_like",
+        "https://numpy.org/doc/2.5/reference/generated/numpy.ndarray.html#numpy.ndarray"
+      ]
+    },
+    {
+      "id": 80,
+      "rank": 2,
+      "names": [
+        "numpy.concatenate",
+        "numpy.vstack"
+      ],
+      "corrected": null,
+      "expanded": true,
+      "lexical_match": "terms",
+      "confidence": "medium",
+      "top5": [
+        "https://numpy.org/doc/2.5/reference/generated/numpy.concatenate.html#numpy.concatenate",
+        "https://numpy.org/doc/2.5/reference/generated/numpy.vstack.html#numpy.vstack"
+      ]
+    },
+    {
+      "id": 81,
+      "rank": 2,
+      "names": [
+        "numpy.hstack"
+      ],
+      "corrected": null,
+      "expanded": true,
+      "lexical_match": "terms",
+      "confidence": "medium",
+      "top5": [
+        "https://numpy.org/doc/2.5/reference/generated/numpy.concatenate.html#numpy.concatenate",
+        "https://numpy.org/doc/2.5/reference/generated/numpy.hstack.html#numpy.hstack"
+      ]
+    },
+    {
+      "id": 82,
+      "rank": 3,
+      "names": [
+        "numpy.array_split",
+        "numpy.split",
+        "numpy.ndarray.split"
+      ],
+      "corrected": "Разбить массив NumPy на разные части вдоль заданной оси с ошибкой при неравном делении",
+      "expanded": true,
+      "lexical_match": "terms",
+      "confidence": "medium",
+      "top5": [
+        "https://numpy.org/doc/2.5/reference/generated/numpy.unique.html#numpy.unique",
+        "https://numpy.org/doc/2.5/reference/generated/numpy.array_split.html#numpy.array_split",
+        "https://numpy.org/doc/2.5/reference/generated/numpy.split.html#numpy.split",
+        "https://numpy.org/doc/2.5/reference/generated/numpy.ndarray.html#numpy.ndarray"
+      ]
+    },
+    {
+      "id": 83,
+      "rank": null,
+      "names": [
+        "numpy.ndarray.flat"
+      ],
+      "corrected": null,
+      "expanded": true,
+      "lexical_match": "terms",
+      "confidence": "medium",
+      "top5": [
+        "https://numpy.org/doc/2.5/reference/generated/numpy.reshape.html#numpy.reshape",
+        "https://numpy.org/doc/2.5/reference/generated/numpy.ndarray.flat.html#numpy.ndarray.flat"
+      ]
+    },
+    {
+      "id": 84,
+      "rank": 1,
+      "names": [
+        "numpy.ndarray.squeeze",
+        "numpy.delete"
+      ],
+      "corrected": null,
+      "expanded": true,
+      "lexical_match": null,
+      "confidence": "medium",
+      "top5": [
+        "https://numpy.org/doc/2.5/reference/generated/numpy.squeeze.html#numpy.squeeze",
+        "https://numpy.org/doc/2.5/reference/generated/numpy.delete.html#numpy.delete",
+        "https://numpy.org/doc/2.5/reference/generated/numpy.ndarray.squeeze.html#numpy.ndarray.squeeze",
+        "https://numpy.org/doc/2.5/reference/generated/numpy.ma.squeeze.html#numpy.ma.squeeze",
+        "https://numpy.org/doc/2.5/reference/generated/numpy.ndarray.__neg__.html#numpy.ndarray.__neg__"
+      ]
+    },
+    {
+      "id": 85,
+      "rank": null,
+      "names": [
+        "numpy.insert"
+      ],
+      "corrected": null,
+      "expanded": true,
+      "lexical_match": "terms",
+      "confidence": "medium",
+      "top5": [
+        "https://numpy.org/doc/2.5/reference/generated/numpy.reshape.html#numpy.reshape",
+        "https://numpy.org/doc/2.5/reference/generated/numpy.insert.html#numpy.insert"
+      ]
+    },
+    {
+      "id": 86,
+      "rank": 3,
+      "names": [
+        "numpy.ma.masked_where",
+        "numpy.where"
+      ],
+      "corrected": "В numpy нужно выбрать значения из нескольких массивов по списку условий",
+      "expanded": true,
+      "lexical_match": null,
+      "confidence": "medium",
+      "top5": [
+        "https://numpy.org/doc/2.5/reference/generated/numpy.ma.masked_where.html#numpy.ma.masked_where",
+        "https://numpy.org/doc/2.5/reference/generated/numpy.where.html#numpy.where",
+        "https://numpy.org/doc/2.5/reference/generated/numpy.select.html#numpy.select",
+        "https://numpy.org/doc/2.5/reference/generated/numpy.choose.html#numpy.choose",
+        "https://numpy.org/doc/2.5/reference/generated/numpy.s_.html#numpy.s_"
+      ]
+    },
+    {
+      "id": 87,
+      "rank": 1,
+      "names": [
+        "numpy.argmax"
+      ],
+      "corrected": null,
+      "expanded": true,
+      "lexical_match": null,
+      "confidence": "medium",
+      "top5": [
+        "https://numpy.org/doc/2.5/reference/generated/numpy.argmax.html#numpy.argmax",
+        "https://numpy.org/doc/2.5/reference/generated/numpy.maximum.html#numpy.maximum",
+        "https://numpy.org/doc/2.5/reference/generated/numpy.argmin.html#numpy.argmin",
+        "https://numpy.org/doc/2.5/reference/generated/numpy.max.html#numpy.max",
+        "https://numpy.org/doc/2.5/reference/generated/numpy.nanargmax.html#numpy.nanargmax"
+      ]
+    },
+    {
+      "id": 88,
+      "rank": 1,
+      "names": [
+        "numpy.ndarray.argsort",
+        "numpy.argsort"
+      ],
+      "corrected": null,
+      "expanded": true,
+      "lexical_match": null,
+      "confidence": "medium",
+      "top5": [
+        "https://numpy.org/doc/2.5/reference/generated/numpy.argsort.html#numpy.argsort",
+        "https://numpy.org/doc/2.5/reference/generated/numpy.ndarray.argsort.html#numpy.ndarray.argsort",
+        "https://numpy.org/doc/2.5/reference/generated/numpy.argmin.html#numpy.argmin",
+        "https://numpy.org/doc/2.5/reference/generated/numpy.ma.argmin.html#numpy.ma.argmin",
+        "https://numpy.org/doc/2.5/reference/generated/numpy.memmap.argsort.html#numpy.memmap.argsort"
+      ]
+    },
+    {
+      "id": 89,
+      "rank": 5,
+      "names": [
+        "numpy.insert"
+      ],
+      "corrected": null,
+      "expanded": true,
+      "lexical_match": null,
+      "confidence": "medium",
+      "top5": [
+        "https://numpy.org/doc/2.5/reference/generated/numpy.insert.html#numpy.insert",
+        "https://numpy.org/doc/2.5/reference/generated/numpy.intersect1d.html#numpy.intersect1d",
+        "https://numpy.org/doc/2.5/reference/generated/numpy.ma.masked_array.put.html#numpy.ma.masked_array.put",
+        "https://numpy.org/doc/2.5/reference/generated/numpy.ma.masked_array.strides.html#numpy.ma.masked_array.strides",
+        "https://numpy.org/doc/2.5/reference/generated/numpy.searchsorted.html#numpy.searchsorted"
+      ]
+    },
+    {
+      "id": 90,
+      "rank": 2,
+      "names": [
+        "numpy.core.numarray.count",
+        "numpy.bincount"
+      ],
+      "corrected": null,
+      "expanded": true,
+      "lexical_match": null,
+      "confidence": "medium",
+      "top5": [
+        "https://numpy.org/doc/2.5/reference/generated/numpy.ma.count.html#numpy.ma.count",
+        "https://numpy.org/doc/2.5/reference/generated/numpy.bincount.html#numpy.bincount",
+        "https://numpy.org/doc/2.5/reference/generated/numpy.char.count.html#numpy.char.count",
+        "https://numpy.org/doc/2.5/reference/generated/numpy.ndarray.__neg__.html#numpy.ndarray.__neg__",
+        "https://numpy.org/doc/2.5/reference/generated/numpy.not_equal.html#numpy.not_equal"
+      ]
+    },
+    {
+      "id": 91,
+      "rank": 1,
+      "names": [],
+      "corrected": null,
+      "expanded": false,
+      "lexical_match": "identifier",
+      "confidence": "high",
+      "top5": [
+        "https://numpy.org/doc/2.5/reference/generated/numpy.isclose.html#numpy.isclose"
+      ]
+    },
+    {
+      "id": 92,
+      "rank": 9,
+      "names": [
+        "numpy.testing.assert_array_almost_equal",
+        "numpy.array_equal"
+      ],
+      "corrected": null,
+      "expanded": true,
+      "lexical_match": null,
+      "confidence": "medium",
+      "top5": [
+        "https://numpy.org/doc/2.5/reference/generated/numpy.testing.assert_array_almost_equal.html#numpy.testing.assert_array_almost_equal",
+        "https://numpy.org/doc/2.5/reference/generated/numpy.array_equal.html#numpy.array_equal",
+        "https://numpy.org/doc/2.5/reference/generated/numpy.not_equal.html#numpy.not_equal",
+        "https://numpy.org/doc/2.5/reference/generated/numpy.testing.assert_array_equal.html#numpy.testing.assert_array_equal",
+        "https://numpy.org/doc/2.5/reference/generated/numpy.greater_equal.html#numpy.greater_equal"
+      ]
+    },
+    {
+      "id": 93,
+      "rank": 3,
+      "names": [
+        "numpy.nanmean"
+      ],
+      "corrected": null,
+      "expanded": true,
+      "lexical_match": "terms",
+      "confidence": "medium",
+      "top5": [
+        "https://numpy.org/doc/2.5/reference/generated/numpy.isnan.html#numpy.isnan",
+        "https://numpy.org/doc/2.5/reference/generated/numpy.mean.html#numpy.mean",
+        "https://numpy.org/doc/2.5/reference/generated/numpy.nanmean.html#numpy.nanmean"
+      ]
+    },
+    {
+      "id": 94,
+      "rank": 1,
+      "names": [
+        "numpy.percentile"
+      ],
+      "corrected": null,
+      "expanded": true,
+      "lexical_match": null,
+      "confidence": "medium",
+      "top5": [
+        "https://numpy.org/doc/2.5/reference/generated/numpy.percentile.html#numpy.percentile",
+        "https://numpy.org/doc/2.5/reference/generated/numpy.nanpercentile.html#numpy.nanpercentile",
+        "https://numpy.org/doc/2.5/reference/generated/numpy.ma.MaskedArray.__imod__.html#numpy.ma.MaskedArray.__imod__",
+        "https://numpy.org/doc/2.5/reference/generated/numpy.ndarray.__pos__.html#numpy.ndarray.__pos__",
+        "https://numpy.org/doc/2.5/reference/generated/numpy.ndarray.__neg__.html#numpy.ndarray.__neg__"
+      ]
+    },
+    {
+      "id": 95,
+      "rank": 1,
+      "names": [
+        "numpy.ndarray.var",
+        "numpy.var"
+      ],
+      "corrected": null,
+      "expanded": true,
+      "lexical_match": null,
+      "confidence": "medium",
+      "top5": [
+        "https://numpy.org/doc/2.5/reference/generated/numpy.var.html#numpy.var",
+        "https://numpy.org/doc/2.5/reference/generated/numpy.ndarray.var.html#numpy.ndarray.var",
+        "https://numpy.org/doc/2.5/reference/generated/numpy.ndarray.__pos__.html#numpy.ndarray.__pos__",
+        "https://numpy.org/doc/2.5/reference/generated/numpy.ndarray.__neg__.html#numpy.ndarray.__neg__",
+        "https://numpy.org/doc/2.5/reference/generated/numpy.memmap.itemsize.html#numpy.memmap.itemsize"
+      ]
+    },
+    {
+      "id": 96,
+      "rank": 2,
+      "names": [
+        "numpy.lib.stride_tricks.as_strided",
+        "numpy.diff"
+      ],
+      "corrected": null,
+      "expanded": true,
+      "lexical_match": null,
+      "confidence": "medium",
+      "top5": [
+        "https://numpy.org/doc/2.5/reference/generated/numpy.lib.stride_tricks.as_strided.html#numpy.lib.stride_tricks.as_strided",
+        "https://numpy.org/doc/2.5/reference/generated/numpy.diff.html#numpy.diff",
+        "https://numpy.org/doc/2.5/reference/generated/numpy.intersect1d.html#numpy.intersect1d",
+        "https://numpy.org/doc/2.5/reference/generated/numpy.setdiff1d.html#numpy.setdiff1d",
+        "https://numpy.org/doc/2.5/reference/generated/numpy.less_equal.html#numpy.less_equal"
+      ]
+    },
+    {
+      "id": 97,
+      "rank": 1,
+      "names": [
+        "numpy.cumsum"
+      ],
+      "corrected": null,
+      "expanded": true,
+      "lexical_match": null,
+      "confidence": "medium",
+      "top5": [
+        "https://numpy.org/doc/2.5/reference/generated/numpy.cumsum.html#numpy.cumsum",
+        "https://numpy.org/doc/2.5/reference/generated/numpy.ma.cumsum.html#numpy.ma.cumsum",
+        "https://numpy.org/doc/2.5/reference/arrays.scalars.html#numpy.long",
+        "https://numpy.org/doc/2.5/reference/arrays.scalars.html#numpy.float32",
+        "https://numpy.org/doc/2.5/reference/generated/numpy.record.dtype.html#numpy.record.dtype"
+      ]
+    },
+    {
+      "id": 98,
+      "rank": 1,
+      "names": [
+        "numpy.linalg.norm"
+      ],
+      "corrected": null,
+      "expanded": true,
+      "lexical_match": null,
+      "confidence": "medium",
+      "top5": [
+        "https://numpy.org/doc/2.5/reference/generated/numpy.linalg.norm.html#numpy.linalg.norm",
+        "https://numpy.org/doc/2.5/reference/generated/numpy.linalg.vecdot.html#numpy.linalg.vecdot",
+        "https://numpy.org/doc/2.5/reference/generated/numpy.linalg.outer.html#numpy.linalg.outer",
+        "https://numpy.org/doc/2.5/reference/arrays.scalars.html#numpy.long",
+        "https://numpy.org/doc/2.5/reference/generated/numpy.linalg.vector_norm.html#numpy.linalg.vector_norm"
+      ]
+    },
+    {
+      "id": 99,
+      "rank": 1,
+      "names": [
+        "numpy.linalg.solve"
+      ],
+      "corrected": null,
+      "expanded": true,
+      "lexical_match": null,
+      "confidence": "medium",
+      "top5": [
+        "https://numpy.org/doc/2.5/reference/generated/numpy.linalg.solve.html#numpy.linalg.solve",
+        "https://numpy.org/doc/2.5/reference/generated/numpy.polynomial.chebyshev.chebx.html#numpy.polynomial.chebyshev.chebx",
+        "https://numpy.org/doc/2.5/reference/generated/numpy.polynomial.chebyshev.chebdomain.html#numpy.polynomial.chebyshev.chebdomain",
+        "https://numpy.org/doc/2.5/reference/generated/numpy.linalg.lstsq.html#numpy.linalg.lstsq",
+        "https://numpy.org/doc/2.5/reference/generated/numpy.linalg.qr.html#numpy.linalg.qr"
+      ]
+    },
+    {
+      "id": 100,
+      "rank": 1,
+      "names": [
+        "numpy.linalg.det"
+      ],
+      "corrected": null,
+      "expanded": true,
+      "lexical_match": null,
+      "confidence": "medium",
+      "top5": [
+        "https://numpy.org/doc/2.5/reference/generated/numpy.linalg.det.html#numpy.linalg.det",
+        "https://numpy.org/doc/2.5/reference/generated/numpy.matmul.html#numpy.matmul",
+        "https://numpy.org/doc/2.5/reference/generated/numpy.matvec.html#numpy.matvec",
+        "https://numpy.org/doc/2.5/reference/generated/numpy.matrix.std.html#numpy.matrix.std",
+        "https://numpy.org/doc/2.5/reference/generated/numpy.matrix.dot.html#numpy.matrix.dot"
+      ]
+    },
+    {
+      "id": 101,
+      "rank": 1,
+      "names": [
+        "numpy.linalg.eig"
+      ],
+      "corrected": null,
+      "expanded": true,
+      "lexical_match": null,
+      "confidence": "medium",
+      "top5": [
+        "https://numpy.org/doc/2.5/reference/generated/numpy.linalg.eig.html#numpy.linalg.eig",
+        "https://numpy.org/doc/2.5/reference/generated/numpy.ndarray.__and__.html#numpy.ndarray.__and__",
+        "https://numpy.org/doc/2.5/reference/generated/numpy.ndarray.__pos__.html#numpy.ndarray.__pos__",
+        "https://numpy.org/doc/2.5/reference/generated/numpy.ndarray.__mod__.html#numpy.ndarray.__mod__",
+        "https://numpy.org/doc/2.5/reference/generated/numpy.ndarray.__matmul__.html#numpy.ndarray.__matmul__"
+      ]
+    },
+    {
+      "id": 102,
+      "rank": 1,
+      "names": [],
+      "corrected": null,
+      "expanded": false,
+      "lexical_match": "identifier",
+      "confidence": "high",
+      "top5": [
+        "https://numpy.org/doc/2.5/reference/generated/numpy.load.html#numpy.load"
+      ]
+    },
+    {
+      "id": 103,
+      "rank": 1,
+      "names": [
+        "numpy.save",
+        "numpy.save_numpy_array"
+      ],
+      "corrected": null,
+      "expanded": true,
+      "lexical_match": null,
+      "confidence": "medium",
+      "top5": [
+        "https://numpy.org/doc/2.5/reference/generated/numpy.save.html#numpy.save",
+        "https://numpy.org/doc/2.5/reference/c-api/array.html#c.NPY_ARRAY_ENSURECOPY",
+        "https://numpy.org/doc/2.5/reference/c-api/dtype.html#c.npy_uint",
+        "https://numpy.org/doc/2.5/reference/c-api/dtype.html#c.npy_ubyte",
+        "https://numpy.org/doc/2.5/reference/c-api/dtype.html#c.npy_int"
+      ]
+    },
+    {
+      "id": 104,
+      "rank": 2,
+      "names": [
+        "numpy.meshgrid",
+        "numpy.mgrid"
+      ],
+      "corrected": null,
+      "expanded": true,
+      "lexical_match": "terms",
+      "confidence": "medium",
+      "top5": [
+        "https://numpy.org/doc/2.5/reference/generated/numpy.reshape.html#numpy.reshape",
+        "https://numpy.org/doc/2.5/reference/generated/numpy.meshgrid.html#numpy.meshgrid",
+        "https://numpy.org/doc/2.5/reference/generated/numpy.mgrid.html#numpy.mgrid"
+      ]
+    },
+    {
+      "id": 105,
+      "rank": 2,
+      "names": [
+        "numpy.pad",
+        "numpy.zeros_like"
+      ],
+      "corrected": "Как дополнить массив нулями по краям в numpy?",
+      "expanded": true,
+      "lexical_match": "terms",
+      "confidence": "medium",
+      "top5": [
+        "https://numpy.org/doc/2.5/reference/generated/numpy.zeros.html#numpy.zeros",
+        "https://numpy.org/doc/2.5/reference/generated/numpy.pad.html#numpy.pad",
+        "https://numpy.org/doc/2.5/reference/generated/numpy.zeros_like.html#numpy.zeros_like"
+      ]
+    },
+    {
+      "id": 106,
+      "rank": null,
+      "names": [
+        "sklearn.metrics.precision_score"
+      ],
+      "corrected": null,
+      "expanded": true,
+      "lexical_match": null,
+      "confidence": "low",
+      "top5": []
+    },
+    {
+      "id": 107,
+      "rank": null,
+      "names": [
+        "sklearn.metrics.classification_report"
+      ],
+      "corrected": "Как узнать полноту классификации в sklearn?",
+      "expanded": true,
+      "lexical_match": null,
+      "confidence": "medium",
+      "top5": [
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.metrics.classification_report.html#sklearn.metrics.classification_report",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.multiclass.OutputCodeClassifier.html#sklearn.multiclass.OutputCodeClassifier",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.utils.discovery.all_displays.html#sklearn.utils.discovery.all_displays",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.datasets.make_low_rank_matrix.html#sklearn.datasets.make_low_rank_matrix",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.datasets.fetch_rcv1.html#sklearn.datasets.fetch_rcv1"
+      ]
+    },
+    {
+      "id": 108,
+      "rank": null,
+      "names": [
+        "sklearn.metrics.mean_absolute_error"
+      ],
+      "corrected": null,
+      "expanded": true,
+      "lexical_match": null,
+      "confidence": "low",
+      "top5": []
+    },
+    {
+      "id": 109,
+      "rank": 1,
+      "names": [
+        "sklearn.metrics.r2_score"
+      ],
+      "corrected": null,
+      "expanded": true,
+      "lexical_match": null,
+      "confidence": "medium",
+      "top5": [
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.metrics.r2_score.html#sklearn.metrics.r2_score",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.base.RegressorMixin.html#sklearn.base.RegressorMixin.score",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.dummy.DummyRegressor.html#sklearn.dummy.DummyRegressor.score",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.linear_model.GammaRegressor.html#sklearn.linear_model.GammaRegressor.score",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.linear_model.ElasticNet.html#sklearn.linear_model.ElasticNet.path"
+      ]
+    },
+    {
+      "id": 110,
+      "rank": null,
+      "names": [
+        "sklearn.metrics.plot_roc_curve",
+        "sklearn.metrics.auc"
+      ],
+      "corrected": null,
+      "expanded": true,
+      "lexical_match": null,
+      "confidence": "medium",
+      "top5": [
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.metrics.auc.html#sklearn.metrics.auc",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.utils.deprecated.html#sklearn.utils.deprecated.__call__",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.feature_selection.SelectFpr.html#sklearn.feature_selection.SelectFpr",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.semi_supervised.LabelPropagation.html#sklearn.semi_supervised.LabelPropagation",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.preprocessing.Normalizer.html#sklearn.preprocessing.Normalizer"
+      ]
+    },
+    {
+      "id": 111,
+      "rank": 2,
+      "names": [
+        "sklearn.metrics.silhouette_score"
+      ],
+      "corrected": null,
+      "expanded": true,
+      "lexical_match": "terms",
+      "confidence": "medium",
+      "top5": [
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.cluster.KMeans.html#sklearn.cluster.KMeans",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.metrics.silhouette_score.html#sklearn.metrics.silhouette_score"
+      ]
+    },
+    {
+      "id": 112,
+      "rank": 1,
+      "names": [
+        "sklearn.metrics.log_loss"
+      ],
+      "corrected": null,
+      "expanded": true,
+      "lexical_match": null,
+      "confidence": "medium",
+      "top5": [
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.metrics.log_loss.html#sklearn.metrics.log_loss",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.svm.l1_min_c.html#sklearn.svm.l1_min_c",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.metrics.d2_log_loss_score.html#sklearn.metrics.d2_log_loss_score",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.multioutput.ClassifierChain.html#sklearn.multioutput.ClassifierChain.predict_log_proba",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.linear_model.SGDClassifier.html#sklearn.linear_model.SGDClassifier.predict_log_proba"
+      ]
+    },
+    {
+      "id": 113,
+      "rank": null,
+      "names": [
+        "sklearn.metrics.precision_recall_curve"
+      ],
+      "corrected": null,
+      "expanded": true,
+      "lexical_match": null,
+      "confidence": "low",
+      "top5": []
+    },
+    {
+      "id": 114,
+      "rank": 1,
+      "names": [
+        "sklearn.preprocessing.LabelEncoder.fit_transform"
+      ],
+      "corrected": null,
+      "expanded": true,
+      "lexical_match": null,
+      "confidence": "medium",
+      "top5": [
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.preprocessing.LabelEncoder.html#sklearn.preprocessing.LabelEncoder",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.preprocessing.LabelEncoder.html#sklearn.preprocessing.LabelEncoder.fit_transform",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.multiclass.OutputCodeClassifier.html#sklearn.multiclass.OutputCodeClassifier",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.utils.sparsefuncs.inplace_column_scale.html#sklearn.utils.sparsefuncs.inplace_column_scale",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.linear_model.LassoCV.html#sklearn.linear_model.LassoCV.path"
+      ]
+    },
+    {
+      "id": 115,
+      "rank": 1,
+      "names": [
+        "sklearn.preprocessing.PolynomialFeatures"
+      ],
+      "corrected": null,
+      "expanded": true,
+      "lexical_match": null,
+      "confidence": "medium",
+      "top5": [
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.preprocessing.PolynomialFeatures.html#sklearn.preprocessing.PolynomialFeatures",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.preprocessing.PolynomialFeatures.html#sklearn.preprocessing.PolynomialFeatures.transform",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.utils.parallel.Parallel.html#sklearn.utils.parallel.Parallel",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.preprocessing.PolynomialFeatures.html#sklearn.preprocessing.PolynomialFeatures.fit",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.kernel_approximation.PolynomialCountSketch.html#sklearn.kernel_approximation.PolynomialCountSketch.fit"
+      ]
+    },
+    {
+      "id": 116,
+      "rank": null,
+      "names": [
+        "sklearn.preprocessing.QuantileTransformer",
+        "sklearn.preprocessing.MinMaxScaler",
+        "sklearn.preprocessing.StandardScaler"
+      ],
+      "corrected": null,
+      "expanded": true,
+      "lexical_match": "terms",
+      "confidence": "medium",
+      "top5": [
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.preprocessing.StandardScaler.html#sklearn.preprocessing.StandardScaler",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.preprocessing.QuantileTransformer.html#sklearn.preprocessing.QuantileTransformer",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.preprocessing.MinMaxScaler.html#sklearn.preprocessing.MinMaxScaler"
+      ]
+    },
+    {
+      "id": 117,
+      "rank": 5,
+      "names": [
+        "sklearn.preprocessing.FunctionTransformer",
+        "sklearn.preprocessing.StandardScaler",
+        "sklearn.preprocessing.MinMaxScaler"
+      ],
+      "corrected": null,
+      "expanded": true,
+      "lexical_match": null,
+      "confidence": "medium",
+      "top5": [
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.preprocessing.FunctionTransformer.html#sklearn.preprocessing.FunctionTransformer",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.preprocessing.StandardScaler.html#sklearn.preprocessing.StandardScaler",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.preprocessing.MinMaxScaler.html#sklearn.preprocessing.MinMaxScaler",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.compose.make_column_selector.html#sklearn.compose.make_column_selector",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.compose.ColumnTransformer.html#sklearn.compose.ColumnTransformer"
+      ]
+    },
+    {
+      "id": 118,
+      "rank": null,
+      "names": [
+        "sklearn.preprocessing.ColumnTransformer",
+        "sklearn.compose.ColumnTransformer"
+      ],
+      "corrected": null,
+      "expanded": true,
+      "lexical_match": "identifier",
+      "confidence": "high",
+      "top5": [
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.compose.ColumnTransformer.html#sklearn.compose.ColumnTransformer"
+      ]
+    },
+    {
+      "id": 119,
+      "rank": null,
+      "names": [
+        "sklearn.model_selection.RandomSearchCV",
+        "sklearn.model_selection.KFold",
+        "sklearn.model_selection.StratifiedKFold"
+      ],
+      "corrected": null,
+      "expanded": true,
+      "lexical_match": "terms",
+      "confidence": "medium",
+      "top5": [
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.model_selection.cross_val_score.html#sklearn.model_selection.cross_val_score",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.model_selection.KFold.html#sklearn.model_selection.KFold",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.model_selection.StratifiedKFold.html#sklearn.model_selection.StratifiedKFold"
+      ]
+    },
+    {
+      "id": 120,
+      "rank": 1,
+      "names": [
+        "sklearn.model_selection.TimeSeriesSplit",
+        "sklearn.time_series.split.WindowedSplit",
+        "pandas.DataFrame.shift",
+        "sklearn.preprocessing.StandardScaler"
+      ],
+      "corrected": null,
+      "expanded": true,
+      "lexical_match": null,
+      "confidence": "medium",
+      "top5": [
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.model_selection.TimeSeriesSplit.html#sklearn.model_selection.TimeSeriesSplit",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.preprocessing.StandardScaler.html#sklearn.preprocessing.StandardScaler",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.utils.indexable.html#sklearn.utils.indexable",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.model_selection.train_test_split.html#sklearn.model_selection.train_test_split",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.model_selection.PredefinedSplit.html#sklearn.model_selection.PredefinedSplit"
+      ]
+    },
+    {
+      "id": 121,
+      "rank": 4,
+      "names": [
+        "sklearn.model_selection.StratifiedKFold",
+        "sklearn.model_selection.KFold",
+        "sklearn.model_selection.GroupKFold"
+      ],
+      "corrected": null,
+      "expanded": true,
+      "lexical_match": "terms",
+      "confidence": "medium",
+      "top5": [
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.model_selection.train_test_split.html#sklearn.model_selection.train_test_split",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.model_selection.StratifiedKFold.html#sklearn.model_selection.StratifiedKFold",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.model_selection.KFold.html#sklearn.model_selection.KFold",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.model_selection.GroupKFold.html#sklearn.model_selection.GroupKFold"
+      ]
+    },
+    {
+      "id": 122,
+      "rank": null,
+      "names": [
+        "sklearn.model_selection.KFold.split",
+        "sklearn.model_selection.StratifiedKFold.split",
+        "sklearn.model_selection.LeaveOneOut.split"
+      ],
+      "corrected": null,
+      "expanded": true,
+      "lexical_match": null,
+      "confidence": "medium",
+      "top5": [
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.model_selection.KFold.html#sklearn.model_selection.KFold.split",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.model_selection.StratifiedKFold.html#sklearn.model_selection.StratifiedKFold",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.model_selection.LeaveOneOut.html#sklearn.model_selection.LeaveOneOut",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.metrics.DetCurveDisplay.html#sklearn.metrics.DetCurveDisplay.from_predictions",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.inspection.PartialDependenceDisplay.html#sklearn.inspection.PartialDependenceDisplay.from_estimator"
+      ]
+    },
+    {
+      "id": 123,
+      "rank": null,
+      "names": [
+        "sklearn.model_selection.cross_val_score",
+        "sklearn.model_selection.StratifiedKFold",
+        "sklearn.metrics.make_scorer"
+      ],
+      "corrected": null,
+      "expanded": true,
+      "lexical_match": null,
+      "confidence": "medium",
+      "top5": [
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.model_selection.cross_val_score.html#sklearn.model_selection.cross_val_score",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.model_selection.StratifiedKFold.html#sklearn.model_selection.StratifiedKFold",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.metrics.make_scorer.html#sklearn.metrics.make_scorer",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.exceptions.EstimatorCheckFailedWarning.html#sklearn.exceptions.EstimatorCheckFailedWarning",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.exceptions.FitFailedWarning.html#sklearn.exceptions.FitFailedWarning"
+      ]
+    },
+    {
+      "id": 124,
+      "rank": 1,
+      "names": [],
+      "corrected": null,
+      "expanded": false,
+      "lexical_match": "identifier",
+      "confidence": "high",
+      "top5": [
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.svm.SVR.html#sklearn.svm.SVR"
+      ]
+    },
+    {
+      "id": 125,
+      "rank": 2,
+      "names": [
+        "sklearn.linear_model.Ridge"
+      ],
+      "corrected": null,
+      "expanded": true,
+      "lexical_match": "terms",
+      "confidence": "medium",
+      "top5": [
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.linear_model.LinearRegression.html#sklearn.linear_model.LinearRegression",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.linear_model.Ridge.html#sklearn.linear_model.Ridge"
+      ]
+    },
+    {
+      "id": 126,
+      "rank": 1,
+      "names": [
+        "sklearn.linear_model.Lasso",
+        "sklearn.linear_model.LassoCV",
+        "sklearn.feature_selection.LassoSelector"
+      ],
+      "corrected": null,
+      "expanded": true,
+      "lexical_match": null,
+      "confidence": "medium",
+      "top5": [
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.linear_model.Lasso.html#sklearn.linear_model.Lasso",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.linear_model.LassoCV.html#sklearn.linear_model.LassoCV",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.svm.l1_min_c.html#sklearn.svm.l1_min_c",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.linear_model.ElasticNet.html#sklearn.linear_model.ElasticNet",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.neural_network.MLPClassifier.html#sklearn.neural_network.MLPClassifier"
+      ]
+    },
+    {
+      "id": 127,
+      "rank": 1,
+      "names": [
+        "sklearn.tree.DecisionTreeClassifier",
+        "sklearn.model_selection.GridSearchCV",
+        "sklearn.preprocessing.StandardScaler"
+      ],
+      "corrected": null,
+      "expanded": true,
+      "lexical_match": null,
+      "confidence": "medium",
+      "top5": [
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.tree.DecisionTreeClassifier.html#sklearn.tree.DecisionTreeClassifier",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.model_selection.GridSearchCV.html#sklearn.model_selection.GridSearchCV",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.preprocessing.StandardScaler.html#sklearn.preprocessing.StandardScaler",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.ensemble.ExtraTreesClassifier.html#sklearn.ensemble.ExtraTreesClassifier.apply",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.tree.export_text.html#sklearn.tree.export_text"
+      ]
+    },
+    {
+      "id": 128,
+      "rank": 1,
+      "names": [
+        "sklearn.cluster.DBSCAN",
+        "DBSCAN"
+      ],
+      "corrected": null,
+      "expanded": true,
+      "lexical_match": null,
+      "confidence": "medium",
+      "top5": [
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.cluster.DBSCAN.html#sklearn.cluster.DBSCAN",
+        "https://scikit-learn.org/1.9/modules/generated/dbscan-function.html#sklearn.cluster.dbscan",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.model_selection.LeaveOneGroupOut.html#sklearn.model_selection.LeaveOneGroupOut.get_n_splits",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.model_selection.PredefinedSplit.html#sklearn.model_selection.PredefinedSplit.get_n_splits",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.model_selection.GroupKFold.html#sklearn.model_selection.GroupKFold.get_n_splits"
+      ]
+    },
+    {
+      "id": 129,
+      "rank": 2,
+      "names": [
+        "sklearn.feature_extraction.text.TfidfVectorizer",
+        "TfidfVectorizer",
+        "sklearn.feature_extraction.text.CountVectorizer",
+        "sklearn.feature_extraction.text.TfidfTransformer"
+      ],
+      "corrected": null,
+      "expanded": true,
+      "lexical_match": null,
+      "confidence": "medium",
+      "top5": [
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.feature_extraction.text.TfidfVectorizer.html#sklearn.feature_extraction.text.TfidfVectorizer",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.feature_extraction.text.CountVectorizer.html#sklearn.feature_extraction.text.CountVectorizer",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.feature_extraction.text.TfidfTransformer.html#sklearn.feature_extraction.text.TfidfTransformer",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.feature_extraction.text.HashingVectorizer.html#sklearn.feature_extraction.text.HashingVectorizer",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.feature_extraction.text.CountVectorizer.html#sklearn.feature_extraction.text.CountVectorizer.transform"
+      ]
+    },
+    {
+      "id": 130,
+      "rank": 1,
+      "names": [
+        "sklearn.inspection.permutation_importance"
+      ],
+      "corrected": null,
+      "expanded": true,
+      "lexical_match": null,
+      "confidence": "medium",
+      "top5": [
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.inspection.permutation_importance.html#sklearn.inspection.permutation_importance",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.utils.parallel.Parallel.html#sklearn.utils.parallel.Parallel",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.get_config.html#sklearn.get_config",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.preprocessing.label_binarize.html#sklearn.preprocessing.label_binarize",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.utils.deprecated.html#sklearn.utils.deprecated.__call__"
+      ]
+    },
+    {
+      "id": 131,
+      "rank": null,
+      "names": [
+        "scipy.stats.ttest_ind"
+      ],
+      "corrected": null,
+      "expanded": true,
+      "lexical_match": "identifier",
+      "confidence": "high",
+      "top5": [
+        "https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.optimize.LbfgsInvHessProduct.T.html#scipy.optimize.LbfgsInvHessProduct.T",
+        "https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.stats.ttest_ind.html#scipy.stats.ttest_ind",
+        "https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.signal.ShortTimeFFT.T.html#scipy.signal.ShortTimeFFT.T",
+        "https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.signal.ShortTimeFFT.t.lower.html#scipy.signal.ShortTimeFFT.t",
+        "https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.sparse.bsr_array.T.html#scipy.sparse.bsr_array.T"
+      ]
+    },
+    {
+      "id": 132,
+      "rank": 1,
+      "names": [
+        "scipy.stats.chi2_contingency"
+      ],
+      "corrected": null,
+      "expanded": true,
+      "lexical_match": null,
+      "confidence": "medium",
+      "top5": [
+        "https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.stats.chi2_contingency.html#scipy.stats.chi2_contingency",
+        "https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.special.gdtrc.html#scipy.special.gdtrc",
+        "https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.stats.contingency.chi2_contingency.html#scipy.stats.contingency.chi2_contingency",
+        "https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.special.chdtrc.html#scipy.special.chdtrc",
+        "https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.special.ncfdtrinc.html#scipy.special.ncfdtrinc"
+      ]
+    },
+    {
+      "id": 133,
+      "rank": 1,
+      "names": [
+        "scipy.stats.wilcoxon"
+      ],
+      "corrected": null,
+      "expanded": true,
+      "lexical_match": null,
+      "confidence": "medium",
+      "top5": [
+        "https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.stats.wilcoxon.html#scipy.stats.wilcoxon",
+        "https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.signal.sos2zpk.html#scipy.signal.sos2zpk",
+        "https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.special.smirnovi.html#scipy.special.smirnovi",
+        "https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.stats.bayes_mvs.html#scipy.stats.bayes_mvs",
+        "https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.stats.ranksums.html#scipy.stats.ranksums"
+      ]
+    },
+    {
+      "id": 134,
+      "rank": 1,
+      "names": [
+        "scipy.stats.ks_2samp"
+      ],
+      "corrected": null,
+      "expanded": true,
+      "lexical_match": null,
+      "confidence": "medium",
+      "top5": [
+        "https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.stats.ks_2samp.html#scipy.stats.ks_2samp",
+        "https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.stats.mstats.ks_2samp.html#scipy.stats.mstats.ks_2samp",
+        "https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.stats.mstats.ks_twosamp.html#scipy.stats.mstats.ks_twosamp",
+        "https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.stats.mstats.kstest.html#scipy.stats.mstats.kstest",
+        "https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.stats.kstest.html#scipy.stats.kstest"
+      ]
+    },
+    {
+      "id": 135,
+      "rank": null,
+      "names": [],
+      "corrected": null,
+      "expanded": false,
+      "lexical_match": "identifier",
+      "confidence": "high",
+      "top5": [
+        "https://docs.scipy.org/doc/scipy-1.18.0/dev/roadmap-detailed.html#stats",
+        "https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.stats.rv_continuous.stats.html#scipy.stats.rv_continuous.stats",
+        "https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.stats.rv_discrete.stats.html#scipy.stats.rv_discrete.stats",
+        "https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.stats.rv_histogram.stats.html#scipy.stats.rv_histogram.stats"
+      ]
+    },
+    {
+      "id": 136,
+      "rank": 1,
+      "names": [
+        "scipy.stats.bootstrap"
+      ],
+      "corrected": null,
+      "expanded": true,
+      "lexical_match": null,
+      "confidence": "medium",
+      "top5": [
+        "https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.stats.bootstrap.html#scipy.stats.bootstrap",
+        "https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.stats.BootstrapMethod.html#scipy.stats.BootstrapMethod",
+        "https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.stats._result_classes.BinomTestResult.proportion_ci.html#scipy.stats._result_classes.BinomTestResult.proportion_ci",
+        "https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.stats._result_classes.TtestResult.confidence_interval.html#scipy.stats._result_classes.TtestResult.confidence_interval",
+        "https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.stats.bayes_mvs.html#scipy.stats.bayes_mvs"
+      ]
+    },
+    {
+      "id": 137,
+      "rank": 1,
+      "names": [
+        "scipy.optimize.brentq"
+      ],
+      "corrected": null,
+      "expanded": true,
+      "lexical_match": null,
+      "confidence": "medium",
+      "top5": [
+        "https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.optimize.brentq.html#scipy.optimize.brentq",
+        "https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.optimize.brenth.html#scipy.optimize.brenth",
+        "https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.optimize.OptimizeResult.__len__.html#scipy.optimize.OptimizeResult.__len__",
+        "https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.optimize.RootResults.__len__.html#scipy.optimize.RootResults.__len__",
+        "https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.sparse.dok_matrix.__len__.html#scipy.sparse.dok_matrix.__len__"
+      ]
+    },
+    {
+      "id": 138,
+      "rank": null,
+      "names": [],
+      "corrected": null,
+      "expanded": false,
+      "lexical_match": "identifier",
+      "confidence": "high",
+      "top5": [
+        "https://docs.scipy.org/doc/scipy-1.18.0/dev/roadmap-detailed.html#optimize"
+      ]
+    },
+    {
+      "id": 139,
+      "rank": 1,
+      "names": [
+        "scipy.spatial.distance.cdist"
+      ],
+      "corrected": null,
+      "expanded": true,
+      "lexical_match": null,
+      "confidence": "medium",
+      "top5": [
+        "https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.spatial.distance.cdist.html#scipy.spatial.distance.cdist",
+        "https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.signal.sos2zpk.html#scipy.signal.sos2zpk",
+        "https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.sparse.dok_array.__len__.html#scipy.sparse.dok_array.__len__",
+        "https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.linalg.lapack.sgetc2.html#scipy.linalg.lapack.sgetc2",
+        "https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.linalg.blas.snrm2.html#scipy.linalg.blas.snrm2"
+      ]
+    },
+    {
+      "id": 140,
+      "rank": 1,
+      "names": [
+        "scipy.signal.savgol_filter",
+        "scipy.signal.savgolfilter"
+      ],
+      "corrected": null,
+      "expanded": true,
+      "lexical_match": null,
+      "confidence": "medium",
+      "top5": [
+        "https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.signal.savgol_filter.html#scipy.signal.savgol_filter",
+        "https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.signal.savgol_coeffs.html#scipy.signal.savgol_coeffs",
+        "https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.signal.sos2zpk.html#scipy.signal.sos2zpk",
+        "https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.signal.ShortTimeFFT.from_window.html#scipy.signal.ShortTimeFFT.from_window",
+        "https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.signal.firwin_2d.html#scipy.signal.firwin_2d"
+      ]
+    },
+    {
+      "id": 141,
+      "rank": null,
+      "names": [
+        "torch.tensor.from_numpy",
+        "torch.tensor"
+      ],
+      "corrected": null,
+      "expanded": true,
+      "lexical_match": "terms",
+      "confidence": "medium",
+      "top5": [
+        "https://docs.pytorch.org/docs/2.16/generated/torch.tensor.html#torch.tensor",
+        "https://docs.pytorch.org/docs/2.16/tensors.html#torch.Tensor"
+      ]
+    },
+    {
+      "id": 142,
+      "rank": 2,
+      "names": [
+        "torch.tensor",
+        "torch.arange"
+      ],
+      "corrected": null,
+      "expanded": true,
+      "lexical_match": "terms",
+      "confidence": "medium",
+      "top5": [
+        "https://docs.pytorch.org/docs/2.16/generated/torch.tensor.html#torch.tensor",
+        "https://docs.pytorch.org/docs/2.16/generated/torch.arange.html#torch.arange",
+        "https://docs.pytorch.org/docs/2.16/tensors.html#torch.Tensor"
+      ]
+    },
+    {
+      "id": 143,
+      "rank": 2,
+      "names": [
+        "torch.nn.functional.normal",
+        "torch.randn"
+      ],
+      "corrected": null,
+      "expanded": true,
+      "lexical_match": null,
+      "confidence": "medium",
+      "top5": [
+        "https://docs.pytorch.org/docs/2.16/generated/torch.normal.html#torch.normal",
+        "https://docs.pytorch.org/docs/2.16/generated/torch.randn.html#torch.randn",
+        "https://docs.pytorch.org/docs/2.16/generated/torch.func._random.normal.html#torch.func._random.normal",
+        "https://docs.pytorch.org/docs/2.16/generated/torch.randperm.html#torch.randperm",
+        "https://docs.pytorch.org/docs/2.16/generated/torch.rand_like.html#torch.rand_like"
+      ]
+    },
+    {
+      "id": 144,
+      "rank": 2,
+      "names": [
+        "torch.tensor",
+        "torch.zeros_tensor",
+        "torch.zeros",
+        "torch.zeros_like"
+      ],
+      "corrected": null,
+      "expanded": true,
+      "lexical_match": null,
+      "confidence": "medium",
+      "top5": [
+        "https://docs.pytorch.org/docs/2.16/generated/torch.tensor.html#torch.tensor",
+        "https://docs.pytorch.org/docs/2.16/generated/torch.zeros.html#torch.zeros",
+        "https://docs.pytorch.org/docs/2.16/generated/torch.zeros_like.html#torch.zeros_like",
+        "https://docs.pytorch.org/docs/2.16/generated/torch.Tensor.mode.html#torch.Tensor.mode",
+        "https://docs.pytorch.org/docs/2.16/tensors.html#torch.Tensor"
+      ]
+    },
+    {
+      "id": 145,
+      "rank": 3,
+      "names": [
+        "torch.tensor.reshape",
+        "torch.reshape"
+      ],
+      "corrected": null,
+      "expanded": true,
+      "lexical_match": "terms",
+      "confidence": "medium",
+      "top5": [
+        "https://docs.pytorch.org/docs/2.16/generated/torch.save.html#torch.save",
+        "https://docs.pytorch.org/docs/2.16/generated/torch.Tensor.reshape.html#torch.Tensor.reshape",
+        "https://docs.pytorch.org/docs/2.16/generated/torch.reshape.html#torch.reshape"
+      ]
+    },
+    {
+      "id": 146,
+      "rank": null,
+      "names": [
+        "torch.tensor.reshape",
+        "torch.tensor.insert"
+      ],
+      "corrected": null,
+      "expanded": true,
+      "lexical_match": null,
+      "confidence": "medium",
+      "top5": [
+        "https://docs.pytorch.org/docs/2.16/generated/torch.Tensor.reshape.html#torch.Tensor.reshape",
+        "https://docs.pytorch.org/docs/2.16/generated/torch.tensor.html#torch.tensor",
+        "https://docs.pytorch.org/docs/2.16/tensors.html#torch.Tensor",
+        "https://docs.pytorch.org/docs/2.16/generated/torch.Tensor.int.html#torch.Tensor.int",
+        "https://docs.pytorch.org/docs/2.16/generated/torch.Tensor.index_put_.html#torch.Tensor.index_put_"
+      ]
+    },
+    {
+      "id": 147,
+      "rank": 1,
+      "names": [
+        "torch.nn.functional.permute_dimensions",
+        "torch.permute"
+      ],
+      "corrected": null,
+      "expanded": true,
+      "lexical_match": null,
+      "confidence": "medium",
+      "top5": [
+        "https://docs.pytorch.org/docs/2.16/generated/torch.permute.html#torch.permute",
+        "https://docs.pytorch.org/docs/2.16/generated/torch.Tensor.int.html#torch.Tensor.int",
+        "https://docs.pytorch.org/docs/2.16/generated/torch.Tensor.rsqrt.html#torch.Tensor.rsqrt",
+        "https://docs.pytorch.org/docs/2.16/generated/torch.Tensor.renorm_.html#torch.Tensor.renorm_",
+        "https://docs.pytorch.org/docs/2.16/generated/torch.Tensor.min.html#torch.Tensor.min"
+      ]
+    },
+    {
+      "id": 148,
+      "rank": 2,
+      "names": [
+        "torch.nn.functional.linear",
+        "torch.matmul"
+      ],
+      "corrected": null,
+      "expanded": true,
+      "lexical_match": null,
+      "confidence": "medium",
+      "top5": [
+        "https://docs.pytorch.org/docs/2.16/generated/torch.nn.functional.linear.html#torch.nn.functional.linear",
+        "https://docs.pytorch.org/docs/2.16/generated/torch.matmul.html#torch.matmul",
+        "https://docs.pytorch.org/docs/2.16/generated/torch.addmm.html#torch.addmm",
+        "https://docs.pytorch.org/docs/2.16/generated/torch.sparse.sampled_addmm.html#torch.sparse.sampled_addmm",
+        "https://docs.pytorch.org/docs/2.16/generated/torch.sspaddmm.html#torch.sspaddmm"
+      ]
+    },
+    {
+      "id": 149,
+      "rank": 2,
+      "names": [
+        "torch.tensor.argmax",
+        "torch.argmax"
+      ],
+      "corrected": null,
+      "expanded": true,
+      "lexical_match": null,
+      "confidence": "medium",
+      "top5": [
+        "https://docs.pytorch.org/docs/2.16/generated/torch.Tensor.argmax.html#torch.Tensor.argmax",
+        "https://docs.pytorch.org/docs/2.16/generated/torch.argmax.html#torch.argmax",
+        "https://docs.pytorch.org/docs/2.16/generated/torch.Tensor.itemsize.html#torch.Tensor.itemsize",
+        "https://docs.pytorch.org/docs/2.16/generated/torch.Tensor.max.html#torch.Tensor.max",
+        "https://docs.pytorch.org/docs/2.16/generated/torch.Tensor.cummax.html#torch.Tensor.cummax"
+      ]
+    },
+    {
+      "id": 150,
+      "rank": 13,
+      "names": [
+        "torch.nn.functional.max_pool2d"
+      ],
+      "corrected": null,
+      "expanded": true,
+      "lexical_match": null,
+      "confidence": "medium",
+      "top5": [
+        "https://docs.pytorch.org/docs/2.16/generated/torch.nn.functional.max_pool2d.html#torch.nn.functional.max_pool2d",
+        "https://docs.pytorch.org/docs/2.16/generated/torch.quantized_max_pool2d.html#torch.quantized_max_pool2d",
+        "https://docs.pytorch.org/docs/2.16/generated/torch.nn.functional.avg_pool2d.html#torch.nn.functional.avg_pool2d",
+        "https://docs.pytorch.org/docs/2.16/generated/torch.nn.modules.pooling.AdaptiveMaxPool2d.html#torch.nn.modules.pooling.AdaptiveMaxPool2d",
+        "https://docs.pytorch.org/docs/2.16/generated/torch.optim.Adam.html#torch.optim.Adam"
+      ]
+    },
+    {
+      "id": 151,
+      "rank": 1,
+      "names": [],
+      "corrected": null,
+      "expanded": false,
+      "lexical_match": "identifier",
+      "confidence": "high",
+      "top5": [
+        "https://docs.pytorch.org/docs/2.16/generated/torch.nn.BatchNorm2d.html#torch.nn.BatchNorm2d"
+      ]
+    },
+    {
+      "id": 152,
+      "rank": null,
+      "names": [
+        "torchtext.data.Field",
+        "torchtext.data.Field.vocab",
+        "torchtext.data.TabularDataset",
+        "torchtext.data.BucketIterator"
+      ],
+      "corrected": null,
+      "expanded": true,
+      "lexical_match": null,
+      "confidence": "low",
+      "top5": [
+        "https://docs.pytorch.org/docs/2.16/generated/torch.nn.Embedding.html#torch.nn.Embedding.from_pretrained",
+        "https://docs.pytorch.org/docs/2.16/generated/torch.nn.functional.embedding.html#torch.nn.functional.embedding",
+        "https://docs.pytorch.org/docs/2.16/generated/torch.foreach.addcdiv_.html#torch.foreach.addcdiv_",
+        "https://docs.pytorch.org/docs/2.16/generated/torch.foreach.expm1_.html#torch.foreach.expm1_",
+        "https://docs.pytorch.org/docs/2.16/generated/torch.empty_like.html#torch.empty_like"
+      ]
+    },
+    {
+      "id": 153,
+      "rank": 1,
+      "names": [
+        "torch.nn.LSTM"
+      ],
+      "corrected": null,
+      "expanded": true,
+      "lexical_match": null,
+      "confidence": "medium",
+      "top5": [
+        "https://docs.pytorch.org/docs/2.16/generated/torch.nn.LSTM.html#torch.nn.LSTM",
+        "https://docs.pytorch.org/docs/2.16/generated/torch.empty.html#torch.empty",
+        "https://docs.pytorch.org/docs/2.16/generated/torch.sparse_csc_tensor.html#torch.sparse_csc_tensor",
+        "https://docs.pytorch.org/docs/2.16/generated/torch.sparse_csr_tensor.html#torch.sparse_csr_tensor",
+        "https://docs.pytorch.org/docs/2.16/storage.html#torch.LongStorage"
+      ]
+    },
+    {
+      "id": 154,
+      "rank": 1,
+      "names": [],
+      "corrected": null,
+      "expanded": true,
+      "lexical_match": "identifier",
+      "confidence": "high",
+      "top5": [
+        "https://docs.pytorch.org/docs/2.16/generated/torch.optim.RMSprop.html#torch.optim.RMSprop",
+        "https://docs.pytorch.org/docs/2.16/generated/torch.optim.functional.rmsprop.html#torch.optim.functional.rmsprop",
+        "https://docs.pytorch.org/docs/2.16/generated/torch.optim.rmsprop.RMSprop_class.html#torch.optim.rmsprop.RMSprop",
+        "https://docs.pytorch.org/docs/2.16/generated/torch.optim.rmsprop.rmsprop_function.html#torch.optim.rmsprop.rmsprop"
+      ]
+    },
+    {
+      "id": 155,
+      "rank": 1,
+      "names": [
+        "torch.optim.lr_scheduler.ReduceLROnPlateau",
+        "torch.utils.checkpoint.checkpoint_enable"
+      ],
+      "corrected": null,
+      "expanded": true,
+      "lexical_match": null,
+      "confidence": "medium",
+      "top5": [
+        "https://docs.pytorch.org/docs/2.16/generated/torch.optim.lr_scheduler.ReduceLROnPlateau.html#torch.optim.lr_scheduler.ReduceLROnPlateau",
+        "https://docs.pytorch.org/docs/2.16/generated/torch.empty.html#torch.empty",
+        "https://docs.pytorch.org/docs/2.16/generated/torch.fx.experimental.proxy_tensor.maybe_disable_thunkify.html#torch.fx.experimental.proxy_tensor.maybe_disable_thunkify",
+        "https://docs.pytorch.org/docs/2.16/generated/torch.empty_permuted.html#torch.empty_permuted",
+        "https://docs.pytorch.org/docs/2.16/generated/torch.empty_like.html#torch.empty_like"
+      ]
+    },
+    {
+      "id": 156,
+      "rank": null,
+      "names": [
+        "matplotlib.pyplot.subplots_add_subplot",
+        "matplotlib.pyplot.add_subplot"
+      ],
+      "corrected": null,
+      "expanded": true,
+      "lexical_match": null,
+      "confidence": "medium",
+      "top5": [
+        "https://matplotlib.org/stable/api/_as_gen/matplotlib.figure.Figure.add_subplot.html#matplotlib.figure.Figure.add_subplot",
+        "https://matplotlib.org/stable/api/_as_gen/matplotlib.figure.SubFigure.add_subplot.html#matplotlib.figure.SubFigure.add_subplot",
+        "https://matplotlib.org/stable/api/text_api.html#matplotlib.text.Text.set",
+        "https://matplotlib.org/stable/api/image_api.html#matplotlib.image.AxesImage.set",
+        "https://matplotlib.org/stable/api/image_api.html#matplotlib.image.BboxImage.set"
+      ]
+    },
+    {
+      "id": 157,
+      "rank": null,
+      "names": [
+        "matplotlib.pyplot.barh"
+      ],
+      "corrected": null,
+      "expanded": true,
+      "lexical_match": null,
+      "confidence": "medium",
+      "top5": [
+        "https://matplotlib.org/stable/api/_as_gen/matplotlib.pyplot.barh.html#matplotlib.pyplot.barh",
+        "https://matplotlib.org/stable/gallery/statistics/histogram_multihist.html#hatch",
+        "https://matplotlib.org/stable/gallery/statistics/histogram_multihist.html#linewidth",
+        "https://matplotlib.org/stable/api/_as_gen/matplotlib.pyplot.boxplot.html#matplotlib.pyplot.boxplot",
+        "https://matplotlib.org/stable/api/_as_gen/matplotlib.pyplot.cla.html#matplotlib.pyplot.cla"
+      ]
+    },
+    {
+      "id": 158,
+      "rank": 1,
+      "names": [
+        "matplotlib.axes.AxesErrorbar",
+        "matplotlib.pyplot.errorbar"
+      ],
+      "corrected": null,
+      "expanded": true,
+      "lexical_match": null,
+      "confidence": "medium",
+      "top5": [
+        "https://matplotlib.org/stable/api/_as_gen/matplotlib.pyplot.errorbar.html#matplotlib.pyplot.errorbar",
+        "https://matplotlib.org/stable/api/_as_gen/matplotlib.axes.Axes.cla.html#matplotlib.axes.Axes.cla",
+        "https://matplotlib.org/stable/api/_as_gen/matplotlib.pyplot.cla.html#matplotlib.pyplot.cla",
+        "https://matplotlib.org/stable/api/ticker_api.html#matplotlib.ticker.IndexLocator.__call__",
+        "https://matplotlib.org/stable/api/_as_gen/matplotlib.patches.Rectangle.html#matplotlib.patches.Rectangle.get_angle"
+      ]
+    },
+    {
+      "id": 159,
+      "rank": 1,
+      "names": [
+        "matplotlib.pyplot.imshow"
+      ],
+      "corrected": null,
+      "expanded": true,
+      "lexical_match": null,
+      "confidence": "medium",
+      "top5": [
+        "https://matplotlib.org/stable/api/_as_gen/matplotlib.pyplot.imshow.html#matplotlib.pyplot.imshow",
+        "https://matplotlib.org/stable/api/_as_gen/matplotlib.lines.Line2D.html#matplotlib.lines.Line2D.get_ms",
+        "https://matplotlib.org/stable/api/transformations.html#matplotlib.transforms.Affine2DBase.to_values",
+        "https://matplotlib.org/stable/api/image_api.html#matplotlib.image.AxesImage.set",
+        "https://matplotlib.org/stable/api/_as_gen/matplotlib.lines.Line2D.html#matplotlib.lines.Line2D.set_ms"
+      ]
+    },
+    {
+      "id": 160,
+      "rank": 1,
+      "names": [
+        "matplotlib.axes._subplots.AxesSubplot.tight_layout",
+        "matplotlib.pyplot.tight_layout"
+      ],
+      "corrected": "Как автоматически поправить отступы между подграфиками в matplotlib?",
+      "expanded": true,
+      "lexical_match": null,
+      "confidence": "medium",
+      "top5": [
+        "https://matplotlib.org/stable/api/_as_gen/matplotlib.pyplot.tight_layout.html#matplotlib.pyplot.tight_layout",
+        "https://matplotlib.org/stable/api/_as_gen/matplotlib.figure.Figure.tight_layout.html#matplotlib.figure.Figure.tight_layout",
+        "https://matplotlib.org/stable/api/ft2font.html#matplotlib.ft2font.FT2Font.get_bitmap_offset",
+        "https://matplotlib.org/stable/api/_as_gen/matplotlib.pyplot.margins.html#matplotlib.pyplot.margins",
+        "https://matplotlib.org/stable/api/_as_gen/matplotlib.axes.Axes.set.html#matplotlib.axes.Axes.set"
+      ]
+    },
+    {
+      "id": 161,
+      "rank": 4,
+      "names": [
+        "seaborn.distplot",
+        "seaborn.histplot"
+      ],
+      "corrected": null,
+      "expanded": true,
+      "lexical_match": null,
+      "confidence": "medium",
+      "top5": [
+        "https://seaborn.pydata.org/generated/seaborn.distplot.html#seaborn.distplot",
+        "https://seaborn.pydata.org/generated/seaborn.histplot.html#seaborn.histplot",
+        "https://seaborn.pydata.org/generated/seaborn.catplot.html#seaborn.catplot",
+        "https://seaborn.pydata.org/generated/seaborn.violinplot.html#seaborn.violinplot",
+        "https://seaborn.pydata.org/generated/seaborn.lmplot.html#seaborn.lmplot"
+      ]
+    },
+    {
+      "id": 162,
+      "rank": 1,
+      "names": [
+        "seaborn.kdeplot",
+        "pandas.core.groupby.GroupBy.plot",
+        "seaborn.displot"
+      ],
+      "corrected": null,
+      "expanded": true,
+      "lexical_match": null,
+      "confidence": "medium",
+      "top5": [
+        "https://seaborn.pydata.org/generated/seaborn.kdeplot.html#seaborn.kdeplot",
+        "https://seaborn.pydata.org/generated/seaborn.displot.html#seaborn.displot",
+        "https://seaborn.pydata.org/generated/seaborn.boxenplot.html#seaborn.boxenplot",
+        "https://seaborn.pydata.org/generated/seaborn.violinplot.html#seaborn.violinplot",
+        "https://seaborn.pydata.org/generated/seaborn.catplot.html#seaborn.catplot"
+      ]
+    },
+    {
+      "id": 163,
+      "rank": 2,
+      "names": [
+        "seaborn.catplot",
+        "seaborn.countplot",
+        "seaborn.histplot"
+      ],
+      "corrected": null,
+      "expanded": true,
+      "lexical_match": null,
+      "confidence": "medium",
+      "top5": [
+        "https://seaborn.pydata.org/generated/seaborn.catplot.html#seaborn.catplot",
+        "https://seaborn.pydata.org/generated/seaborn.countplot.html#seaborn.countplot",
+        "https://seaborn.pydata.org/generated/seaborn.histplot.html#seaborn.histplot",
+        "https://seaborn.pydata.org/generated/seaborn.pointplot.html#seaborn.pointplot",
+        "https://seaborn.pydata.org/generated/seaborn.lmplot.html#seaborn.lmplot"
+      ]
+    },
+    {
+      "id": 164,
+      "rank": 1,
+      "names": [
+        "seaborn.lineplot",
+        "seaborn.regplot",
+        "seaborn.scatterplot"
+      ],
+      "corrected": null,
+      "expanded": true,
+      "lexical_match": null,
+      "confidence": "medium",
+      "top5": [
+        "https://seaborn.pydata.org/generated/seaborn.lineplot.html#seaborn.lineplot",
+        "https://seaborn.pydata.org/generated/seaborn.regplot.html#seaborn.regplot",
+        "https://seaborn.pydata.org/generated/seaborn.scatterplot.html#seaborn.scatterplot",
+        "https://seaborn.pydata.org/generated/seaborn.lmplot.html#seaborn.lmplot",
+        "https://seaborn.pydata.org/generated/seaborn.boxenplot.html#seaborn.boxenplot"
+      ]
+    },
+    {
+      "id": 165,
+      "rank": 1,
+      "names": [
+        "plotly.express.line"
+      ],
+      "corrected": null,
+      "expanded": true,
+      "lexical_match": null,
+      "confidence": "medium",
+      "top5": [
+        "https://plotly.com/python-api-reference/generated/plotly.express.html#plotly.express.line",
+        "https://plotly.com/python-api-reference/generated/plotly.express.html#plotly.express.timeline",
+        "https://plotly.com/python-api-reference/generated/plotly.express.html#plotly.express.line_geo",
+        "https://plotly.com/python-api-reference/generated/plotly.express.html#plotly.express.line_map",
+        "https://plotly.com/python-api-reference/generated/plotly.express.area.html#plotly.express.area"
+      ]
+    },
+    {
+      "id": 166,
+      "rank": 1,
+      "names": [],
+      "corrected": null,
+      "expanded": false,
+      "lexical_match": "identifier",
+      "confidence": "high",
+      "top5": [
+        "https://plotly.com/python-api-reference/generated/plotly.express.bar.html#plotly.express.bar"
+      ]
+    },
+    {
+      "id": 167,
+      "rank": 1,
+      "names": [
+        "plotly.express.choropleth",
+        "px.choropleth"
+      ],
+      "corrected": null,
+      "expanded": true,
+      "lexical_match": null,
+      "confidence": "medium",
+      "top5": [
+        "https://plotly.com/python-api-reference/generated/plotly.express.choropleth.html#plotly.express.choropleth",
+        "https://plotly.com/python-api-reference/generated/plotly.express.html#plotly.express.parallel_coordinates",
+        "https://plotly.com/python-api-reference/generated/plotly.express.area.html#plotly.express.area",
+        "https://plotly.com/python-api-reference/generated/plotly.express.html#plotly.express.line_map",
+        "https://plotly.com/python-api-reference/generated/plotly.express.html#plotly.express.scatter_map"
+      ]
+    },
+    {
+      "id": 168,
+      "rank": null,
+      "names": [
+        "polars.read_csv"
+      ],
+      "corrected": null,
+      "expanded": true,
+      "lexical_match": "terms",
+      "confidence": "medium",
+      "top5": [
+        "https://docs.polars.io/api/python/stable/reference/api/polars.read_csv.html#polars.read_csv"
+      ]
+    },
+    {
+      "id": 169,
+      "rank": 1,
+      "names": [
+        "polars.DataFrame.with_columns",
+        "polars.DataFrame.with_columns_expr",
+        "polars.DataFrame.with_columns_list"
+      ],
+      "corrected": null,
+      "expanded": true,
+      "lexical_match": null,
+      "confidence": "medium",
+      "top5": [
+        "https://docs.polars.io/api/python/stable/reference/dataframe/api/polars.DataFrame.with_columns.html#polars.DataFrame.with_columns",
+        "https://docs.polars.io/api/python/stable/reference/dataframe/api/polars.DataFrame.null_count.html#polars.DataFrame.null_count",
+        "https://docs.polars.io/api/python/stable/reference/dataframe/api/polars.DataFrame.__getitem__.html#polars.DataFrame.__getitem__",
+        "https://docs.polars.io/api/python/stable/reference/selectors.html#polars.selectors.exclude",
+        "https://docs.polars.io/api/python/stable/reference/expressions/api/polars.exclude.html#polars.exclude"
+      ]
+    },
+    {
+      "id": 170,
+      "rank": 1,
+      "names": [
+        "polars.DataFrame.write_parquet",
+        "polars.DataFrame.write_parquet_with_options",
+        "polars.DataFrame.write_parquet_with_compression"
+      ],
+      "corrected": "Сохранить фрейм Polars в parquet с выборок сжатия",
+      "expanded": true,
+      "lexical_match": null,
+      "confidence": "medium",
+      "top5": [
+        "https://docs.polars.io/api/python/stable/reference/api/polars.DataFrame.write_parquet.html#polars.DataFrame.write_parquet",
+        "https://docs.polars.io/api/python/stable/reference/api/polars.read_parquet_metadata.html#polars.read_parquet_metadata",
+        "https://docs.polars.io/api/python/stable/reference/api/polars.scan_parquet.html#polars.scan_parquet",
+        "https://docs.polars.io/api/python/stable/reference/api/polars.LazyFrame.sink_parquet.html#polars.LazyFrame.sink_parquet",
+        "https://docs.polars.io/api/python/stable/reference/api/polars.read_parquet.html#polars.read_parquet"
+      ]
+    },
+    {
+      "id": 171,
+      "rank": 2,
+      "names": [
+        "polars.DataFrame.sort_by",
+        "polars.DataFrame.sort",
+        "polars.lit"
+      ],
+      "corrected": null,
+      "expanded": true,
+      "lexical_match": null,
+      "confidence": "medium",
+      "top5": [
+        "https://docs.polars.io/api/python/stable/reference/expressions/api/polars.Expr.sort_by.html#polars.Expr.sort_by",
+        "https://docs.polars.io/api/python/stable/reference/dataframe/api/polars.DataFrame.sort.html#polars.DataFrame.sort",
+        "https://docs.polars.io/api/python/stable/reference/expressions/api/polars.lit.html#polars.lit",
+        "https://docs.polars.io/api/python/stable/reference/api/polars.from_arrow.html#polars.from_arrow",
+        "https://docs.polars.io/api/python/stable/reference/expressions/api/polars.struct.html#polars.struct"
+      ]
+    },
+    {
+      "id": 172,
+      "rank": 1,
+      "names": [
+        "parquet.write_table",
+        "pyarrow.parquet.write_table",
+        "pyarrow.parquet.write_to_file",
+        "pyarrow.Table.to_parquet"
+      ],
+      "corrected": null,
+      "expanded": true,
+      "lexical_match": null,
+      "confidence": "medium",
+      "top5": [
+        "https://arrow.apache.org/docs/python/generated/pyarrow.parquet.write_table.html#pyarrow.parquet.write_table",
+        "https://arrow.apache.org/docs/python/generated/pyarrow.Table.html#pyarrow.Table",
+        "https://arrow.apache.org/docs/python/generated/pyarrow.orc.write_table.html#pyarrow.orc.write_table",
+        "https://arrow.apache.org/docs/python/generated/pyarrow.parquet.read_schema.html#pyarrow.parquet.read_schema",
+        "https://arrow.apache.org/docs/python/generated/pyarrow.table.html#pyarrow.table"
+      ]
+    },
+    {
+      "id": 173,
+      "rank": 1,
+      "names": [
+        "pyarrow.csv.read_csv"
+      ],
+      "corrected": null,
+      "expanded": true,
+      "lexical_match": null,
+      "confidence": "medium",
+      "top5": [
+        "https://arrow.apache.org/docs/python/generated/pyarrow.csv.read_csv.html#pyarrow.csv.read_csv",
+        "https://arrow.apache.org/docs/python/integration/extending.html#pyarrow.pyarrow_wrap_table",
+        "https://arrow.apache.org/docs/python/generated/pyarrow.Table.html#pyarrow.Table.from_pandas",
+        "https://arrow.apache.org/docs/python/generated/pyarrow.csv.write_csv.html#pyarrow.csv.write_csv",
+        "https://arrow.apache.org/docs/python/generated/pyarrow.RecordBatch.html#pyarrow.RecordBatch.from_pydict"
+      ]
+    },
+    {
+      "id": 174,
+      "rank": 1,
+      "names": [
+        "skimage.util.thresholding.threshold_otsu",
+        "skimage.filters.threshold_otsu"
+      ],
+      "corrected": null,
+      "expanded": true,
+      "lexical_match": null,
+      "confidence": "medium",
+      "top5": [
+        "https://scikit-image.org/docs/stable/api/skimage.filters.html#skimage.filters.threshold_otsu",
+        "https://scikit-image.org/docs/stable/api/skimage.morphology.html#skimage.morphology.isotropic_erosion",
+        "https://scikit-image.org/docs/stable/api/skimage.feature.html#skimage.feature.BRIEF.__init__",
+        "https://scikit-image.org/docs/stable/api/skimage.morphology.html#skimage.morphology.isotropic_opening",
+        "https://scikit-image.org/docs/stable/api/skimage.transform.html#skimage.transform.AffineTransform.__init__"
+      ]
+    },
+    {
+      "id": 175,
+      "rank": null,
+      "names": [
+        "skimage.transform.resize"
+      ],
+      "corrected": null,
+      "expanded": true,
+      "lexical_match": null,
+      "confidence": "low",
+      "top5": []
+    },
+    {
+      "id": 176,
+      "rank": 1,
+      "names": [
+        "skimage.feature.canny"
+      ],
+      "corrected": null,
+      "expanded": true,
+      "lexical_match": null,
+      "confidence": "medium",
+      "top5": [
+        "https://scikit-image.org/docs/stable/api/skimage.feature.html#skimage.feature.canny",
+        "https://scikit-image.org/docs/stable/api/skimage.draw.html#skimage.draw.line_aa",
+        "https://scikit-image.org/docs/stable/api/skimage.draw.html#skimage.draw.line",
+        "https://scikit-image.org/docs/stable/api/skimage.filters.html#skimage.filters.threshold_multiotsu",
+        "https://scikit-image.org/docs/stable/api/skimage.color.html#skimage.color.gray2rgba"
+      ]
+    },
+    {
+      "id": 177,
+      "rank": 1,
+      "names": [
+        "torchvision.transforms.Normalize"
+      ],
+      "corrected": null,
+      "expanded": true,
+      "lexical_match": null,
+      "confidence": "medium",
+      "top5": [
+        "https://docs.pytorch.org/vision/stable/generated/torchvision.transforms.Normalize.html#torchvision.transforms.Normalize",
+        "https://docs.pytorch.org/vision/stable/generated/torchvision.ops.Conv2dNormActivation.html#torchvision.ops.Conv2dNormActivation",
+        "https://docs.pytorch.org/vision/stable/generated/torchvision.ops.Conv3dNormActivation.html#torchvision.ops.Conv3dNormActivation",
+        "https://docs.pytorch.org/vision/stable/generated/torchvision.transforms.v2.Normalize.html#torchvision.transforms.v2.Normalize",
+        "https://docs.pytorch.org/vision/stable/generated/torchvision.transforms.functional.get_image_num_channels.html#torchvision.transforms.functional.get_image_num_channels"
+      ]
+    },
+    {
+      "id": 178,
+      "rank": 1,
+      "names": [
+        "torchvision.transforms.RandomHorizontalFlip"
+      ],
+      "corrected": null,
+      "expanded": true,
+      "lexical_match": null,
+      "confidence": "medium",
+      "top5": [
+        "https://docs.pytorch.org/vision/stable/generated/torchvision.transforms.RandomHorizontalFlip.html#torchvision.transforms.RandomHorizontalFlip",
+        "https://docs.pytorch.org/vision/stable/generated/torchvision.transforms.RandomGrayscale.html#torchvision.transforms.RandomGrayscale",
+        "https://docs.pytorch.org/vision/stable/generated/torchvision.transforms.functional.rgb_to_grayscale.html#torchvision.transforms.functional.rgb_to_grayscale",
+        "https://docs.pytorch.org/vision/stable/generated/torchvision.transforms.v2.RandomPosterize.html#torchvision.transforms.v2.RandomPosterize",
+        "https://docs.pytorch.org/vision/stable/generated/torchvision.transforms.RandomPosterize.html#torchvision.transforms.RandomPosterize"
+      ]
+    },
+    {
+      "id": 179,
+      "rank": 1,
+      "names": [
+        "xgboost.Booster",
+        "XGBClassifier"
+      ],
+      "corrected": null,
+      "expanded": true,
+      "lexical_match": null,
+      "confidence": "medium",
+      "top5": [
+        "https://xgboost.readthedocs.io/en/stable/python/python_api.html#xgboost.Booster",
+        "https://xgboost.readthedocs.io/en/stable/python/python_api.html#xgboost.XGBClassifier",
+        "https://xgboost.readthedocs.io/en/stable/python/python_api.html#xgboost.core.Categories",
+        "https://xgboost.readthedocs.io/en/stable/python/python_api.html#xgboost.spark.SparkXGBClassifierModel.get_booster",
+        "https://xgboost.readthedocs.io/en/stable/python/python_api.html#xgboost.XGBClassifier.classes_"
+      ]
+    },
+    {
+      "id": 180,
+      "rank": 1,
+      "names": [
+        "xgboost.cv"
+      ],
+      "corrected": null,
+      "expanded": true,
+      "lexical_match": null,
+      "confidence": "medium",
+      "top5": [
+        "https://xgboost.readthedocs.io/en/stable/python/python_api.html#xgboost.cv",
+        "https://xgboost.readthedocs.io/en/stable/python/python_api.html#xgboost.Booster.__getitem__",
+        "https://xgboost.readthedocs.io/en/stable/python/python_api.html#xgboost.collective.finalize",
+        "https://xgboost.readthedocs.io/en/stable/python/python_api.html#xgboost.XGBClassifier.fit",
+        "https://xgboost.readthedocs.io/en/stable/python/python_api.html#xgboost.XGBRFClassifier.fit"
+      ]
+    },
+    {
+      "id": 181,
+      "rank": null,
+      "names": [
+        "lightgbm.train_objective"
+      ],
+      "corrected": null,
+      "expanded": true,
+      "lexical_match": "identifier",
+      "confidence": "high",
+      "top5": [
+        "https://lightgbm.readthedocs.io/en/stable/pythonapi/lightgbm.Dataset.html#lightgbm.Dataset"
+      ]
+    },
+    {
+      "id": 182,
+      "rank": null,
+      "names": [
+        "lightgbm.train_callback",
+        "lightgbm.BoostingTrainer.eval_metric_interval",
+        "lightgbm.early_stopping",
+        "lightgbm.callback.EvaluationMetricCallback"
+      ],
+      "corrected": null,
+      "expanded": true,
+      "lexical_match": null,
+      "confidence": "low",
+      "top5": []
+    },
+    {
+      "id": 183,
+      "rank": 1,
+      "names": [
+        "optuna.samplers.TPESampler"
+      ],
+      "corrected": null,
+      "expanded": true,
+      "lexical_match": null,
+      "confidence": "medium",
+      "top5": [
+        "https://optuna.readthedocs.io/en/stable/reference/samplers/generated/optuna.samplers.TPESampler.html#optuna.samplers.TPESampler",
+        "https://optuna.readthedocs.io/en/stable/reference/samplers/generated/optuna.samplers.PartialFixedSampler.html#optuna.samplers.PartialFixedSampler",
+        "https://optuna.readthedocs.io/en/stable/reference/samplers/generated/optuna.samplers.CmaEsSampler.html#optuna.samplers.CmaEsSampler",
+        "https://optuna.readthedocs.io/en/stable/reference/samplers/generated/optuna.samplers.GPSampler.html#optuna.samplers.GPSampler",
+        "https://optuna.readthedocs.io/en/stable/reference/samplers/generated/optuna.samplers.nsgaii.BaseCrossover.html#optuna.samplers.nsgaii.BaseCrossover"
+      ]
+    },
+    {
+      "id": 184,
+      "rank": null,
+      "names": [
+        "optuna.study.study.prune.median_based_pruner",
+        "optuna.study.study.prune",
+        "optuna.prune",
+        "optuna.study.prune_trial"
+      ],
+      "corrected": null,
+      "expanded": true,
+      "lexical_match": null,
+      "confidence": "medium",
+      "top5": [
+        "https://optuna.readthedocs.io/en/stable/reference/generated/optuna.study.Study.html#optuna.study.Study",
+        "https://optuna.readthedocs.io/en/stable/reference/generated/optuna.pruners.BasePruner.html#optuna.pruners.BasePruner.prune",
+        "https://optuna.readthedocs.io/en/stable/reference/generated/optuna.pruners.MedianPruner.html#optuna.pruners.MedianPruner.prune",
+        "https://optuna.readthedocs.io/en/stable/reference/generated/optuna.exceptions.OptunaError.html#optuna.exceptions.OptunaError",
+        "https://optuna.readthedocs.io/en/stable/reference/generated/optuna.study.MaxTrialsCallback.html#optuna.study.MaxTrialsCallback"
+      ]
+    },
+    {
+      "id": 185,
+      "rank": 1,
+      "names": [
+        "imblearn.pipeline.Pipeline",
+        "imblearn.pipeline.ClassifierPipeline",
+        "imblearn.under_sampling.NearMiss"
+      ],
+      "corrected": null,
+      "expanded": true,
+      "lexical_match": "identifier",
+      "confidence": "high",
+      "top5": [
+        "https://imbalanced-learn.org/stable/references/generated/imblearn.under_sampling.NearMiss.html#imblearn.under_sampling.NearMiss",
+        "https://imbalanced-learn.org/stable/references/generated/imblearn.pipeline.Pipeline.html#imblearn.pipeline.Pipeline"
+      ]
+    },
+    {
+      "id": 186,
+      "rank": 20,
+      "names": [
+        "imblearn.pipeline.SamplerTransformer",
+        "imblearn.over_sampling.SMOTE"
+      ],
+      "corrected": null,
+      "expanded": true,
+      "lexical_match": null,
+      "confidence": "medium",
+      "top5": [
+        "https://imbalanced-learn.org/stable/references/generated/imblearn.over_sampling.SMOTE.html#imblearn.over_sampling.SMOTE",
+        "https://imbalanced-learn.org/stable/references/generated/imblearn.ensemble.EasyEnsembleClassifier.html#imblearn.ensemble.EasyEnsembleClassifier.set_score_request",
+        "https://imbalanced-learn.org/stable/references/generated/imblearn.ensemble.EasyEnsembleClassifier.html#imblearn.ensemble.EasyEnsembleClassifier.set_fit_request",
+        "https://imbalanced-learn.org/stable/references/generated/imblearn.datasets.make_imbalance.html#imblearn.datasets.make_imbalance",
+        "https://imbalanced-learn.org/stable/references/generated/imblearn.ensemble.RUSBoostClassifier.html#imblearn.ensemble.RUSBoostClassifier.set_score_request"
+      ]
+    },
+    {
+      "id": 187,
+      "rank": 3,
+      "names": [
+        "shap.Explanation",
+        "shap.summary_plot",
+        "shap.TreeExplainer",
+        "shap.TreeExplainer.fit_transform"
+      ],
+      "corrected": null,
+      "expanded": true,
+      "lexical_match": null,
+      "confidence": "medium",
+      "top5": [
+        "https://shap.readthedocs.io/en/latest/generated/shap.Explanation.html#shap.Explanation",
+        "https://shap.readthedocs.io/en/latest/generated/shap.TreeExplainer.html#shap.TreeExplainer",
+        "https://shap.readthedocs.io/en/latest/generated/shap.plots.waterfall.html#shap.plots.waterfall",
+        "https://shap.readthedocs.io/en/latest/generated/shap.utils.partition_tree_shuffle.html#shap.utils.partition_tree_shuffle",
+        "https://shap.readthedocs.io/en/latest/generated/shap.TreeExplainer.html#shap.TreeExplainer.__init__"
+      ]
+    },
+    {
+      "id": 188,
+      "rank": null,
+      "names": [
+        "shap.KernelShapExplainer",
+        "shap.kernel_shap"
+      ],
+      "corrected": null,
+      "expanded": true,
+      "lexical_match": null,
+      "confidence": "low",
+      "top5": []
+    },
+    {
+      "id": 189,
+      "rank": 3,
+      "names": [
+        "statsmodels.api.WLS",
+        "sm.GLS"
+      ],
+      "corrected": null,
+      "expanded": true,
+      "lexical_match": null,
+      "confidence": "medium",
+      "top5": [
+        "https://www.statsmodels.org/stable/generated/statsmodels.formula.api.wls.html#statsmodels.formula.api.wls",
+        "https://www.statsmodels.org/stable/generated/statsmodels.formula.api.gls.html#statsmodels.formula.api.gls",
+        "https://www.statsmodels.org/stable/generated/statsmodels.regression.linear_model.WLS.html#statsmodels.regression.linear_model.WLS",
+        "https://www.statsmodels.org/stable/generated/statsmodels.genmod.generalized_estimating_equations.NominalGEE.from_formula.html#statsmodels.genmod.generalized_estimating_equations.NominalGEE.from_formula",
+        "https://www.statsmodels.org/stable/generated/statsmodels.regression.linear_model.GLS.html#statsmodels.regression.linear_model.GLS"
+      ]
+    },
+    {
+      "id": 190,
+      "rank": 1,
+      "names": [
+        "statsmodels.tsa.stattools.acf"
+      ],
+      "corrected": null,
+      "expanded": true,
+      "lexical_match": null,
+      "confidence": "medium",
+      "top5": [
+        "https://www.statsmodels.org/stable/generated/statsmodels.tsa.stattools.acf.html#statsmodels.tsa.stattools.acf",
+        "https://www.statsmodels.org/stable/generated/statsmodels.graphics.tsaplots.plot_pacf.html#statsmodels.graphics.tsaplots.plot_pacf",
+        "https://www.statsmodels.org/stable/generated/statsmodels.discrete.discrete_model.Logit.fit_constrained.html#statsmodels.discrete.discrete_model.Logit.fit_constrained",
+        "https://www.statsmodels.org/stable/generated/statsmodels.sandbox.tsa.movstat.movmoment.html#statsmodels.sandbox.tsa.movstat.movmoment",
+        "https://www.statsmodels.org/stable/generated/statsmodels.tsa.vector_ar.var_model.VARResults.resid_corr.html#statsmodels.tsa.vector_ar.var_model.VARResults.resid_corr"
+      ]
+    },
+    {
+      "id": 191,
+      "rank": 1,
+      "names": [
+        "joblib.dump",
+        "joblib.HDF5File",
+        "joblib.compress"
+      ],
+      "corrected": null,
+      "expanded": true,
+      "lexical_match": null,
+      "confidence": "medium",
+      "top5": [
+        "https://joblib.readthedocs.io/en/stable/generated/joblib.dump.html#joblib.dump",
+        "https://joblib.readthedocs.io/en/stable/generated/joblib.Memory.html#joblib.Memory.clear",
+        "https://joblib.readthedocs.io/en/stable/generated/joblib.load.html#joblib.load",
+        "https://joblib.readthedocs.io/en/stable/generated/joblib.Memory.html#joblib.Memory",
+        "https://joblib.readthedocs.io/en/stable/generated/joblib.Memory.html#joblib.Memory.cache"
+      ]
+    },
+    {
+      "id": 192,
+      "rank": 1,
+      "names": [
+        "joblib.load"
+      ],
+      "corrected": null,
+      "expanded": true,
+      "lexical_match": null,
+      "confidence": "medium",
+      "top5": [
+        "https://joblib.readthedocs.io/en/stable/generated/joblib.load.html#joblib.load",
+        "https://joblib.readthedocs.io/en/stable/generated/joblib.Memory.html#joblib.Memory.clear",
+        "https://joblib.readthedocs.io/en/stable/user_guide/memory.html#joblib.expires_after",
+        "https://joblib.readthedocs.io/en/stable/user_guide/memory.html#joblib.memory.MemorizedFunc.__init__",
+        "https://joblib.readthedocs.io/en/stable/user_guide/memory.html#joblib.memory.MemorizedFunc.clear"
+      ]
+    },
+    {
+      "id": 193,
+      "rank": 1,
+      "names": [
+        "networkx.algorithms.centering.centrality.betweenness_centrality",
+        "networkx.algorithms.centerality.degree_centrality"
+      ],
+      "corrected": null,
+      "expanded": true,
+      "lexical_match": null,
+      "confidence": "medium",
+      "top5": [
+        "https://networkx.org/documentation/stable/reference/algorithms/generated/networkx.algorithms.centrality.betweenness_centrality.html#networkx.algorithms.centrality.betweenness_centrality",
+        "https://networkx.org/documentation/stable/reference/algorithms/generated/networkx.algorithms.centrality.degree_centrality.html#networkx.algorithms.centrality.degree_centrality",
+        "https://networkx.org/documentation/stable/reference/algorithms/generated/networkx.algorithms.bipartite.centrality.betweenness_centrality.html#networkx.algorithms.bipartite.centrality.betweenness_centrality",
+        "https://networkx.org/documentation/stable/reference/algorithms/generated/networkx.algorithms.centrality.communicability_betweenness_centrality.html#networkx.algorithms.centrality.communicability_betweenness_centrality",
+        "https://networkx.org/documentation/stable/reference/algorithms/generated/networkx.algorithms.bipartite.centrality.degree_centrality.html#networkx.algorithms.bipartite.centrality.degree_centrality"
+      ]
+    },
+    {
+      "id": 194,
+      "rank": 1,
+      "names": [
+        "networkx.algorithms.components.connected_components.generate_connected_components",
+        "networkx.algorithms.connectivity.connected_components",
+        "networkx.algorithms.components.connected_components.connected_components",
+        "networkx.algorithms.components.connected_components.strongly_connected_components"
+      ],
+      "corrected": null,
+      "expanded": true,
+      "lexical_match": null,
+      "confidence": "medium",
+      "top5": [
+        "https://networkx.org/documentation/stable/reference/algorithms/generated/networkx.algorithms.components.connected_components.html#networkx.algorithms.components.connected_components",
+        "https://networkx.org/documentation/stable/reference/algorithms/generated/networkx.algorithms.components.strongly_connected_components.html#networkx.algorithms.components.strongly_connected_components",
+        "https://networkx.org/documentation/stable/reference/algorithms/generated/networkx.algorithms.operators.all.intersection_all.html#networkx.algorithms.operators.all.intersection_all",
+        "https://networkx.org/documentation/stable/reference/generated/networkx.classes.function.get_node_attributes.html#networkx.classes.function.get_node_attributes",
+        "https://networkx.org/documentation/stable/reference/generated/networkx.classes.function.non_edges.html#networkx.classes.function.non_edges"
+      ]
+    },
+    {
+      "id": 195,
+      "rank": 1,
+      "names": [
+        "nltk.stem.PorterStemmer"
+      ],
+      "corrected": null,
+      "expanded": true,
+      "lexical_match": null,
+      "confidence": "medium",
+      "top5": [
+        "https://www.nltk.org/api/nltk.stem.porter.html#nltk.stem.porter.PorterStemmer",
+        "https://www.nltk.org/api/nltk.stem.snowball.html#nltk.stem.snowball.PorterStemmer",
+        "https://www.nltk.org/api/nltk.translate.meteor_score.html#nltk.translate.meteor_score.stem_match",
+        "https://www.nltk.org/api/nltk.translate.meteor_score.html#nltk.translate.meteor_score.align_words",
+        "https://www.nltk.org/api/nltk.sem.logic.html#nltk.sem.logic.LogicParser"
+      ]
+    },
+    {
+      "id": 196,
+      "rank": 1,
+      "names": [
+        "nltk.corpus.wordnet",
+        "nltk.wordnet.stemming.WordNetLemmatizer",
+        "nltk.WordNetLemmatizer",
+        "nltk.stem.WordNetLemmatizer"
+      ],
+      "corrected": null,
+      "expanded": true,
+      "lexical_match": null,
+      "confidence": "medium",
+      "top5": [
+        "https://www.nltk.org/api/nltk.stem.wordnet.html#nltk.stem.wordnet.WordNetLemmatizer",
+        "https://www.nltk.org/api/nltk.stem.wordnet.html#nltk.stem.wordnet.WordNetLemmatizer.lemmatize",
+        "https://www.nltk.org/api/nltk.corpus.reader.wordnet.html#nltk.corpus.reader.wordnet.Lemma",
+        "https://www.nltk.org/api/nltk.corpus.reader.wordnet.html#nltk.corpus.reader.wordnet.Synset",
+        "https://www.nltk.org/api/nltk.corpus.reader.html#nltk.corpus.reader.WordNetCorpusReader.custom_lemmas"
+      ]
+    },
+    {
+      "id": 197,
+      "rank": 1,
+      "names": [
+        "gensim.models.LdaModel"
+      ],
+      "corrected": null,
+      "expanded": true,
+      "lexical_match": null,
+      "confidence": "medium",
+      "top5": [
+        "https://radimrehurek.com/gensim/models/ldamodel.html#gensim.models.ldamodel.LdaModel",
+        "https://radimrehurek.com/gensim/models/ensemblelda.html#gensim.models.ensemblelda.EnsembleLda.print_topics",
+        "https://radimrehurek.com/gensim/models/ensemblelda.html#gensim.models.ensemblelda.EnsembleLda.get_topic_model_class",
+        "https://radimrehurek.com/gensim/models/ensemblelda.html#gensim.models.ensemblelda.EnsembleLda.inference",
+        "https://radimrehurek.com/gensim/models/ensemblelda.html#gensim.models.ensemblelda.EnsembleLda.log_perplexity"
+      ]
+    },
+    {
+      "id": 198,
+      "rank": 1,
+      "names": [
+        "gensim.models.FastText.vector_size",
+        "gensim.models.FastText.vectorizebow"
+      ],
+      "corrected": null,
+      "expanded": true,
+      "lexical_match": "identifier",
+      "confidence": "high",
+      "top5": [
+        "https://radimrehurek.com/gensim/models/fasttext.html#gensim.models.fasttext.FastText"
+      ]
+    },
+    {
+      "id": 199,
+      "rank": 1,
+      "names": [
+        "numpy.ndarray.take",
+        "itertools.islice"
+      ],
+      "corrected": null,
+      "expanded": true,
+      "lexical_match": null,
+      "confidence": "medium",
+      "top5": [
+        "https://docs.python.org/3.11/library/itertools.html#itertools.islice",
+        "https://docs.python.org/3.11/library/itertools.html#itertools.pairwise",
+        "https://docs.python.org/3.11/library/itertools.html#itertools.tee",
+        "https://docs.python.org/3.11/library/functions.html#map",
+        "https://docs.python.org/3.11/library/dataclasses.html#dataclasses.dataclass"
+      ]
+    },
+    {
+      "id": 200,
+      "rank": 1,
+      "names": [
+        "numpy.linalg.pinv"
+      ],
+      "corrected": null,
+      "expanded": true,
+      "lexical_match": null,
+      "confidence": "medium",
+      "top5": [
+        "https://numpy.org/doc/2.5/reference/generated/numpy.linalg.pinv.html#numpy.linalg.pinv",
+        "https://numpy.org/doc/2.5/reference/generated/numpy.polynomial.chebyshev.chebx.html#numpy.polynomial.chebyshev.chebx",
+        "https://numpy.org/doc/2.5/reference/generated/numpy.polynomial.chebyshev.chebzero.html#numpy.polynomial.chebyshev.chebzero",
+        "https://numpy.org/doc/2.5/reference/generated/numpy.polynomial.chebyshev.chebdomain.html#numpy.polynomial.chebyshev.chebdomain",
+        "https://numpy.org/doc/2.5/reference/generated/numpy.ndarray.__pos__.html#numpy.ndarray.__pos__"
+      ]
+    }
+  ]
+}

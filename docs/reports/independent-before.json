@@ -1,0 +1,4652 @@
+{
+  "sha256": "b37edae14ffa8eaaf43c40b377428e748f2fda49c1d0fc1185e84a0d7076983d",
+  "code": "a625462a8253b7ba1c2349707fb607ff73ccf60a50976b81ab1a984ecc0bd746",
+  "corpus": "b2814fe718e277023b1fb3b4059175045efae8c9add6790029811675aa5c7edd",
+  "gpu": true,
+  "summary": {
+    "paired": {
+      "baseline": "fast",
+      "candidate": "deep",
+      "documents": 200,
+      "queries": 200,
+      "wins": 23,
+      "losses": 6,
+      "delta_pp": 8.5,
+      "interval95_pp": [
+        3.5,
+        14.0
+      ],
+      "samples": 10000,
+      "seed": 42
+    },
+    "all": {
+      "n": 200,
+      "fast": {
+        "hits_at_1": 72,
+        "hits_at_5": 126,
+        "sources_at_3": 91,
+        "abstained": 7
+      },
+      "deep": {
+        "hits_at_1": 72,
+        "hits_at_5": 143,
+        "sources_at_3": 120,
+        "abstained": 7
+      }
+    },
+    "without_code": {
+      "n": 181,
+      "fast": {
+        "hits_at_1": 55,
+        "hits_at_5": 108,
+        "sources_at_3": 74,
+        "abstained": 6
+      },
+      "deep": {
+        "hits_at_1": 55,
+        "hits_at_5": 125,
+        "sources_at_3": 103,
+        "abstained": 6
+      }
+    },
+    "source": {
+      "gensim": {
+        "n": 2,
+        "fast": {
+          "hits_at_1": 0,
+          "hits_at_5": 1,
+          "sources_at_3": 0,
+          "abstained": 0
+        },
+        "deep": {
+          "hits_at_1": 0,
+          "hits_at_5": 1,
+          "sources_at_3": 0,
+          "abstained": 0
+        }
+      },
+      "imblearn": {
+        "n": 2,
+        "fast": {
+          "hits_at_1": 0,
+          "hits_at_5": 2,
+          "sources_at_3": 0,
+          "abstained": 0
+        },
+        "deep": {
+          "hits_at_1": 0,
+          "hits_at_5": 2,
+          "sources_at_3": 1,
+          "abstained": 0
+        }
+      },
+      "joblib": {
+        "n": 2,
+        "fast": {
+          "hits_at_1": 2,
+          "hits_at_5": 2,
+          "sources_at_3": 2,
+          "abstained": 0
+        },
+        "deep": {
+          "hits_at_1": 2,
+          "hits_at_5": 2,
+          "sources_at_3": 2,
+          "abstained": 0
+        }
+      },
+      "lightgbm": {
+        "n": 2,
+        "fast": {
+          "hits_at_1": 0,
+          "hits_at_5": 0,
+          "sources_at_3": 0,
+          "abstained": 0
+        },
+        "deep": {
+          "hits_at_1": 0,
+          "hits_at_5": 0,
+          "sources_at_3": 0,
+          "abstained": 0
+        }
+      },
+      "matplotlib": {
+        "n": 5,
+        "fast": {
+          "hits_at_1": 4,
+          "hits_at_5": 4,
+          "sources_at_3": 4,
+          "abstained": 0
+        },
+        "deep": {
+          "hits_at_1": 4,
+          "hits_at_5": 5,
+          "sources_at_3": 5,
+          "abstained": 0
+        }
+      },
+      "networkx": {
+        "n": 3,
+        "fast": {
+          "hits_at_1": 1,
+          "hits_at_5": 2,
+          "sources_at_3": 2,
+          "abstained": 0
+        },
+        "deep": {
+          "hits_at_1": 1,
+          "hits_at_5": 2,
+          "sources_at_3": 2,
+          "abstained": 0
+        }
+      },
+      "nltk": {
+        "n": 2,
+        "fast": {
+          "hits_at_1": 1,
+          "hits_at_5": 2,
+          "sources_at_3": 1,
+          "abstained": 0
+        },
+        "deep": {
+          "hits_at_1": 1,
+          "hits_at_5": 2,
+          "sources_at_3": 2,
+          "abstained": 0
+        }
+      },
+      "numpy": {
+        "n": 30,
+        "fast": {
+          "hits_at_1": 14,
+          "hits_at_5": 20,
+          "sources_at_3": 16,
+          "abstained": 1
+        },
+        "deep": {
+          "hits_at_1": 14,
+          "hits_at_5": 21,
+          "sources_at_3": 19,
+          "abstained": 1
+        }
+      },
+      "optuna": {
+        "n": 3,
+        "fast": {
+          "hits_at_1": 0,
+          "hits_at_5": 0,
+          "sources_at_3": 0,
+          "abstained": 0
+        },
+        "deep": {
+          "hits_at_1": 0,
+          "hits_at_5": 1,
+          "sources_at_3": 1,
+          "abstained": 0
+        }
+      },
+      "pandas": {
+        "n": 34,
+        "fast": {
+          "hits_at_1": 10,
+          "hits_at_5": 26,
+          "sources_at_3": 18,
+          "abstained": 0
+        },
+        "deep": {
+          "hits_at_1": 10,
+          "hits_at_5": 26,
+          "sources_at_3": 21,
+          "abstained": 0
+        }
+      },
+      "plotly": {
+        "n": 3,
+        "fast": {
+          "hits_at_1": 1,
+          "hits_at_5": 2,
+          "sources_at_3": 2,
+          "abstained": 0
+        },
+        "deep": {
+          "hits_at_1": 1,
+          "hits_at_5": 3,
+          "sources_at_3": 2,
+          "abstained": 0
+        }
+      },
+      "polars": {
+        "n": 4,
+        "fast": {
+          "hits_at_1": 3,
+          "hits_at_5": 4,
+          "sources_at_3": 3,
+          "abstained": 0
+        },
+        "deep": {
+          "hits_at_1": 3,
+          "hits_at_5": 3,
+          "sources_at_3": 3,
+          "abstained": 0
+        }
+      },
+      "pyarrow": {
+        "n": 3,
+        "fast": {
+          "hits_at_1": 0,
+          "hits_at_5": 2,
+          "sources_at_3": 1,
+          "abstained": 0
+        },
+        "deep": {
+          "hits_at_1": 0,
+          "hits_at_5": 2,
+          "sources_at_3": 2,
+          "abstained": 0
+        }
+      },
+      "python": {
+        "n": 40,
+        "fast": {
+          "hits_at_1": 12,
+          "hits_at_5": 21,
+          "sources_at_3": 14,
+          "abstained": 3
+        },
+        "deep": {
+          "hits_at_1": 12,
+          "hits_at_5": 28,
+          "sources_at_3": 20,
+          "abstained": 3
+        }
+      },
+      "scipy": {
+        "n": 10,
+        "fast": {
+          "hits_at_1": 6,
+          "hits_at_5": 7,
+          "sources_at_3": 6,
+          "abstained": 1
+        },
+        "deep": {
+          "hits_at_1": 6,
+          "hits_at_5": 8,
+          "sources_at_3": 8,
+          "abstained": 1
+        }
+      },
+      "seaborn": {
+        "n": 4,
+        "fast": {
+          "hits_at_1": 1,
+          "hits_at_5": 4,
+          "sources_at_3": 2,
+          "abstained": 0
+        },
+        "deep": {
+          "hits_at_1": 1,
+          "hits_at_5": 4,
+          "sources_at_3": 4,
+          "abstained": 0
+        }
+      },
+      "shap": {
+        "n": 2,
+        "fast": {
+          "hits_at_1": 0,
+          "hits_at_5": 0,
+          "sources_at_3": 0,
+          "abstained": 0
+        },
+        "deep": {
+          "hits_at_1": 0,
+          "hits_at_5": 0,
+          "sources_at_3": 0,
+          "abstained": 0
+        }
+      },
+      "skimage": {
+        "n": 2,
+        "fast": {
+          "hits_at_1": 1,
+          "hits_at_5": 1,
+          "sources_at_3": 1,
+          "abstained": 1
+        },
+        "deep": {
+          "hits_at_1": 1,
+          "hits_at_5": 1,
+          "sources_at_3": 1,
+          "abstained": 1
+        }
+      },
+      "sklearn": {
+        "n": 25,
+        "fast": {
+          "hits_at_1": 2,
+          "hits_at_5": 12,
+          "sources_at_3": 5,
+          "abstained": 0
+        },
+        "deep": {
+          "hits_at_1": 2,
+          "hits_at_5": 16,
+          "sources_at_3": 11,
+          "abstained": 0
+        }
+      },
+      "statsmodels": {
+        "n": 2,
+        "fast": {
+          "hits_at_1": 2,
+          "hits_at_5": 2,
+          "sources_at_3": 2,
+          "abstained": 0
+        },
+        "deep": {
+          "hits_at_1": 2,
+          "hits_at_5": 2,
+          "sources_at_3": 2,
+          "abstained": 0
+        }
+      },
+      "torch": {
+        "n": 15,
+        "fast": {
+          "hits_at_1": 7,
+          "hits_at_5": 7,
+          "sources_at_3": 7,
+          "abstained": 1
+        },
+        "deep": {
+          "hits_at_1": 7,
+          "hits_at_5": 9,
+          "sources_at_3": 9,
+          "abstained": 1
+        }
+      },
+      "torchvision": {
+        "n": 3,
+        "fast": {
+          "hits_at_1": 3,
+          "hits_at_5": 3,
+          "sources_at_3": 3,
+          "abstained": 0
+        },
+        "deep": {
+          "hits_at_1": 3,
+          "hits_at_5": 3,
+          "sources_at_3": 3,
+          "abstained": 0
+        }
+      },
+      "xgboost": {
+        "n": 2,
+        "fast": {
+          "hits_at_1": 2,
+          "hits_at_5": 2,
+          "sources_at_3": 2,
+          "abstained": 0
+        },
+        "deep": {
+          "hits_at_1": 2,
+          "hits_at_5": 2,
+          "sources_at_3": 2,
+          "abstained": 0
+        }
+      }
+    },
+    "kind": {
+      "code": {
+        "n": 19,
+        "fast": {
+          "hits_at_1": 17,
+          "hits_at_5": 18,
+          "sources_at_3": 17,
+          "abstained": 1
+        },
+        "deep": {
+          "hits_at_1": 17,
+          "hits_at_5": 18,
+          "sources_at_3": 17,
+          "abstained": 1
+        }
+      },
+      "constraints": {
+        "n": 33,
+        "fast": {
+          "hits_at_1": 3,
+          "hits_at_5": 15,
+          "sources_at_3": 7,
+          "abstained": 1
+        },
+        "deep": {
+          "hits_at_1": 3,
+          "hits_at_5": 19,
+          "sources_at_3": 15,
+          "abstained": 1
+        }
+      },
+      "natural": {
+        "n": 128,
+        "fast": {
+          "hits_at_1": 43,
+          "hits_at_5": 81,
+          "sources_at_3": 55,
+          "abstained": 4
+        },
+        "deep": {
+          "hits_at_1": 43,
+          "hits_at_5": 93,
+          "sources_at_3": 76,
+          "abstained": 4
+        }
+      },
+      "typo": {
+        "n": 20,
+        "fast": {
+          "hits_at_1": 9,
+          "hits_at_5": 12,
+          "sources_at_3": 12,
+          "abstained": 1
+        },
+        "deep": {
+          "hits_at_1": 9,
+          "hits_at_5": 13,
+          "sources_at_3": 12,
+          "abstained": 1
+        }
+      }
+    }
+  },
+  "cases": [
+    {
+      "id": 1,
+      "names": [
+        "pandas.core.strings.Strings.ascii_chars",
+        "pandas.core.strings.Strings.ascii_letters",
+        "pandas.core.strings.Strings.ascii_lowercase"
+      ],
+      "fast": {
+        "result": null,
+        "source": null,
+        "confidence": "medium",
+        "reranked": false,
+        "ms": 16.97
+      },
+      "deep": {
+        "result": 5,
+        "source": null,
+        "confidence": "medium",
+        "reranked": true,
+        "ms": 4773.41
+      }
+    },
+    {
+      "id": 2,
+      "names": [
+        "pandas.core.groupby.SeriesGroupBy.transform",
+        "os.path.splitext",
+        "pandas.DataFrame.fillna",
+        "pathlib.Path.read_text"
+      ],
+      "fast": {
+        "result": null,
+        "source": null,
+        "confidence": "medium",
+        "reranked": false,
+        "ms": 15.33
+      },
+      "deep": {
+        "result": null,
+        "source": null,
+        "confidence": "medium",
+        "reranked": true,
+        "ms": 291.14
+      }
+    },
+    {
+      "id": 3,
+      "names": [
+        "pandas.Series.rsplit",
+        "pandas.DataFrame.rsplit",
+        "str.rsplit"
+      ],
+      "fast": {
+        "result": null,
+        "source": null,
+        "confidence": "medium",
+        "reranked": false,
+        "ms": 112.84
+      },
+      "deep": {
+        "result": 4,
+        "source": 2,
+        "confidence": "medium",
+        "reranked": true,
+        "ms": 389.85
+      }
+    },
+    {
+      "id": 4,
+      "names": [
+        "pandas.core.tools.string.cast",
+        "pandas.DataFrame.columns",
+        "pandas.core.dtypes.dtypes"
+      ],
+      "fast": {
+        "result": null,
+        "source": null,
+        "confidence": "medium",
+        "reranked": false,
+        "ms": 14.83
+      },
+      "deep": {
+        "result": 4,
+        "source": 2,
+        "confidence": "medium",
+        "reranked": true,
+        "ms": 288.13
+      }
+    },
+    {
+      "id": 5,
+      "names": [
+        "pandas.core.series.Series.align",
+        "matplotlib.pyplot.text",
+        "pandas.DataFrame.align",
+        "pandas.core.groupby.SeriesGroupBy.align"
+      ],
+      "fast": {
+        "result": null,
+        "source": null,
+        "confidence": "low",
+        "reranked": false,
+        "ms": 41.45
+      },
+      "deep": {
+        "result": null,
+        "source": null,
+        "confidence": "low",
+        "reranked": true,
+        "ms": 318.26
+      }
+    },
+    {
+      "id": 6,
+      "names": [
+        "pandas.core.tools.string.replace",
+        "re.sub",
+        "pandas.DataFrame.replace",
+        "pandas.Series.replace"
+      ],
+      "fast": {
+        "result": null,
+        "source": null,
+        "confidence": "medium",
+        "reranked": false,
+        "ms": 14.94
+      },
+      "deep": {
+        "result": null,
+        "source": null,
+        "confidence": "medium",
+        "reranked": true,
+        "ms": 238.72
+      }
+    },
+    {
+      "id": 7,
+      "names": [
+        "numpy.char.replace",
+        "re.sub"
+      ],
+      "fast": {
+        "result": null,
+        "source": null,
+        "confidence": "medium",
+        "reranked": false,
+        "ms": 82.15
+      },
+      "deep": {
+        "result": null,
+        "source": null,
+        "confidence": "medium",
+        "reranked": true,
+        "ms": 358.19
+      }
+    },
+    {
+      "id": 8,
+      "names": [
+        "pandas.core.strings.StringMethods.translate"
+      ],
+      "fast": {
+        "result": 1,
+        "source": 1,
+        "confidence": "high",
+        "reranked": false,
+        "ms": 14.2
+      },
+      "deep": {
+        "result": 1,
+        "source": 1,
+        "confidence": "high",
+        "reranked": true,
+        "ms": 290.18
+      }
+    },
+    {
+      "id": 9,
+      "names": [
+        "pandas.core.strings.StringMethods.str_to_bytes",
+        "re.sub",
+        "numpy.fromstring",
+        "binascii.unhexlify"
+      ],
+      "fast": {
+        "result": null,
+        "source": null,
+        "confidence": "medium",
+        "reranked": false,
+        "ms": 98.64
+      },
+      "deep": {
+        "result": 5,
+        "source": 3,
+        "confidence": "medium",
+        "reranked": true,
+        "ms": 323.39
+      }
+    },
+    {
+      "id": 10,
+      "names": [
+        "numpy.binary_repr",
+        "bin",
+        "pandas.Series.astype",
+        "pandas.DataFrame.bitwise_and"
+      ],
+      "fast": {
+        "result": null,
+        "source": null,
+        "confidence": "medium",
+        "reranked": false,
+        "ms": 113.69
+      },
+      "deep": {
+        "result": null,
+        "source": null,
+        "confidence": "medium",
+        "reranked": true,
+        "ms": 388.67
+      }
+    },
+    {
+      "id": 11,
+      "names": [
+        "numpy.lib.arrayterator.Iterator.next",
+        "numpy.lib.stride_tricks.as_strided"
+      ],
+      "fast": {
+        "result": 3,
+        "source": null,
+        "confidence": "medium",
+        "reranked": false,
+        "ms": 41.17
+      },
+      "deep": {
+        "result": 3,
+        "source": null,
+        "confidence": "medium",
+        "reranked": true,
+        "ms": 316.98
+      }
+    },
+    {
+      "id": 12,
+      "names": [
+        "dict.popitem",
+        "dict.pop"
+      ],
+      "fast": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium",
+        "reranked": false,
+        "ms": 95.42
+      },
+      "deep": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium",
+        "reranked": true,
+        "ms": 369.44
+      }
+    },
+    {
+      "id": 13,
+      "names": [
+        "pandas.core.groupby.SeriesGroupBy.transform",
+        "numpy.isdisjoint",
+        "pandas.DataFrame.fillna",
+        "numpy.array_equal"
+      ],
+      "fast": {
+        "result": null,
+        "source": null,
+        "confidence": "low",
+        "reranked": false,
+        "ms": 101.9
+      },
+      "deep": {
+        "result": null,
+        "source": null,
+        "confidence": "low",
+        "reranked": true,
+        "ms": 388.23
+      }
+    },
+    {
+      "id": 14,
+      "names": [
+        "copyreg._reconstructor",
+        "copy.copy",
+        "copy.deepcopy"
+      ],
+      "fast": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium",
+        "reranked": false,
+        "ms": 114.53
+      },
+      "deep": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium",
+        "reranked": true,
+        "ms": 426.67
+      }
+    },
+    {
+      "id": 15,
+      "names": [
+        "divmod"
+      ],
+      "fast": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium",
+        "reranked": false,
+        "ms": 78.49
+      },
+      "deep": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium",
+        "reranked": true,
+        "ms": 299.83
+      }
+    },
+    {
+      "id": 16,
+      "names": [
+        "numpy.char.decode",
+        "chr"
+      ],
+      "fast": {
+        "result": 2,
+        "source": 2,
+        "confidence": "medium",
+        "reranked": false,
+        "ms": 80.38
+      },
+      "deep": {
+        "result": 2,
+        "source": null,
+        "confidence": "medium",
+        "reranked": true,
+        "ms": 356.3
+      }
+    },
+    {
+      "id": 17,
+      "names": [
+        "pandas.core.tools.datetimes.to_datetime_string",
+        "repr",
+        "pandas.core.tools.datetimes.to_datetime",
+        "pandas.core.tools.datetimes.to_datetime64"
+      ],
+      "fast": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium",
+        "reranked": false,
+        "ms": 14.56
+      },
+      "deep": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium",
+        "reranked": true,
+        "ms": 317.58
+      }
+    },
+    {
+      "id": 18,
+      "names": [
+        "itertools.tee",
+        "itertools.islice"
+      ],
+      "fast": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium",
+        "reranked": false,
+        "ms": 74.88
+      },
+      "deep": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium",
+        "reranked": true,
+        "ms": 349.0
+      }
+    },
+    {
+      "id": 19,
+      "names": [
+        "pandas.core.resample.Resampler.resample",
+        "itertools.cycle",
+        "pandas.core.groupby.SeriesGroupBy.transform",
+        "pandas.DataFrame.itertuples"
+      ],
+      "fast": {
+        "result": 2,
+        "source": 2,
+        "confidence": "medium",
+        "reranked": false,
+        "ms": 38.04
+      },
+      "deep": {
+        "result": 2,
+        "source": 2,
+        "confidence": "medium",
+        "reranked": true,
+        "ms": 314.87
+      }
+    },
+    {
+      "id": 20,
+      "names": [
+        "pandas.core.groupby.SeriesGroupBy.transform",
+        "next",
+        "pandas.DataFrame.itertuples",
+        "pandas.DataFrame.iterrows"
+      ],
+      "fast": {
+        "result": null,
+        "source": null,
+        "confidence": "medium",
+        "reranked": false,
+        "ms": 15.38
+      },
+      "deep": {
+        "result": null,
+        "source": null,
+        "confidence": "medium",
+        "reranked": true,
+        "ms": 291.91
+      }
+    },
+    {
+      "id": 21,
+      "names": [
+        "itertools.permutations"
+      ],
+      "fast": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium",
+        "reranked": false,
+        "ms": 57.0
+      },
+      "deep": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium",
+        "reranked": true,
+        "ms": 281.93
+      }
+    },
+    {
+      "id": 22,
+      "names": [
+        "pandas.core.groupby.SeriesGroupBy.transform",
+        "pandas.DataFrame.align",
+        "pandas.DataFrame.fillna"
+      ],
+      "fast": {
+        "result": null,
+        "source": null,
+        "confidence": "medium",
+        "reranked": false,
+        "ms": 16.32
+      },
+      "deep": {
+        "result": 5,
+        "source": 3,
+        "confidence": "medium",
+        "reranked": true,
+        "ms": 295.93
+      }
+    },
+    {
+      "id": 23,
+      "names": [
+        "pandas.core.groupby.SeriesGroupBy.transform",
+        "pandas.core.groupby.DataFrameGroupBy.transform",
+        "pandas.DataFrame.apply"
+      ],
+      "fast": {
+        "result": null,
+        "source": null,
+        "confidence": "low",
+        "reranked": false,
+        "ms": 135.62
+      },
+      "deep": {
+        "result": null,
+        "source": null,
+        "confidence": "low",
+        "reranked": true,
+        "ms": 411.54
+      }
+    },
+    {
+      "id": 24,
+      "names": [
+        "collections.abc.Mapping",
+        "collections.abc.UserDict",
+        "collections.abc.UserString"
+      ],
+      "fast": {
+        "result": null,
+        "source": null,
+        "confidence": "medium",
+        "reranked": false,
+        "ms": 60.66
+      },
+      "deep": {
+        "result": null,
+        "source": null,
+        "confidence": "medium",
+        "reranked": true,
+        "ms": 338.43
+      }
+    },
+    {
+      "id": 25,
+      "names": [
+        "collections.namedtuple"
+      ],
+      "fast": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium",
+        "reranked": false,
+        "ms": 121.61
+      },
+      "deep": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium",
+        "reranked": true,
+        "ms": 385.99
+      }
+    },
+    {
+      "id": 26,
+      "names": [],
+      "fast": {
+        "result": null,
+        "source": null,
+        "confidence": "medium",
+        "reranked": false,
+        "ms": 14.17
+      },
+      "deep": {
+        "result": 4,
+        "source": null,
+        "confidence": "medium",
+        "reranked": true,
+        "ms": 288.38
+      }
+    },
+    {
+      "id": 27,
+      "names": [
+        "contextlib.contextmanager",
+        "contextlib.closing"
+      ],
+      "fast": {
+        "result": null,
+        "source": null,
+        "confidence": "medium",
+        "reranked": false,
+        "ms": 126.38
+      },
+      "deep": {
+        "result": null,
+        "source": null,
+        "confidence": "medium",
+        "reranked": true,
+        "ms": 395.52
+      }
+    },
+    {
+      "id": 28,
+      "names": [
+        "pathlib.Path.rename_suffix"
+      ],
+      "fast": {
+        "result": null,
+        "source": null,
+        "confidence": "medium",
+        "reranked": false,
+        "ms": 58.8
+      },
+      "deep": {
+        "result": null,
+        "source": null,
+        "confidence": "medium",
+        "reranked": true,
+        "ms": 297.04
+      }
+    },
+    {
+      "id": 29,
+      "names": [
+        "pandas.core.common.isna",
+        "ValueError",
+        "pandas.core.indexes.base.IndexBase.get_loc",
+        "pandas.core.series.Series.isna"
+      ],
+      "fast": {
+        "result": 1,
+        "source": 1,
+        "confidence": "high",
+        "reranked": false,
+        "ms": 14.3
+      },
+      "deep": {
+        "result": 1,
+        "source": 1,
+        "confidence": "high",
+        "reranked": true,
+        "ms": 275.44
+      }
+    },
+    {
+      "id": 30,
+      "names": [
+        "os.path.expanduser"
+      ],
+      "fast": {
+        "result": 2,
+        "source": null,
+        "confidence": "medium",
+        "reranked": false,
+        "ms": 13.67
+      },
+      "deep": {
+        "result": 2,
+        "source": null,
+        "confidence": "medium",
+        "reranked": true,
+        "ms": 289.9
+      }
+    },
+    {
+      "id": 31,
+      "names": [
+        "sys.executable"
+      ],
+      "fast": {
+        "result": null,
+        "source": null,
+        "confidence": "medium",
+        "reranked": false,
+        "ms": 14.94
+      },
+      "deep": {
+        "result": null,
+        "source": null,
+        "confidence": "medium",
+        "reranked": true,
+        "ms": 297.34
+      }
+    },
+    {
+      "id": 32,
+      "names": [
+        "re.sub",
+        "re.subn"
+      ],
+      "fast": {
+        "result": 3,
+        "source": null,
+        "confidence": "medium",
+        "reranked": false,
+        "ms": 50.19
+      },
+      "deep": {
+        "result": 3,
+        "source": null,
+        "confidence": "medium",
+        "reranked": true,
+        "ms": 348.15
+      }
+    },
+    {
+      "id": 33,
+      "names": [
+        "re.compile"
+      ],
+      "fast": {
+        "result": 2,
+        "source": null,
+        "confidence": "medium",
+        "reranked": false,
+        "ms": 14.49
+      },
+      "deep": {
+        "result": 2,
+        "source": 2,
+        "confidence": "medium",
+        "reranked": true,
+        "ms": 324.05
+      }
+    },
+    {
+      "id": 34,
+      "names": [
+        "math.gcd"
+      ],
+      "fast": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium",
+        "reranked": false,
+        "ms": 73.7
+      },
+      "deep": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium",
+        "reranked": true,
+        "ms": 375.71
+      }
+    },
+    {
+      "id": 35,
+      "names": [
+        "statistics.mode"
+      ],
+      "fast": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium",
+        "reranked": false,
+        "ms": 205.48
+      },
+      "deep": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium",
+        "reranked": true,
+        "ms": 496.02
+      }
+    },
+    {
+      "id": 36,
+      "names": [
+        "datetime.date.fromisoformat"
+      ],
+      "fast": {
+        "result": 2,
+        "source": null,
+        "confidence": "medium",
+        "reranked": false,
+        "ms": 14.6
+      },
+      "deep": {
+        "result": 2,
+        "source": 2,
+        "confidence": "medium",
+        "reranked": true,
+        "ms": 249.73
+      }
+    },
+    {
+      "id": 37,
+      "names": [
+        "asyncio.gather",
+        "asyncio.gather_many",
+        "asyncio.as_completed",
+        "asyncio.wait"
+      ],
+      "fast": {
+        "result": 3,
+        "source": null,
+        "confidence": "medium",
+        "reranked": false,
+        "ms": 13.62
+      },
+      "deep": {
+        "result": 3,
+        "source": null,
+        "confidence": "medium",
+        "reranked": true,
+        "ms": 281.78
+      }
+    },
+    {
+      "id": 38,
+      "names": [
+        "asyncio.Semaphore"
+      ],
+      "fast": {
+        "result": 2,
+        "source": null,
+        "confidence": "medium",
+        "reranked": false,
+        "ms": 40.91
+      },
+      "deep": {
+        "result": 2,
+        "source": null,
+        "confidence": "medium",
+        "reranked": true,
+        "ms": 264.58
+      }
+    },
+    {
+      "id": 39,
+      "names": [
+        "heapq.nsmallest"
+      ],
+      "fast": {
+        "result": null,
+        "source": null,
+        "confidence": "medium",
+        "reranked": false,
+        "ms": 117.61
+      },
+      "deep": {
+        "result": 4,
+        "source": 2,
+        "confidence": "medium",
+        "reranked": true,
+        "ms": 340.22
+      }
+    },
+    {
+      "id": 40,
+      "names": [
+        "bisect.bisect_right"
+      ],
+      "fast": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium",
+        "reranked": false,
+        "ms": 15.36
+      },
+      "deep": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium",
+        "reranked": true,
+        "ms": 275.84
+      }
+    },
+    {
+      "id": 41,
+      "names": [
+        "pandas.DataFrame.rename",
+        "pandas.DataFrame.columns",
+        "pandas.core.reshape.reshape_function"
+      ],
+      "fast": {
+        "result": 3,
+        "source": null,
+        "confidence": "medium",
+        "reranked": false,
+        "ms": 29.17
+      },
+      "deep": {
+        "result": 3,
+        "source": 3,
+        "confidence": "medium",
+        "reranked": true,
+        "ms": 290.14
+      }
+    },
+    {
+      "id": 42,
+      "names": [
+        "pandas.core.groupby.SeriesGroupBy.transform",
+        "pandas.DataFrame.reindex_like",
+        "pandas.DataFrame.align",
+        "pandas.DataFrame.reindex"
+      ],
+      "fast": {
+        "result": 3,
+        "source": 3,
+        "confidence": "medium",
+        "reranked": false,
+        "ms": 44.46
+      },
+      "deep": {
+        "result": 3,
+        "source": 3,
+        "confidence": "medium",
+        "reranked": true,
+        "ms": 323.85
+      }
+    },
+    {
+      "id": 43,
+      "names": [
+        "pandas.DataFrame.iat",
+        "pandas.DataFrame.at",
+        "pandas.DataFrame.loc"
+      ],
+      "fast": {
+        "result": 2,
+        "source": 2,
+        "confidence": "medium",
+        "reranked": false,
+        "ms": 96.19
+      },
+      "deep": {
+        "result": 2,
+        "source": null,
+        "confidence": "medium",
+        "reranked": true,
+        "ms": 365.49
+      }
+    },
+    {
+      "id": 44,
+      "names": [
+        "pandas.core.groupby.SeriesGroupBy.transform",
+        "pandas.DataFrame.replace",
+        "pandas.DataFrame.fillna",
+        "pandas.core.groupby.SeriesGroupBy.mask"
+      ],
+      "fast": {
+        "result": null,
+        "source": null,
+        "confidence": "medium",
+        "reranked": false,
+        "ms": 28.79
+      },
+      "deep": {
+        "result": 5,
+        "source": 3,
+        "confidence": "medium",
+        "reranked": true,
+        "ms": 300.02
+      }
+    },
+    {
+      "id": 45,
+      "names": [
+        "pandas.DataFrame.abs"
+      ],
+      "fast": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium",
+        "reranked": false,
+        "ms": 124.14
+      },
+      "deep": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium",
+        "reranked": true,
+        "ms": 399.55
+      }
+    },
+    {
+      "id": 46,
+      "names": [
+        "pandas.DataFrame.compare",
+        "pandas.DataFrame.diff",
+        "pandas.core.tools.datetimes.to_datetime"
+      ],
+      "fast": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium",
+        "reranked": false,
+        "ms": 52.32
+      },
+      "deep": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium",
+        "reranked": true,
+        "ms": 319.05
+      }
+    },
+    {
+      "id": 47,
+      "names": [
+        "pandas.DataFrame.eq",
+        "pandas.DataFrame.equals",
+        "pandas.DataFrame.compare"
+      ],
+      "fast": {
+        "result": 2,
+        "source": 2,
+        "confidence": "medium",
+        "reranked": false,
+        "ms": 60.96
+      },
+      "deep": {
+        "result": 2,
+        "source": 3,
+        "confidence": "medium",
+        "reranked": true,
+        "ms": 316.19
+      }
+    },
+    {
+      "id": 48,
+      "names": [
+        "pandas.core.groupby.SeriesGroupBy.transform",
+        "pandas.DataFrame.combine_first",
+        "pandas.DataFrame.fillna",
+        "pandas.core.indexes.base.IndexBase.get_indexer"
+      ],
+      "fast": {
+        "result": 4,
+        "source": null,
+        "confidence": "medium",
+        "reranked": false,
+        "ms": 15.99
+      },
+      "deep": {
+        "result": null,
+        "source": null,
+        "confidence": "medium",
+        "reranked": true,
+        "ms": 293.02
+      }
+    },
+    {
+      "id": 49,
+      "names": null,
+      "fast": {
+        "result": 1,
+        "source": 1,
+        "confidence": "high",
+        "reranked": false,
+        "ms": 54.34
+      },
+      "deep": {
+        "result": 1,
+        "source": 1,
+        "confidence": "high",
+        "reranked": false,
+        "ms": 53.67
+      }
+    },
+    {
+      "id": 50,
+      "names": [
+        "pandas.DataFrame.reindex",
+        "pandas.DataFrame.align",
+        "pandas.DataFrame.asindex"
+      ],
+      "fast": {
+        "result": null,
+        "source": null,
+        "confidence": "medium",
+        "reranked": false,
+        "ms": 90.28
+      },
+      "deep": {
+        "result": null,
+        "source": null,
+        "confidence": "medium",
+        "reranked": true,
+        "ms": 363.68
+      }
+    },
+    {
+      "id": 51,
+      "names": [
+        "pandas.DataFrame.swaplevel",
+        "pandas.DataFrame.swap_indexlevels",
+        "pandas.DataFrame.sort_index",
+        "pandas.core.indexes.base.Index.swaplevel"
+      ],
+      "fast": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium",
+        "reranked": false,
+        "ms": 66.25
+      },
+      "deep": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium",
+        "reranked": true,
+        "ms": 301.02
+      }
+    },
+    {
+      "id": 52,
+      "names": [
+        "pandas.core.groupby.SeriesGroupBy.transform",
+        "pandas.DataFrame.unstack",
+        "pandas.DataFrame.reset_index"
+      ],
+      "fast": {
+        "result": null,
+        "source": null,
+        "confidence": "medium",
+        "reranked": false,
+        "ms": 15.08
+      },
+      "deep": {
+        "result": 5,
+        "source": 3,
+        "confidence": "medium",
+        "reranked": true,
+        "ms": 276.26
+      }
+    },
+    {
+      "id": 53,
+      "names": [
+        "pandas.DataFrame.loc",
+        "pandas.DataFrame.between_time",
+        "pandas.core.indexes.datetimes.DatetimeIndex.hour",
+        "pandas.DataFrame.query"
+      ],
+      "fast": {
+        "result": 2,
+        "source": 2,
+        "confidence": "medium",
+        "reranked": false,
+        "ms": 73.05
+      },
+      "deep": {
+        "result": 2,
+        "source": null,
+        "confidence": "medium",
+        "reranked": true,
+        "ms": 332.65
+      }
+    },
+    {
+      "id": 54,
+      "names": null,
+      "fast": {
+        "result": null,
+        "source": null,
+        "confidence": "medium",
+        "reranked": false,
+        "ms": 2.54
+      },
+      "deep": {
+        "result": null,
+        "source": null,
+        "confidence": "medium",
+        "reranked": false,
+        "ms": 2.37
+      }
+    },
+    {
+      "id": 55,
+      "names": [
+        "pandas.DataFrame.prod",
+        "pandas.core.algorithms.accumulate",
+        "pandas.DataFrame.cumprod"
+      ],
+      "fast": {
+        "result": 2,
+        "source": 2,
+        "confidence": "medium",
+        "reranked": false,
+        "ms": 39.26
+      },
+      "deep": {
+        "result": 2,
+        "source": 3,
+        "confidence": "medium",
+        "reranked": true,
+        "ms": 270.57
+      }
+    },
+    {
+      "id": 56,
+      "names": null,
+      "fast": {
+        "result": 1,
+        "source": 1,
+        "confidence": "high",
+        "reranked": false,
+        "ms": 15.36
+      },
+      "deep": {
+        "result": 1,
+        "source": 1,
+        "confidence": "high",
+        "reranked": false,
+        "ms": 13.91
+      }
+    },
+    {
+      "id": 57,
+      "names": [
+        "pandas.core.groupby.SeriesGroupBy.transform",
+        "pandas.DataFrame.loc",
+        "pandas.DataFrame.shift",
+        "pandas.DataFrame.rolling"
+      ],
+      "fast": {
+        "result": null,
+        "source": null,
+        "confidence": "medium",
+        "reranked": false,
+        "ms": 49.14
+      },
+      "deep": {
+        "result": null,
+        "source": null,
+        "confidence": "medium",
+        "reranked": true,
+        "ms": 327.7
+      }
+    },
+    {
+      "id": 58,
+      "names": [
+        "pandas.DataFrame.isin",
+        "pandas.DataFrame.apply",
+        "pandas.core.series.Series.isin"
+      ],
+      "fast": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium",
+        "reranked": false,
+        "ms": 89.91
+      },
+      "deep": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium",
+        "reranked": true,
+        "ms": 366.6
+      }
+    },
+    {
+      "id": 59,
+      "names": [
+        "pandas.core.groupby.SeriesGroupBy.transform",
+        "pandas.DataFrame.idxmax"
+      ],
+      "fast": {
+        "result": 3,
+        "source": null,
+        "confidence": "medium",
+        "reranked": false,
+        "ms": 13.87
+      },
+      "deep": {
+        "result": 3,
+        "source": null,
+        "confidence": "medium",
+        "reranked": true,
+        "ms": 271.23
+      }
+    },
+    {
+      "id": 60,
+      "names": [
+        "pandas.DataFrame.cov",
+        "pandas.core.groupby.SeriesGroupBy.transform",
+        "pandas.DataFrame.fillna"
+      ],
+      "fast": {
+        "result": 2,
+        "source": null,
+        "confidence": "medium",
+        "reranked": false,
+        "ms": 14.34
+      },
+      "deep": {
+        "result": 2,
+        "source": 2,
+        "confidence": "medium",
+        "reranked": true,
+        "ms": 205.66
+      }
+    },
+    {
+      "id": 61,
+      "names": [
+        "pandas.core.groupby.SeriesGroupBy.transform",
+        "pandas.DataFrame.iloc",
+        "pandas.DataFrame.fillna",
+        "pandas.core.indexes.base.IndexBase.get_value"
+      ],
+      "fast": {
+        "result": null,
+        "source": null,
+        "confidence": "medium",
+        "reranked": false,
+        "ms": 15.71
+      },
+      "deep": {
+        "result": null,
+        "source": null,
+        "confidence": "medium",
+        "reranked": true,
+        "ms": 247.89
+      }
+    },
+    {
+      "id": 62,
+      "names": [
+        "pandas.DataFrame.corr",
+        "pandas.DataFrame.corrwith",
+        "pandas.DataFrame.join"
+      ],
+      "fast": {
+        "result": 3,
+        "source": null,
+        "confidence": "medium",
+        "reranked": false,
+        "ms": 29.97
+      },
+      "deep": {
+        "result": 3,
+        "source": null,
+        "confidence": "medium",
+        "reranked": true,
+        "ms": 291.69
+      }
+    },
+    {
+      "id": 63,
+      "names": [
+        "pandas.core.groupby.SeriesGroupBy.transform",
+        "pandas.DataFrame.iteritems",
+        "pandas.DataFrame.items"
+      ],
+      "fast": {
+        "result": 3,
+        "source": 3,
+        "confidence": "medium",
+        "reranked": false,
+        "ms": 61.73
+      },
+      "deep": {
+        "result": 3,
+        "source": 2,
+        "confidence": "medium",
+        "reranked": true,
+        "ms": 361.72
+      }
+    },
+    {
+      "id": 64,
+      "names": null,
+      "fast": {
+        "result": 1,
+        "source": 1,
+        "confidence": "high",
+        "reranked": false,
+        "ms": 125.44
+      },
+      "deep": {
+        "result": 1,
+        "source": 1,
+        "confidence": "high",
+        "reranked": false,
+        "ms": 134.16
+      }
+    },
+    {
+      "id": 65,
+      "names": [
+        "pandas.DataFrame.to_latex",
+        "pandas.core.tools.datetimes.to_datetime64_dtype"
+      ],
+      "fast": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium",
+        "reranked": false,
+        "ms": 47.08
+      },
+      "deep": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium",
+        "reranked": true,
+        "ms": 325.06
+      }
+    },
+    {
+      "id": 66,
+      "names": [
+        "pandas.DataFrame.to_html"
+      ],
+      "fast": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium",
+        "reranked": false,
+        "ms": 51.54
+      },
+      "deep": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium",
+        "reranked": true,
+        "ms": 347.12
+      }
+    },
+    {
+      "id": 67,
+      "names": [
+        "pandas.core.tools.datetimes.to_datetime",
+        "pandas.DataFrame.to_clipboard",
+        "pandas.DataFrame.copy.deepcopy"
+      ],
+      "fast": {
+        "result": 2,
+        "source": 2,
+        "confidence": "medium",
+        "reranked": false,
+        "ms": 36.62
+      },
+      "deep": {
+        "result": 2,
+        "source": null,
+        "confidence": "medium",
+        "reranked": true,
+        "ms": 294.7
+      }
+    },
+    {
+      "id": 68,
+      "names": [
+        "pandas.read_fwf",
+        "pandas.core.io.parsers.read_fwf",
+        "pandas.read_fwf_like"
+      ],
+      "fast": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium",
+        "reranked": false,
+        "ms": 88.54
+      },
+      "deep": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium",
+        "reranked": true,
+        "ms": 354.29
+      }
+    },
+    {
+      "id": 69,
+      "names": [
+        "pandas.DataFrame.to_series",
+        "pandas.DataFrame.set_index",
+        "pandas.Series.reset_index"
+      ],
+      "fast": {
+        "result": null,
+        "source": null,
+        "confidence": "medium",
+        "reranked": false,
+        "ms": 103.58
+      },
+      "deep": {
+        "result": null,
+        "source": null,
+        "confidence": "medium",
+        "reranked": true,
+        "ms": 379.36
+      }
+    },
+    {
+      "id": 70,
+      "names": [
+        "pandas.DataFrame.apply",
+        "pandas.DataFrame.map",
+        "pandas.DataFrame.transform"
+      ],
+      "fast": {
+        "result": null,
+        "source": null,
+        "confidence": "medium",
+        "reranked": false,
+        "ms": 79.66
+      },
+      "deep": {
+        "result": 5,
+        "source": 3,
+        "confidence": "medium",
+        "reranked": true,
+        "ms": 346.16
+      }
+    },
+    {
+      "id": 71,
+      "names": [
+        "pandas.core.groupby.SeriesGroupBy.transform",
+        "pandas.factorize",
+        "pandas.DataFrame.factorize",
+        "pandas.core.indexes.base.IndexBase.get_values"
+      ],
+      "fast": {
+        "result": 4,
+        "source": null,
+        "confidence": "medium",
+        "reranked": false,
+        "ms": 29.47
+      },
+      "deep": {
+        "result": null,
+        "source": null,
+        "confidence": "medium",
+        "reranked": true,
+        "ms": 312.49
+      }
+    },
+    {
+      "id": 72,
+      "names": [
+        "pandas.core.groupby.SeriesGroupBy.str",
+        "pandas.DataFrame.get_dummies",
+        "pandas.DataFrame.set_index",
+        "pandas.core.reshape.reshape_function"
+      ],
+      "fast": {
+        "result": 4,
+        "source": null,
+        "confidence": "medium",
+        "reranked": false,
+        "ms": 112.24
+      },
+      "deep": {
+        "result": null,
+        "source": null,
+        "confidence": "medium",
+        "reranked": true,
+        "ms": 389.86
+      }
+    },
+    {
+      "id": 73,
+      "names": [
+        "pandas.core.groupby.SeriesGroupBy.transform",
+        "pandas.Series.str.extractall",
+        "pandas.DataFrame.apply",
+        "pandas.core.reshape.reshape_function"
+      ],
+      "fast": {
+        "result": 5,
+        "source": null,
+        "confidence": "medium",
+        "reranked": false,
+        "ms": 30.25
+      },
+      "deep": {
+        "result": 4,
+        "source": 2,
+        "confidence": "medium",
+        "reranked": true,
+        "ms": 273.55
+      }
+    },
+    {
+      "id": 74,
+      "names": [
+        "pandas.Series.str.findall",
+        "pandas.core.strings.StringMethods.findall"
+      ],
+      "fast": {
+        "result": 2,
+        "source": 2,
+        "confidence": "medium",
+        "reranked": false,
+        "ms": 105.6
+      },
+      "deep": {
+        "result": 2,
+        "source": 2,
+        "confidence": "medium",
+        "reranked": true,
+        "ms": 287.75
+      }
+    },
+    {
+      "id": 75,
+      "names": [
+        "numpy.linalg.lstsq"
+      ],
+      "fast": {
+        "result": 2,
+        "source": null,
+        "confidence": "medium",
+        "reranked": false,
+        "ms": 43.97
+      },
+      "deep": {
+        "result": 2,
+        "source": 2,
+        "confidence": "medium",
+        "reranked": true,
+        "ms": 324.64
+      }
+    },
+    {
+      "id": 76,
+      "names": [
+        "numpy.logspace"
+      ],
+      "fast": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium",
+        "reranked": false,
+        "ms": 57.44
+      },
+      "deep": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium",
+        "reranked": true,
+        "ms": 342.65
+      }
+    },
+    {
+      "id": 77,
+      "names": [
+        "numpy.geometric_progression"
+      ],
+      "fast": {
+        "result": null,
+        "source": null,
+        "confidence": "medium",
+        "reranked": false,
+        "ms": 93.39
+      },
+      "deep": {
+        "result": null,
+        "source": null,
+        "confidence": "medium",
+        "reranked": true,
+        "ms": 374.79
+      }
+    },
+    {
+      "id": 78,
+      "names": [
+        "numpy.ndarray.__array__method__",
+        "numpy.full_like"
+      ],
+      "fast": {
+        "result": 4,
+        "source": null,
+        "confidence": "medium",
+        "reranked": false,
+        "ms": 44.49
+      },
+      "deep": {
+        "result": null,
+        "source": null,
+        "confidence": "medium",
+        "reranked": true,
+        "ms": 309.96
+      }
+    },
+    {
+      "id": 79,
+      "names": [
+        "numpy.ndarray.__array__"
+      ],
+      "fast": {
+        "result": null,
+        "source": null,
+        "confidence": "medium",
+        "reranked": false,
+        "ms": 100.29
+      },
+      "deep": {
+        "result": null,
+        "source": null,
+        "confidence": "medium",
+        "reranked": true,
+        "ms": 375.87
+      }
+    },
+    {
+      "id": 80,
+      "names": [
+        "numpy.triug",
+        "numpy.diag_above"
+      ],
+      "fast": {
+        "result": null,
+        "source": null,
+        "confidence": "medium",
+        "reranked": false,
+        "ms": 70.98
+      },
+      "deep": {
+        "result": null,
+        "source": null,
+        "confidence": "medium",
+        "reranked": true,
+        "ms": 372.0
+      }
+    },
+    {
+      "id": 81,
+      "names": [
+        "numpy.triug",
+        "numpy.tril_numpy.tril_numpy.tril"
+      ],
+      "fast": {
+        "result": null,
+        "source": null,
+        "confidence": "medium",
+        "reranked": false,
+        "ms": 58.49
+      },
+      "deep": {
+        "result": 4,
+        "source": 2,
+        "confidence": "medium",
+        "reranked": true,
+        "ms": 337.05
+      }
+    },
+    {
+      "id": 82,
+      "names": [
+        "numpy.linalg.qr"
+      ],
+      "fast": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium",
+        "reranked": false,
+        "ms": 66.36
+      },
+      "deep": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium",
+        "reranked": true,
+        "ms": 292.36
+      }
+    },
+    {
+      "id": 83,
+      "names": [
+        "numpy.ndarray.reshape"
+      ],
+      "fast": {
+        "result": null,
+        "source": null,
+        "confidence": "medium",
+        "reranked": false,
+        "ms": 45.73
+      },
+      "deep": {
+        "result": null,
+        "source": null,
+        "confidence": "medium",
+        "reranked": true,
+        "ms": 322.57
+      }
+    },
+    {
+      "id": 84,
+      "names": [
+        "torch.Tensor.permute",
+        "numpy.transpose"
+      ],
+      "fast": {
+        "result": null,
+        "source": null,
+        "confidence": "medium",
+        "reranked": false,
+        "ms": 100.14
+      },
+      "deep": {
+        "result": null,
+        "source": null,
+        "confidence": "medium",
+        "reranked": true,
+        "ms": 379.14
+      }
+    },
+    {
+      "id": 85,
+      "names": [
+        "numpy.flip"
+      ],
+      "fast": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium",
+        "reranked": false,
+        "ms": 81.1
+      },
+      "deep": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium",
+        "reranked": true,
+        "ms": 359.11
+      }
+    },
+    {
+      "id": 86,
+      "names": [
+        "numpy.roll"
+      ],
+      "fast": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium",
+        "reranked": false,
+        "ms": 84.6
+      },
+      "deep": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium",
+        "reranked": true,
+        "ms": 314.04
+      }
+    },
+    {
+      "id": 87,
+      "names": [
+        "numpy.tile"
+      ],
+      "fast": {
+        "result": null,
+        "source": null,
+        "confidence": "medium",
+        "reranked": false,
+        "ms": 72.71
+      },
+      "deep": {
+        "result": 4,
+        "source": 2,
+        "confidence": "medium",
+        "reranked": true,
+        "ms": 297.91
+      }
+    },
+    {
+      "id": 88,
+      "names": [
+        "numpy.kron",
+        "numpy.tile"
+      ],
+      "fast": {
+        "result": 3,
+        "source": null,
+        "confidence": "medium",
+        "reranked": false,
+        "ms": 14.87
+      },
+      "deep": {
+        "result": 3,
+        "source": null,
+        "confidence": "medium",
+        "reranked": true,
+        "ms": 239.88
+      }
+    },
+    {
+      "id": 89,
+      "names": [
+        "numpy.array_split"
+      ],
+      "fast": {
+        "result": 2,
+        "source": null,
+        "confidence": "medium",
+        "reranked": false,
+        "ms": 14.0
+      },
+      "deep": {
+        "result": 2,
+        "source": null,
+        "confidence": "medium",
+        "reranked": true,
+        "ms": 236.56
+      }
+    },
+    {
+      "id": 90,
+      "names": [
+        "numpy.hstack",
+        "numpy.stack"
+      ],
+      "fast": {
+        "result": null,
+        "source": null,
+        "confidence": "medium",
+        "reranked": false,
+        "ms": 14.54
+      },
+      "deep": {
+        "result": null,
+        "source": null,
+        "confidence": "medium",
+        "reranked": true,
+        "ms": 290.83
+      }
+    },
+    {
+      "id": 91,
+      "names": null,
+      "fast": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium",
+        "reranked": false,
+        "ms": 48.24
+      },
+      "deep": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium",
+        "reranked": false,
+        "ms": 46.67
+      }
+    },
+    {
+      "id": 92,
+      "names": [
+        "numpy.argpartition"
+      ],
+      "fast": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium",
+        "reranked": false,
+        "ms": 109.99
+      },
+      "deep": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium",
+        "reranked": true,
+        "ms": 293.16
+      }
+    },
+    {
+      "id": 93,
+      "names": [
+        "numpy.linalg.matrix_power"
+      ],
+      "fast": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium",
+        "reranked": false,
+        "ms": 91.78
+      },
+      "deep": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium",
+        "reranked": true,
+        "ms": 371.28
+      }
+    },
+    {
+      "id": 94,
+      "names": [
+        "numpy.sort_indices",
+        "numpy.argsort",
+        "numpy.lexsort"
+      ],
+      "fast": {
+        "result": 2,
+        "source": 2,
+        "confidence": "medium",
+        "reranked": false,
+        "ms": 76.21
+      },
+      "deep": {
+        "result": 2,
+        "source": 2,
+        "confidence": "medium",
+        "reranked": true,
+        "ms": 350.13
+      }
+    },
+    {
+      "id": 95,
+      "names": [
+        "numpy.linalg.matrix_rank",
+        "numpy.linalg.cond"
+      ],
+      "fast": {
+        "result": 2,
+        "source": 2,
+        "confidence": "medium",
+        "reranked": false,
+        "ms": 91.72
+      },
+      "deep": {
+        "result": 2,
+        "source": 2,
+        "confidence": "medium",
+        "reranked": true,
+        "ms": 376.06
+      }
+    },
+    {
+      "id": 96,
+      "names": [
+        "numpy.ndarray.itemsize",
+        "numpy.indices"
+      ],
+      "fast": {
+        "result": null,
+        "source": null,
+        "confidence": "medium",
+        "reranked": false,
+        "ms": 92.7
+      },
+      "deep": {
+        "result": null,
+        "source": null,
+        "confidence": "medium",
+        "reranked": true,
+        "ms": 369.76
+      }
+    },
+    {
+      "id": 97,
+      "names": [
+        "numpy.linalg.cholesky"
+      ],
+      "fast": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium",
+        "reranked": false,
+        "ms": 66.35
+      },
+      "deep": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium",
+        "reranked": true,
+        "ms": 345.78
+      }
+    },
+    {
+      "id": 98,
+      "names": null,
+      "fast": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium",
+        "reranked": false,
+        "ms": 122.84
+      },
+      "deep": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium",
+        "reranked": false,
+        "ms": 119.35
+      }
+    },
+    {
+      "id": 99,
+      "names": [
+        "numpy.linalg.eigvals"
+      ],
+      "fast": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium",
+        "reranked": false,
+        "ms": 113.33
+      },
+      "deep": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium",
+        "reranked": true,
+        "ms": 392.86
+      }
+    },
+    {
+      "id": 100,
+      "names": [
+        "numpy.lib.polynomial.derivative",
+        "numpy.gradient",
+        "numpy.diff"
+      ],
+      "fast": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium",
+        "reranked": false,
+        "ms": 112.01
+      },
+      "deep": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium",
+        "reranked": true,
+        "ms": 337.34
+      }
+    },
+    {
+      "id": 101,
+      "names": null,
+      "fast": {
+        "result": 1,
+        "source": 1,
+        "confidence": "high",
+        "reranked": false,
+        "ms": 121.95
+      },
+      "deep": {
+        "result": 1,
+        "source": 1,
+        "confidence": "high",
+        "reranked": false,
+        "ms": 123.15
+      }
+    },
+    {
+      "id": 102,
+      "names": [
+        "numpy.linalg.norm"
+      ],
+      "fast": {
+        "result": null,
+        "source": null,
+        "confidence": "low",
+        "reranked": false,
+        "ms": 2.53
+      },
+      "deep": {
+        "result": null,
+        "source": null,
+        "confidence": "low",
+        "reranked": false,
+        "ms": 2.36
+      }
+    },
+    {
+      "id": 103,
+      "names": [
+        "numpy.linalg.matrix_rank"
+      ],
+      "fast": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium",
+        "reranked": false,
+        "ms": 94.24
+      },
+      "deep": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium",
+        "reranked": true,
+        "ms": 373.45
+      }
+    },
+    {
+      "id": 104,
+      "names": [
+        "numpy.fft.rfft"
+      ],
+      "fast": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium",
+        "reranked": false,
+        "ms": 99.76
+      },
+      "deep": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium",
+        "reranked": true,
+        "ms": 369.48
+      }
+    },
+    {
+      "id": 105,
+      "names": [
+        "sklearn.preprocessing.LabelEncoder"
+      ],
+      "fast": {
+        "result": null,
+        "source": null,
+        "confidence": "medium",
+        "reranked": false,
+        "ms": 94.78
+      },
+      "deep": {
+        "result": 4,
+        "source": 2,
+        "confidence": "medium",
+        "reranked": true,
+        "ms": 376.84
+      }
+    },
+    {
+      "id": 106,
+      "names": [
+        "sklearn.feature_extraction.DictVectorizer"
+      ],
+      "fast": {
+        "result": null,
+        "source": null,
+        "confidence": "medium",
+        "reranked": false,
+        "ms": 108.15
+      },
+      "deep": {
+        "result": null,
+        "source": null,
+        "confidence": "medium",
+        "reranked": true,
+        "ms": 385.4
+      }
+    },
+    {
+      "id": 107,
+      "names": [
+        "sklearn.preprocessing.PowerTransformer",
+        "sklearn.preprocessing.MinMaxScaler",
+        "sklearn.preprocessing.StandardScaler"
+      ],
+      "fast": {
+        "result": null,
+        "source": null,
+        "confidence": "medium",
+        "reranked": false,
+        "ms": 66.64
+      },
+      "deep": {
+        "result": 5,
+        "source": 3,
+        "confidence": "medium",
+        "reranked": true,
+        "ms": 343.26
+      }
+    },
+    {
+      "id": 108,
+      "names": [
+        "sklearn.preprocessing.StandardScaler.fit_transform",
+        "sklearn.preprocessing.MinMaxScaler"
+      ],
+      "fast": {
+        "result": 4,
+        "source": null,
+        "confidence": "medium",
+        "reranked": false,
+        "ms": 117.66
+      },
+      "deep": {
+        "result": 5,
+        "source": 3,
+        "confidence": "medium",
+        "reranked": true,
+        "ms": 390.13
+      }
+    },
+    {
+      "id": 109,
+      "names": [
+        "sklearn.preprocessing.FunctionTransformer",
+        "sklearn.pipeline.Pipeline"
+      ],
+      "fast": {
+        "result": 2,
+        "source": null,
+        "confidence": "medium",
+        "reranked": false,
+        "ms": 21.95
+      },
+      "deep": {
+        "result": 2,
+        "source": null,
+        "confidence": "medium",
+        "reranked": true,
+        "ms": 303.26
+      }
+    },
+    {
+      "id": 110,
+      "names": [
+        "sklearn.model_selection.ShuffleSplit"
+      ],
+      "fast": {
+        "result": null,
+        "source": null,
+        "confidence": "medium",
+        "reranked": false,
+        "ms": 69.3
+      },
+      "deep": {
+        "result": null,
+        "source": null,
+        "confidence": "medium",
+        "reranked": true,
+        "ms": 332.55
+      }
+    },
+    {
+      "id": 111,
+      "names": [
+        "sklearn.model_selection.StratifiedKFold",
+        "sklearn.preprocessing.BalancedRandomOverSampler",
+        "sklearn.model_selection.KFold"
+      ],
+      "fast": {
+        "result": null,
+        "source": null,
+        "confidence": "medium",
+        "reranked": false,
+        "ms": 81.69
+      },
+      "deep": {
+        "result": null,
+        "source": null,
+        "confidence": "medium",
+        "reranked": true,
+        "ms": 307.06
+      }
+    },
+    {
+      "id": 112,
+      "names": [
+        "sklearn.model_selection.StratifiedKFold",
+        "sklearn.model_selection.KFold",
+        "sklearn.model_selection.StratifiedShuffleSplit"
+      ],
+      "fast": {
+        "result": null,
+        "source": null,
+        "confidence": "medium",
+        "reranked": false,
+        "ms": 70.0
+      },
+      "deep": {
+        "result": 5,
+        "source": 3,
+        "confidence": "medium",
+        "reranked": true,
+        "ms": 350.74
+      }
+    },
+    {
+      "id": 113,
+      "names": [
+        "sklearn.model_selection.cross_val_score",
+        "sklearn.model_selection.RecrossValidator",
+        "sklearn.model_selection.GridSearchCV"
+      ],
+      "fast": {
+        "result": null,
+        "source": null,
+        "confidence": "medium",
+        "reranked": false,
+        "ms": 52.78
+      },
+      "deep": {
+        "result": null,
+        "source": null,
+        "confidence": "medium",
+        "reranked": true,
+        "ms": 330.37
+      }
+    },
+    {
+      "id": 114,
+      "names": [
+        "sklearn.model_selection.KFold",
+        "cross_val_score",
+        "sklearn.model_selection.cross_val_score",
+        "sklearn.model_selection.StratifiedKFold"
+      ],
+      "fast": {
+        "result": null,
+        "source": null,
+        "confidence": "medium",
+        "reranked": false,
+        "ms": 25.74
+      },
+      "deep": {
+        "result": null,
+        "source": null,
+        "confidence": "medium",
+        "reranked": true,
+        "ms": 291.54
+      }
+    },
+    {
+      "id": 115,
+      "names": [
+        "sklearn.model_selection.ParameterGrid",
+        "ParameterGrid"
+      ],
+      "fast": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium",
+        "reranked": false,
+        "ms": 25.19
+      },
+      "deep": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium",
+        "reranked": true,
+        "ms": 293.38
+      }
+    },
+    {
+      "id": 116,
+      "names": [
+        "sklearn.metrics.precision_score",
+        "sklearn.metrics.f1_score"
+      ],
+      "fast": {
+        "result": null,
+        "source": null,
+        "confidence": "medium",
+        "reranked": false,
+        "ms": 67.26
+      },
+      "deep": {
+        "result": null,
+        "source": null,
+        "confidence": "medium",
+        "reranked": true,
+        "ms": 290.7
+      }
+    },
+    {
+      "id": 117,
+      "names": [
+        "sklearn.metrics.jaccard_similarity_score"
+      ],
+      "fast": {
+        "result": 3,
+        "source": 3,
+        "confidence": "medium",
+        "reranked": false,
+        "ms": 69.09
+      },
+      "deep": {
+        "result": 3,
+        "source": 2,
+        "confidence": "medium",
+        "reranked": true,
+        "ms": 337.88
+      }
+    },
+    {
+      "id": 118,
+      "names": [
+        "sklearn.metrics.pairwise.pairwise_distances",
+        "sklearn.metrics.pairwise.pairwise_kernels"
+      ],
+      "fast": {
+        "result": 3,
+        "source": 3,
+        "confidence": "medium",
+        "reranked": false,
+        "ms": 37.17
+      },
+      "deep": {
+        "result": 3,
+        "source": 2,
+        "confidence": "medium",
+        "reranked": true,
+        "ms": 319.93
+      }
+    },
+    {
+      "id": 119,
+      "names": [
+        "sklearn.metrics.mean_absolute_percentage_error",
+        "sklearn.metrics.mean_absolute_error"
+      ],
+      "fast": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium",
+        "reranked": false,
+        "ms": 83.14
+      },
+      "deep": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium",
+        "reranked": true,
+        "ms": 347.79
+      }
+    },
+    {
+      "id": 120,
+      "names": [
+        "sklearn.model_selection.GridSearchCV",
+        "sklearn.losses.hinge_loss",
+        "sklearn.model_selection.RandomizedSearchCV",
+        "sklearn.pipeline.Pipeline"
+      ],
+      "fast": {
+        "result": null,
+        "source": null,
+        "confidence": "medium",
+        "reranked": false,
+        "ms": 120.05
+      },
+      "deep": {
+        "result": null,
+        "source": null,
+        "confidence": "medium",
+        "reranked": true,
+        "ms": 345.1
+      }
+    },
+    {
+      "id": 121,
+      "names": [
+        "sklearn.metrics.pairwise.pairwise_distances"
+      ],
+      "fast": {
+        "result": null,
+        "source": null,
+        "confidence": "medium",
+        "reranked": false,
+        "ms": 25.98
+      },
+      "deep": {
+        "result": 4,
+        "source": 2,
+        "confidence": "medium",
+        "reranked": true,
+        "ms": 295.44
+      }
+    },
+    {
+      "id": 122,
+      "names": [
+        "sklearn.metrics.fbeta_score",
+        "fbeta_score"
+      ],
+      "fast": {
+        "result": 2,
+        "source": null,
+        "confidence": "medium",
+        "reranked": false,
+        "ms": 25.62
+      },
+      "deep": {
+        "result": 2,
+        "source": null,
+        "confidence": "medium",
+        "reranked": true,
+        "ms": 295.17
+      }
+    },
+    {
+      "id": 123,
+      "names": [
+        "sklearn.feature_extraction.text.TfidfVectorizer",
+        "TfidfVectorizer__transform",
+        "sklearn.feature_extraction.text.CountVectorizer",
+        "sklearn.feature_extraction.dict_vectorizer.DictVectorizer"
+      ],
+      "fast": {
+        "result": 4,
+        "source": null,
+        "confidence": "medium",
+        "reranked": false,
+        "ms": 95.34
+      },
+      "deep": {
+        "result": null,
+        "source": null,
+        "confidence": "medium",
+        "reranked": true,
+        "ms": 330.21
+      }
+    },
+    {
+      "id": 124,
+      "names": [
+        "sklearn.decomposition.TruncatedSVD",
+        "sklearn.feature_extraction.text.TfidfVectorizer__fit__"
+      ],
+      "fast": {
+        "result": 2,
+        "source": null,
+        "confidence": "medium",
+        "reranked": false,
+        "ms": 25.65
+      },
+      "deep": {
+        "result": 2,
+        "source": null,
+        "confidence": "medium",
+        "reranked": true,
+        "ms": 301.49
+      }
+    },
+    {
+      "id": 125,
+      "names": [
+        "sklearn.decomposition.TrainTestSplit",
+        "sklearn.decomposition.PCA",
+        "sklearn.decomposition.IncrementalPCA"
+      ],
+      "fast": {
+        "result": 2,
+        "source": null,
+        "confidence": "medium",
+        "reranked": false,
+        "ms": 25.51
+      },
+      "deep": {
+        "result": 2,
+        "source": null,
+        "confidence": "medium",
+        "reranked": true,
+        "ms": 309.94
+      }
+    },
+    {
+      "id": 126,
+      "names": [
+        "sklearn.cluster.KMeans",
+        "sklearn.cluster.AgglomerativeClustering",
+        "sklearn.preprocessing.StandardScaler"
+      ],
+      "fast": {
+        "result": 2,
+        "source": 2,
+        "confidence": "medium",
+        "reranked": false,
+        "ms": 40.3
+      },
+      "deep": {
+        "result": 2,
+        "source": null,
+        "confidence": "medium",
+        "reranked": true,
+        "ms": 318.31
+      }
+    },
+    {
+      "id": 127,
+      "names": [
+        "sklearn.cluster.KMeans",
+        "sklearn.preprocessing.StandardScaler",
+        "sklearn.decomposition.TrainTestSplit"
+      ],
+      "fast": {
+        "result": null,
+        "source": null,
+        "confidence": "medium",
+        "reranked": false,
+        "ms": 65.02
+      },
+      "deep": {
+        "result": null,
+        "source": null,
+        "confidence": "medium",
+        "reranked": true,
+        "ms": 345.47
+      }
+    },
+    {
+      "id": 128,
+      "names": [
+        "sklearn.linear_model.RidgeClassifier",
+        "LogisticRegression"
+      ],
+      "fast": {
+        "result": null,
+        "source": null,
+        "confidence": "medium",
+        "reranked": false,
+        "ms": 28.36
+      },
+      "deep": {
+        "result": 4,
+        "source": 2,
+        "confidence": "medium",
+        "reranked": true,
+        "ms": 301.36
+      }
+    },
+    {
+      "id": 129,
+      "names": [
+        "sklearn.linear_model.TheilSensoryRegression"
+      ],
+      "fast": {
+        "result": 2,
+        "source": null,
+        "confidence": "medium",
+        "reranked": false,
+        "ms": 26.69
+      },
+      "deep": {
+        "result": 2,
+        "source": 2,
+        "confidence": "medium",
+        "reranked": true,
+        "ms": 292.2
+      }
+    },
+    {
+      "id": 130,
+      "names": [
+        "torch.nn.functional.normalize"
+      ],
+      "fast": {
+        "result": null,
+        "source": null,
+        "confidence": "medium",
+        "reranked": false,
+        "ms": 105.51
+      },
+      "deep": {
+        "result": null,
+        "source": null,
+        "confidence": "medium",
+        "reranked": true,
+        "ms": 381.3
+      }
+    },
+    {
+      "id": 131,
+      "names": [
+        "torch.nn.GroupNorm",
+        "torch.nn.functional.normalize",
+        "torch.nn.modules.normalization.GroupNorm",
+        "torch.nn.functional.group_norm"
+      ],
+      "fast": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium",
+        "reranked": false,
+        "ms": 71.78
+      },
+      "deep": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium",
+        "reranked": true,
+        "ms": 334.97
+      }
+    },
+    {
+      "id": 132,
+      "names": [
+        "torch.nn.LeakyReLU",
+        "PyTorch"
+      ],
+      "fast": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium",
+        "reranked": false,
+        "ms": 32.79
+      },
+      "deep": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium",
+        "reranked": true,
+        "ms": 254.78
+      }
+    },
+    {
+      "id": 133,
+      "names": [
+        "torch.nn.functional.binary_cross_entropy_with_logits"
+      ],
+      "fast": {
+        "result": null,
+        "source": null,
+        "confidence": "medium",
+        "reranked": false,
+        "ms": 21.63
+      },
+      "deep": {
+        "result": null,
+        "source": null,
+        "confidence": "medium",
+        "reranked": true,
+        "ms": 287.26
+      }
+    },
+    {
+      "id": 134,
+      "names": [
+        "torch.nn.MSELoss",
+        "torch.nn.functional.l1_loss"
+      ],
+      "fast": {
+        "result": null,
+        "source": null,
+        "confidence": "medium",
+        "reranked": false,
+        "ms": 99.27
+      },
+      "deep": {
+        "result": null,
+        "source": null,
+        "confidence": "medium",
+        "reranked": true,
+        "ms": 379.57
+      }
+    },
+    {
+      "id": 135,
+      "names": [
+        "torch.nn.ConvTranspose2d.output_padding",
+        "torch.nn.functional.conv_transpose2d"
+      ],
+      "fast": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium",
+        "reranked": false,
+        "ms": 42.1
+      },
+      "deep": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium",
+        "reranked": true,
+        "ms": 285.68
+      }
+    },
+    {
+      "id": 136,
+      "names": [
+        "torch.nn.AdaptiveAvgPool2d"
+      ],
+      "fast": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium",
+        "reranked": false,
+        "ms": 93.9
+      },
+      "deep": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium",
+        "reranked": true,
+        "ms": 320.56
+      }
+    },
+    {
+      "id": 137,
+      "names": [
+        "torch.nn.functional.cosine_similarity"
+      ],
+      "fast": {
+        "result": null,
+        "source": null,
+        "confidence": "medium",
+        "reranked": false,
+        "ms": 55.6
+      },
+      "deep": {
+        "result": null,
+        "source": null,
+        "confidence": "medium",
+        "reranked": true,
+        "ms": 337.08
+      }
+    },
+    {
+      "id": 138,
+      "names": [
+        "torch.nn.Linear"
+      ],
+      "fast": {
+        "result": null,
+        "source": null,
+        "confidence": "medium",
+        "reranked": false,
+        "ms": 21.22
+      },
+      "deep": {
+        "result": null,
+        "source": null,
+        "confidence": "medium",
+        "reranked": true,
+        "ms": 300.24
+      }
+    },
+    {
+      "id": 139,
+      "names": [
+        "torch.nn.functional.embedding_forward"
+      ],
+      "fast": {
+        "result": null,
+        "source": null,
+        "confidence": "medium",
+        "reranked": false,
+        "ms": 111.78
+      },
+      "deep": {
+        "result": 5,
+        "source": 3,
+        "confidence": "medium",
+        "reranked": true,
+        "ms": 394.79
+      }
+    },
+    {
+      "id": 140,
+      "names": [
+        "torch.utils.data.Subset"
+      ],
+      "fast": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium",
+        "reranked": false,
+        "ms": 47.15
+      },
+      "deep": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium",
+        "reranked": true,
+        "ms": 329.43
+      }
+    },
+    {
+      "id": 141,
+      "names": [
+        "torch.utils.data.ConcatDataset"
+      ],
+      "fast": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium",
+        "reranked": false,
+        "ms": 56.49
+      },
+      "deep": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium",
+        "reranked": true,
+        "ms": 330.39
+      }
+    },
+    {
+      "id": 142,
+      "names": null,
+      "fast": {
+        "result": null,
+        "source": null,
+        "confidence": "low",
+        "reranked": false,
+        "ms": 2.28
+      },
+      "deep": {
+        "result": null,
+        "source": null,
+        "confidence": "low",
+        "reranked": false,
+        "ms": 2.13
+      }
+    },
+    {
+      "id": 143,
+      "names": [
+        "torch.nn.utils.clip_grad_norm_"
+      ],
+      "fast": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium",
+        "reranked": false,
+        "ms": 84.09
+      },
+      "deep": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium",
+        "reranked": true,
+        "ms": 361.46
+      }
+    },
+    {
+      "id": 144,
+      "names": [
+        "torch.tensor"
+      ],
+      "fast": {
+        "result": null,
+        "source": null,
+        "confidence": "medium",
+        "reranked": false,
+        "ms": 62.21
+      },
+      "deep": {
+        "result": 4,
+        "source": 2,
+        "confidence": "medium",
+        "reranked": true,
+        "ms": 343.85
+      }
+    },
+    {
+      "id": 145,
+      "names": [
+        "scipy.stats.f_oneway"
+      ],
+      "fast": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium",
+        "reranked": false,
+        "ms": 84.71
+      },
+      "deep": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium",
+        "reranked": true,
+        "ms": 364.02
+      }
+    },
+    {
+      "id": 146,
+      "names": [
+        "scipy.stats.fisher_exact"
+      ],
+      "fast": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium",
+        "reranked": false,
+        "ms": 69.79
+      },
+      "deep": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium",
+        "reranked": true,
+        "ms": 346.05
+      }
+    },
+    {
+      "id": 147,
+      "names": [
+        "scipy.stats.multitest.correct_multiple_comparisons",
+        "scipy.stats.multitest.correct"
+      ],
+      "fast": {
+        "result": null,
+        "source": null,
+        "confidence": "low",
+        "reranked": false,
+        "ms": 98.94
+      },
+      "deep": {
+        "result": null,
+        "source": null,
+        "confidence": "low",
+        "reranked": true,
+        "ms": 378.99
+      }
+    },
+    {
+      "id": 148,
+      "names": [
+        "scipy.stats.binom_test"
+      ],
+      "fast": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium",
+        "reranked": false,
+        "ms": 95.19
+      },
+      "deep": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium",
+        "reranked": true,
+        "ms": 357.91
+      }
+    },
+    {
+      "id": 149,
+      "names": [
+        "scipy.spatial.distance.pdist"
+      ],
+      "fast": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium",
+        "reranked": false,
+        "ms": 112.47
+      },
+      "deep": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium",
+        "reranked": true,
+        "ms": 386.92
+      }
+    },
+    {
+      "id": 150,
+      "names": [
+        "scipy.spatial.distance_matrix_to_array",
+        "scipy.spatial.distance_matrix"
+      ],
+      "fast": {
+        "result": null,
+        "source": null,
+        "confidence": "medium",
+        "reranked": false,
+        "ms": 97.33
+      },
+      "deep": {
+        "result": null,
+        "source": null,
+        "confidence": "medium",
+        "reranked": true,
+        "ms": 376.4
+      }
+    },
+    {
+      "id": 151,
+      "names": [
+        "scipy.optimize.linear_sum_assignment"
+      ],
+      "fast": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium",
+        "reranked": false,
+        "ms": 72.79
+      },
+      "deep": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium",
+        "reranked": true,
+        "ms": 351.53
+      }
+    },
+    {
+      "id": 152,
+      "names": [
+        "scipy.optimize.linprog"
+      ],
+      "fast": {
+        "result": 2,
+        "source": null,
+        "confidence": "medium",
+        "reranked": false,
+        "ms": 34.89
+      },
+      "deep": {
+        "result": 2,
+        "source": 2,
+        "confidence": "medium",
+        "reranked": true,
+        "ms": 316.99
+      }
+    },
+    {
+      "id": 153,
+      "names": [
+        "scipy.optimize.curve_fit"
+      ],
+      "fast": {
+        "result": null,
+        "source": null,
+        "confidence": "medium",
+        "reranked": false,
+        "ms": 114.49
+      },
+      "deep": {
+        "result": 5,
+        "source": 3,
+        "confidence": "medium",
+        "reranked": true,
+        "ms": 388.29
+      }
+    },
+    {
+      "id": 154,
+      "names": null,
+      "fast": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium",
+        "reranked": false,
+        "ms": 33.67
+      },
+      "deep": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium",
+        "reranked": false,
+        "ms": 32.66
+      }
+    },
+    {
+      "id": 155,
+      "names": [
+        "matplotlib.pyplot.axhline"
+      ],
+      "fast": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium",
+        "reranked": false,
+        "ms": 63.11
+      },
+      "deep": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium",
+        "reranked": true,
+        "ms": 370.65
+      }
+    },
+    {
+      "id": 156,
+      "names": [
+        "matplotlib.patches.FilledBetween",
+        "matplotlib.pyplot.fill_between",
+        "matplotlib.axes.Axes.fill_between"
+      ],
+      "fast": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium",
+        "reranked": false,
+        "ms": 60.77
+      },
+      "deep": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium",
+        "reranked": true,
+        "ms": 365.96
+      }
+    },
+    {
+      "id": 157,
+      "names": [
+        "matplotlib.patches.FancyArrowPatch"
+      ],
+      "fast": {
+        "result": null,
+        "source": null,
+        "confidence": "medium",
+        "reranked": false,
+        "ms": 101.76
+      },
+      "deep": {
+        "result": 4,
+        "source": 2,
+        "confidence": "medium",
+        "reranked": true,
+        "ms": 414.23
+      }
+    },
+    {
+      "id": 158,
+      "names": null,
+      "fast": {
+        "result": 1,
+        "source": 1,
+        "confidence": "high",
+        "reranked": false,
+        "ms": 15.66
+      },
+      "deep": {
+        "result": 1,
+        "source": 1,
+        "confidence": "high",
+        "reranked": false,
+        "ms": 14.57
+      }
+    },
+    {
+      "id": 159,
+      "names": [
+        "matplotlib.pylab.pie",
+        "matplotlib.pyplot.pie"
+      ],
+      "fast": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium",
+        "reranked": false,
+        "ms": 48.17
+      },
+      "deep": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium",
+        "reranked": true,
+        "ms": 350.93
+      }
+    },
+    {
+      "id": 160,
+      "names": [
+        "seaborn.ecdfplot",
+        "seaborn.kdeplot"
+      ],
+      "fast": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium",
+        "reranked": false,
+        "ms": 83.32
+      },
+      "deep": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium",
+        "reranked": true,
+        "ms": 324.11
+      }
+    },
+    {
+      "id": 161,
+      "names": [
+        "seaborn.pairplot",
+        "jointplot"
+      ],
+      "fast": {
+        "result": 2,
+        "source": 2,
+        "confidence": "medium",
+        "reranked": false,
+        "ms": 48.02
+      },
+      "deep": {
+        "result": 2,
+        "source": 2,
+        "confidence": "medium",
+        "reranked": true,
+        "ms": 316.74
+      }
+    },
+    {
+      "id": 162,
+      "names": [
+        "seaborn.clustermap"
+      ],
+      "fast": {
+        "result": 2,
+        "source": null,
+        "confidence": "medium",
+        "reranked": false,
+        "ms": 17.88
+      },
+      "deep": {
+        "result": 2,
+        "source": 2,
+        "confidence": "medium",
+        "reranked": true,
+        "ms": 280.2
+      }
+    },
+    {
+      "id": 163,
+      "names": [
+        "seaborn.axisgrid.AxesGrid.remove_spines",
+        "seaborn.axisartist.AxesGrid.remove_spines"
+      ],
+      "fast": {
+        "result": 4,
+        "source": null,
+        "confidence": "medium",
+        "reranked": false,
+        "ms": 29.02
+      },
+      "deep": {
+        "result": 4,
+        "source": 2,
+        "confidence": "medium",
+        "reranked": true,
+        "ms": 272.26
+      }
+    },
+    {
+      "id": 164,
+      "names": [
+        "px.area",
+        "px.line"
+      ],
+      "fast": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium",
+        "reranked": false,
+        "ms": 53.07
+      },
+      "deep": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium",
+        "reranked": true,
+        "ms": 275.66
+      }
+    },
+    {
+      "id": 165,
+      "names": [
+        "plotly.graph_objects.Figure.add_trace",
+        "px.boxplot",
+        "plotly.express.box",
+        "plotly.express.box_update"
+      ],
+      "fast": {
+        "result": 2,
+        "source": 2,
+        "confidence": "medium",
+        "reranked": false,
+        "ms": 85.26
+      },
+      "deep": {
+        "result": 2,
+        "source": null,
+        "confidence": "medium",
+        "reranked": true,
+        "ms": 320.47
+      }
+    },
+    {
+      "id": 166,
+      "names": [
+        "plotly.io.make_plotly_html",
+        "plotly.offline.plot"
+      ],
+      "fast": {
+        "result": null,
+        "source": null,
+        "confidence": "medium",
+        "reranked": false,
+        "ms": 63.1
+      },
+      "deep": {
+        "result": 4,
+        "source": 2,
+        "confidence": "medium",
+        "reranked": true,
+        "ms": 301.61
+      }
+    },
+    {
+      "id": 167,
+      "names": [
+        "polars.lit",
+        "polars.read_parquet"
+      ],
+      "fast": {
+        "result": 5,
+        "source": null,
+        "confidence": "medium",
+        "reranked": false,
+        "ms": 69.66
+      },
+      "deep": {
+        "result": null,
+        "source": null,
+        "confidence": "medium",
+        "reranked": true,
+        "ms": 311.52
+      }
+    },
+    {
+      "id": 168,
+      "names": [
+        "polars.DataFrame.explode"
+      ],
+      "fast": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium",
+        "reranked": false,
+        "ms": 93.66
+      },
+      "deep": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium",
+        "reranked": true,
+        "ms": 321.11
+      }
+    },
+    {
+      "id": 169,
+      "names": null,
+      "fast": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium",
+        "reranked": false,
+        "ms": 24.39
+      },
+      "deep": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium",
+        "reranked": false,
+        "ms": 23.53
+      }
+    },
+    {
+      "id": 170,
+      "names": [
+        "polars.DataFrame.explain",
+        "plan"
+      ],
+      "fast": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium",
+        "reranked": false,
+        "ms": 27.88
+      },
+      "deep": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium",
+        "reranked": true,
+        "ms": 293.43
+      }
+    },
+    {
+      "id": 171,
+      "names": [
+        "pandas.DataFrame.to_arrow",
+        "pyarrow.Table.from_pandas"
+      ],
+      "fast": {
+        "result": 2,
+        "source": 2,
+        "confidence": "medium",
+        "reranked": false,
+        "ms": 52.33
+      },
+      "deep": {
+        "result": 2,
+        "source": 2,
+        "confidence": "medium",
+        "reranked": true,
+        "ms": 293.69
+      }
+    },
+    {
+      "id": 172,
+      "names": [
+        "pyarrow.parquet.read_schema"
+      ],
+      "fast": {
+        "result": 2,
+        "source": null,
+        "confidence": "medium",
+        "reranked": false,
+        "ms": 19.95
+      },
+      "deep": {
+        "result": 2,
+        "source": 2,
+        "confidence": "medium",
+        "reranked": true,
+        "ms": 247.25
+      }
+    },
+    {
+      "id": 173,
+      "names": [
+        "pyarrow.lib.take",
+        "pyarrow.compute.where",
+        "pyarrow.lib.take_with_nulls",
+        "pyarrow.Table.filter"
+      ],
+      "fast": {
+        "result": null,
+        "source": null,
+        "confidence": "medium",
+        "reranked": false,
+        "ms": 76.72
+      },
+      "deep": {
+        "result": null,
+        "source": null,
+        "confidence": "medium",
+        "reranked": true,
+        "ms": 352.75
+      }
+    },
+    {
+      "id": 174,
+      "names": [
+        "torchvision.ops.box_iou"
+      ],
+      "fast": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium",
+        "reranked": false,
+        "ms": 48.2
+      },
+      "deep": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium",
+        "reranked": true,
+        "ms": 308.79
+      }
+    },
+    {
+      "id": 175,
+      "names": null,
+      "fast": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium",
+        "reranked": false,
+        "ms": 2.61
+      },
+      "deep": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium",
+        "reranked": false,
+        "ms": 2.29
+      }
+    },
+    {
+      "id": 176,
+      "names": [],
+      "fast": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium",
+        "reranked": false,
+        "ms": 47.52
+      },
+      "deep": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium",
+        "reranked": true,
+        "ms": 285.4
+      }
+    },
+    {
+      "id": 177,
+      "names": [
+        "xgboost.XGBRanker",
+        "XGBRankingClassifier"
+      ],
+      "fast": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium",
+        "reranked": false,
+        "ms": 76.06
+      },
+      "deep": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium",
+        "reranked": true,
+        "ms": 351.11
+      }
+    },
+    {
+      "id": 178,
+      "names": [
+        "xgboost.plot_tree"
+      ],
+      "fast": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium",
+        "reranked": false,
+        "ms": 65.34
+      },
+      "deep": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium",
+        "reranked": true,
+        "ms": 344.36
+      }
+    },
+    {
+      "id": 179,
+      "names": [
+        "lightgbm.trainable_objective",
+        "lightgbm.trainable_testable.cross_validation",
+        "lightgbm.Dataset"
+      ],
+      "fast": {
+        "result": null,
+        "source": null,
+        "confidence": "medium",
+        "reranked": false,
+        "ms": 24.33
+      },
+      "deep": {
+        "result": null,
+        "source": null,
+        "confidence": "medium",
+        "reranked": true,
+        "ms": 260.14
+      }
+    },
+    {
+      "id": 180,
+      "names": [
+        "lightgbm.sklearn.LGBMClassifier",
+        "lightgbm.BoostedTreeClassifier"
+      ],
+      "fast": {
+        "result": null,
+        "source": null,
+        "confidence": "medium",
+        "reranked": false,
+        "ms": 35.24
+      },
+      "deep": {
+        "result": null,
+        "source": null,
+        "confidence": "medium",
+        "reranked": true,
+        "ms": 309.56
+      }
+    },
+    {
+      "id": 181,
+      "names": [
+        "optuna.study.study.optimize",
+        "optuna.create_study"
+      ],
+      "fast": {
+        "result": null,
+        "source": null,
+        "confidence": "medium",
+        "reranked": false,
+        "ms": 17.77
+      },
+      "deep": {
+        "result": null,
+        "source": null,
+        "confidence": "medium",
+        "reranked": true,
+        "ms": 257.66
+      }
+    },
+    {
+      "id": 182,
+      "names": [
+        "optuna.study.study.optimize",
+        "optuna.visualization.plot_optimization_history",
+        "optuna.study.study.suggest",
+        "optuna.study.study.report_final_result"
+      ],
+      "fast": {
+        "result": null,
+        "source": null,
+        "confidence": "medium",
+        "reranked": false,
+        "ms": 18.54
+      },
+      "deep": {
+        "result": null,
+        "source": null,
+        "confidence": "medium",
+        "reranked": true,
+        "ms": 259.08
+      }
+    },
+    {
+      "id": 183,
+      "names": [
+        "pandas.core.groupby.SeriesGroupBy.transform",
+        "optuna.create_study_history_dataframe",
+        "optuna.study.Study.to_dataframe",
+        "optuna.trial.TrialStorage.get_trials"
+      ],
+      "fast": {
+        "result": null,
+        "source": null,
+        "confidence": "medium",
+        "reranked": false,
+        "ms": 29.68
+      },
+      "deep": {
+        "result": 4,
+        "source": 2,
+        "confidence": "medium",
+        "reranked": true,
+        "ms": 293.01
+      }
+    },
+    {
+      "id": 184,
+      "names": [
+        "imblearn.over_sampling.ADASYN"
+      ],
+      "fast": {
+        "result": 2,
+        "source": null,
+        "confidence": "medium",
+        "reranked": false,
+        "ms": 21.33
+      },
+      "deep": {
+        "result": 2,
+        "source": 2,
+        "confidence": "medium",
+        "reranked": true,
+        "ms": 289.64
+      }
+    },
+    {
+      "id": 185,
+      "names": [
+        "imblearn.pipeline.Pipeline"
+      ],
+      "fast": {
+        "result": 4,
+        "source": null,
+        "confidence": "medium",
+        "reranked": false,
+        "ms": 17.99
+      },
+      "deep": {
+        "result": 4,
+        "source": null,
+        "confidence": "medium",
+        "reranked": true,
+        "ms": 252.84
+      }
+    },
+    {
+      "id": 186,
+      "names": [
+        "pandas.core.groupby.SeriesGroupBy.transform",
+        "shap.summary_plot",
+        "shap.values"
+      ],
+      "fast": {
+        "result": null,
+        "source": null,
+        "confidence": "medium",
+        "reranked": false,
+        "ms": 47.48
+      },
+      "deep": {
+        "result": null,
+        "source": null,
+        "confidence": "medium",
+        "reranked": true,
+        "ms": 323.9
+      }
+    },
+    {
+      "id": 187,
+      "names": [
+        "shap.Explanation.get_shap_values",
+        "shap.values",
+        "shap.Explanation.plot_shap_values"
+      ],
+      "fast": {
+        "result": null,
+        "source": null,
+        "confidence": "medium",
+        "reranked": false,
+        "ms": 72.38
+      },
+      "deep": {
+        "result": null,
+        "source": null,
+        "confidence": "medium",
+        "reranked": true,
+        "ms": 342.81
+      }
+    },
+    {
+      "id": 188,
+      "names": [
+        "statsmodels.formula.api.OLS",
+        "sm.formula.ols"
+      ],
+      "fast": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium",
+        "reranked": false,
+        "ms": 97.43
+      },
+      "deep": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium",
+        "reranked": true,
+        "ms": 373.52
+      }
+    },
+    {
+      "id": 189,
+      "names": [
+        "statsmodels.api.GMWR",
+        "BruteForceTest",
+        "statsmodels.stats.diagnostic.het_breuschpagan",
+        "statsmodels.api.WLS"
+      ],
+      "fast": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium",
+        "reranked": false,
+        "ms": 77.29
+      },
+      "deep": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium",
+        "reranked": true,
+        "ms": 355.89
+      }
+    },
+    {
+      "id": 190,
+      "names": [
+        "joblib.cpu_count"
+      ],
+      "fast": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium",
+        "reranked": false,
+        "ms": 68.45
+      },
+      "deep": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium",
+        "reranked": true,
+        "ms": 344.0
+      }
+    },
+    {
+      "id": 191,
+      "names": null,
+      "fast": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium",
+        "reranked": false,
+        "ms": 3.3
+      },
+      "deep": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium",
+        "reranked": false,
+        "ms": 2.66
+      }
+    },
+    {
+      "id": 192,
+      "names": [
+        "networkx.classes.graph.Graph",
+        "NetworkX.DiGraph"
+      ],
+      "fast": {
+        "result": 2,
+        "source": 2,
+        "confidence": "medium",
+        "reranked": false,
+        "ms": 74.61
+      },
+      "deep": {
+        "result": 2,
+        "source": 3,
+        "confidence": "medium",
+        "reranked": true,
+        "ms": 351.74
+      }
+    },
+    {
+      "id": 193,
+      "names": [
+        "networkx.algorithms.generate_random_graph",
+        "networkx.MultiGraph.add_edge",
+        "networkx.MultiGraph.add_edges_from"
+      ],
+      "fast": {
+        "result": null,
+        "source": null,
+        "confidence": "medium",
+        "reranked": false,
+        "ms": 54.41
+      },
+      "deep": {
+        "result": null,
+        "source": null,
+        "confidence": "medium",
+        "reranked": true,
+        "ms": 334.17
+      }
+    },
+    {
+      "id": 194,
+      "names": [
+        "networkx.algorithms.center.closeness_centrality",
+        "networkx.algorithms.center.centerimity.centerality_closeness"
+      ],
+      "fast": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium",
+        "reranked": false,
+        "ms": 25.78
+      },
+      "deep": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium",
+        "reranked": true,
+        "ms": 268.98
+      }
+    },
+    {
+      "id": 195,
+      "names": [
+        "nltk.data.find_files",
+        "nltk.data.find_file"
+      ],
+      "fast": {
+        "result": 4,
+        "source": null,
+        "confidence": "medium",
+        "reranked": false,
+        "ms": 37.87
+      },
+      "deep": {
+        "result": 4,
+        "source": 2,
+        "confidence": "medium",
+        "reranked": true,
+        "ms": 308.82
+      }
+    },
+    {
+      "id": 196,
+      "names": [
+        "SnowballStemmer"
+      ],
+      "fast": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium",
+        "reranked": false,
+        "ms": 24.39
+      },
+      "deep": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium",
+        "reranked": true,
+        "ms": 247.35
+      }
+    },
+    {
+      "id": 197,
+      "names": [
+        "gensim.models.Word2Vec.sentences_to_bag",
+        "gensim.models.Word2Vec.build_vocab",
+        "gensim.models.Word2Vec.sentences_to_bow",
+        "gensim.models.Word2Vec.sentences_to_matrix"
+      ],
+      "fast": {
+        "result": null,
+        "source": null,
+        "confidence": "medium",
+        "reranked": false,
+        "ms": 42.65
+      },
+      "deep": {
+        "result": null,
+        "source": null,
+        "confidence": "medium",
+        "reranked": true,
+        "ms": 316.32
+      }
+    },
+    {
+      "id": 198,
+      "names": [
+        "gensim.models.KeyedVectors.get_vector",
+        "KeyedVectors.get_vector"
+      ],
+      "fast": {
+        "result": 2,
+        "source": null,
+        "confidence": "medium",
+        "reranked": false,
+        "ms": 14.77
+      },
+      "deep": {
+        "result": 2,
+        "source": null,
+        "confidence": "medium",
+        "reranked": true,
+        "ms": 230.65
+      }
+    },
+    {
+      "id": 199,
+      "names": [
+        "skimage.util.threshold.ordinal_thresholding",
+        "skimage.filters.rank.auto_threshold"
+      ],
+      "fast": {
+        "result": null,
+        "source": null,
+        "confidence": "low",
+        "reranked": false,
+        "ms": 21.63
+      },
+      "deep": {
+        "result": null,
+        "source": null,
+        "confidence": "low",
+        "reranked": true,
+        "ms": 293.84
+      }
+    },
+    {
+      "id": 200,
+      "names": [
+        "skimage.util.label",
+        "skimage.measure.regionprops",
+        "skimage.measure.region_properties",
+        "skimage.measure.region_shape"
+      ],
+      "fast": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium",
+        "reranked": false,
+        "ms": 42.15
+      },
+      "deep": {
+        "result": 1,
+        "source": 1,
+        "confidence": "medium",
+        "reranked": true,
+        "ms": 349.57
+      }
+    }
+  ]
+}

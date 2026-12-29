@@ -38,7 +38,7 @@ addEventListener('DOMContentLoaded', () => {
 
 
 @contextmanager
-def local_app(qwen):
+def local_app(qwen, *, docs=False):
     sys.path.insert(0, str(ROOT))
     from techrag import __version__
     from techrag.web.api import create_app
@@ -57,7 +57,10 @@ def local_app(qwen):
                 time.sleep(0.1)
             with httpx.Client(base_url=url, trust_env=False, timeout=180) as client:
                 info = client.get("/health").raise_for_status().json()
-                print(info, flush=True)
+                print(
+                    {k: info[k] for k in ("version", "articles", "sections", "generation", "docs_bge")},
+                    flush=True,
+                )
                 assert info["version"] == __version__ and info["articles"] >= 10000
                 assert info["generation"] == qwen and info["bge_rerank"] and info["russian"]
                 # Load the models using a different question before recording.
@@ -65,8 +68,12 @@ def local_app(qwen):
                     client.get(
                         "/ask",
                         params={
-                            "q": "Какая кодировка используется в TextDecoder по умолчанию?",
-                            "mode": "bge_rerank",
+                            "q": "Как разбить строку на части?"
+                            if docs
+                            else "Какая кодировка используется в TextDecoder по умолчанию?",
+                            "scope": "docs" if docs else "articles",
+                            "mode": "bm25" if docs else "bge_rerank",
+                            "deep_docs": docs,
                             "generate_answer": qwen,
                         },
                     )
@@ -147,7 +154,12 @@ def record(page, stream, qwen):
         assert page.is_visible("#output"), page.inner_text("#status")
         capture(0.45)
 
+    def select_articles():
+        if page.is_visible("#scopes"):
+            click('[data-scope="articles"]')
+
     capture(1.7)
+    select_articles()
     type_query(QUESTION)
     if qwen:
         click("#ai")
@@ -171,6 +183,7 @@ def record(page, stream, qwen):
     click(".brand")
     page.wait_for_selector("#send:enabled")
     capture(0.6)
+    select_articles()
     type_query(TAXI)
     click("#expert")
     scroll("#search-area", 56)
@@ -197,16 +210,68 @@ def record(page, stream, qwen):
     print(f"Recorded {frames / FPS:.2f} seconds", flush=True)
 
 
+def record_docs(page, stream, url):
+    """Two ten-second walkthroughs. Cut model waiting time, keep real answers and citations."""
+    for question, speed, target in [
+        ("Как узнать длину списка в Python?", "fast", "#len"),
+        (
+            "Как удалить повторяющиеся строки из DataFrame в pandas?",
+            "deep",
+            "#pandas.DataFrame.drop_duplicates",
+        ),
+    ]:
+        page.goto(url)
+        page.wait_for_selector("#send:enabled")
+        page.click('[data-scope="docs"]')
+        page.select_option("#speed", speed)
+        page.check("#ai")
+        assert page.is_checked("#expand")
+        page.locator("#question").focus()
+        page.mouse.move(1100, 620)
+        frames = 0
+
+        def capture_until(end):
+            nonlocal frames
+            image = page.screenshot(type="jpeg", quality=96)
+            for _ in range(frames, end):
+                stream.write(image)
+            frames = end
+
+        capture_until(FPS)
+        for i, letter in enumerate(question, 1):
+            page.keyboard.insert_text(letter)
+            capture_until(FPS + round(2 * FPS * i / len(question)))
+        page.hover("#send")
+        capture_until(3 * FPS + FPS // 2)
+        page.click("#send")
+        capture_until(4 * FPS)
+        page.wait_for_selector("#send:enabled", timeout=300000)
+        assert "Qwen3" in page.inner_text("#heading"), page.inner_text("#status")
+        print(question, page.inner_text("#answer"), flush=True)
+        link = page.locator(f'#refs article a[href$="{target}"]').first
+        assert link.count(), page.inner_text("#refs")[:300]
+        source = link.locator("xpath=ancestor::article")
+        assert source.locator("blockquote").count()
+        page.locator("#output").evaluate(
+            "e=>window.scrollBy({top:e.getBoundingClientRect().top-38,behavior:'instant'})"
+        )
+        page.mouse.move(1150, 620)
+        capture_until(8 * FPS)
+        link.hover()
+        capture_until(10 * FPS)
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     mode = parser.add_mutually_exclusive_group(required=True)
     mode.add_argument("--qwen", action="store_true", help="Include local Qwen inference")
     mode.add_argument("--offline", action="store_true", help="Use quotes without loading Qwen")
+    mode.add_argument("--docs", action="store_true", help="Record the README search in Python and pandas")
     args = parser.parse_args()
     MEDIA.mkdir(parents=True, exist_ok=True)
     with (
         tempfile.TemporaryDirectory(dir=ROOT) as folder,
-        local_app(args.qwen) as (url, info),
+        local_app(args.qwen or args.docs, docs=args.docs) as (url, info),
         sync_playwright() as pw,
     ):
         temp = Path(folder)
@@ -219,6 +284,9 @@ def main():
         page.wait_for_selector("#send:enabled")
         assert "v" + info["version"] in page.inner_text("#counts")
         page.screenshot(path=temp / "preview.png")
+        if args.docs:
+            assert info["docs_bge"] and info["api_vectors"] and "docs" in info["scopes"]
+        video = "python-search.mp4" if args.docs else "Демо.mp4"
         print("Recording", flush=True)
         command = [
             imageio_ffmpeg.get_ffmpeg_exe(),
@@ -244,30 +312,55 @@ def main():
             "+faststart",
             "-metadata",
             "title=TechRAG " + info["version"],
-            str(temp / "Демо.mp4"),
+            str(temp / video),
         ]
         with subprocess.Popen(command, stdin=subprocess.PIPE) as encoder, encoder.stdin:
-            record(page, encoder.stdin, args.qwen)
+            if args.docs:
+                record_docs(page, encoder.stdin, url)
+            else:
+                record(page, encoder.stdin, args.qwen)
         if encoder.returncode:
             raise RuntimeError("Video encoding failed")
-        page.set_viewport_size({"width": 1360, "height": 920})
-        page.check("#expert")
-        page.select_option("#mode", "bge_rerank")
-        page.select_option("#view", "fragments")
-        page.fill("#question", TAXI)
-        page.click("#send")
-        page.wait_for_selector("#refs article", timeout=120000)
-        assert "DeepETA" in page.locator("#refs article a").nth(1).inner_text()
-        page.evaluate(
-            "window.scrollTo({top:document.querySelector('#output').offsetTop-62,behavior:'instant'})"
-        )
-        page.locator("#recording-pointer").evaluate("e=>e.remove()")
-        page.screenshot(path=temp / "guide-search.png", scale="css")
+        if args.docs:
+            outputs = (video, "python-search.gif")
+            subprocess.run(
+                [
+                    command[0],
+                    "-v",
+                    "error",
+                    "-i",
+                    str(temp / video),
+                    "-filter_complex",
+                    "fps=10,scale=1088:-2:flags=lanczos,split[a][b];"
+                    "[a]palettegen=stats_mode=diff[p];[b][p]paletteuse=dither=bayer:bayer_scale=4",
+                    "-loop",
+                    "0",
+                    str(temp / outputs[1]),
+                ],
+                check=True,
+            )
+        else:
+            outputs = (video, "preview.png", "guide-search.png")
+            page.set_viewport_size({"width": 1360, "height": 920})
+            if page.is_visible("#scopes"):
+                page.click('[data-scope="articles"]')
+            page.check("#expert")
+            page.select_option("#mode", "bge_rerank")
+            page.select_option("#view", "fragments")
+            page.fill("#question", TAXI)
+            page.click("#send")
+            page.wait_for_selector("#refs article", timeout=120000)
+            assert "DeepETA" in page.locator("#refs article a").nth(1).inner_text()
+            page.evaluate(
+                "window.scrollTo({top:document.querySelector('#output').offsetTop-62,behavior:'instant'})"
+            )
+            page.locator("#recording-pointer").evaluate("e=>e.remove()")
+            page.screenshot(path=temp / "guide-search.png", scale="css")
         page.set_viewport_size({"width": 375, "height": 812})
         assert page.evaluate("document.body.scrollWidth <= innerWidth")
         assert not errors, errors
         browser.close()
-        for name in ("Демо.mp4", "preview.png", "guide-search.png"):
+        for name in outputs:
             staged = MEDIA / f"capture.tmp.{name}"
             shutil.copyfile(temp / name, staged)
             staged.replace(MEDIA / name)

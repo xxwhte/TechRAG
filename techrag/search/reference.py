@@ -3,7 +3,7 @@
 import re
 from collections import defaultdict
 
-from techrag.manuals import CORE, MANUALS
+from techrag.manuals import MANUALS
 from techrag.search.definitions import definition_query
 from techrag.search.intents import patterns
 from techrag.search.retrieval import Retriever, diverse
@@ -22,7 +22,8 @@ PYTHON_TYPES = {"список": "lists", "кортеж": "tuples", "словар
 
 def lookup_text(query):
     """Keep names of outer calls, without interpreting arguments as search terms."""
-    text = query.lower()
+    # Match hyphenated package names before tokenization splits off "scikit".
+    text = re.sub(r"\bscikit-(image|learn)\b", r"sk\1", query.lower())
     result = []
     depth = 0
     for i, char in enumerate(text):
@@ -61,7 +62,9 @@ class ReferenceRetriever(Retriever):
         self.by_source = defaultdict(set)
         self.passages = defaultdict(list)
         self.modules = defaultdict(set)
+        self.namespaces = defaultdict(set)
         self.type_sections = {}
+        self.pandas_methods = defaultdict(set)
         targets = defaultdict(set)
         for url, source in db.execute("SELECT url,source FROM metadata"):
             self.by_source[source].add(url)
@@ -74,6 +77,17 @@ class ReferenceRetriever(Retriever):
             if any(part in url for part in ("/whatsnew/", "/whats_new/", "/release/")):
                 continue
             anchor = url.partition("#")[2]
+            if url in self.by_source["pandas"]:
+                for owner in ("series", "dataframe"):
+                    if anchor.lower().startswith(f"pandas.{owner}."):
+                        self.pandas_methods[owner].add(url)
+            # A package path can describe the search area rather than a callable.
+            if SYMBOL.fullmatch(anchor.lower()):
+                parts = anchor.split(".")
+                for end in range(2, len(parts)):
+                    if not parts[end - 1].islower():
+                        break
+                    self.namespaces[".".join(parts[:end])].add(url)
             if url in self.by_source["python"] and "/library/stdtypes.html#" in url:
                 self.type_sections[anchor] = url
             targets[anchor].add(url)
@@ -100,7 +114,11 @@ class ReferenceRetriever(Retriever):
                 continue
             prefix, dot, suffix = token.partition(".")
             name = PREFIXES.get(prefix, prefix) + dot + suffix if dot else token
-            if not explicit and (token in CONTEXT or token in ALIASES) and query.lower().strip() != token:
+            if (
+                not explicit
+                and (len(token) == 1 or token in CONTEXT or token in ALIASES)
+                and query.lower().strip() != token
+            ):
                 continue
             urls = self.names.get(name, set())
             if not urls and dot:
@@ -112,6 +130,13 @@ class ReferenceRetriever(Retriever):
             spelling = {url for url in exact if self.first[url]["title"] in query}
             found.update(spelling or exact or urls)
         return found
+
+    def namespace(self, name):
+        prefix, _, suffix = name.partition(".")
+        key = PREFIXES.get(prefix, prefix) + "." + suffix
+        if key in self.names:
+            return None
+        return self.namespaces.get(key)
 
     def resolve(self, query, allowed):
         definition = definition_query(query)
@@ -128,17 +153,39 @@ class ReferenceRetriever(Retriever):
         explicit_words = set(analyze(text).split())
         requested = {ALIASES[word] for word in explicit_words if word in ALIASES}
         requested.update(words & {"python", "pandas"})
-        # A specific library takes priority over generic words like "Python" or "DataFrame".
-        libraries = requested - set(CORE)
-        if libraries:
-            requested = libraries
-        if len(requested) == 1:
-            source = self.by_source[requested.pop()]
+        # A conversion may involve two libraries. Keep both, but never widen a user filter.
+        if len(requested) > 1:
+            requested.discard("python")
+        if requested:
+            source = (
+                self.by_source[next(iter(requested))]
+                if len(requested) == 1
+                else set().union(*(self.by_source[s] for s in requested))
+            )
             allowed = source if allowed is None else allowed & source
         tokens = SYMBOL.findall(text)
         calls = re.findall(rf"(?<![\w.])({SYMBOL.pattern})\s*\(", text)
         qualified = [name for name in tokens if "." in name]
+        if not calls and qualified and re.search("[а-яё]", text):
+            spaces = [self.namespace(name) for name in qualified]
+            if all(spaces):
+                scope = set().union(*spaces)
+                allowed = scope if allowed is None else allowed & scope
+                tokens = [name for name in tokens if name not in qualified]
+                qualified = []
         explicit = bool(calls or qualified)
+        owners = set(tokens) & {"series", "dataframe", "df"}
+        if "df" in owners:
+            owners.discard("df")
+            owners.add("dataframe")
+        # Preserve the requested receiver through lexical search, hints and BGE.
+        owner = None
+        if not explicit and len(owners) == 1 and (not requested or requested == {"pandas"}):
+            owner = next(iter(owners))
+            other = "dataframe" if owner == "series" else "series"
+            candidates = self.by_source["pandas"] - self.pandas_methods[other]
+            if candidates:
+                allowed = candidates if allowed is None else allowed & candidates
         tokens = calls or qualified or tokens
         matches = self.symbols(query, words, tokens, explicit)
         if explicit and (matches or any(t.partition(".")[0] in ALIASES and "." in t for t in tokens)):
@@ -147,6 +194,15 @@ class ReferenceRetriever(Retriever):
         for urls, groups in self.rules:
             if urls and all(words & group for group in groups):
                 compatible = urls if allowed is None else urls & allowed
+                if owner and not compatible:
+                    compatible = set()
+                    for url in urls:
+                        anchor = url.partition("#")[2].lower()
+                        if anchor.startswith(("pandas.dataframe.", "pandas.series.")):
+                            key = f"pandas.{owner}.{anchor.split('.', 2)[2]}"
+                            compatible.update(self.names.get(key, set()) & self.pandas_methods[owner])
+                    if allowed is not None:
+                        compatible &= allowed
                 if compatible:
                     scored[len(groups)].update(compatible)
         if scored:
@@ -156,8 +212,11 @@ class ReferenceRetriever(Retriever):
             if words & {"csv", "excel", "parquet", "sql"} and targets & self.by_source["pandas"]:
                 targets = targets & self.by_source["pandas"]
             return targets, allowed, "terms"
-        if matches:
-            return matches if allowed is None else matches & allowed, allowed, "identifier"
+        # A word in a sentence can be the name of an unrelated API outside the selected source.
+        # A standalone identifier must still respect the caller's filter.
+        compatible = matches if allowed is None else matches & allowed
+        if compatible or (matches and text.strip() in tokens):
+            return compatible, allowed, "identifier"
         modules = self.modules.get(query.lower().strip())
         if modules:
             return modules if allowed is None else modules & allowed, allowed, "module"
@@ -221,6 +280,28 @@ class ReferenceRetriever(Retriever):
             title_terms = set(analyze(hit["title"]).split()) - {"pandas", "dataframe", "series"}
             hit["score"] *= 1 + 0.35 * len(title_terms.intersection(english))
         return diverse(sorted(hits, key=lambda x: -x["score"]), k)
+
+
+def alignment_context(question, hits):
+    """Space added on the right means left alignment, and vice versa."""
+    text = question.casefold()
+    if not re.search(r"\b(?:дополн\w*|заполн\w*|добав\w*|добить|отступ\w*|padding|pad)\b", text):
+        return []
+    if not re.search(r"\b(?:строк\w*|пробел\w*|символ\w*|string|spaces?)\b", text):
+        return []
+    left = bool(re.search(r"\b(?:слева|left)\b", text))
+    right = bool(re.search(r"\b(?:справа|right)\b", text))
+    if left == right:
+        return []
+    wanted = "right" if left else "left"
+    matched = []
+    for hit in hits[:5]:
+        description = hit["body"][:500].casefold()
+        if re.search(r"\b(?:padding|padded)\b", description) and re.search(
+            rf"\b{wanted}[ -](?:justified|aligned)\b", description
+        ):
+            matched.append(hit)
+    return matched[:3]
 
 
 def reference_quotes(sources):

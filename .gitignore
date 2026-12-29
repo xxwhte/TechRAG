@@ -1,6 +1,7 @@
 .venv/
 .tools/
 .ipynb_checkpoints/
+/notebooks/
 __pycache__/
 .env
 data/

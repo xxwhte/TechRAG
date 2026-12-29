@@ -17,6 +17,7 @@ COMMANDS = {
     "audit": ("techrag.ingest.audit", "Проверить БД и индексы"),
     "activate": ("techrag.ingest.activate", "Сохранить резервную копию и подключить корпус"),
     "semantic": ("techrag.search.bge", "Индекс BGE-M3 по началу каждой статьи"),
+    "docs-bge": ("techrag.search.manual_bge", "Индекс BGE-M3 для глубокого поиска по документации"),
     "index": ("techrag.search.index", "Проверить и при необходимости обновить индексы"),
 }
 

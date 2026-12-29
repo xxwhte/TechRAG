@@ -1,0 +1,1827 @@
+{
+  "sha256": "6e471651e530a19c5e74aed1fca958bffb21becc76e362b86697d59b57d985cb",
+  "prompts": "e2d0be71ec069d2cf04bd41156672bcacb614b2a8a203f175e450396cd4521e7",
+  "rows": [
+    {
+      "id": 1,
+      "names": [
+        "re.findall",
+        "re.fullmatch",
+        "pandas.core.strings.StringMethods.str.isalpha",
+        "pandas.core.strings.StringMethods.str.isascii"
+      ],
+      "english": "How to check if a Python string contains only letters, including Cyrillic?",
+      "ms": 10370.87
+    },
+    {
+      "id": 2,
+      "names": [
+        "pandas.core.strings.StringMethods.lstrip",
+        "str.lstrip"
+      ],
+      "english": "How to remove whitespace characters only from the left side of a string in Python?",
+      "ms": 1299.31
+    },
+    {
+      "id": 3,
+      "names": [
+        "pandas.core.strings.Strings.contains_nonascii",
+        "re.search",
+        "numpy.char.isnan",
+        "str.isprintable"
+      ],
+      "english": "How to check if a Python string contains non-printable characters?",
+      "ms": 767.62
+    },
+    {
+      "id": 4,
+      "names": [
+        "numpy.core.defchararray.findobj",
+        "findstr",
+        "rfind"
+      ],
+      "english": "In Python, how to find the position of the last occurrence of a substring, returning -1 if it does not exist?",
+      "ms": 1389.83
+    },
+    {
+      "id": 5,
+      "names": [
+        "numpy.split",
+        "splitlines"
+      ],
+      "english": "How to split a string from right to left into at most two parts in Python?",
+      "ms": 544.77
+    },
+    {
+      "id": 6,
+      "names": [
+        "pandas.core.strings.StringMethods.str_checkpoints",
+        "pandas.core.strings.StringMethods.str_isalpha",
+        "pandas.core.strings.StringMethods.str_isnumeric"
+      ],
+      "english": "Check if a string in Python contains only letters and digits, excluding punctuation marks.",
+      "ms": 1156.01
+    },
+    {
+      "id": 7,
+      "names": [
+        "pandas.core.strings.StringMethods.capitalize",
+        "str.title",
+        "str.capitalize"
+      ],
+      "english": "How to capitalize each word in a string in Python?",
+      "ms": 755.99
+    },
+    {
+      "id": 8,
+      "names": [
+        "numpy.str.encode.errors",
+        "errors"
+      ],
+      "english": "What is the purpose of the errors parameter in Python's str.encode() method?",
+      "ms": 534.23
+    },
+    {
+      "id": 9,
+      "names": [
+        "numpy.pad",
+        "str.rjust"
+      ],
+      "english": "How to pad a string on the right with spaces to a fixed length in Python?",
+      "ms": 517.77
+    },
+    {
+      "id": 10,
+      "names": [
+        "pandas.DataFrame.empty",
+        "str.isspace",
+        "pandas.Series.empty"
+      ],
+      "english": "Does a string consist entirely of whitespace characters in Python?",
+      "ms": 685.14
+    },
+    {
+      "id": 11,
+      "names": [
+        "pandas.core.groupby.SeriesGroupBy.transform",
+        "numpy.accumulate",
+        "numpy.ndarray.cumsum",
+        "iterable.iterator.__next__"
+      ],
+      "english": "Iterator of intermediate results of adding numbers in Python",
+      "ms": 716.07
+    },
+    {
+      "id": 12,
+      "names": [
+        "itertools.combinations_with_replacement"
+      ],
+      "english": "How to get combinations with repetition in itertools where the order within the pair is not important?",
+      "ms": 705.31
+    },
+    {
+      "id": 13,
+      "names": [
+        "pandas.core.indexes.base.IndexSlice",
+        "next",
+        "pandas.DataFrame.query",
+        "pandas.DataFrame.dropna"
+      ],
+      "english": "How to skip initial elements of a Python iterator while a condition is true?",
+      "ms": 738.93
+    },
+    {
+      "id": 14,
+      "names": [
+        "pandas.core.groupby.SeriesGroupBy.transform",
+        "pandas.DataFrame.merge_asof",
+        "pandas.DataFrame.where",
+        "pandas.DataFrame.mask"
+      ],
+      "english": "How to filter one iterator in Python based on values from another that contains zeros and ones?",
+      "ms": 921.61
+    },
+    {
+      "id": 15,
+      "names": [
+        "pandas.core.indexes.base.Index.__iter__",
+        "pandas.core.series.Series.__iter__",
+        "python.iterable.__iter__"
+      ],
+      "english": "How many times can the same object be yielded through a Python iterator?",
+      "ms": 823.33
+    },
+    {
+      "id": 16,
+      "names": [
+        "property",
+        "classmethod",
+        "__init__"
+      ],
+      "english": "How to convert a class method into a computed property that is calculated once per instance?",
+      "ms": 652.49
+    },
+    {
+      "id": 17,
+      "names": [
+        "numpy.core._methods._wrap_function"
+      ],
+      "english": "How to preserve the original function's name and description in a Python decorator?",
+      "ms": 788.84
+    },
+    {
+      "id": 18,
+      "names": [],
+      "english": "Can the other comparison operations in Python be automatically derived from equality and one other comparison?",
+      "ms": 488.82
+    },
+    {
+      "id": 19,
+      "names": [
+        "pathlib.Path.stem"
+      ],
+      "english": "How to get the filename without the last extension in pathlib?",
+      "ms": 510.41
+    },
+    {
+      "id": 20,
+      "names": [
+        "pathlib.Path.touch",
+        "pathlib.Path.exists",
+        "pathlib.Path.is_file"
+      ],
+      "english": "How does exist_ok work in pathlib.Path.touch()?",
+      "ms": 653.99
+    },
+    {
+      "id": 21,
+      "names": [
+        "pathlib.Path.home"
+      ],
+      "english": "How to get the home directory of the current user in pathlib?",
+      "ms": 565.35
+    },
+    {
+      "id": 22,
+      "names": [
+        "pathlib.Path.is_symlink"
+      ],
+      "english": "How to check if a path points to a symbolic link using pathlib in Python?",
+      "ms": 676.85
+    },
+    {
+      "id": 23,
+      "names": [
+        "re.IGNORECASE",
+        "re.DOTALL"
+      ],
+      "english": "python flag for regular expression to make dot match newlines",
+      "ms": 529.12
+    },
+    {
+      "id": 24,
+      "names": [
+        "re.findall",
+        "re.split"
+      ],
+      "english": "Split text using regular expression in Python",
+      "ms": 383.11
+    },
+    {
+      "id": 25,
+      "names": [
+        "re.IGNORECASE"
+      ],
+      "english": "Which flag in the re module disables case sensitivity?",
+      "ms": 506.31
+    },
+    {
+      "id": 26,
+      "names": [
+        "torch.utils.data.ConcatenationHandler",
+        "heapq.merge"
+      ],
+      "english": "How to lazily merge several already sorted sequences into one in Python?",
+      "ms": 560.82
+    },
+    {
+      "id": 27,
+      "names": [
+        "shutil.copytree"
+      ],
+      "english": "How to copy an entire directory tree in Python?",
+      "ms": 447.34
+    },
+    {
+      "id": 28,
+      "names": [
+        "psutil.disk_usage"
+      ],
+      "english": "How to check the remaining disk space in Python?",
+      "ms": 461.43
+    },
+    {
+      "id": 29,
+      "names": [
+        "pathlib.Path.cwd",
+        "pathlib.PurePath.cwd"
+      ],
+      "english": "How to get the current working directory as a Path object in Python using pathlib?",
+      "ms": 592.39
+    },
+    {
+      "id": 30,
+      "names": [
+        "timeit.timeit"
+      ],
+      "english": "Which Python timer counter is suitable for measuring a short code segment?",
+      "ms": 498.87
+    },
+    {
+      "id": 31,
+      "names": [
+        "pandas.core.groupby.SeriesGroupBy.transform",
+        "groupby",
+        "pandas.DataFrame.groupby",
+        "pandas.core.groupby.SeriesGroupBy"
+      ],
+      "english": "How to merge consecutive identical elements from a Python iterator into groups?",
+      "ms": 728.25
+    },
+    {
+      "id": 32,
+      "names": [
+        "bisect.insort_left",
+        "pandas.core.indexes.base.Index.insert",
+        "list.insert"
+      ],
+      "english": "How to insert a number into a sorted list in Python before all equal elements?",
+      "ms": 786.66
+    },
+    {
+      "id": 33,
+      "names": [
+        "pandas.DataFrame.head",
+        "heapq.nsmallest",
+        "pandas.core.groupby.SeriesGroupBy.transform",
+        "pandas.DataFrame.sort_values"
+      ],
+      "english": "How to select the five smallest values from a stream using the standard library in Python?",
+      "ms": 848.5
+    },
+    {
+      "id": 34,
+      "names": [
+        "asyncio.Lock",
+        "asyncio.Event"
+      ],
+      "english": "How to prevent two coroutines from entering the critical section simultaneously in asyncio?",
+      "ms": 595.13
+    },
+    {
+      "id": 35,
+      "names": [
+        "asyncio.TaskGroup"
+      ],
+      "english": "Why is the asyncio.TaskGroup context manager needed?",
+      "ms": 1369.78
+    },
+    {
+      "id": 36,
+      "names": [
+        "pandas.core.series.Series.str.cat",
+        "pandas.core.frame.DataFrame.rename",
+        "pandas.core.frame.DataFrame.columns"
+      ],
+      "english": "How to append the same suffix to all column names in pandas?",
+      "ms": 811.43
+    },
+    {
+      "id": 37,
+      "names": [
+        "pandas.core.groupby.SeriesGroupBy.transform",
+        "pandas.DataFrame.min",
+        "pandas.core.groupby.SeriesGroupBy.min"
+      ],
+      "english": "pandas find row labels with minimum values in each column",
+      "ms": 773.18
+    },
+    {
+      "id": 38,
+      "names": [
+        "pandas.DataFrame.insert",
+        "pandas.DataFrame.loc",
+        "pandas.DataFrame.columns"
+      ],
+      "english": "How to add a new column to a specific position in a data frame?",
+      "ms": 700.76
+    },
+    {
+      "id": 39,
+      "names": [
+        "pandas.DataFrame.loc",
+        "pandas.DataFrame.try_catch",
+        "pandas.DataFrame.get",
+        "pandas.DataFrame.try_get"
+      ],
+      "english": "How to retrieve a column from pandas by name and return its value if the column does not exist?",
+      "ms": 991.54
+    },
+    {
+      "id": 40,
+      "names": [
+        "pandas.DataFrame.iteritems",
+        "pandas.DataFrame.items"
+      ],
+      "english": "How to iterate over rows of a DataFrame in pairs of index and series?",
+      "ms": 727.26
+    },
+    {
+      "id": 41,
+      "names": [
+        "pandas.to_datetime",
+        "pandas.resample",
+        "pandas.DataFrame.asfreq"
+      ],
+      "english": "How to change the frequency of a time series in pandas without aggregation?",
+      "ms": 738.46
+    },
+    {
+      "id": 42,
+      "names": [
+        "pandas.DataFrame.loc",
+        "pandas.DataFrame.time",
+        "pandas.core.indexes.datetimes.DatetimeIndex.hour"
+      ],
+      "english": "How to keep observations for all days exactly at nine o'clock in pandas?",
+      "ms": 927.71
+    },
+    {
+      "id": 43,
+      "names": [
+        "pandas.core.frame.DataFrame.empty",
+        "pandas.DataFrame.empty"
+      ],
+      "english": "When does pandas.DataFrame.empty return True?",
+      "ms": 447.7
+    },
+    {
+      "id": 44,
+      "names": [
+        "pandas.DataFrame.shape",
+        "pandas.DataFrame.size",
+        "pandas.DataFrame.__len__"
+      ],
+      "english": "how to get a single number equal to the total number of cells in a pandas dataframe",
+      "ms": 818.3
+    },
+    {
+      "id": 45,
+      "names": [
+        "pandas.core.frame.DataFrame.dtypes",
+        "pandas.DataFrame.dtypes",
+        "pandas.core.frame.DataFrame.info",
+        "pandas.core.tools.datetimes.pandas_to_datetime"
+      ],
+      "english": "How to view the data types of each column in pandas?",
+      "ms": 837.4
+    },
+    {
+      "id": 46,
+      "names": [
+        "pandas.DataFrame.rolling",
+        "pandas.DataFrame.cummax",
+        "pandas.DataFrame.rolling.min",
+        "pandas.DataFrame.rolling.max"
+      ],
+      "english": "Pandas cumulative maximum by columns",
+      "ms": 625.19
+    },
+    {
+      "id": 47,
+      "names": [
+        "pandas.core.indexes.base.Index.name",
+        "pandas.DataFrame.set_index",
+        "pandas.Index.name"
+      ],
+      "english": "How to change the name of the index in pandas?",
+      "ms": 728.98
+    },
+    {
+      "id": 48,
+      "names": [
+        "pandas.DataFrame.reorder_levels",
+        "pandas.DataFrame.swapaxes",
+        "pandas.DataFrame.set_index",
+        "pandas.core.indexes.multi.MultiIndex.reorder_levels"
+      ],
+      "english": "How to reorder levels of a multi-index DataFrame in pandas in arbitrary order?",
+      "ms": 940.76
+    },
+    {
+      "id": 49,
+      "names": [
+        "pandas.core.indexes.range.RangeIndex.get_loc",
+        "pandas.DataFrame.last_valid_index"
+      ],
+      "english": "Find the index of the last non-empty row in pandas",
+      "ms": 796.24
+    },
+    {
+      "id": 50,
+      "names": [
+        "pandas.DataFrame.to_feather"
+      ],
+      "english": "How to save a pandas DataFrame in Feather format?",
+      "ms": 519.86
+    },
+    {
+      "id": 51,
+      "names": [
+        "pandas.DataFrame.to_xml",
+        "pandas.xml.xml.etree.ElementTree.Element.write",
+        "pandas.core.xml.xml.etree.ElementTree.XMLParser.feed"
+      ],
+      "english": "Export pandas table data to XML",
+      "ms": 792.95
+    },
+    {
+      "id": 52,
+      "names": [
+        "pandas.DataFrame.round",
+        "pandas.core.tools.datetimes.to_datetime",
+        "pandas.DataFrame.apply"
+      ],
+      "english": "How to set different rounding precisions for each column in pandas?",
+      "ms": 727.64
+    },
+    {
+      "id": 53,
+      "names": [
+        "pandas.DataFrame.prod",
+        "pandas.Series.prod",
+        "pandas.core.resample.Resampler.prod"
+      ],
+      "english": "How to multiply values in each column of a pandas DataFrame?",
+      "ms": 719.06
+    },
+    {
+      "id": 54,
+      "names": [
+        "pandas.core.groupby.SeriesGroupBy.transform",
+        "pandas.Series.mode",
+        "pandas.DataFrame.mode",
+        "pandas.core.groupby.SeriesGroupBy.apply"
+      ],
+      "english": "What are the most common values in each column of a pandas DataFrame?",
+      "ms": 805.18
+    },
+    {
+      "id": 55,
+      "names": [
+        "pandas.core.groupby.SeriesGroupBy.transform",
+        "pandas.DataFrame.skew",
+        "pandas.core.groupby.SeriesGroupBy.skew"
+      ],
+      "english": "How to measure skewness of distribution across columns of a data frame?",
+      "ms": 819.48
+    },
+    {
+      "id": 56,
+      "names": [
+        "pandas.DataFrame.sem",
+        "pandas.core.groupby.SeriesGroupBy.transform",
+        "pandas.DataFrame.fillna"
+      ],
+      "english": "What does pandas.DataFrame.sem() calculate?",
+      "ms": 663.19
+    },
+    {
+      "id": 57,
+      "names": [
+        "pandas.DataFrame.set_index",
+        "pandas.DatetimeIndex.tz_localize",
+        "pandas.core.indexes.base.Index.set_name",
+        "pandas.DataFrame.index.set_name"
+      ],
+      "english": "How to set the timezone for a pandas index that hasn't been assigned yet?",
+      "ms": 907.54
+    },
+    {
+      "id": 58,
+      "names": [
+        "pandas.core.groupby.SeriesGroupBy.transform",
+        "pandas.DataFrame.loc",
+        "pandas.DataFrame.apply"
+      ],
+      "english": "How to convert an already localized index of a DataFrame from one time zone to another?",
+      "ms": 844.66
+    },
+    {
+      "id": 59,
+      "names": [
+        "pandas.DataFrame.loc",
+        "pandas.core.indexes.base.IndexSlice",
+        "pandas.DataFrame.at"
+      ],
+      "english": "How to extract a table slice by selected index level in pandas?",
+      "ms": 710.55
+    },
+    {
+      "id": 60,
+      "names": [
+        "pandas.DataFrame",
+        "pandas.DataFrame.from_dict",
+        "pandas.DataFrame.from_records"
+      ],
+      "english": "Create a pandas DataFrame from a list of records with named fields",
+      "ms": 713.84
+    },
+    {
+      "id": 61,
+      "names": [
+        "pandas.DataFrame.iloc",
+        "pandas.DataFrame.loc"
+      ],
+      "english": "How to replace a column in pandas by ordinal position if column names are repeated?",
+      "ms": 1038.87
+    },
+    {
+      "id": 62,
+      "names": [
+        "pandas.core.groupby.SeriesGroupBy.transform",
+        "pandas.DataFrame.count",
+        "pandas.DataFrame.notna"
+      ],
+      "english": "I want to calculate the number of non-empty cells for each column in pandas.",
+      "ms": 788.2
+    },
+    {
+      "id": 63,
+      "names": [
+        "pandas.core.groupby.SeriesGroupBy.transform",
+        "pandas.DataFrame.columns",
+        "pandas.DataFrame.apply",
+        "pandas.core.strings.StringMethods.strptime"
+      ],
+      "english": "How do you compute a string expression over column names in the data frame?",
+      "ms": 879.39
+    },
+    {
+      "id": 64,
+      "names": [
+        "pandas.core.groupby.SeriesGroupBy.transform",
+        "pandas.DataFrame.dot",
+        "pandas.core.indexes.base.IndexDatatype.dot"
+      ],
+      "english": "How are the labels aligned in pandas.DataFrame.dot()?",
+      "ms": 910.91
+    },
+    {
+      "id": 65,
+      "names": [
+        "pandas.DataFrame.to_pickle"
+      ],
+      "english": "How to serialize a pandas DataFrame to pickle?",
+      "ms": 487.75
+    },
+    {
+      "id": 66,
+      "names": [
+        "numpy.core.multiarray._internal._count_nonzero",
+        "numpy.count_nonzero"
+      ],
+      "english": "How to count the number of non-zero elements in a NumPy array?",
+      "ms": 686.15
+    },
+    {
+      "id": 67,
+      "names": [
+        "numpy.clip"
+      ],
+      "english": "How to clamp each element of a NumPy array between a lower and upper bound while preserving the array's shape?",
+      "ms": 667.77
+    },
+    {
+      "id": 68,
+      "names": [
+        "numpy.ndarray.ptp",
+        "numpy.ptp"
+      ],
+      "english": "Find the range of values in a NumPy array",
+      "ms": 443.83
+    },
+    {
+      "id": 69,
+      "names": [
+        "numpy.ndarray.min",
+        "numpy.argmin"
+      ],
+      "english": "Where is the minimum element of an array located in NumPy?",
+      "ms": 468.79
+    },
+    {
+      "id": 70,
+      "names": [
+        "numpy.nanmedian",
+        "numpy.median"
+      ],
+      "english": "How to find the median in NumPy while ignoring NaN values?",
+      "ms": 537.54
+    },
+    {
+      "id": 71,
+      "names": [
+        "numpy.nanargmax"
+      ],
+      "english": "Need to find the index of the maximum element in NumPy while skipping NaN values.",
+      "ms": 555.82
+    },
+    {
+      "id": 72,
+      "names": [
+        "numpy.ndarray.diagonal",
+        "numpy.diagflat"
+      ],
+      "english": "How to fill the main diagonal in-place with numpy?",
+      "ms": 460.67
+    },
+    {
+      "id": 73,
+      "names": [
+        "numpy.triangular_matrix_mask"
+      ],
+      "english": "How to keep only the lower triangle of a NumPy matrix?",
+      "ms": 555.03
+    },
+    {
+      "id": 74,
+      "names": [
+        "numpy.trace.linalg.Trace.offset",
+        "numpy.trace"
+      ],
+      "english": "How does the offset parameter work in numpy.trace()?",
+      "ms": 900.58
+    },
+    {
+      "id": 75,
+      "names": [
+        "numpy.transpose"
+      ],
+      "english": "How to swap two axes in a NumPy array?",
+      "ms": 412.7
+    },
+    {
+      "id": 76,
+      "names": [
+        "numpy.rot90"
+      ],
+      "english": "How to rotate a NumPy matrix by 90 degrees?",
+      "ms": 534.62
+    },
+    {
+      "id": 77,
+      "names": [
+        "numpy.ndarray.swapaxes",
+        "numpy.flipud"
+      ],
+      "english": "How to mirror the order of columns in NumPy?",
+      "ms": 438.08
+    },
+    {
+      "id": 78,
+      "names": [
+        "numpy.unravel_index"
+      ],
+      "english": "How to convert a flat index to multidimensional coordinates in numpy?",
+      "ms": 513.54
+    },
+    {
+      "id": 79,
+      "names": [],
+      "english": "How to get the index in a one-dimensional representation from a set of coordinates in NumPy?",
+      "ms": 579.81
+    },
+    {
+      "id": 80,
+      "names": [
+        "numpy.intersect1d",
+        "numpy.sort",
+        "numpy.unique"
+      ],
+      "english": "How to find the sorted intersection of two NumPy arrays?",
+      "ms": 591.47
+    },
+    {
+      "id": 81,
+      "names": [
+        "numpy.unique",
+        "numpy.setdiff1d"
+      ],
+      "english": "Get unique elements from the first NumPy array that are not present in the second array.",
+      "ms": 584.55
+    },
+    {
+      "id": 82,
+      "names": [
+        "numpy.ndarray.reshape"
+      ],
+      "english": "How to compute the common compatible shape from multiple shape tuples in NumPy?",
+      "ms": 545.55
+    },
+    {
+      "id": 83,
+      "names": [
+        "dtype"
+      ],
+      "english": "How are columns selected in numpy.loadtxt?",
+      "ms": 412.62
+    },
+    {
+      "id": 84,
+      "names": [
+        "numpy.frombuffer"
+      ],
+      "english": "How to read bytes as an array without copying in NumPy?",
+      "ms": 461.15
+    },
+    {
+      "id": 85,
+      "names": [
+        "numpy.savetxt"
+      ],
+      "english": "Export a two-dimensional NumPy array to a text file",
+      "ms": 408.01
+    },
+    {
+      "id": 86,
+      "names": [
+        "numpy.savez_compressed"
+      ],
+      "english": "Save multiple named NumPy arrays into one compressed archive",
+      "ms": 476.71
+    },
+    {
+      "id": 87,
+      "names": [
+        "numpy.isfinite",
+        "numpy.isnans",
+        "numpy.isinf"
+      ],
+      "english": "How to distinguish finite numbers from infinity and NaN in NumPy?",
+      "ms": 626.66
+    },
+    {
+      "id": 88,
+      "names": [
+        "numpy.average"
+      ],
+      "english": "How to calculate a weighted average in NumPy?",
+      "ms": 390.54
+    },
+    {
+      "id": 89,
+      "names": [
+        "numpy.correlate",
+        "numpy.corrcoef"
+      ],
+      "english": "Needed Pearson correlation coefficient matrix using NumPy.",
+      "ms": 491.66
+    },
+    {
+      "id": 90,
+      "names": [
+        "numpy.histogram2d"
+      ],
+      "english": "How to create a 2D histogram for two variables in NumPy?",
+      "ms": 533.54
+    },
+    {
+      "id": 91,
+      "names": [
+        "numpy.log1p"
+      ],
+      "english": "How to accurately compute the natural logarithm of 1 plus a very small number in numpy?",
+      "ms": 632.79
+    },
+    {
+      "id": 92,
+      "names": [
+        "numpy.busday_count"
+      ],
+      "english": "How to calculate working days between dates in NumPy?",
+      "ms": 466.93
+    },
+    {
+      "id": 93,
+      "names": [
+        "numpy.errstate.warning",
+        "numpy.errstate"
+      ],
+      "english": "Can numpy.errstate temporarily disable warnings?",
+      "ms": 399.06
+    },
+    {
+      "id": 94,
+      "names": [
+        "sklearn.preprocessing.MaxAbsScaler"
+      ],
+      "english": "How to scale sparse features by maximum modulus in sklearn without centering?",
+      "ms": 681.7
+    },
+    {
+      "id": 95,
+      "names": [
+        "sklearn.preprocessing.KBinsDiscretizer"
+      ],
+      "english": "How to discretize continuous features into intervals in sklearn using a transformer?",
+      "ms": 715.24
+    },
+    {
+      "id": 96,
+      "names": [
+        "sklearn.preprocessing.LabelEncoder",
+        "sklearn.preprocessing.LabelEncoder.fit_transform"
+      ],
+      "english": "How to encode categories in sklearn using the target variable?",
+      "ms": 533.6
+    },
+    {
+      "id": 97,
+      "names": [
+        "sklearn.preprocessing.PowerTransformer"
+      ],
+      "english": "How to approximate the distribution of a feature to normal using a power transformation in sklearn?",
+      "ms": 583.25
+    },
+    {
+      "id": 98,
+      "names": [
+        "sklearn.preprocessing.MinMaxScaler",
+        "StandardScaler"
+      ],
+      "english": "Which sklearn transformer replaces values with zeros and ones based on a threshold?",
+      "ms": 561.55
+    },
+    {
+      "id": 99,
+      "names": [
+        "sklearn.model_selection.GroupShuffleSplit",
+        "sklearn.model_selection.KFold",
+        "sklearn.model_selection.GroupKFold",
+        "sklearn.model_selection.StratifiedShuffleSplit"
+      ],
+      "english": "How to keep one integer group for validation on each iteration in sklearn?",
+      "ms": 873.09
+    },
+    {
+      "id": 100,
+      "names": [
+        "sklearn.model_selection.KFold",
+        "sklearn.model_selection.KFold.split",
+        "sklearn.model_selection.StratifiedKFold",
+        "sklearn.model_selection.LeaveOneOut"
+      ],
+      "english": "How to pass the fold numbering to sklearn?",
+      "ms": 896.48
+    },
+    {
+      "id": 101,
+      "names": [
+        "sklearn.model_selection.StratifiedKFold",
+        "sklearn.model_selection.StratifiedShuffleSplit",
+        "sklearn.model_selection.StratifiedKFold.get_n_splits"
+      ],
+      "english": "Repeat stratified cross-validation multiple times with different splits in sklearn",
+      "ms": 1067.96
+    },
+    {
+      "id": 102,
+      "names": [
+        "sklearn.model_selection.ParameterSampler",
+        "ParameterSampler",
+        "sklearn.model_selection.ParameterGrid",
+        "sklearn.model_selection.BaseSearchCV"
+      ],
+      "english": "How is random parameter selection implemented in sklearn.model_selection.ParameterSampler?",
+      "ms": 723.31
+    },
+    {
+      "id": 103,
+      "names": [
+        "sklearn.model_selection.cross_val_score",
+        "sklearn.metrics.accuracy_score"
+      ],
+      "english": "How to determine if a random guessing model is better than shuffling target labels in sklearn?",
+      "ms": 674.9
+    },
+    {
+      "id": 104,
+      "names": [
+        "sklearn.metrics.rand_score"
+      ],
+      "english": "How to measure the similarity between two clustering assignments in scikit-learn using the Rand index with adjustment for chance?",
+      "ms": 718.05
+    },
+    {
+      "id": 105,
+      "names": [
+        "sklearn.metrics.hamming_loss"
+      ],
+      "english": "what is the hamming distance ratio of misclassified labels in sklearn",
+      "ms": 542.51
+    },
+    {
+      "id": 106,
+      "names": [
+        "sklearn.metrics.BrierScoreLoss",
+        "sklearn.metrics.brier_score_difference"
+      ],
+      "english": "What is the Bayesian score for class probabilities in sklearn?",
+      "ms": 550.31
+    },
+    {
+      "id": 107,
+      "names": [
+        "sklearn.metrics.cohen_kappa_score",
+        "cohen_d"
+      ],
+      "english": "How to measure agreement between two experts using Cohen's kappa in sklearn?",
+      "ms": 560.58
+    },
+    {
+      "id": 108,
+      "names": [
+        "sklearn.metrics.precision_recall_fscore_plot",
+        "sklearn.metrics.average_precision_score"
+      ],
+      "english": "How to get the average accuracy across thresholds with weight by increase of precision in sklearn?",
+      "ms": 708.55
+    },
+    {
+      "id": 109,
+      "names": [
+        "sklearn.metrics.make_scorer",
+        "sklearn.metrics._base._check_metrics",
+        "sklearn.metrics.pairwise.pairwise_distances",
+        "sklearn.metrics.ranking.average_precision_score"
+      ],
+      "english": "How to list available metric names for model evaluation in sklearn?",
+      "ms": 942.1
+    },
+    {
+      "id": 110,
+      "names": [
+        "sklearn.decomposition.IndependentComponentAnalysis"
+      ],
+      "english": "How to extract independent components in sklearn?",
+      "ms": 560.08
+    },
+    {
+      "id": 111,
+      "names": [
+        "sklearn.decomposition.NMF"
+      ],
+      "english": "How to factorize a matrix into two non-negative factors using the sklearn library?",
+      "ms": 631.74
+    },
+    {
+      "id": 112,
+      "names": [
+        "sklearn.kernel_methods.RidgeClassifier"
+      ],
+      "english": "Nonlinear PCA with kernel in sklearn",
+      "ms": 491.75
+    },
+    {
+      "id": 113,
+      "names": [
+        "sklearn.cluster.SpectralClustering",
+        "spectral_clustering"
+      ],
+      "english": "How to run spectral clustering in sklearn?",
+      "ms": 479.93
+    },
+    {
+      "id": 114,
+      "names": [
+        "sklearn.cluster.Birch.threshold"
+      ],
+      "english": "What does threshold mean in sklearn.cluster.Birch?",
+      "ms": 1484.15
+    },
+    {
+      "id": 115,
+      "names": [
+        "sklearn.cluster.DBSCAN",
+        "cluster.KMeans"
+      ],
+      "english": "How to find density-based clustering in sklearn?",
+      "ms": 437.05
+    },
+    {
+      "id": 116,
+      "names": [
+        "torch.nn.modules.linear.Linear",
+        "torch.nn.functional.unfold"
+      ],
+      "english": "Which layer in PyTorch applies a one-dimensional convolution to a sequence?",
+      "ms": 597.33
+    },
+    {
+      "id": 117,
+      "names": [
+        "torch.nn.Conv3d",
+        "torch.utils.data.DataLoader",
+        "torch.nn.MaxPool3d"
+      ],
+      "english": "How to process volumetric data with 3D convolution in PyTorch?",
+      "ms": 788.15
+    },
+    {
+      "id": 118,
+      "names": [
+        "torch.nn.BatchNorm1d",
+        "torch.nn.BatchNorm1d.forward",
+        "torch.nn.Module",
+        "torch.nn.functional.batch_norm"
+      ],
+      "english": "How to use running_mean in torch.nn.BatchNorm1d?",
+      "ms": 677.25
+    },
+    {
+      "id": 119,
+      "names": [
+        "torch.nn.BCELoss"
+      ],
+      "english": "Where is the binary cross entropy module for precomputed probabilities after sigmoid in PyTorch?",
+      "ms": 702.13
+    },
+    {
+      "id": 120,
+      "names": [
+        "torch.nn.HuberLoss",
+        "HuberLoss"
+      ],
+      "english": "How to set the Huber loss function in PyTorch through a class?",
+      "ms": 544.09
+    },
+    {
+      "id": 121,
+      "names": [
+        "torch.nn.GRU",
+        "torch.nn.Module",
+        "torch.nn.Sequential"
+      ],
+      "english": "How to build a recurrent network with controlled GRU blocks using PyTorch?",
+      "ms": 728.01
+    },
+    {
+      "id": 122,
+      "names": [
+        "torch.nn.GELU"
+      ],
+      "english": "How to create a Gaussian linear activation module in PyTorch?",
+      "ms": 528.84
+    },
+    {
+      "id": 123,
+      "names": [
+        "torch.nn.Identity"
+      ],
+      "english": "How to add a layer to a PyTorch model that returns the input unchanged?",
+      "ms": 546.23
+    },
+    {
+      "id": 124,
+      "names": [
+        "torch.nn.modules.activation.ReLU",
+        "torch.nn.functional.dropout2d",
+        "torch.nn.modules.linear.Linear",
+        "torch.nn.modules.batchnorm.BatchNorm2d"
+      ],
+      "english": "How to randomly zero out entire channels of a 2D feature map during training in PyTorch?",
+      "ms": 1024.36
+    },
+    {
+      "id": 125,
+      "names": [
+        "torch.nn.MaxPool2d",
+        "torch.nn.functional.interpolate"
+      ],
+      "english": "How to get maxima in image regions for a predefined output size in PyTorch?",
+      "ms": 668.77
+    },
+    {
+      "id": 126,
+      "names": [
+        "torch.nn.CrossEntropyLoss",
+        "torch.nn.functional.cross_entropy"
+      ],
+      "english": "Needed module for loss in speech recognition without frame-level labeling in PyTorch",
+      "ms": 618.92
+    },
+    {
+      "id": 127,
+      "names": [
+        "torch.nn.Bilinear",
+        "torch.nn.functional.linear"
+      ],
+      "english": "How to apply bilinear transformation to two inputs in PyTorch",
+      "ms": 495.89
+    },
+    {
+      "id": 128,
+      "names": [
+        "torch.nn.functional.group_norm"
+      ],
+      "english": "What layer in PyTorch is used to shuffle channels between groups?",
+      "ms": 543.28
+    },
+    {
+      "id": 129,
+      "names": [
+        "torchvision.transforms.Normalize",
+        "torch.nn.functional.normalize"
+      ],
+      "english": "What normalization in PyTorch calculates statistics per image and channel separately?",
+      "ms": 585.27
+    },
+    {
+      "id": 130,
+      "names": [
+        "torch.nn.CosineEmbeddingLoss"
+      ],
+      "english": "How does margin affect torch.nn.CosineEmbeddingLoss?",
+      "ms": 576.79
+    },
+    {
+      "id": 131,
+      "names": [
+        "scipy.stats.boxcox"
+      ],
+      "english": "How to perform Box-Cox transformation in scipy?",
+      "ms": 482.16
+    },
+    {
+      "id": 132,
+      "names": [
+        "scipy.stats.combine_pvalues"
+      ],
+      "english": "How to combine significance levels of independent tests in scipy?",
+      "ms": 537.85
+    },
+    {
+      "id": 133,
+      "names": [
+        "scipy.stats.bartlett"
+      ],
+      "english": "How to test equality of variances using Bartlett's test in scipy?",
+      "ms": 609.67
+    },
+    {
+      "id": 134,
+      "names": [
+        "scipy.stats.angle_mean",
+        "scipy.spatial.distance.cosine"
+      ],
+      "english": "How to correctly average angles on a circle in scipy?",
+      "ms": 547.76
+    },
+    {
+      "id": 135,
+      "names": [
+        "scipy.stats.chisquare"
+      ],
+      "english": "How to check the agreement of frequencies with expected values using the chi-square criterion in scipy?",
+      "ms": 697.2
+    },
+    {
+      "id": 136,
+      "names": [
+        "scipy.stats.binom.loc"
+      ],
+      "english": "What is the purpose of the loc parameter in scipy.stats.binom?",
+      "ms": 880.57
+    },
+    {
+      "id": 137,
+      "names": [
+        "scipy.stats.mstats.median",
+        "scipy.stats.binned_statistic",
+        "scipy.stats.mstats.mquantiles",
+        "scipy.stats.mstats.mquantiles_with_missing"
+      ],
+      "english": "How to split observations into intervals and get the median of values in each using scipy?",
+      "ms": 942.18
+    },
+    {
+      "id": 138,
+      "names": [
+        "scipy.stats.entropy"
+      ],
+      "english": "How to calculate Shannon entropy for a discrete distribution in scipy?",
+      "ms": 543.56
+    },
+    {
+      "id": 139,
+      "names": [
+        "scipy.stats.brunnermuncchi_test"
+      ],
+      "english": "How to perform the non-parametric Brunner-Munzel test in scipy?",
+      "ms": 703.0
+    },
+    {
+      "id": 140,
+      "names": [
+        "scipy.stats.anderson_fullfisher",
+        "anderson_2006_1111"
+      ],
+      "english": "What function in scipy checks the distribution using the Anderson-Darling criterion?",
+      "ms": 707.32
+    },
+    {
+      "id": 141,
+      "names": [
+        "torchvision.transforms.CenterCrop"
+      ],
+      "english": "How to crop the central part of an image in torchvision based on a given size?",
+      "ms": 600.17
+    },
+    {
+      "id": 142,
+      "names": [
+        "torchvision.transforms.functional.crop",
+        "torchvision.transforms.functional.center_crop",
+        "torchvision.models.resnet.models.ResNet.alexnet"
+      ],
+      "english": "How to get four corner patches and the center of the image in torchvision?",
+      "ms": 828.67
+    },
+    {
+      "id": 143,
+      "names": [
+        "torchvision.transforms.GaussianBlur"
+      ],
+      "english": "How to perform Gaussian blur on an image using torchvision?",
+      "ms": 525.4
+    },
+    {
+      "id": 144,
+      "names": [
+        "torchvision.transforms.Compose",
+        "torchvision.transforms.ToTensor",
+        "torchvision.transforms.Normalize"
+      ],
+      "english": "I want to apply a whole chain of transformations with equal probability using torchvision.",
+      "ms": 719.81
+    },
+    {
+      "id": 145,
+      "names": [
+        "torchvision.transforms.Grayscale"
+      ],
+      "english": "How to convert a color image to grayscale in torchvision?",
+      "ms": 501.53
+    },
+    {
+      "id": 146,
+      "names": [
+        "xgboost.plotting.plot_importance",
+        "xgboost.plot_importance"
+      ],
+      "english": "How to plot feature importance in XGBoost",
+      "ms": 519.21
+    },
+    {
+      "id": 147,
+      "names": [
+        "xgboost.XGBRegressor",
+        "XGBoost.XGBRegressor"
+      ],
+      "english": "What is the class in XGBoost that trains a random forest for regression tasks?",
+      "ms": 604.97
+    },
+    {
+      "id": 148,
+      "names": [
+        "xgboost.trainable_options",
+        "xgboost.set_config",
+        "xgboost.trainable_options_set",
+        "xgboost.trainable_options_restore"
+      ],
+      "english": "How to temporarily change global settings in XGBoost and restore them after exiting the block?",
+      "ms": 936.41
+    },
+    {
+      "id": 149,
+      "names": [
+        "xgboost.to_graphviz"
+      ],
+      "english": "How to select a tree in xgboost.to_graphviz()?",
+      "ms": 536.3
+    },
+    {
+      "id": 150,
+      "names": [
+        "lightgbm.trainers.LGBMClassifier",
+        "lightgbm.trainable_objective_plot",
+        "lightgbm.trainers.LGBMRegressor",
+        "lightgbm.trainers.LGBMClassifier.callback_handler.CallbackHandler"
+      ],
+      "english": "How to display the metric curve over iterations in LightGBM?",
+      "ms": 998.86
+    },
+    {
+      "id": 151,
+      "names": [
+        "lightgbm.trainable_tree.get_tree_info"
+      ],
+      "english": "How to draw one tree from a trained LightGBM model?",
+      "ms": 892.11
+    },
+    {
+      "id": 152,
+      "names": [
+        "lightgbm.trainers.LGBMCallback"
+      ],
+      "english": "LightGBM callback for saving results to a dictionary",
+      "ms": 674.92
+    },
+    {
+      "id": 153,
+      "names": [
+        "lightgbm.trainers.LGBMCallback",
+        "lightgbm.trainers.LearnRateScheduler"
+      ],
+      "english": "How to change the learning rate after each iteration in LightGBM?",
+      "ms": 660.72
+    },
+    {
+      "id": 154,
+      "names": [
+        "optuna.study.Study.get_trials",
+        "optuna.study.Study.studies"
+      ],
+      "english": "How to get the names of all studies in the storage in Optuna?",
+      "ms": 630.15
+    },
+    {
+      "id": 155,
+      "names": [
+        "optuna.study.Study.set_storage"
+      ],
+      "english": "How to move a copy of an Optuna study to another storage?",
+      "ms": 510.64
+    },
+    {
+      "id": 156,
+      "names": [
+        "optuna.exceptions.TrialPruningException",
+        "OptunaException"
+      ],
+      "english": "Which exception in Optuna should be raised to prune a unsuccessful trial?",
+      "ms": 542.86
+    },
+    {
+      "id": 157,
+      "names": [
+        "optuna.study.DeleteStudy.delete_study",
+        "optuna.DeleteStudy.study_name"
+      ],
+      "english": "What parameters does optuna.delete_study take?",
+      "ms": 520.26
+    },
+    {
+      "id": 158,
+      "names": [
+        "imblearn.pipeline.Pipeline",
+        "imblearn.over_sampling.SMOTE",
+        "imblearn.compose.ColumnTransformer"
+      ],
+      "english": "How to synthesize a rare class in imblearn when some columns are numerical and others are categorical?",
+      "ms": 1863.82
+    },
+    {
+      "id": 159,
+      "names": [
+        "imblearn.pipeline.Pipeline"
+      ],
+      "english": "SMOTE for completely categorical data in imblearn",
+      "ms": 513.68
+    },
+    {
+      "id": 160,
+      "names": [
+        "imblearn.pipeline.Pipeline"
+      ],
+      "english": "How to remove Tomasi pairs at the class boundary in imblearn?",
+      "ms": 598.54
+    },
+    {
+      "id": 161,
+      "names": [
+        "imblearn.pipeline.make_pipeline",
+        "Imblearn.cluster.SpectralCoclustering",
+        "imblearn.over_sampling.SMOTE",
+        "imblearn.under_sampling.ClusterCentroids"
+      ],
+      "english": "How to reduce the large class in imblearn using cluster centers?",
+      "ms": 912.69
+    },
+    {
+      "id": 162,
+      "names": [
+        "shap.DeepExplainer",
+        "shap.deeplearn.explain"
+      ],
+      "english": "Which SHAP explanation is specifically designed for deep neural networks?",
+      "ms": 519.48
+    },
+    {
+      "id": 163,
+      "names": [
+        "shap.ExplanationStore",
+        "shap.ExplainableAIModel.explain",
+        "shap.TreeExplainer",
+        "shap.values"
+      ],
+      "english": "Explain linear model predictions using SHAP.",
+      "ms": 677.55
+    },
+    {
+      "id": 164,
+      "names": [
+        "shap.ExplanationRecorder",
+        "shap.permutation_importance"
+      ],
+      "english": "Which SHAP class evaluates feature contributions using permutations?",
+      "ms": 521.42
+    },
+    {
+      "id": 165,
+      "names": [
+        "shap.DeepExplainer",
+        "shap.values"
+      ],
+      "english": "How to precisely calculate feature values by exhaustive search in SHAP for a small number of features?",
+      "ms": 677.17
+    },
+    {
+      "id": 166,
+      "names": [],
+      "english": "How to get a dataset by name from the R package using statsmodels?",
+      "ms": 467.76
+    },
+    {
+      "id": 167,
+      "names": [
+        "statsmodels.datasets.base._get_cache_path",
+        "statsmodels.datasets.get_dataset_path"
+      ],
+      "english": "How to find the path to the cache for the statsmodels datasets?",
+      "ms": 658.8
+    },
+    {
+      "id": 168,
+      "names": [
+        "statsmodels.api.datasets.clear_cache"
+      ],
+      "english": "Where is the cache clearing for datasets described in statsmodels?",
+      "ms": 544.62
+    },
+    {
+      "id": 169,
+      "names": [
+        "statsmodels.datasets.webuse",
+        "statsmodels.datasets.webuse.load_data"
+      ],
+      "english": "What does statsmodels.datasets.webuse load?",
+      "ms": 508.9
+    },
+    {
+      "id": 170,
+      "names": [
+        "matplotlib.pylab.plot",
+        "matplotlib.pyplot.vlines",
+        "matplotlib.pylab.fill_between",
+        "matplotlib.pylab.axvline"
+      ],
+      "english": "How to fill a vertical strip between two coordinates in matplotlib's pyplot?",
+      "ms": 764.14
+    },
+    {
+      "id": 171,
+      "names": [
+        "matplotlib.pyplot.imshow"
+      ],
+      "english": "How to add a colorbar to a plot in matplotlib?",
+      "ms": 492.62
+    },
+    {
+      "id": 172,
+      "names": [
+        "seaborn.axisgrid.FacetGrid.set_axis_labels",
+        "matplotlib.pyplot.table",
+        "matplotlib.axes.Axes.set_xlabel",
+        "matplotlib.axes.Axes.set_ylabel"
+      ],
+      "english": "How to display values above bars in a plot using pyplot?",
+      "ms": 823.08
+    },
+    {
+      "id": 173,
+      "names": [
+        "matplotlib.pyplot.contourf"
+      ],
+      "english": "How to plot level lines with filling the area between them in matplotlib?",
+      "ms": 582.72
+    },
+    {
+      "id": 174,
+      "names": [
+        "seaborn.scatterplot",
+        "seaborn.catplot",
+        "seaborn.lineplot"
+      ],
+      "english": "How to display points by category in seaborn so that markers do not overlap?",
+      "ms": 919.59
+    },
+    {
+      "id": 175,
+      "names": [
+        "seaborn.regplot"
+      ],
+      "english": "Plot regression line on scatter plot with seaborn",
+      "ms": 462.33
+    },
+    {
+      "id": 176,
+      "names": [
+        "seaborn.load_dataset"
+      ],
+      "english": "How do I get one of the demonstration datasets in seaborn?",
+      "ms": 511.56
+    },
+    {
+      "id": 177,
+      "names": [
+        "seaborn.legend_loc",
+        "seaborn.legend_bbox_to_anchor",
+        "seaborn.legend_alignment"
+      ],
+      "english": "How to place the legend in seaborn in a different location after plotting?",
+      "ms": 728.81
+    },
+    {
+      "id": 178,
+      "names": [
+        "plotly.graph_objects.Figure.add_trace",
+        "plotly.express.scatter_3d",
+        "plotly.express.line_3d"
+      ],
+      "english": "How to create a 3D scatter plot using plotly express quickly?",
+      "ms": 890.14
+    },
+    {
+      "id": 179,
+      "names": [
+        "px.parallel_coordinates"
+      ],
+      "english": "Interactive parallel coordinates plot using Plotly Express",
+      "ms": 383.67
+    },
+    {
+      "id": 180,
+      "names": [
+        "plotly.express.imshow",
+        "imshow_palette",
+        "plotly.colors.qualitative.Plotly",
+        "plotly.graph_objects.Figure.update_layout"
+      ],
+      "english": "How to set the palette in plotly.express.imshow?",
+      "ms": 711.95
+    },
+    {
+      "id": 181,
+      "names": [
+        "pandas.plotting.scatter_matrix",
+        "pandas.DataFrame.plot",
+        "pandas.core.plotting._matplotlib.figure.Figure.add_subplot"
+      ],
+      "english": "How to build a sales funnel graph using Plotly Express?",
+      "ms": 751.18
+    },
+    {
+      "id": 182,
+      "names": [
+        "polars.DataFrame.concat"
+      ],
+      "english": "How to join multiple tables in Polars with one function?",
+      "ms": 500.14
+    },
+    {
+      "id": 183,
+      "names": [
+        "polars.DataFrame.select",
+        "polars.DataFrame.with_columns",
+        "polars.DataFrame.lazy.frame"
+      ],
+      "english": "How to run multiple lazy evaluation plans in Polars and get a list of results?",
+      "ms": 679.1
+    },
+    {
+      "id": 184,
+      "names": [
+        "polars.__version__"
+      ],
+      "english": "How to view information about the installed Polars package?",
+      "ms": 484.03
+    },
+    {
+      "id": 185,
+      "names": [
+        "pyarrow.array"
+      ],
+      "english": "How to convert a Python list into a one-dimensional array using PyArrow?",
+      "ms": 492.97
+    },
+    {
+      "id": 186,
+      "names": [
+        "pyarrow.fs.FileSystem.read_bytes",
+        "pyarrow.fs.FileSystem.read_stream"
+      ],
+      "english": "How to read a buffer in memory as a file in PyArrow?",
+      "ms": 573.15
+    },
+    {
+      "id": 187,
+      "names": [
+        "pyarrow.lib.BufferAllocator.allocate",
+        "pyarrow.BufferAllocator.allocate"
+      ],
+      "english": "How to write data to an extendable memory buffer in PyArrow?",
+      "ms": 555.2
+    },
+    {
+      "id": 188,
+      "names": [
+        "joblib.parallel.backend_selection.get_backend",
+        "joblib.parallel.BACKOFF_FACTOR"
+      ],
+      "english": "How to set global parallelization settings in joblib for nested calls through the context manager?",
+      "ms": 733.23
+    },
+    {
+      "id": 189,
+      "names": [
+        "joblib.hashable",
+        "hash_bytes",
+        "joblib.hash",
+        "joblib.Memory"
+      ],
+      "english": "How to get a stable hash of a Python object for caching in joblib?",
+      "ms": 691.78
+    },
+    {
+      "id": 190,
+      "names": [
+        "joblib.parallel.backend_selection.get_backend",
+        "joblib.parallel_backend"
+      ],
+      "english": "How to integrate a custom parallel execution mechanism into joblib?",
+      "ms": 523.11
+    },
+    {
+      "id": 191,
+      "names": [
+        "networkx.algorithms.iterators.adjacent_nodes_iter",
+        "networkx.algorithms.iterable.neighbors"
+      ],
+      "english": "How to iterate over the neighbors of a node in NetworkX for a simple graph?",
+      "ms": 681.38
+    },
+    {
+      "id": 192,
+      "names": [
+        "networkx.algorithms.generate_random_pseudoforest.add_edges_from",
+        "networkx.Graph.add_edges_from"
+      ],
+      "english": "How to add multiple weighted edges from a list of triples in NetworkX?",
+      "ms": 755.86
+    },
+    {
+      "id": 193,
+      "names": [
+        "networkx.Graph.number_of_edges",
+        "number_of_edges"
+      ],
+      "english": "What does networkx.Graph.number_of_edges() return without arguments?",
+      "ms": 524.42
+    },
+    {
+      "id": 194,
+      "names": [
+        "nltk.corpus.wordnet.synsets",
+        "nltk.collocations.Collocations",
+        "nltk.collocations.ContiguousCollocation"
+      ],
+      "english": "How to find stable word pairs in NLTK?",
+      "ms": 811.03
+    },
+    {
+      "id": 195,
+      "names": [
+        "nltk.corpus.wordnet",
+        "nltk.corpus.wordnet.synsets",
+        "nltk.downloader.download",
+        "nltk.util.ngrams"
+      ],
+      "english": "How to find three-word collocations in NLTK?",
+      "ms": 756.54
+    },
+    {
+      "id": 196,
+      "names": [
+        "nltk.named_entities.NamedEntityRecognizer",
+        "nltk.tag.pos_tag"
+      ],
+      "english": "How to extract named entities in a tagged sentence using NLTK?",
+      "ms": 613.91
+    },
+    {
+      "id": 197,
+      "names": [
+        "gensim.models.LdaModel",
+        "Word2Vec"
+      ],
+      "english": "Which class in gensim models the distribution of topics by document authors?",
+      "ms": 516.55
+    },
+    {
+      "id": 198,
+      "names": [
+        "gensim.models.Doc2Vec.build_vocab_from_sentences"
+      ],
+      "english": "How to represent a document with tags for training Doc2Vec in gensim?",
+      "ms": 725.12
+    },
+    {
+      "id": 199,
+      "names": [
+        "skimage.filters.gabor"
+      ],
+      "english": "How to apply a Gaussian filter in skimage for an image?",
+      "ms": 554.15
+    },
+    {
+      "id": 200,
+      "names": [
+        "skimage.filters.median"
+      ],
+      "english": "How to perform median filtering in skimage to remove impulse noise?",
+      "ms": 565.04
+    }
+  ]
+}

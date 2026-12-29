@@ -2,7 +2,7 @@ import json
 import tempfile
 import unittest
 from pathlib import Path
-from unittest.mock import patch
+from unittest.mock import Mock, patch
 
 from fastapi.testclient import TestClient
 
@@ -53,6 +53,14 @@ class ControlTests(unittest.TestCase):
             tools.correct("Как удалить дублиакты в pandass?"), "Как удалить дубликаты в pandas?"
         )
         self.assertEqual(tools.correct("Как написать функцию?"), "Как написать функцию?")
+
+    def test_spelling_preserves_submodules_in_known_paths(self):
+        docs = Mock(
+            names={"torch.optim.lr_scheduler.steplr": {"url"}, "lrscheduler": {"other"}}, modules={}
+        )
+        tools = QueryTools(docs)
+        question = "Как работает torch.optim.lr_scheduler.StepLR в pandass?"
+        self.assertEqual(tools.correct(question), question.replace("pandass", "pandas"))
 
     def test_two_prompts_and_malformed_output(self):
         self.assertEqual(combine_names(("a", "b"), ("c", "a")), ("a", "c", "b"))
